@@ -1,0 +1,81 @@
+# Changelog
+
+All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
+
+## [0.4.0] – 2026-11-28
+
+Merges the explorer (0.2.0–0.3.0) with the work merged into `main` in pull requests 1 and 2. See the [data audit](docs/data-audit.md#audit-of-the-pull-request-2-dataset) for the evidence behind each data decision.
+
+### Added
+
+- Spanish interface with an EN/ES switch, ported from pull request 1. The language follows `?lang=`, then a remembered choice, then the browser; numbers use a decimal comma in Spanish, and shared URLs keep the language. Dataset text remains in English, is marked `lang="en"`, and the Spanish page says so.
+- `names.es`: Spanish common names for every crop, used for display, search and sorting in the Spanish interface.
+- Five crops from pull request 2, with composition pending: ñuña, sacha inchi, camu-camu, prickly pear (tuna) and cushuro. The crop groups `oilseed` and `cyanobacterium` and the edible part `colony` were added for them.
+- Four references re-entered from Crossref records (Akter et al., 2011; El-Mostafa et al., 2014; Gutiérrez, Rosada and Jiménez, 2011; Méndez-Ancca et al., 2023), cited by notes on the new crops. All 15 DOIs match Crossref.
+- Zinc and vitamin C (INFOODS `ZN` and `VITC`), with values for eight of the nine USDA-derived records, shown in cards, table and sort options; the schema accepts the component group `vitamin`. Zero vitamin C values that the source assumes, or that it records without analytical data, carry a note shown as a tooltip.
+- Verification against the primary FoodData Central records (API, 28 November 2026): all 66 previously corroborated values agreed and every value of the nine USDA-derived records is now `verified`. The values left out in 0.3.0 were added (kiwicha, lima-bean and common-bean water; ash for four records; cherimoya fat; naranjilla fibre; calcium and iron where missing), so dry-matter values are now available for kiwicha, lima bean and common bean.
+- `assets/js/i18n.js` with tests for message parity, placeholders, language resolution and label coverage.
+
+### Changed
+
+- The header, meta description and dataset metadata no longer say "eight Andean crops".
+- The mixed-states warning now mentions fresh fruit.
+- Five values stored rounded are now at source precision (common-bean protein and fat; cherimoya water, protein and total carbohydrate), and every USDA source record gives both its FDC ID and NDB number. Notes about values left out in 0.3.0 were removed.
+
+### Removed
+
+- `data/crops.json`, `data/sources.json`, `schema/` and `scripts/validate_db.py` from pull request 2. No value in them could be traced to a source record, several references did not identify the cited work, and the six undocumented version 0.1 records had been re-attributed to sources. None of their values were imported; the 15 pending crops stay pending.
+- The root `main.js` and `styles.css` of the pre-0.2.0 page, replaced by `assets/`.
+
+### Not done
+
+- Photographs for the five new crops: Wikimedia Commons image files could not be downloaded. Candidates are listed in the curation backlog.
+
+## [0.3.0] – 2026-11-13
+
+### Added
+
+- 22 Andean crops (30 in total), including roots and tubers (potato, ulluco, yacón, arracacha, achira, chuño), grain legumes (lima bean, common bean, peanut), fruits (cape gooseberry, cherimoya, lúcuma, tree tomato, pepino dulce, sweet granadilla, banana passionfruit, naranjilla, pacay, Andean blackberry, Andean elderberry) and chilli peppers (ají amarillo, rocoto).
+- Composition values for seven of the new crops, from USDA SR Legacy records corroborated through secondary copies. Values that could not be corroborated were left out rather than estimated.
+- An explicit "composition pending" state for the 15 crops whose only candidate source (the Peruvian national food composition tables) could not be accessed. Schema and validation enforce that pending records carry no values.
+- Product photographs for every crop that has one, from Wikimedia Commons. Each was checked visually against the species and stored as WebP, with author, licence and source shown on the card and in a photo-credits section.
+- Infraspecific names (for example *Passiflora tripartita* var. *mollissima*), the crop groups "Fruit" and "Vegetable or condiment", and the edible parts "root", "rhizome" and "fruit".
+- `npm run site:copy -- <directory>` copies the runtime files and photos into another static site, writes a `SOURCE.txt` marker with the source commit, and refuses any non-empty directory that is not a previous copy.
+
+### Changed
+
+- All 11 DOIs in the bibliography were checked against Crossref metadata (`record_check: crossref`), and the missing DOI for Nowak, Du and Charrondière (2016) was added.
+- The header summary now reports how many crops have composition data.
+
+## [0.2.0] – 2026-11-13
+
+A scientific and technical overhaul. See [docs/data-audit.md](docs/data-audit.md) for the evidence behind each data change.
+
+### Added
+
+- Canonical dataset `data/andean-crops.json` with a component dictionary (FAO/INFOODS tagnames), a bibliography, per-value provenance and verification levels, food state and edible part, typed and cited notes, and record-level flags.
+- JSON Schema (`data/andean-crops.schema.json`) and a validator for cross-references, provenance rules and plausibility (`npm run validate`).
+- Expression bases: per 100 g as described, per 100 g dry matter, and per 100 kcal, with a warning when per-100 g views mix food states.
+- Per-crop quality checks: energy recalculation, sum of proximates and logical bounds.
+- Harvard in-text citations linked to a generated reference list with DOIs, including a/b disambiguation.
+- Table view, filter by source status, diacritic-insensitive search, and URL state for shareable views.
+- Long-format CSV export (`data/derived/andean-crops-long.csv`).
+- Crossref reference checker (`npm run check:references`), a dependency-free local server (`npm start`), node:test suites, ESLint, GitHub Actions workflows, methodology and audit documents, and contribution guidelines.
+
+### Changed
+
+- Quinoa and kiwicha values traced to USDA SR Legacy (FDC 168874 and 170682) at source precision. Water and ash were added for quinoa.
+- "Available carbohydrates" relabelled as "Carbohydrate, total (by difference)".
+- Bioactive and antinutrient statements rewritten with citations; unsupported claims removed.
+- Taxonomy: author abbreviations added; "*Zea mays amylacea*" replaced by *Zea mays* L.; "cultivar" replaced by "crop"; crop groups renamed.
+- Header metrics now report dataset coverage instead of per-100 g maxima across food states.
+- Interface rebuilt with safe DOM construction, a Content Security Policy, improved accessibility and responsive layout.
+
+### Removed
+
+- The unsupported claim that values derive from "FAO/INFOODS Regional Food Composition Tables for the Andes".
+- Data embedded in `main.js`.
+
+## [0.1.0] – 2026-09-22
+
+- Initial static page with eight crop records.

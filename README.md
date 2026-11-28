@@ -1,0 +1,122 @@
+# Andean Crops Nutrient Composition Explorer
+
+A curated, machine-readable dataset and a static web explorer for the proximate composition, energy, selected minerals and vitamin C of 35 crops from the Andes and neighbouring regions of Peru. Every value records the state of the food, its source and how far it has been verified. Plausibility checks run in the browser and in continuous integration. The interface is available in English and Spanish.
+
+**Live:** <https://anniececy.com/andean-crops/> (a copy made with `npm run site:copy`; `SOURCE.txt` there records the source commit).
+
+The project follows food-composition conventions (FAO/INFOODS component identifiers and data-checking practice). It reports gaps openly: values whose source is undocumented are kept, labelled and excluded on request, never presented as established.
+
+## What the explorer does
+
+- **Compares on a valid basis.** Values can be shown per 100 g of the food as described, per 100 g dry matter (where water is reported) or per 100 kcal (nutrient density). The page warns when per-100 g comparisons mix dry seeds, a dried hypocotyl and fresh tubers.
+- **Shows provenance for every value**: the source record, whether the source food matches the crop directly or is a proxy, and the verification level.
+- **Runs quality checks per crop**: energy recalculated from macronutrients, the sum of proximates, and logical bounds.
+- **Cites its evidence.** Statements on bioactive compounds and antinutrients carry Harvard citations linked to a reference list with DOIs. Statements not yet checked against the source are marked.
+- **Supports search, filters, sorting, card and table views, and shareable URLs.** Search ignores diacritics, so "canihua" finds Cañihua.
+- **Works in English and Spanish.** The EN/ES switch (or `?lang=es` in the URL) translates the interface and shows Spanish crop names, and the choice is remembered. Dataset text (notes, methods, flags, food descriptions and references) is curated in English, and the Spanish page says so.
+
+## Data status (version 0.4.0)
+
+The dataset covers 35 crops. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
+
+| Status | Crops | Values |
+|---|---|---|
+| **Verified** (USDA SR Legacy; checked against the primary FoodData Central records) | Quinoa, kiwicha (proxy), potato, lima bean, common bean, peanut, cape gooseberry (proxy), cherimoya, naranjilla | 96 |
+| **Source not documented** (inherited from version 0.1; provisional) | Cañihua, tarwi, maca (suspected composite), purple corn, mashua, oca | 42 |
+| **Composition pending** (no accessible source yet) | Ulluco, yacón, arracacha, achira, chuño, lúcuma, tree tomato, pepino dulce, sweet granadilla, banana passionfruit, pacay, Andean blackberry, Andean elderberry, ají amarillo, rocoto; added in 0.4.0: ñuña, sacha inchi, camu-camu, prickly pear, cushuro | 0 |
+
+The USDA-derived values were checked against the primary FoodData Central records on 28 November 2026; components a record does not report are left empty. The [data audit](docs/data-audit.md) explains each finding and lists the curation backlog. The highest priority is the Peruvian national food composition tables, which would fill the 20 pending records and replace the six undocumented ones.
+
+Version 0.4.0 merged a second dataset (`data/crops.json`, from pull request 2) into the explorer. None of its values could be traced to a source record, so none were imported; its five extra crops were added with composition pending. Camu-camu and sacha inchi are Amazonian crops and cushuro is a wild-harvested cyanobacterium, so the dataset is not strictly Andean. The [data audit](docs/data-audit.md#audit-of-the-pull-request-2-dataset) gives the details. Zinc and vitamin C were added from the same primary records; the values in `data/crops.json` were not used.
+
+Photographs come from Wikimedia Commons (CC0, public domain, CC BY or CC BY-SA). Each was checked visually against the species and is credited on its card and in the page's photo-credits section. The five crops added in 0.4.0 have no photograph yet.
+
+## Quick start
+
+Requirements: Node.js 22 or later.
+
+```bash
+npm ci
+```
+
+```bash
+npm start
+```
+
+Then open <http://127.0.0.1:8000/>. Browsers block module scripts and `fetch()` on `file://` pages, so serve the folder over HTTP rather than opening `index.html` directly. Any static server works, for example `python3 -m http.server`.
+
+## Hosting
+
+The site is static and needs no build step.
+
+- **GitHub Pages for this repository:** in Settings → Pages, deploy from branch `main`, folder `/ (root)`.
+- **Inside another static site:** copy the runtime files into a subfolder of that site, then commit them there. For example:
+
+```bash
+npm run site:copy -- ../anniececy-web/andean-crops
+```
+
+The copy includes `SOURCE.txt`, which records the source commit. Edit the data in this repository, never in the copy, and re-run the command to update it. The script refuses any non-empty directory that is not a previous copy, so it cannot overwrite the host site's own files.
+
+## Quality assurance
+
+| Command | What it does |
+|---|---|
+| `npm run validate` | Validates the dataset against its JSON Schema, then checks cross-references, provenance rules and plausibility. Prints a per-crop report. |
+| `npm test` | Runs the unit and dataset tests with the Node test runner (`node:test`), including mutation tests that confirm the validator rejects defective data. |
+| `npm run lint` | Lints with ESLint. |
+| `npm run check` | Runs all three. |
+| `npm run export` | Regenerates the long-format CSV from the JSON. A test fails if the CSV is out of date. |
+| `npm run check:references` | Checks every DOI against Crossref (needs internet access; optional `CROSSREF_MAILTO`; behind a proxy, set `NODE_USE_ENV_PROXY=1`). |
+
+GitHub Actions runs `lint`, `validate` and `test` on pushes to `main` and on pull requests, and checks that the CSV is current. A separate manual workflow runs the reference check.
+
+## Repository layout
+
+```text
+index.html                     Page markup (static; content rendered from the dataset)
+assets/css/styles.css          Styles (WCAG AA contrast, responsive, print)
+assets/js/
+  nutrition.js                 Pure domain logic: bases, energy, quality checks
+  catalogue.js                 Pure search, filter, sort and URL state
+  citations.js                 Harvard citation formatting
+  dom.js                       Safe element construction (no innerHTML)
+  i18n.js                      Interface text in English and Spanish; language choice
+  app.js                       Browser controller and rendering
+  main.js                      Entry point: loads the dataset
+assets/img/crops/              Product photographs (WebP, Wikimedia Commons; see credits)
+data/
+  andean-crops.json            Canonical dataset (metadata, components, sources, crops)
+  andean-crops.schema.json     JSON Schema (draft 2020-12)
+  derived/andean-crops-long.csv  Generated long-format table (one row per crop × component)
+docs/
+  methodology.md               Data model, formulas, checks, verification, limitations
+  data-audit.md                Audit of version 0.1 and curation backlog
+scripts/                       Validation, export, reference check, local server
+tests/                         node:test suites
+```
+
+## Data model in brief
+
+Each crop record holds its English and Spanish common names and alternative names, the taxon (with authority and family), crop group, edible part, a food description and its condition (`dry`, `dried` or `fresh`), and the composition. Each composition value has a number, an optional per-value source and a verification level (`verified`, `corroborated` or `unverified`). Components use FAO/INFOODS tagnames (for example `CHOCDF` for total carbohydrate by difference). Notes are typed (`bioactive`, `antinutrient`, `processing` or `context`), cite sources by identifier and state whether they were checked against those sources. See [docs/methodology.md](docs/methodology.md) for the full specification, and [CONTRIBUTING.md](CONTRIBUTING.md) for how to add or correct data.
+
+## Limitations
+
+- Six records still lack a documented source; treat their values as provisional. Twenty records have no composition values yet.
+- Dataset text is in English only; the Spanish interface translates labels, not notes or methods.
+- Values are single figures per 100 g edible portion. They do not show variation between genotypes, growing environments or analytical methods, or changes from processing and cooking.
+- Iron, calcium and zinc are totals; bioavailability (affected by phytate, oxalate and other factors) is not represented. Vitamin C losses in storage, processing and cooking are not represented.
+- Fibre methods differ between sources: undocumented values may be crude fibre, which is not comparable with total dietary fibre.
+- The explorer is for research and teaching, not dietary or medical advice.
+
+## Licensing
+
+No licence has been chosen yet. Until one is added, default copyright applies and others may not reuse the code or curated data. Third-party data keep their own terms; check each source's terms before redistribution.
+
+## Key references
+
+- FAO (2003) *Food energy – methods of analysis and conversion factors*. FAO Food and Nutrition Paper 77. Rome: FAO. Available at: <https://www.fao.org/3/Y5022E/y5022e00.htm>
+- Greenfield, H. and Southgate, D.A.T. (2003) *Food composition data: production, management and use*. 2nd edn. Rome: FAO. Available at: <https://www.fao.org/3/y4705e/y4705e.pdf>
+- U.S. Department of Agriculture, Agricultural Research Service (2018) *USDA National Nutrient Database for Standard Reference, Legacy Release*. Available at: <https://fdc.nal.usda.gov/>
+
+The complete reference list is generated on the page from `data/andean-crops.json`.
