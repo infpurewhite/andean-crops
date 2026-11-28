@@ -45,11 +45,14 @@ describe("filterCrops", () => {
   it("filters by crop group and by source status", () => {
     assert.deepEqual(ids(filterCrops(crops, { group: "vegetable" })), ["aji-amarillo", "rocoto"]);
     assert.ok(filterCrops(crops, { group: "fruit" }).every((crop) => crop.crop_group === "fruit"));
-    const sourced = ids(filterCrops(crops, { sourcedOnly: true }));
-    assert.deepEqual(sourced, ids(crops.filter(hasIdentifiedSource)));
-    assert.ok(sourced.includes("quinoa") && sourced.includes("peanut"));
-    assert.ok(!sourced.includes("oca"), "unverified records are excluded");
-    assert.ok(!sourced.includes("ulluco"), "pending records are excluded");
+    const unverified = makeCrop({ energy: 100 }, { id: "unverified" }, "unverified");
+    const pending = makeCrop({}, { id: "pending", composition: { status: "pending", note: "Not yet.", values: {} } });
+    const all = [...crops, unverified, pending];
+    const sourced = ids(filterCrops(all, { sourcedOnly: true }));
+    assert.deepEqual(sourced, ids(all.filter(hasIdentifiedSource)));
+    assert.ok(sourced.includes("quinoa") && sourced.includes("oca"));
+    assert.ok(!sourced.includes("unverified"), "unverified records are excluded");
+    assert.ok(!sourced.includes("pending"), "pending records are excluded");
   });
 
   it("searches Spanish names and Spanish crop-group labels", () => {
@@ -86,20 +89,21 @@ describe("sortCrops", () => {
   });
 
   it("sorts components in the requested direction on the active basis", () => {
-    assert.equal(sortCrops(crops, "protein-desc", BASES.AS_DESCRIBED)[0].id, "tarwi");
-    assert.equal(sortCrops(crops, "energy-asc", BASES.AS_DESCRIBED)[0].id, "naranjilla");
+    assert.equal(sortCrops(crops, "protein-desc", BASES.AS_DESCRIBED)[0].id, "cushuro");
+    assert.equal(sortCrops(crops, "energy-asc", BASES.AS_DESCRIBED)[0].id, "camu-camu");
   });
 
   it("changes ranking when values are expressed per 100 kcal", () => {
     const asDescribed = ids(sortCrops(crops, "iron-desc", BASES.AS_DESCRIBED));
     const perEnergy = ids(sortCrops(crops, "iron-desc", BASES.PER_ENERGY));
-    assert.equal(asDescribed[0], "maca");
+    assert.equal(asDescribed[0], "cushuro");
     assert.notDeepEqual(asDescribed, perEnergy);
-    assert.ok(perEnergy.indexOf("oca") < asDescribed.indexOf("oca"));
+    assert.ok(perEnergy.indexOf("camu-camu") < asDescribed.indexOf("camu-camu"), "low-energy foods rise");
   });
 
   it("places records without a value on the basis last, in name order", () => {
-    const sorted = sortCrops(crops, "protein-desc", BASES.DRY_MATTER);
+    const noWater = makeCrop({ energy: 100, protein: 5 }, { id: "no-water", names: { common: "Aaa", alternative: [] } });
+    const sorted = sortCrops([...crops, noWater], "protein-desc", BASES.DRY_MATTER);
     const values = sorted.map((crop) => expressValue(crop, "protein", BASES.DRY_MATTER));
     const firstMissing = values.indexOf(null);
     assert.ok(firstMissing > 0, "some crops report water");
@@ -135,7 +139,7 @@ describe("scientificName", () => {
 
 describe("distinctConditions", () => {
   it("lists the food states present", () => {
-    assert.deepEqual(distinctConditions(crops), ["dried", "dry", "fresh"]);
+    assert.deepEqual(distinctConditions(crops), ["cooked", "dried", "dry", "fresh"]);
   });
 });
 
