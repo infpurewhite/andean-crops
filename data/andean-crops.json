@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.4.0",
+    "version": "0.5.0",
     "date": "2026-11-28",
     "description": "Proximate composition, energy, selected minerals and vitamin C of Andean crops, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -823,9 +823,10 @@
       "names": {
         "common": "Kiwicha",
         "es": "Kiwicha",
-        "alternative": [
+        "alternative_en": [
           "Andean amaranth"
-        ]
+        ],
+        "alternative": []
       },
       "taxon": {
         "genus": "Amaranthus",
@@ -1022,9 +1023,11 @@
       "names": {
         "common": "Tarwi",
         "es": "Tarwi",
-        "alternative": [
-          "chocho",
+        "alternative_en": [
           "Andean lupin"
+        ],
+        "alternative": [
+          "chocho"
         ]
       },
       "taxon": {
@@ -1401,9 +1404,10 @@
       "names": {
         "common": "Oca",
         "es": "Oca",
-        "alternative": [
+        "alternative_en": [
           "New Zealand yam"
-        ]
+        ],
+        "alternative": []
       },
       "taxon": {
         "genus": "Oxalis",
@@ -1661,9 +1665,11 @@
       "names": {
         "common": "Arracacha",
         "es": "Arracacha",
-        "alternative": [
-          "racacha",
+        "alternative_en": [
           "Peruvian parsnip"
+        ],
+        "alternative": [
+          "racacha"
         ]
       },
       "taxon": {
@@ -1704,9 +1710,10 @@
       "names": {
         "common": "Achira",
         "es": "Achira",
-        "alternative": [
+        "alternative_en": [
           "Queensland arrowroot"
-        ]
+        ],
+        "alternative": []
       },
       "taxon": {
         "genus": "Canna",
@@ -1969,9 +1976,11 @@
       "names": {
         "common": "Ñuña",
         "es": "Ñuña",
-        "alternative": [
-          "nuña",
+        "alternative_en": [
           "popping bean"
+        ],
+        "alternative": [
+          "nuña"
         ]
       },
       "taxon": {
@@ -2089,9 +2098,11 @@
       "names": {
         "common": "Sacha inchi",
         "es": "Sacha inchi",
-        "alternative": [
+        "alternative_en": [
           "Inca peanut",
-          "sacha peanut",
+          "sacha peanut"
+        ],
+        "alternative": [
           "maní del Inca"
         ]
       },
@@ -2137,10 +2148,12 @@
       "names": {
         "common": "Cape gooseberry",
         "es": "Aguaymanto",
+        "alternative_en": [
+          "goldenberry"
+        ],
         "alternative": [
           "aguaymanto",
-          "uchuva",
-          "goldenberry"
+          "uchuva"
         ]
       },
       "taxon": {
@@ -2353,8 +2366,10 @@
       "names": {
         "common": "Tree tomato",
         "es": "Tomate de árbol",
+        "alternative_en": [
+          "tamarillo"
+        ],
         "alternative": [
-          "tamarillo",
           "sachatomate",
           "tomate de árbol"
         ]
@@ -2397,9 +2412,11 @@
       "names": {
         "common": "Pepino dulce",
         "es": "Pepino dulce",
-        "alternative": [
-          "pepino",
+        "alternative_en": [
           "sweet pepino"
+        ],
+        "alternative": [
+          "pepino"
         ]
       },
       "taxon": {
@@ -2650,9 +2667,11 @@
       "names": {
         "common": "Prickly pear",
         "es": "Tuna",
-        "alternative": [
-          "tuna",
+        "alternative_en": [
           "Indian fig"
+        ],
+        "alternative": [
+          "tuna"
         ]
       },
       "taxon": {
@@ -2689,9 +2708,11 @@
       "names": {
         "common": "Pacay",
         "es": "Pacay",
-        "alternative": [
-          "pacae",
+        "alternative_en": [
           "ice-cream bean"
+        ],
+        "alternative": [
+          "pacae"
         ]
       },
       "taxon": {
@@ -2816,9 +2837,10 @@
       "names": {
         "common": "Ají amarillo",
         "es": "Ají amarillo",
-        "alternative": [
+        "alternative_en": [
           "yellow chilli"
-        ]
+        ],
+        "alternative": []
       },
       "taxon": {
         "genus": "Capsicum",

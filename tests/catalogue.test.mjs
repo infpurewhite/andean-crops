@@ -59,6 +59,13 @@ describe("filterCrops", () => {
     assert.deepEqual(ids(filterCrops(crops, { query: "cianobacteria" })), ["cushuro"]);
   });
 
+  it("searches English synonyms and translated note text", () => {
+    assert.deepEqual(ids(filterCrops(crops, { query: "goldenberry" })), ["cape-gooseberry"]);
+    const translate = (text) => (text.startsWith("Bitter saponins") ? "Las saponinas amargas se concentran" : text);
+    assert.deepEqual(ids(filterCrops(crops, { query: "saponinas amargas" }, { translate })), ["quinoa"]);
+    assert.deepEqual(filterCrops(crops, { query: "saponinas amargas" }), [], "without a translator");
+  });
+
   it("searches infraspecific names and alternative names", () => {
     assert.deepEqual(ids(filterCrops(crops, { query: "mollissima" })), ["tumbo"]);
     assert.deepEqual(ids(filterCrops(crops, { query: "aguaymanto" })), ["cape-gooseberry"]);

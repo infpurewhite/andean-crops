@@ -455,12 +455,21 @@
               "$ref": "#/$defs/nonEmptyText",
               "description": "Common name in Spanish, shown in the Spanish interface."
             },
+            "alternative_en": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/nonEmptyText"
+              },
+              "description": "Other English names; shown only in the English interface."
+            },
             "alternative": {
               "type": "array",
               "uniqueItems": true,
               "items": {
                 "$ref": "#/$defs/nonEmptyText"
-              }
+              },
+              "description": "Local names (Spanish, Quechua, Aymara and others); shown in both interfaces."
             }
           }
         },

@@ -5,9 +5,12 @@
  */
 
 import { CropExplorer, LANGUAGE_STORAGE_KEY } from "./app.js";
-import { createTranslator, resolveLanguage } from "./i18n.js";
+import { DATA_LANGUAGE, LANGUAGES, createTranslator, resolveLanguage } from "./i18n.js";
 
 const DATASET_URL = new URL("../../data/andean-crops.json", import.meta.url);
+
+/** Location of the dataset-text catalogue for a language. */
+const translationUrl = (language) => new URL(`../../data/translations/${language}.json`, import.meta.url);
 
 /**
  * Local storage, or null where the browser blocks it (private mode, blocked site data).
@@ -51,6 +54,28 @@ async function loadDataset(url) {
   return response.json();
 }
 
+/**
+ * Load the dataset-text catalogues for every interface language other than the
+ * dataset's own. A catalogue that fails to load is skipped, so the page still
+ * works, with that language's dataset text in English.
+ *
+ * @returns {Promise<Record<string, object>>} Language code → catalogue.
+ */
+async function loadTranslations() {
+  const languages = LANGUAGES.filter((language) => language !== DATA_LANGUAGE);
+  const entries = await Promise.all(
+    languages.map(async (language) => {
+      try {
+        return [language, await loadDataset(translationUrl(language))];
+      } catch (error) {
+        console.warn(`Dataset text in "${language}" is unavailable; showing English.`, error);
+        return [language, null];
+      }
+    }),
+  );
+  return Object.fromEntries(entries.filter(([, catalogue]) => catalogue !== null));
+}
+
 function showLoadError(error, t) {
   const status = document.getElementById("results-status");
   if (!status) return;
@@ -67,8 +92,8 @@ const language = resolveLanguage({
 });
 
 try {
-  const dataset = await loadDataset(DATASET_URL);
-  new CropExplorer(document, dataset, { storage, language }).start();
+  const [dataset, translations] = await Promise.all([loadDataset(DATASET_URL), loadTranslations()]);
+  new CropExplorer(document, dataset, { storage, language, translations }).start();
 } catch (error) {
   console.error("Failed to start the crop explorer:", error);
   showLoadError(error, createTranslator(language));

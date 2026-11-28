@@ -80,24 +80,27 @@ export function scientificName(crop) {
 }
 
 /**
- * Concatenate the searchable fields of a crop record, including its Spanish
- * name and the crop-group label in every interface language.
+ * Concatenate the searchable fields of a crop record: names in every
+ * language, taxonomy, the crop-group label in every interface language, and
+ * the note text both as curated and as translated for the interface.
  *
  * @param {object} crop Crop record.
+ * @param {(text: string) => string} [translate] Translator for dataset text.
  * @returns {string} Normalised text.
  */
-export function searchableText(crop) {
+export function searchableText(crop, translate = (text) => text) {
   return normaliseText(
     [
       crop.names.common,
       crop.names.es,
+      ...(crop.names.alternative_en ?? []),
       ...crop.names.alternative,
       scientificName(crop),
       crop.taxon.family,
       crop.crop_group,
       ...Object.values(MESSAGES).map((messages) => messages[`group.${crop.crop_group}`]),
       crop.edible_part,
-      ...crop.notes.map((note) => note.text),
+      ...crop.notes.flatMap((note) => [note.text, translate(note.text)]),
     ].join(" "),
   );
 }
@@ -119,15 +122,17 @@ export function hasIdentifiedSource(crop) {
  *
  * @param {object[]} crops Crop records.
  * @param {{query?: string, group?: string, sourcedOnly?: boolean}} criteria Filter criteria.
+ * @param {{translate?: (text: string) => string}} [options] Translator for dataset text, so
+ *   that searches in the interface language match translated notes.
  * @returns {object[]} New array.
  */
-export function filterCrops(crops, { query = "", group = "all", sourcedOnly = false } = {}) {
+export function filterCrops(crops, { query = "", group = "all", sourcedOnly = false } = {}, { translate } = {}) {
   const terms = normaliseText(query).split(/\s+/).filter(Boolean);
   return crops.filter((crop) => {
     if (group !== "all" && crop.crop_group !== group) return false;
     if (sourcedOnly && !hasIdentifiedSource(crop)) return false;
     if (terms.length === 0) return true;
-    const haystack = searchableText(crop);
+    const haystack = searchableText(crop, translate);
     return terms.every((term) => haystack.includes(term));
   });
 }

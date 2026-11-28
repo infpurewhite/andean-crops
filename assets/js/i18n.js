@@ -2,9 +2,9 @@
  * Interface languages and message catalogue (English and Spanish).
  * Pure functions only; no DOM or storage access.
  *
- * Only the interface is translated. Dataset text (notes, methods, flags,
- * food descriptions and references) is curated in English and is marked as
- * such on the page.
+ * Dataset text (notes, methods, flags, food descriptions) is curated in
+ * English and translated in data/translations/<language>.json; this module
+ * holds only the interface text.
  *
  * @module i18n
  */
@@ -15,7 +15,7 @@ export const LANGUAGES = Object.freeze(["en", "es"]);
 /** Language used when no supported preference is found. */
 export const DEFAULT_LANGUAGE = "en";
 
-/** Language of the dataset's free text. */
+/** Language in which the dataset's free text is curated. */
 export const DATA_LANGUAGE = "en";
 
 /** BCP 47 tags used for the page and for number and name formatting. */
@@ -57,7 +57,6 @@ const EN = {
     "The dataset cannot be loaded from a file:// address. Serve the folder over HTTP (for example, run “npm start”) and open the local address instead.",
   "load.failed": "The dataset could not be loaded: {message}",
   "results.label": "Crop records",
-  "dataLanguage.notice": "",
   "methods.heading": "Methods and data quality",
   "methods.levels": "Verification levels",
   "references.heading": "References",
@@ -66,6 +65,10 @@ const EN = {
     "Photographs are from Wikimedia Commons, resized and converted to WebP. Each keeps its original licence and author.",
   "credits.by": " by {author}, ",
   "credits.via": ", via Wikimedia Commons.",
+  "ref.and": "and",
+  "ref.availableAt": "Available at:",
+  "ref.article": "article",
+  "ref.noDate": "n.d.",
   "footer.version": "Dataset version",
   "footer.download": "Download:",
   "footer.csv": "CSV (long format)",
@@ -126,6 +129,7 @@ const EN = {
   "noteKind.antinutrient": "Antinutrients and toxicants",
   "noteKind.processing": "Processing",
   "noteKind.context": "Context",
+  "card.otherNames": "Other names:",
   "notes.label": "Notes on {name}",
   "note.unchecked": "not yet checked",
   "note.uncheckedTitle": "This statement has not yet been checked against the cited source.",
@@ -225,8 +229,6 @@ const ES = {
     "El conjunto de datos no se puede cargar desde una dirección file://. Sirva la carpeta por HTTP (por ejemplo, con «npm start») y abra la dirección local.",
   "load.failed": "No se pudo cargar el conjunto de datos: {message}",
   "results.label": "Fichas de cultivos",
-  "dataLanguage.notice":
-    "La interfaz está en español. Las notas, los métodos, las advertencias, las descripciones de los alimentos y las referencias proceden del conjunto de datos y se mantienen en inglés.",
   "methods.heading": "Métodos y calidad de los datos",
   "methods.levels": "Niveles de verificación",
   "references.heading": "Referencias",
@@ -235,6 +237,10 @@ const ES = {
     "Las fotografías proceden de Wikimedia Commons; se redimensionaron y se convirtieron a WebP. Cada una conserva su licencia y su autoría originales.",
   "credits.by": ", de {author}, ",
   "credits.via": ", vía Wikimedia Commons.",
+  "ref.and": "y",
+  "ref.availableAt": "Disponible en:",
+  "ref.article": "artículo",
+  "ref.noDate": "s. f.",
   "footer.version": "Versión del conjunto de datos",
   "footer.download": "Descargar:",
   "footer.csv": "CSV (formato largo)",
@@ -295,6 +301,7 @@ const ES = {
   "noteKind.antinutrient": "Antinutrientes y tóxicos",
   "noteKind.processing": "Procesamiento",
   "noteKind.context": "Contexto",
+  "card.otherNames": "Otros nombres:",
   "notes.label": "Notas sobre {name}",
   "note.unchecked": "aún no comprobado",
   "note.uncheckedTitle": "Esta afirmación aún no se ha comprobado con la fuente citada.",

@@ -32,9 +32,10 @@ describe("message catalogue", () => {
     }
   });
 
-  it("has no empty Spanish messages; the only empty English one is the data-language notice", () => {
-    assert.deepEqual(Object.keys(MESSAGES.es).filter((key) => MESSAGES.es[key].trim() === ""), []);
-    assert.deepEqual(Object.keys(MESSAGES.en).filter((key) => MESSAGES.en[key] === ""), ["dataLanguage.notice"]);
+  it("has no empty messages", () => {
+    for (const language of LANGUAGES) {
+      assert.deepEqual(Object.keys(MESSAGES[language]).filter((key) => MESSAGES[language][key].trim() === ""), []);
+    }
   });
 
   it("labels every code the interface can show", () => {
