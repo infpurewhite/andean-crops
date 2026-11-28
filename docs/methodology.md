@@ -1,6 +1,6 @@
 # Methodology
 
-This document specifies how the dataset is structured, how values are expressed and checked, and what the verification levels mean. It applies to dataset version 0.4.0.
+This document specifies how the dataset is structured, how values are expressed and checked, and what the verification levels mean. It applies to dataset version 0.5.0.
 
 ## 1. Scope and unit of observation
 
@@ -23,7 +23,7 @@ The canonical file is `data/andean-crops.json`, validated by `data/andean-crops.
 
 Each crop record contains:
 
-- `names`: the English common name, an optional Spanish common name (`es`, shown in the Spanish interface) and alternative names;
+- `names`: the English common name, an optional Spanish common name (`es`), other English names (`alternative_en`, shown only in English) and local names (`alternative`, in Spanish, Quechua, Aymara and other languages, shown in both);
 - `taxon`: genus, species, optional infraspecific rank and epithet (for example `var. mollissima`), authority and family (APG IV family names for plants), plus an optional note on name usage;
 - `crop_group`: `pseudocereal`, `cereal`, `grain_legume`, `oilseed`, `root_tuber`, `fruit`, `vegetable` or `cyanobacterium`;
 - `edible_part`: `seed`, `kernel`, `hypocotyl`, `tuber`, `root`, `rhizome`, `fruit` or `colony`;
@@ -34,6 +34,8 @@ Each crop record contains:
 - `flags`: record-level warnings (`proxy-match`, `composite-suspected`, `not-eaten-raw`).
 
 Cross-references (component, source and crop identifiers) and provenance rules are enforced by `scripts/lib/dataset-validation.mjs` (Section 6).
+
+The dataset is curated in English. `data/translations/es.json` holds Spanish translations of the dataset text that the page shows, keyed by the English text; titles of works, record names and file names are not translated. Tests fail when a displayed text has no translation or an entry is no longer used. The translations were prepared during curation and have not yet been reviewed by a second translator.
 
 ## 3. Components
 
