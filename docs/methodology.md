@@ -1,10 +1,10 @@
 # Methodology
 
-This document specifies how the dataset is structured, how values are expressed and checked, and what the verification levels mean. It applies to dataset version 0.5.0.
+This document specifies how the dataset is structured, how values are expressed and checked, and what the verification levels mean. It applies to dataset version 0.6.0.
 
 ## 1. Scope and unit of observation
 
-The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.4.0 covers 35 crops in eight crop groups and eleven components. Fifteen crops have composition values; the other twenty are recorded with their composition marked as pending (Section 6.4).
+The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.6.0 covers 35 crops in eight crop groups and eleven components, and every crop has composition values: 25 from the Peruvian national food composition tables and ten from USDA SR Legacy (Section 6.1).
 
 The scope is crops of the Andes. Five records added in version 0.4.0 from an earlier dataset stretch it: camu-camu and sacha inchi are Amazonian crops, prickly pear was domesticated in Mexico, and cushuro is a cyanobacterium collected from the wild (see the [data audit](data-audit.md#audit-of-the-pull-request-2-dataset)).
 
@@ -27,7 +27,7 @@ Each crop record contains:
 - `taxon`: genus, species, optional infraspecific rank and epithet (for example `var. mollissima`), authority and family (APG IV family names for plants), plus an optional note on name usage;
 - `crop_group`: `pseudocereal`, `cereal`, `grain_legume`, `oilseed`, `root_tuber`, `fruit`, `vegetable` or `cyanobacterium`;
 - `edible_part`: `seed`, `kernel`, `hypocotyl`, `tuber`, `root`, `rhizome`, `fruit` or `colony`;
-- `food`: the source's food description and its `condition`. `dry` is a naturally low-moisture seed or grain; `dried` is dehydrated from fresh tissue; `fresh` is as harvested;
+- `food`: the source's food description and its `condition`. `dry` is a naturally low-moisture seed or grain; `dried` is dehydrated from fresh tissue; `fresh` is as harvested; `cooked` is cooked as described by the source (tarwi, which is eaten only after debittering);
 - `composition`: either (a) the record-level `source`, the identifier of the source record (`source_record`), the food `match` (`direct`, `proxy` or `unknown`) and the `values`, where each value has a number, an optional per-value `source` that overrides the record-level source, a `verification` level and an optional note; or (b) `status: "pending"` with a `note` and no values;
 - `image` (optional): a local WebP photograph with alt text, dimensions and a `credit` (Commons file title, author, licence, licence URL and Commons page);
 - `notes`: typed statements (`bioactive`, `antinutrient`, `processing`, `context`), each with citation identifiers (`refs`) and a `checked` flag;
@@ -77,7 +77,7 @@ Energy is recalculated with general conversion factors (FAO, 2003):
 
 where *P* is protein, *F* fat, *C* total carbohydrate by difference and *DF* dietary fibre (g/100 g). *C* − *DF* approximates available carbohydrate and is bounded below by zero. The relative difference δ = (*E*<sub>calc</sub> − *E*)/*E* is flagged for review (status `warn`) when |δ| > 0.10.
 
-The 10 % tolerance is a screening heuristic chosen for this dataset, not a published limit. Moderate differences are expected because sources may use food-specific factors and because carbohydrate by difference also contains organic acids and other non-carbohydrate residues.
+The 10 % tolerance is a screening heuristic chosen for this dataset, not a published limit. Moderate differences are expected because sources may use food-specific factors and because carbohydrate by difference also contains organic acids and other non-carbohydrate residues. The Peruvian tables calculate energy with food-specific Atwater factors and count no energy from dietary fibre (Reyes García, Gómez Sánchez Prieto and Espinoza Barrientos, 2023, Tables 3 and 4), so the check flags their high-fibre foods for review. With fibre counted at 0 kcal/g, their energies lie within 3–13 % of the general-factor recalculation; the flags reflect this difference in convention, not transcription errors.
 
 ### 5.2 Sum of proximates
 
@@ -100,6 +100,8 @@ Where water and ash are reported, *w* + *P* + *F* + *C* + ash is expected to lie
 | `corroborated` | Matches the named source record as reproduced by at least one independent secondary copy; the primary record was not accessed. |
 | `unverified` | Source not identified, or value not checked against any source. |
 
+In version 0.6.0, 25 records were entered from the *Tablas peruanas de composición de alimentos*, 11th edition (digital version 2023), retrieved from the Instituto Nacional de Salud repository (handle 20.500.14196/1773) on 28 November 2026. Each record cites its table code (for example U 17) and is a direct match, except the Andean blackberry, which the tables name only as *mora o zarzamora* (a proxy). The rows were parsed from the published PDF and checked for completeness (22 columns), for a proximate sum within 0.3 g of 100 g, and for total carbohydrate equal to available carbohydrate plus fibre; their values are `verified`. The tables' components match this dataset's: total carbohydrate by difference including fibre (`CHOCDF`) and total dietary fibre by the AOAC Prosky method (`FIBTG`). Values the tables do not report (shown there as •) are left empty; a zero means not present or below the detection limit and carries a note. Where the tables give several foods for a crop, one was chosen and the others are named in the food note (cañihua); tarwi is entered as the cooked seed and purple corn as flour, because the tables have no raw-seed or whole-kernel entry. The tables have no entry for fresh Andean elderberry, so it uses the USDA record for elderberries as a proxy.
+
 In version 0.4.0 the nine USDA-derived records were compared value by value with the primary records retrieved from the FoodData Central API on 28 November 2026, and all their values are `verified`. All 66 values that version 0.3.0 had `corroborated` against secondary copies agreed with the primary records; five had been stored rounded (common-bean protein and fat; cherimoya water, protein and total carbohydrate) and are now given at source precision. The same records supplied 30 further values: zinc and vitamin C, and the water, ash, fat, fibre, calcium and iron values that version 0.3.0 had left out because secondary copies disagreed or did not report them. Components missing from a primary record (vitamin C for quinoa; fibre and zinc for groundcherries) are left empty. Where the source records zero vitamin C without analytical data, or assumes zero, the value carries a note saying so.
 
 In version 0.3.0, before the API could be used, values were `corroborated` against secondary copies of the records found by web search (13 November 2026).
@@ -119,7 +121,7 @@ In version 0.3.0, before the API could be used, values were `corroborated` again
 
 ### 6.4 Pending composition
 
-A crop is listed with `composition.status: "pending"` when no documented source could be accessed. Its card shows the crop, its food state and a photograph, but no values. Validation rejects pending records that carry values. No value is ever estimated, copied from a product label or taken from memory to fill a gap.
+A crop is listed with `composition.status: "pending"` when no documented source could be accessed. No crop is pending in version 0.6.0. Its card shows the crop, its food state and a photograph, but no values. Validation rejects pending records that carry values. No value is ever estimated, copied from a product label or taken from memory to fill a gap.
 
 ### 6.5 Photographs
 
@@ -135,15 +137,15 @@ Names are binomials with author abbreviations; plant families follow APG IV (for
 
 ## 9. Threats to validity and limitations
 
-- **Source validity.** Six records have no documented source, and the maca record appears to combine commercial label declarations with values of unknown origin. These values are provisional and labelled as such. Twenty further records have no values yet (pending).
+- **Source validity.** Every value traces to a primary source record. The Peruvian tables compile data accumulated over many editions; analytical dates, sample sizes and laboratories are not given per value. Sources can disagree widely: for dried cushuro the tables give 83.6 mg iron per 100 g, a study of colonies from Moquegua 4.8 mg (see the note on that crop).
 - **Scope.** Three records (camu-camu, sacha inchi and cushuro) fall outside a strict definition of Andean crops, and prickly pear is an introduced crop (Section 1).
 - **Coverage.** USDA SR Legacy describes market foods (for example cranberry-type beans or unspecified potato cultivars), which may differ from Andean landraces. Some USDA records do not report every component (Section 6.1).
 - **Construct validity.** Composition per 100 g of raw or dried food is not nutritional value as eaten. Processing (debittering, washing, sun exposure, cooking), edible-portion definitions and bioavailability (for example, iron with phytate, or calcium with oxalate) all intervene.
 - **Variability.** Single values hide variation between genotypes, growing environments and seasons. No ranges, sample sizes or uncertainty estimates are available yet.
 - **Method heterogeneity.** Fibre (total dietary versus crude), fat-extraction methods and nitrogen-to-protein factors may differ between sources and are mostly undocumented.
-- **Food matching.** Kiwicha values come from amaranth grain of unspecified species (a proxy match).
+- **Food matching.** Four records are proxies: kiwicha (amaranth grain of unspecified species), cape gooseberry (groundcherries), Andean blackberry (*mora o zarzamora*) and Andean elderberry (elderberries of an unnamed *Sambucus* species).
 - **Verification depth.** USDA-derived values were checked against the primary database records, but the database gives one value per food, often from few samples, and some values are imputed rather than measured (for example, zero vitamin C in legumes).
-- **Check sensitivity.** The energy tolerance is heuristic. The proximate-sum check is weak for carbohydrate calculated by difference and cannot run without water and ash, which are missing for the six undocumented records.
+- **Check sensitivity.** The energy tolerance is heuristic. The proximate-sum check is weak for carbohydrate calculated by difference and cannot run without water and ash, which every record now reports.
 - **Comparisons.** The per-energy basis measures nutrient density. It is not a ranking of dietary quality, and energy-dense foods score low by construction.
 
 ## References

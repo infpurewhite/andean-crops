@@ -28,7 +28,8 @@ describe("inTextCitation", () => {
     assert.equal(inTextCitation(sources.get("wang-zhu-2019")), "Wang and Zhu, 2019");
     assert.equal(inTextCitation(sources.get("campos-2006")), "Campos et al., 2006");
     assert.equal(inTextCitation(sources.get("fao-2003-fnp77")), "FAO, 2003");
-    assert.equal(inTextCitation(sources.get("legacy-v0")), "andean-crops repository, n.d.");
+    const undated = { authors: [{ literal: "andean-crops repository" }], year: null };
+    assert.equal(inTextCitation(undated), "andean-crops repository, n.d.");
   });
 });
 

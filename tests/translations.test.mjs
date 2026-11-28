@@ -5,7 +5,7 @@ import { LANGUAGES, DATA_LANGUAGE } from "../assets/js/i18n.js";
 import { loadDataset } from "./helpers.mjs";
 
 /** Catalogue entries allowed to equal the English text (proper names). */
-const UNCHANGED = new Set(["Beltsville, MD"]);
+const UNCHANGED = new Set(["Beltsville, MD", "Lima"]);
 
 /**
  * Dataset text that the page displays and that must therefore be translated:

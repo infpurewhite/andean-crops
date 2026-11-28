@@ -2,6 +2,22 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.6.0] – 2026-11-28
+
+### Added
+
+- Composition data for all 35 crops. 25 records come from the *Tablas peruanas de composición de alimentos* (Instituto Nacional de Salud, 11th edn, 2023), each with its table code: the 19 crops that were pending (all but Andean elderberry) and the six whose values had no documented source. Andean elderberry, which the tables lack, uses the USDA record for elderberries as a proxy. All 347 values are verified against their primary source record.
+- The food condition `cooked` (tarwi is given as the cooked seed) and the optional source field `language`, so that record names appear only on the page in their own language.
+
+### Changed
+
+- Maca loses its `composite-suspected` flag and tarwi its `not-eaten-raw` flag, as their values now come from the Peruvian tables. The Andean blackberry is a proxy match, because the tables name it only as *mora o zarzamora*.
+- Zero values from the Peruvian tables carry a note: not present, or below the detection limit.
+
+### Removed
+
+- The "composition pending" notes and the `legacy-v0` placeholder source.
+
 ## [0.5.0] – 2026-11-28
 
 ### Added

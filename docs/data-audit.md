@@ -169,7 +169,7 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 
 In priority order:
 
-1. **Replace the six undocumented records and fill the 20 pending records (15 added in 0.3.0, five in 0.4.0)** with values from a single documented regional source, recording table codes, water and ash. Candidate: *Tablas peruanas de composición de alimentos* (Reyes García, Gómez-Sánchez Prieto and Espinoza Barrientos, 2017, 10th edn; Lima: Instituto Nacional de Salud). An 11th edition (2023) is reported. Use the latest edition. Its hosts could not be reached from the curation environment; a locally downloaded copy would remove this blocker.
+1. ~~Replace the six undocumented records and fill the 20 pending records from the Peruvian national tables.~~ Done in 0.6.0 from the 11th edition (2023), retrieved from the Instituto Nacional de Salud repository: 25 records with table codes; Andean elderberry, which the tables lack, uses a USDA proxy. See the methodology, Section 6.1, for the choices made (cañihua variety, cooked tarwi, purple-corn flour). The tables are published under CC BY-NC-ND 3.0 US; the values are cited with attribution for non-commercial research and teaching.
 2. ~~Verify the nine USDA-derived records against the primary FoodData Central records and add the values left out in 0.3.0.~~ Done in 0.4.0 through the FoodData Central API: all 66 values agreed (five were stored rounded), 30 values were added including zinc and vitamin C, and every value from these records is `verified`. Cape-gooseberry fibre is not reported by the primary record.
 3. **Check unchecked statements** against full texts: Carvajal-Larenas et al. (2016) for tarwi, and Wang and Zhu (2019) for maca.
 4. **Complete the oca oxalate citation.** Candidate: the *Plant Foods for Human Nutrition* article "Influence of sunlight exposure and traditional dehydration on chemical and nutritional properties of *Oxalis tuberosa* (oca) tubers" (authors and DOI to be confirmed; record: <https://open-science.unesco.org/records/5qafs-aef94>).
@@ -179,7 +179,7 @@ In priority order:
 8. **Represent variability.** Where sources give ranges, means with standard deviations or sample sizes, extend the schema to store them and show them.
 9. **Purple corn.** The carbohydrate (74.2 g) and fibre (7.3 g) values coincide with the USDA SR Legacy record for yellow corn grain, whereas the other values do not *[unverified]*. Check this when replacing the record.
 
-10. **Enter cushuro and sacha inchi values from the full texts** of Méndez-Ancca et al. (2023) and Gutiérrez, Rosada and Jiménez (2011), once the analytical basis is confirmed (carbohydrate by difference or not, crude or dietary fibre, and the moisture basis).
+10. ~~Enter cushuro and sacha inchi values from the full texts of the two studies.~~ Superseded in 0.6.0 by the Peruvian tables. **Check the cushuro iron value:** the tables give 83.6 mg/100 g for the dehydrated alga, Méndez-Ancca et al. (2023) 4.76 mg/100 g.
 11. **Add photographs for the five crops added in 0.4.0.** Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment.
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
 

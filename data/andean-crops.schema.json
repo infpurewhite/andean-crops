@@ -295,6 +295,11 @@
             "not-checked",
             "not-applicable"
           ]
+        },
+        "language": {
+          "type": "string",
+          "pattern": "^[a-z]{2}$",
+          "description": "Language of the source's record names (ISO 639-1); the dataset language if absent."
         }
       },
       "allOf": [
@@ -548,7 +553,8 @@
               "enum": [
                 "dry",
                 "dried",
-                "fresh"
+                "fresh",
+                "cooked"
               ]
             },
             "note": {

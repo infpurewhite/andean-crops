@@ -15,19 +15,20 @@ The project follows food-composition conventions (FAO/INFOODS component identifi
 - **Supports search, filters, sorting, card and table views, and shareable URLs.** Search ignores diacritics, so "canihua" finds Cañihua.
 - **Works in English and Spanish, one language at a time.** The EN/ES switch (or `?lang=es` in the URL) gives a complete Spanish version: interface, crop names, notes, methods, flags, food descriptions and photo descriptions. Each version shows only its own language, apart from names that are cited as published (titles of works, authors, file names) and local crop names, which are labelled as such. The choice is remembered.
 
-## Data status (version 0.4.0)
+## Data status (version 0.6.0)
 
 The dataset covers 35 crops. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
 
 | Status | Crops | Values |
 |---|---|---|
-| **Verified** (USDA SR Legacy; checked against the primary FoodData Central records) | Quinoa, kiwicha (proxy), potato, lima bean, common bean, peanut, cape gooseberry (proxy), cherimoya, naranjilla | 96 |
-| **Source not documented** (inherited from version 0.1; provisional) | Cañihua, tarwi, maca (suspected composite), purple corn, mashua, oca | 42 |
-| **Composition pending** (no accessible source yet) | Ulluco, yacón, arracacha, achira, chuño, lúcuma, tree tomato, pepino dulce, sweet granadilla, banana passionfruit, pacay, Andean blackberry, Andean elderberry, ají amarillo, rocoto; added in 0.4.0: ñuña, sacha inchi, camu-camu, prickly pear, cushuro | 0 |
+| **Peruvian national food composition tables** (Instituto Nacional de Salud, 11th edn, 2023; each record cites its table code) | Cañihua, tarwi, maca, purple corn, mashua, oca, ulluco, yacón, arracacha, achira, chuño, ñuña, sacha inchi, lúcuma, tree tomato, pepino dulce, sweet granadilla, banana passionfruit, camu-camu, prickly pear, pacay, Andean blackberry (proxy), ají amarillo, rocoto, cushuro | 240 |
+| **USDA SR Legacy** (checked against the primary FoodData Central records) | Quinoa, kiwicha (proxy), potato, lima bean, common bean, peanut, cape gooseberry (proxy), cherimoya, naranjilla, Andean elderberry (proxy) | 107 |
 
-The USDA-derived values were checked against the primary FoodData Central records on 28 November 2026; components a record does not report are left empty. The [data audit](docs/data-audit.md) explains each finding and lists the curation backlog. The highest priority is the Peruvian national food composition tables, which would fill the 20 pending records and replace the six undocumented ones.
+All 347 values are `verified` against their primary source record, and no crop is pending.
 
-Version 0.4.0 merged a second dataset (`data/crops.json`, from pull request 2) into the explorer. None of its values could be traced to a source record, so none were imported; its five extra crops were added with composition pending. Camu-camu and sacha inchi are Amazonian crops and cushuro is a wild-harvested cyanobacterium, so the dataset is not strictly Andean. The [data audit](docs/data-audit.md#audit-of-the-pull-request-2-dataset) gives the details. Zinc and vitamin C were added from the same primary records; the values in `data/crops.json` were not used.
+Components a source does not report are left empty. The [methodology](docs/methodology.md) (Section 6.1) explains how each source was used, and the [data audit](docs/data-audit.md) lists the remaining curation backlog. The energy check flags several foods from the Peruvian tables for review because the tables count no energy from fibre; this is a difference in convention, not an error.
+
+Version 0.4.0 merged a second dataset (`data/crops.json`, from pull request 2) into the explorer. None of its values could be traced to a source record, so none were imported; its five extra crops were added, and their values now come from the Peruvian tables. Camu-camu and sacha inchi are Amazonian crops and cushuro is a wild-harvested cyanobacterium, so the dataset is not strictly Andean. The [data audit](docs/data-audit.md#audit-of-the-pull-request-2-dataset) gives the details. Zinc and vitamin C were added from the same primary records; the values in `data/crops.json` were not used.
 
 Photographs come from Wikimedia Commons (CC0, public domain, CC BY or CC BY-SA). Each was checked visually against the species and is credited on its card and in the page's photo-credits section. The five crops added in 0.4.0 have no photograph yet.
 
@@ -103,7 +104,7 @@ Each crop record holds its English and Spanish common names, other English names
 
 ## Limitations
 
-- Six records still lack a documented source; treat their values as provisional. Twenty records have no composition values yet.
+- Four records are proxies (kiwicha, cape gooseberry, Andean blackberry and Andean elderberry), tarwi is given as the cooked seed and purple corn as flour, as their sources describe them.
 - Values are single figures per 100 g edible portion. They do not show variation between genotypes, growing environments or analytical methods, or changes from processing and cooking.
 - Iron, calcium and zinc are totals; bioavailability (affected by phytate, oxalate and other factors) is not represented. Vitamin C losses in storage, processing and cooking are not represented.
 - Fibre methods differ between sources: undocumented values may be crude fibre, which is not comparable with total dietary fibre.
@@ -111,11 +112,12 @@ Each crop record holds its English and Spanish common names, other English names
 
 ## Licensing
 
-No licence has been chosen yet. Until one is added, default copyright applies and others may not reuse the code or curated data. Third-party data keep their own terms; check each source's terms before redistribution.
+No licence has been chosen yet. Until one is added, default copyright applies and others may not reuse the code or curated data. Third-party data keep their own terms; check each source's terms before redistribution. The Peruvian national food composition tables are published by the Instituto Nacional de Salud under CC BY-NC-ND 3.0 US; values taken from them are cited with their table codes.
 
 ## Key references
 
 - FAO (2003) *Food energy – methods of analysis and conversion factors*. FAO Food and Nutrition Paper 77. Rome: FAO. Available at: <https://www.fao.org/3/Y5022E/y5022e00.htm>
+- Reyes García, M.M., Gómez Sánchez Prieto, V.I. and Espinoza Barrientos, C.M. (2023) *Tablas peruanas de composición de alimentos*. 11th edn (digital version). Lima: Instituto Nacional de Salud. Available at: <https://hdl.handle.net/20.500.14196/1773>
 - Greenfield, H. and Southgate, D.A.T. (2003) *Food composition data: production, management and use*. 2nd edn. Rome: FAO. Available at: <https://www.fao.org/3/y4705e/y4705e.pdf>
 - U.S. Department of Agriculture, Agricultural Research Service (2018) *USDA National Nutrient Database for Standard Reference, Legacy Release*. Available at: <https://fdc.nal.usda.gov/>
 

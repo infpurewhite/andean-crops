@@ -22,9 +22,8 @@ describe("shipped dataset", () => {
     }
   });
 
-  it("marks crops without sourced values as pending, with a note and no values", () => {
+  it("gives every pending crop, if any, a note and no values", () => {
     const pending = loadDataset().crops.filter((c) => c.composition.status === "pending");
-    assert.ok(pending.length > 0);
     for (const record of pending) {
       assert.deepEqual(record.composition.values, {});
       assert.ok(record.composition.note.length > 20);
@@ -69,6 +68,15 @@ describe("validator catches defects", () => {
 
   it("rejects corroborated values without an identified source", () => {
     const dataset = loadDataset();
+    dataset.sources.push({
+      id: "internal-test",
+      type: "internal",
+      authors: [{ literal: "test" }],
+      year: null,
+      title: "Values without a documented source",
+      record_check: "not-applicable",
+    });
+    Object.assign(crop(dataset, "oca").composition, { source: "internal-test", match: "unknown" });
     crop(dataset, "oca").composition.values.iron.verification = "corroborated";
     assert.ok(errorsOf(dataset).some((error) => error.includes('"corroborated" requires an identified source')));
   });
@@ -93,8 +101,11 @@ describe("validator catches defects", () => {
 
   it("rejects pending records that carry values, and missing photo files", () => {
     const dataset = loadDataset();
-    const pending = dataset.crops.find((c) => c.composition.status === "pending");
-    pending.composition.values = { energy: { value: 1, verification: "unverified" } };
+    crop(dataset, "oca").composition = {
+      status: "pending",
+      note: "No values yet.",
+      values: { energy: { value: 1, verification: "unverified" } },
+    };
     assert.ok(validateSchema(dataset, schema).length > 0);
 
     const withPhoto = loadDataset();
