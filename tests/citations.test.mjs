@@ -1,6 +1,14 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { formatReference, inTextCitation, joinNames, sortReferences, yearLabels } from "../assets/js/citations.js";
+import {
+  formatReference,
+  inTextCitation,
+  joinNames,
+  recordIdentifier,
+  sortReferences,
+  yearLabels,
+} from "../assets/js/citations.js";
+import { readFileSync } from "node:fs";
 import { loadDataset } from "./helpers.mjs";
 
 const sources = new Map(loadDataset().sources.map((source) => [source.id, source]));
@@ -71,5 +79,37 @@ describe("sortReferences", () => {
       sorted.map((source) => source.id),
       ["campos-2006", "fao-2003-fnp77", "wang-zhu-2019"],
     );
+  });
+});
+
+describe("recordIdentifier", () => {
+  it("drops the quoted record name and leaves other text unchanged", () => {
+    assert.equal(recordIdentifier("FDC ID 168874 (SR Legacy NDB 20035), 'Quinoa, uncooked'"), "FDC ID 168874 (SR Legacy NDB 20035)");
+    assert.equal(recordIdentifier("Table 3, row 12"), "Table 3, row 12");
+  });
+});
+
+describe("Spanish citation terms", () => {
+  const terms = { and: "y", availableAt: "Disponible en:", article: "artículo", noDate: "s. f." };
+  const { sources } = loadDataset();
+  const byId = new Map(sources.map((source) => [source.id, source]));
+  const { strings } = JSON.parse(readFileSync(new URL("../data/translations/es.json", import.meta.url), "utf8"));
+  const translate = (text) => strings[text] ?? text;
+
+  it("joins two authors with “y” and keeps “et al.”", () => {
+    assert.equal(inTextCitation(byId.get("wang-zhu-2019"), undefined, terms), "Wang y Zhu, 2019");
+    assert.equal(inTextCitation(byId.get("campos-2006"), undefined, terms), "Campos et al., 2006");
+    assert.equal(joinNames(["A", "B", "C"], "y"), "A, B y C");
+  });
+
+  it("localises article numbers, editions, places and missing years, not titles", () => {
+    const cushuro = formatReference(byId.get("mendez-ancca-2023"), undefined, { terms, translate });
+    assert.match(cushuro, /Foods, 12\(10\), artículo 1939\./);
+    assert.match(cushuro, /‘Physicochemical evaluation of cushuro/);
+    const book = formatReference(byId.get("greenfield-southgate-2003"), undefined, { terms, translate });
+    assert.match(book, / 2\.ª ed\. Roma: /);
+    assert.doesNotMatch(book, /ed\.\./);
+    const undated = { ...byId.get("nowak-2016"), year: null };
+    assert.match(formatReference(undated, undefined, { terms, translate }), /\(s\. f\.\)/);
   });
 });

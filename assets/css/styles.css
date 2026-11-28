@@ -456,6 +456,10 @@ main {
   color: var(--c-ink-muted);
 }
 
+.crop-card__alt-label {
+  font-weight: 600;
+}
+
 .crop-card__taxon {
   display: flex;
   flex-wrap: wrap;

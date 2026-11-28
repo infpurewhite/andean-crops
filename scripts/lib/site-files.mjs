@@ -21,6 +21,7 @@ export const RUNTIME_FILES = Object.freeze([
   "assets/js/nutrition.js",
   "data/andean-crops.json",
   "data/derived/andean-crops-long.csv",
+  "data/translations/es.json",
 ]);
 
 /** Directories copied recursively (photos referenced from the dataset). */

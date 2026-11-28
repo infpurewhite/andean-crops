@@ -5,12 +5,13 @@ Contributions of data corrections, new sources and code are welcome. The project
 ## Data rules
 
 1. **One documented source per value.** Record the source in `sources` (with a DOI where one exists) and the specific record in `composition.source_record` (for example, a table code or FDC ID). Values taken from memory, from secondary websites without a primary record, or from product labels are not accepted as sourced values.
-2. **Describe the food as the source describes it.** Set `food.description`, `food.condition` (`dry`, `dried` or `fresh`) and `edible_part`. Do not convert values between states before entry; the explorer converts them. Give the Spanish common name in `names.es`; the Spanish interface falls back to the English name without it.
+2. **Describe the food as the source describes it.** Set `food.description`, `food.condition` (`dry`, `dried` or `fresh`) and `edible_part`. Do not convert values between states before entry; the explorer converts them. Give the Spanish common name in `names.es`, other English names in `names.alternative_en` and local names (Spanish, Quechua, Aymara and others) in `names.alternative`; the Spanish page shows only `names.es` and the local names.
 3. **Keep values from one sample or table entry together.** Do not combine water from one source with protein from another. Use a per-value `source` only when the source states that its values belong to the same food.
 4. **Set the verification level honestly.** Use `verified` only after checking the primary record yourself, `corroborated` for agreement with a secondary copy, and `unverified` otherwise.
 5. **Use proxies explicitly.** If the source food differs from the crop (for example, the species is not specified), set `match` to `proxy` and add a `proxy-match` flag.
 6. **Cite every note.** Notes on bioactive compounds and antinutrients must cite at least one source. Set `checked` to `true` only after comparing the statement with the source (at least its abstract). Describe composition, not health effects; where evidence comes from cell or animal studies, say so.
 7. **Write in British English.** Use SI units per 100 g edible portion.
+8. **Translate what you add.** Every dataset text the page shows (notes, methods, flags, food descriptions, pending notes, photo alt text) needs a Spanish entry in `data/translations/es.json`, keyed by the exact English text; use a decimal comma in Spanish numbers. `npm test` fails if a string is missing or an entry is no longer used. Do not translate titles of works or record names.
 
 ## Workflow
 

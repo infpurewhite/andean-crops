@@ -2,6 +2,19 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.5.0] – 2026-11-28
+
+### Added
+
+- A complete Spanish version. Dataset text (methods, verification definitions, notes, flags, food descriptions, pending notes, value notes and photo descriptions) is translated in `data/translations/es.json`, keyed by the English text; tests fail when a displayed text lacks a translation or an entry is unused.
+- Spanish citation terms (“y”, “Disponible en:”, “artículo”, “s. f.”) and translated editions and places; titles of works stay as published.
+- `names.alternative_en` for other English names, shown only in English; local names stay in `names.alternative` and appear in both languages under an “Other names” label.
+- Search in Spanish also matches the translated notes.
+
+### Changed
+
+- Each language version now shows only its own language: the Spanish notice that dataset text stayed in English is gone, and the Spanish page shows source records by identifier (FDC ID and NDB number) without their English names.
+
 ## [0.4.0] – 2026-11-28
 
 Merges the explorer (0.2.0–0.3.0) with the work merged into `main` in pull requests 1 and 2. See the [data audit](docs/data-audit.md#audit-of-the-pull-request-2-dataset) for the evidence behind each data decision.

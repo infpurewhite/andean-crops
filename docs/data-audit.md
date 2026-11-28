@@ -181,7 +181,7 @@ In priority order:
 
 10. **Enter cushuro and sacha inchi values from the full texts** of Méndez-Ancca et al. (2023) and Gutiérrez, Rosada and Jiménez (2011), once the analytical basis is confirmed (carbohydrate by difference or not, crude or dietary fibre, and the moisture basis).
 11. **Add photographs for the five crops added in 0.4.0.** Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment.
-12. **Translate dataset text.** The interface is in English and Spanish, but notes, methods, flags and food descriptions are in English only.
+12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
 
 ## References
 

@@ -13,7 +13,7 @@ The project follows food-composition conventions (FAO/INFOODS component identifi
 - **Runs quality checks per crop**: energy recalculated from macronutrients, the sum of proximates, and logical bounds.
 - **Cites its evidence.** Statements on bioactive compounds and antinutrients carry Harvard citations linked to a reference list with DOIs. Statements not yet checked against the source are marked.
 - **Supports search, filters, sorting, card and table views, and shareable URLs.** Search ignores diacritics, so "canihua" finds Cañihua.
-- **Works in English and Spanish.** The EN/ES switch (or `?lang=es` in the URL) translates the interface and shows Spanish crop names, and the choice is remembered. Dataset text (notes, methods, flags, food descriptions and references) is curated in English, and the Spanish page says so.
+- **Works in English and Spanish, one language at a time.** The EN/ES switch (or `?lang=es` in the URL) gives a complete Spanish version: interface, crop names, notes, methods, flags, food descriptions and photo descriptions. Each version shows only its own language, apart from names that are cited as published (titles of works, authors, file names) and local crop names, which are labelled as such. The choice is remembered.
 
 ## Data status (version 0.4.0)
 
@@ -86,7 +86,8 @@ assets/js/
   main.js                      Entry point: loads the dataset
 assets/img/crops/              Product photographs (WebP, Wikimedia Commons; see credits)
 data/
-  andean-crops.json            Canonical dataset (metadata, components, sources, crops)
+  andean-crops.json            Canonical dataset (metadata, components, sources, crops), curated in English
+  translations/es.json         Spanish translations of the dataset text shown on the page
   andean-crops.schema.json     JSON Schema (draft 2020-12)
   derived/andean-crops-long.csv  Generated long-format table (one row per crop × component)
 docs/
@@ -98,12 +99,11 @@ tests/                         node:test suites
 
 ## Data model in brief
 
-Each crop record holds its English and Spanish common names and alternative names, the taxon (with authority and family), crop group, edible part, a food description and its condition (`dry`, `dried` or `fresh`), and the composition. Each composition value has a number, an optional per-value source and a verification level (`verified`, `corroborated` or `unverified`). Components use FAO/INFOODS tagnames (for example `CHOCDF` for total carbohydrate by difference). Notes are typed (`bioactive`, `antinutrient`, `processing` or `context`), cite sources by identifier and state whether they were checked against those sources. See [docs/methodology.md](docs/methodology.md) for the full specification, and [CONTRIBUTING.md](CONTRIBUTING.md) for how to add or correct data.
+Each crop record holds its English and Spanish common names, other English names and local names, the taxon (with authority and family), crop group, edible part, a food description and its condition (`dry`, `dried` or `fresh`), and the composition. Each composition value has a number, an optional per-value source and a verification level (`verified`, `corroborated` or `unverified`). Components use FAO/INFOODS tagnames (for example `CHOCDF` for total carbohydrate by difference). Notes are typed (`bioactive`, `antinutrient`, `processing` or `context`), cite sources by identifier and state whether they were checked against those sources. See [docs/methodology.md](docs/methodology.md) for the full specification, and [CONTRIBUTING.md](CONTRIBUTING.md) for how to add or correct data.
 
 ## Limitations
 
 - Six records still lack a documented source; treat their values as provisional. Twenty records have no composition values yet.
-- Dataset text is in English only; the Spanish interface translates labels, not notes or methods.
 - Values are single figures per 100 g edible portion. They do not show variation between genotypes, growing environments or analytical methods, or changes from processing and cooking.
 - Iron, calcium and zinc are totals; bioavailability (affected by phytate, oxalate and other factors) is not represented. Vitamin C losses in storage, processing and cooking are not represented.
 - Fibre methods differ between sources: undocumented values may be crude fibre, which is not comparable with total dietary fibre.
