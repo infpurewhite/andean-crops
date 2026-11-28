@@ -92,6 +92,7 @@ describe("expressValue and effectiveBasis", () => {
     assert.equal(unitLabel("g", BASES.AS_DESCRIBED), "g/100 g");
     assert.equal(unitLabel("mg", BASES.DRY_MATTER), "mg/100 g DM");
     assert.equal(unitLabel("g", BASES.PER_ENERGY), "g/100 kcal");
+    assert.equal(unitLabel("g", BASES.DRY_MATTER, "MS"), "g/100 g MS");
   });
 });
 
@@ -187,6 +188,8 @@ describe("formatNumber", () => {
     assert.equal(formatNumber(1234.5, 1), "1,234.5");
     assert.equal(formatNumber(4.567, 1), "4.6");
     assert.equal(formatNumber(7, 1), "7.0");
+    assert.equal(formatNumber(12345.6, 1, "es"), "12.345,6");
+    assert.equal(formatNumber(4.567, 1, "es"), "4,6");
     assert.equal(formatNumber(null, 1), "–");
     assert.equal(formatNumber(Number.NaN, 1), "–");
   });

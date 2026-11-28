@@ -16,6 +16,7 @@ export const RUNTIME_FILES = Object.freeze([
   "assets/js/catalogue.js",
   "assets/js/citations.js",
   "assets/js/dom.js",
+  "assets/js/i18n.js",
   "assets/js/main.js",
   "assets/js/nutrition.js",
   "data/andean-crops.json",

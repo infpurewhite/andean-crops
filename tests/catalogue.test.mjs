@@ -12,7 +12,7 @@ import {
   serialiseState,
   sortCrops,
 } from "../assets/js/catalogue.js";
-import { loadDataset } from "./helpers.mjs";
+import { loadDataset, makeCrop } from "./helpers.mjs";
 
 const { crops } = loadDataset();
 const ids = (list) => list.map((crop) => crop.id);
@@ -52,6 +52,13 @@ describe("filterCrops", () => {
     assert.ok(!sourced.includes("ulluco"), "pending records are excluded");
   });
 
+  it("searches Spanish names and Spanish crop-group labels", () => {
+    const spanishOnly = makeCrop({}, { id: "x", names: { common: "Test", es: "Nombre especial", alternative: [] } });
+    assert.deepEqual(ids(filterCrops([spanishOnly], { query: "nombre especial" })), ["x"]);
+    assert.deepEqual(ids(filterCrops(crops, { query: "oleaginosa" })), ["sacha-inchi"]);
+    assert.deepEqual(ids(filterCrops(crops, { query: "cianobacteria" })), ["cushuro"]);
+  });
+
   it("searches infraspecific names and alternative names", () => {
     assert.deepEqual(ids(filterCrops(crops, { query: "mollissima" })), ["tumbo"]);
     assert.deepEqual(ids(filterCrops(crops, { query: "aguaymanto" })), ["cape-gooseberry"]);
@@ -61,6 +68,14 @@ describe("filterCrops", () => {
 describe("sortCrops", () => {
   it("sorts by name by default", () => {
     assert.equal(sortCrops(crops, "name", BASES.AS_DESCRIBED)[0].id, "achira");
+  });
+
+  it("sorts by the displayed name and collation locale when given", () => {
+    const a = makeCrop({}, { id: "a", names: { common: "Zeta", es: "Alfa", alternative: [] } });
+    const b = makeCrop({}, { id: "b", names: { common: "Beta", es: "Omega", alternative: [] } });
+    assert.deepEqual(ids(sortCrops([a, b], "name", BASES.AS_DESCRIBED)), ["b", "a"]);
+    const spanish = { name: (crop) => crop.names.es, locale: "es" };
+    assert.deepEqual(ids(sortCrops([a, b], "name", BASES.AS_DESCRIBED, spanish)), ["a", "b"]);
   });
 
   it("sorts components in the requested direction on the active basis", () => {

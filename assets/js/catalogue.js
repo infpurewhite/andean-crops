@@ -6,36 +6,38 @@
  */
 
 import { BASES, effectiveBasis, expressValue, verificationSummary } from "./nutrition.js";
+import { MESSAGES } from "./i18n.js";
 
-/** Display labels for crop groups. */
-export const CROP_GROUP_LABELS = Object.freeze({
-  pseudocereal: "Pseudocereal",
-  cereal: "Cereal",
-  grain_legume: "Grain legume",
-  root_tuber: "Root or tuber crop",
-  fruit: "Fruit",
-  vegetable: "Vegetable or condiment",
-});
+/** Crop groups in display order. Labels are in the i18n catalogue ("group.<code>"). */
+export const CROP_GROUPS = Object.freeze([
+  "pseudocereal",
+  "cereal",
+  "grain_legume",
+  "oilseed",
+  "root_tuber",
+  "fruit",
+  "vegetable",
+  "cyanobacterium",
+]);
 
-/** Display labels for the condition of the food as described. */
-export const CONDITION_LABELS = Object.freeze({
-  dry: "Dry",
-  dried: "Dried",
-  fresh: "Fresh",
-});
+/** Food conditions. Labels are in the i18n catalogue ("condition.<code>"). */
+export const CONDITIONS = Object.freeze(["dry", "dried", "fresh"]);
 
 /**
  * Sort options. Components are sorted in the stated direction on the active
- * basis; records without a value on that basis are placed last.
+ * basis; records without a value on that basis are placed last. Labels are in
+ * the i18n catalogue ("sort.<key>").
  */
 export const SORT_OPTIONS = Object.freeze({
-  name: Object.freeze({ label: "Name (A–Z)" }),
-  "protein-desc": Object.freeze({ label: "Protein (high to low)", component: "protein", direction: "desc" }),
-  "fibre-desc": Object.freeze({ label: "Dietary fibre (high to low)", component: "fibre", direction: "desc" }),
-  "fat-desc": Object.freeze({ label: "Fat (high to low)", component: "fat", direction: "desc" }),
-  "iron-desc": Object.freeze({ label: "Iron (high to low)", component: "iron", direction: "desc" }),
-  "calcium-desc": Object.freeze({ label: "Calcium (high to low)", component: "calcium", direction: "desc" }),
-  "energy-asc": Object.freeze({ label: "Energy (low to high)", component: "energy", direction: "asc" }),
+  name: Object.freeze({}),
+  "protein-desc": Object.freeze({ component: "protein", direction: "desc" }),
+  "fibre-desc": Object.freeze({ component: "fibre", direction: "desc" }),
+  "fat-desc": Object.freeze({ component: "fat", direction: "desc" }),
+  "iron-desc": Object.freeze({ component: "iron", direction: "desc" }),
+  "calcium-desc": Object.freeze({ component: "calcium", direction: "desc" }),
+  "zinc-desc": Object.freeze({ component: "zinc", direction: "desc" }),
+  "vitamin-c-desc": Object.freeze({ component: "vitamin_c", direction: "desc" }),
+  "energy-asc": Object.freeze({ component: "energy", direction: "asc" }),
 });
 
 /** Default UI state. */
@@ -78,7 +80,8 @@ export function scientificName(crop) {
 }
 
 /**
- * Concatenate the searchable fields of a crop record.
+ * Concatenate the searchable fields of a crop record, including its Spanish
+ * name and the crop-group label in every interface language.
  *
  * @param {object} crop Crop record.
  * @returns {string} Normalised text.
@@ -87,10 +90,12 @@ export function searchableText(crop) {
   return normaliseText(
     [
       crop.names.common,
+      crop.names.es,
       ...crop.names.alternative,
       scientificName(crop),
       crop.taxon.family,
-      CROP_GROUP_LABELS[crop.crop_group] ?? crop.crop_group,
+      crop.crop_group,
+      ...Object.values(MESSAGES).map((messages) => messages[`group.${crop.crop_group}`]),
       crop.edible_part,
       ...crop.notes.map((note) => note.text),
     ].join(" "),
@@ -130,18 +135,20 @@ export function filterCrops(crops, { query = "", group = "all", sourcedOnly = fa
 /**
  * Sort crops by name or by a component on the given basis (energy falls back
  * to the as-described basis when sorting per 100 kcal). Missing values sort
- * last; ties are broken by common name.
+ * last; ties are broken by name.
  *
  * @param {object[]} crops Crop records.
  * @param {string} sortKey Key of {@link SORT_OPTIONS}.
  * @param {string} basis One of BASES.
+ * @param {{name?: (crop: object) => string, locale?: string}} [naming] Displayed
+ *   name and collation locale (default: English common name, en-GB).
  * @returns {object[]} New array.
  * @throws {RangeError} If the sort key is unknown.
  */
-export function sortCrops(crops, sortKey, basis) {
+export function sortCrops(crops, sortKey, basis, { name = (crop) => crop.names.common, locale = "en-GB" } = {}) {
   const option = SORT_OPTIONS[sortKey];
   if (!option) throw new RangeError(`Unknown sort key: ${sortKey}`);
-  const byName = (a, b) => a.names.common.localeCompare(b.names.common, "en-GB", { sensitivity: "base" });
+  const byName = (a, b) => name(a).localeCompare(name(b), locale, { sensitivity: "base" });
   if (!option.component) return [...crops].sort(byName);
 
   const sign = option.direction === "asc" ? 1 : -1;
