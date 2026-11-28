@@ -1,10 +1,12 @@
 # Methodology
 
-This document specifies how the dataset is structured, how values are expressed and checked, and what the verification levels mean. It applies to dataset version 0.3.0.
+This document specifies how the dataset is structured, how values are expressed and checked, and what the verification levels mean. It applies to dataset version 0.4.0.
 
 ## 1. Scope and unit of observation
 
-The unit of observation is a **crop record**: one Andean crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.3.0 covers 30 crops in six crop groups and nine components. Fifteen crops have composition values; the other fifteen are recorded with their composition marked as pending (Section 6.4).
+The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.4.0 covers 35 crops in eight crop groups and nine components. Fifteen crops have composition values; the other twenty are recorded with their composition marked as pending (Section 6.4).
+
+The scope is crops of the Andes. Five records added in version 0.4.0 from an earlier dataset stretch it: camu-camu and sacha inchi are Amazonian crops, prickly pear was domesticated in Mexico, and cushuro is a cyanobacterium collected from the wild (see the [data audit](data-audit.md#audit-of-the-pull-request-2-dataset)).
 
 A record describes the food in the state given by its source, which is not necessarily the state in which it is eaten. For example, tarwi is reported as dry seed, but it is eaten only after debittering and cooking.
 
@@ -21,9 +23,10 @@ The canonical file is `data/andean-crops.json`, validated by `data/andean-crops.
 
 Each crop record contains:
 
-- `taxon`: genus, species, optional infraspecific rank and epithet (for example `var. mollissima`), authority and family (APG IV family names), plus an optional note on name usage;
-- `crop_group`: `pseudocereal`, `cereal`, `grain_legume`, `root_tuber`, `fruit` or `vegetable`;
-- `edible_part`: `seed`, `kernel`, `hypocotyl`, `tuber`, `root`, `rhizome` or `fruit`;
+- `names`: the English common name, an optional Spanish common name (`es`, shown in the Spanish interface) and alternative names;
+- `taxon`: genus, species, optional infraspecific rank and epithet (for example `var. mollissima`), authority and family (APG IV family names for plants), plus an optional note on name usage;
+- `crop_group`: `pseudocereal`, `cereal`, `grain_legume`, `oilseed`, `root_tuber`, `fruit`, `vegetable` or `cyanobacterium`;
+- `edible_part`: `seed`, `kernel`, `hypocotyl`, `tuber`, `root`, `rhizome`, `fruit` or `colony`;
 - `food`: the source's food description and its `condition`. `dry` is a naturally low-moisture seed or grain; `dried` is dehydrated from fresh tissue; `fresh` is as harvested;
 - `composition`: either (a) the record-level `source`, the identifier of the source record (`source_record`), the food `match` (`direct`, `proxy` or `unknown`) and the `values`, where each value has a number, an optional per-value `source` that overrides the record-level source, a `verification` level and an optional note; or (b) `status: "pending"` with a `note` and no values;
 - `image` (optional): a local WebP photograph with alt text, dimensions and a `credit` (Commons file title, author, licence, licence URL and Commons page);
@@ -122,11 +125,12 @@ Notes describe composition, not health effects. Each statement must cite at leas
 
 ## 8. Taxonomy
 
-Names are binomials with author abbreviations; families follow APG IV (for example, *Chenopodium* in Amaranthaceae). Infraspecific names are used only when the source supports them, which is why version 0.1's "*Zea mays amylacea*" was dropped. Name usage (for example, cultivated maca treated by some authors as *Lepidium peruvianum*) is recorded in `taxon.note`. Names have not yet been checked against World Flora Online or Plants of the World Online (see the curation backlog).
+Names are binomials with author abbreviations; plant families follow APG IV (for example, *Chenopodium* in Amaranthaceae). Cushuro (*Nostoc sphaericum*) is a cyanobacterium, to which APG IV does not apply; its record says so. Infraspecific names are used only when the source supports them, which is why version 0.1's "*Zea mays amylacea*" was dropped. Name usage (for example, cultivated maca treated by some authors as *Lepidium peruvianum*) is recorded in `taxon.note`. Names have not yet been checked against World Flora Online or Plants of the World Online (see the curation backlog).
 
 ## 9. Threats to validity and limitations
 
-- **Source validity.** Six records have no documented source, and the maca record appears to combine commercial label declarations with values of unknown origin. These values are provisional and labelled as such. Fifteen further records have no values yet (pending).
+- **Source validity.** Six records have no documented source, and the maca record appears to combine commercial label declarations with values of unknown origin. These values are provisional and labelled as such. Twenty further records have no values yet (pending).
+- **Scope.** Three records (camu-camu, sacha inchi and cushuro) fall outside a strict definition of Andean crops, and prickly pear is an introduced crop (Section 1).
 - **Coverage.** USDA SR Legacy describes market foods (for example cranberry-type beans or unspecified potato cultivars), which may differ from Andean landraces. Several USDA-derived records are incomplete because only corroborated values were entered.
 - **Construct validity.** Composition per 100 g of raw or dried food is not nutritional value as eaten. Processing (debittering, washing, sun exposure, cooking), edible-portion definitions and bioavailability (for example, iron with phytate, or calcium with oxalate) all intervene.
 - **Variability.** Single values hide variation between genotypes, growing environments and seasons. No ranges, sample sizes or uncertainty estimates are available yet.

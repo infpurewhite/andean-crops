@@ -2,6 +2,34 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.4.0] – 2026-11-28
+
+Merges the explorer (0.2.0–0.3.0) with the work merged into `main` in pull requests 1 and 2. See the [data audit](docs/data-audit.md#audit-of-the-pull-request-2-dataset) for the evidence behind each data decision.
+
+### Added
+
+- Spanish interface with an EN/ES switch, ported from pull request 1. The language follows `?lang=`, then a remembered choice, then the browser; numbers use a decimal comma in Spanish, and shared URLs keep the language. Dataset text remains in English, is marked `lang="en"`, and the Spanish page says so.
+- `names.es`: Spanish common names for every crop, used for display, search and sorting in the Spanish interface.
+- Five crops from pull request 2, with composition pending: ñuña, sacha inchi, camu-camu, prickly pear (tuna) and cushuro. The crop groups `oilseed` and `cyanobacterium` and the edible part `colony` were added for them.
+- Four references re-entered from Crossref records (Akter et al., 2011; El-Mostafa et al., 2014; Gutiérrez, Rosada and Jiménez, 2011; Méndez-Ancca et al., 2023), cited by notes on the new crops. All 15 DOIs match Crossref.
+- Interface support for zinc and vitamin C (labels, table columns and sort options), shown once the components are in the dataset; the schema accepts the component group `vitamin`.
+- `assets/js/i18n.js` with tests for message parity, placeholders, language resolution and label coverage.
+
+### Changed
+
+- The header, meta description and dataset metadata no longer say "eight Andean crops".
+- The mixed-states warning now mentions fresh fruit.
+
+### Removed
+
+- `data/crops.json`, `data/sources.json`, `schema/` and `scripts/validate_db.py` from pull request 2. No value in them could be traced to a source record, several references did not identify the cited work, and the six undocumented version 0.1 records had been re-attributed to sources. None of their values were imported; the 15 pending crops stay pending.
+- The root `main.js` and `styles.css` of the pre-0.2.0 page, replaced by `assets/`.
+
+### Not done
+
+- Zinc and vitamin C values: neither FoodData Central nor secondary copies of its records could be reached from the curation environment, and the values in pull request 2 were untraceable.
+- Photographs for the five new crops: Wikimedia Commons image files could not be downloaded. Candidates are listed in the curation backlog.
+
 ## [0.3.0] – 2026-11-13
 
 ### Added
