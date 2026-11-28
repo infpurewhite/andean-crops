@@ -4,7 +4,7 @@ This document specifies how the dataset is structured, how values are expressed 
 
 ## 1. Scope and unit of observation
 
-The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.4.0 covers 35 crops in eight crop groups and nine components. Fifteen crops have composition values; the other twenty are recorded with their composition marked as pending (Section 6.4).
+The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.4.0 covers 35 crops in eight crop groups and eleven components. Fifteen crops have composition values; the other twenty are recorded with their composition marked as pending (Section 6.4).
 
 The scope is crops of the Andes. Five records added in version 0.4.0 from an earlier dataset stretch it: camu-camu and sacha inchi are Amazonian crops, prickly pear was domesticated in Mexico, and cushuro is a cyanobacterium collected from the wild (see the [data audit](data-audit.md#audit-of-the-pull-request-2-dataset)).
 
@@ -48,6 +48,8 @@ Cross-references (component, source and crop identifiers) and provenance rules a
 | `ash` | Ash | g | ASH | |
 | `calcium` | Calcium | mg | CA | Total; bioavailability not represented. |
 | `iron` | Iron | mg | FE | Total; bioavailability not represented. |
+| `zinc` | Zinc | mg | ZN | Total; bioavailability not represented. Added in 0.4.0. |
+| `vitamin_c` | Vitamin C | mg | VITC | Total ascorbic acid as reported by the source; losses in storage, processing and cooking not represented. Added in 0.4.0. |
 
 EP: edible portion.
 
@@ -96,7 +98,9 @@ Where water and ash are reported, *w* + *P* + *F* + *C* + ash is expected to lie
 | `corroborated` | Matches the named source record as reproduced by at least one independent secondary copy; the primary record was not accessed. |
 | `unverified` | Source not identified, or value not checked against any source. |
 
-In version 0.3.0 no value is `verified`. The 66 `corroborated` values (nine crops) were compared on 13 November 2026 with secondary copies of USDA FoodData Central records found by web search, because the FoodData Central API could not be used from the curation environment. A value was entered only when a secondary copy reported it for the exact source record. Values that were missing, or that copies reported inconsistently, were left out (for example cherimoya fat and naranjilla fibre). Where a value was corroborated by scaling a per-serving listing to 100 g, the value carries a note saying so.
+In version 0.4.0 the nine USDA-derived records were compared value by value with the primary records retrieved from the FoodData Central API on 28 November 2026, and all their values are `verified`. All 66 values that version 0.3.0 had `corroborated` against secondary copies agreed with the primary records; five had been stored rounded (common-bean protein and fat; cherimoya water, protein and total carbohydrate) and are now given at source precision. The same records supplied 30 further values: zinc and vitamin C, and the water, ash, fat, fibre, calcium and iron values that version 0.3.0 had left out because secondary copies disagreed or did not report them. Components missing from a primary record (vitamin C for quinoa; fibre and zinc for groundcherries) are left empty. Where the source records zero vitamin C without analytical data, or assumes zero, the value carries a note saying so.
+
+In version 0.3.0, before the API could be used, values were `corroborated` against secondary copies of the records found by web search (13 November 2026).
 
 ### 6.2 Rules enforced by validation
 
@@ -109,7 +113,7 @@ In version 0.3.0 no value is `verified`. The 66 `corroborated` values (nine crop
 
 ### 6.3 Bibliographic records
 
-`record_check` documents how each reference was confirmed: `crossref` (title, year, first author and volume match the Crossref record for the DOI), `indexed-record` (a bibliographic index or publisher listing, such as PubMed or AGRIS), `secondary-reference` (the reference list of another work), `not-checked` or `not-applicable`. All 11 DOIs were checked with `npm run check:references` on 13 November 2026. Behind an HTTP proxy, Node.js needs `NODE_USE_ENV_PROXY=1` for this check.
+`record_check` documents how each reference was confirmed: `crossref` (title, year, first author and volume match the Crossref record for the DOI), `indexed-record` (a bibliographic index or publisher listing, such as PubMed or AGRIS), `secondary-reference` (the reference list of another work), `not-checked` or `not-applicable`. All 15 DOIs were checked with `npm run check:references` on 28 November 2026. Behind an HTTP proxy, Node.js needs `NODE_USE_ENV_PROXY=1` for this check.
 
 ### 6.4 Pending composition
 
@@ -131,13 +135,13 @@ Names are binomials with author abbreviations; plant families follow APG IV (for
 
 - **Source validity.** Six records have no documented source, and the maca record appears to combine commercial label declarations with values of unknown origin. These values are provisional and labelled as such. Twenty further records have no values yet (pending).
 - **Scope.** Three records (camu-camu, sacha inchi and cushuro) fall outside a strict definition of Andean crops, and prickly pear is an introduced crop (Section 1).
-- **Coverage.** USDA SR Legacy describes market foods (for example cranberry-type beans or unspecified potato cultivars), which may differ from Andean landraces. Several USDA-derived records are incomplete because only corroborated values were entered.
+- **Coverage.** USDA SR Legacy describes market foods (for example cranberry-type beans or unspecified potato cultivars), which may differ from Andean landraces. Some USDA records do not report every component (Section 6.1).
 - **Construct validity.** Composition per 100 g of raw or dried food is not nutritional value as eaten. Processing (debittering, washing, sun exposure, cooking), edible-portion definitions and bioavailability (for example, iron with phytate, or calcium with oxalate) all intervene.
 - **Variability.** Single values hide variation between genotypes, growing environments and seasons. No ranges, sample sizes or uncertainty estimates are available yet.
 - **Method heterogeneity.** Fibre (total dietary versus crude), fat-extraction methods and nitrogen-to-protein factors may differ between sources and are mostly undocumented.
 - **Food matching.** Kiwicha values come from amaranth grain of unspecified species (a proxy match).
-- **Verification depth.** Corroboration used secondary copies, not primary records.
-- **Check sensitivity.** The energy tolerance is heuristic. The proximate-sum check is weak for carbohydrate calculated by difference and cannot run without water and ash, which are missing for seven records.
+- **Verification depth.** USDA-derived values were checked against the primary database records, but the database gives one value per food, often from few samples, and some values are imputed rather than measured (for example, zero vitamin C in legumes).
+- **Check sensitivity.** The energy tolerance is heuristic. The proximate-sum check is weak for carbohydrate calculated by difference and cannot run without water and ash, which are missing for the six undocumented records.
 - **Comparisons.** The per-energy basis measures nutrient density. It is not a ranking of dietary quality, and energy-dense foods score low by construction.
 
 ## References

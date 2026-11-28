@@ -401,7 +401,7 @@ export class CropExplorer {
       "span",
       {
         class: `value${unverified ? " value--unverified" : ""}`,
-        title: unverified ? this.t("value.unverified") : null,
+        title: [unverified ? this.t("value.unverified") : null, entry.note].filter(Boolean).join(" ") || null,
       },
       h("data", { value: String(value) }, this.formatNumber(value, decimals)),
       withUnit ? [" ", h("span", { class: "unit" }, unit)] : null,

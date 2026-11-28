@@ -4,7 +4,7 @@
     "title": "Andean crops nutrient composition dataset",
     "version": "0.4.0",
     "date": "2026-11-28",
-    "description": "Proximate composition, energy and selected minerals of Andean crops, with per-value provenance and verification status.",
+    "description": "Proximate composition, energy, selected minerals and vitamin C of Andean crops, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
     "verification_levels": {
       "verified": "Checked against the primary source record by a curator.",
@@ -122,6 +122,24 @@
       "group": "mineral",
       "decimals": 1,
       "description": "Total iron; bioavailability is not represented."
+    },
+    {
+      "id": "zinc",
+      "label": "Zinc",
+      "unit": "mg",
+      "infoods": "ZN",
+      "group": "mineral",
+      "decimals": 1,
+      "description": "Total zinc; bioavailability is not represented."
+    },
+    {
+      "id": "vitamin_c",
+      "label": "Vitamin C",
+      "unit": "mg",
+      "infoods": "VITC",
+      "group": "vitamin",
+      "decimals": 1,
+      "description": "Total ascorbic acid as reported by the source; losses during storage, processing and cooking are not represented."
     }
   ],
   "sources": [
@@ -719,41 +737,43 @@
         "values": {
           "energy": {
             "value": 368,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "water": {
             "value": 13.28,
-            "verification": "corroborated",
-            "note": "Corroborated by scaling a per-cup (170 g) listing of the source record to 100 g."
+            "verification": "verified"
           },
           "protein": {
             "value": 14.12,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "fat": {
             "value": 6.07,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "carbohydrate_total": {
             "value": 64.16,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "fibre": {
             "value": 7.0,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "ash": {
             "value": 2.38,
-            "verification": "corroborated",
-            "note": "Corroborated by scaling a per-cup (170 g) listing of the source record to 100 g."
+            "verification": "verified"
           },
           "calcium": {
             "value": 47,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "iron": {
             "value": 4.57,
-            "verification": "corroborated"
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 3.1,
+            "verification": "verified"
           }
         }
       },
@@ -817,8 +837,7 @@
       "edible_part": "seed",
       "food": {
         "description": "Amaranth grain, uncooked (species not specified by the source)",
-        "condition": "dry",
-        "note": "Water and ash were not added because they could not be corroborated for this source record; dry-matter values are therefore unavailable."
+        "condition": "dry"
       },
       "composition": {
         "source": "usda-sr-legacy-2018",
@@ -827,31 +846,47 @@
         "values": {
           "energy": {
             "value": 371,
-            "verification": "corroborated"
+            "verification": "verified"
+          },
+          "water": {
+            "value": 11.29,
+            "verification": "verified"
           },
           "protein": {
             "value": 13.56,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "fat": {
             "value": 7.02,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "carbohydrate_total": {
             "value": 65.25,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "fibre": {
             "value": 6.7,
-            "verification": "corroborated"
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 2.88,
+            "verification": "verified"
           },
           "calcium": {
             "value": 159,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "iron": {
             "value": 7.61,
-            "verification": "corroborated"
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 2.87,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 4.2,
+            "verification": "verified"
           }
         }
       },
@@ -1471,36 +1506,52 @@
       },
       "composition": {
         "source": "usda-sr-legacy-2018",
-        "source_record": "FDC ID 170026, 'Potatoes, flesh and skin, raw'",
+        "source_record": "FDC ID 170026 (SR Legacy NDB 11352), 'Potatoes, flesh and skin, raw'",
         "match": "direct",
         "values": {
           "energy": {
             "value": 77,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "water": {
             "value": 79.25,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "protein": {
             "value": 2.05,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "fat": {
             "value": 0.09,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "carbohydrate_total": {
             "value": 17.49,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "fibre": {
             "value": 2.1,
-            "verification": "corroborated"
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 1.11,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 12,
+            "verification": "verified"
           },
           "iron": {
             "value": 0.81,
-            "verification": "corroborated"
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.3,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 19.7,
+            "verification": "verified"
           }
         }
       },
@@ -1761,31 +1812,48 @@
         "values": {
           "energy": {
             "value": 338,
-            "verification": "corroborated"
+            "verification": "verified"
+          },
+          "water": {
+            "value": 10.17,
+            "verification": "verified"
           },
           "protein": {
             "value": 21.46,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "fat": {
             "value": 0.69,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "carbohydrate_total": {
             "value": 63.38,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "fibre": {
             "value": 19.0,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "ash": {
             "value": 4.3,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "calcium": {
             "value": 81,
-            "verification": "corroborated"
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 7.51,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 2.83,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 0.0,
+            "verification": "verified",
+            "note": "Recorded as zero by the source without analytical data points."
           }
         }
       },
@@ -1830,32 +1898,53 @@
       },
       "composition": {
         "source": "usda-sr-legacy-2018",
-        "source_record": "FDC ID 175189, 'Beans, cranberry (roman), mature seeds, raw'",
+        "source_record": "FDC ID 175189 (SR Legacy NDB 16019), 'Beans, cranberry (roman), mature seeds, raw'",
         "match": "direct",
         "values": {
           "energy": {
             "value": 335,
-            "verification": "corroborated"
+            "verification": "verified"
+          },
+          "water": {
+            "value": 12.39,
+            "verification": "verified"
           },
           "protein": {
-            "value": 23.0,
-            "verification": "corroborated"
+            "value": 23.03,
+            "verification": "verified"
           },
           "fat": {
-            "value": 1.2,
-            "verification": "corroborated"
+            "value": 1.23,
+            "verification": "verified"
           },
           "carbohydrate_total": {
             "value": 60.05,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "fibre": {
             "value": 24.7,
-            "verification": "corroborated"
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 3.31,
+            "verification": "verified"
           },
           "calcium": {
             "value": 127,
-            "verification": "corroborated"
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 5.0,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 3.63,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 0.0,
+            "verification": "verified",
+            "note": "Recorded as zero by the source without analytical data points."
           }
         }
       },
@@ -1934,39 +2023,48 @@
         "values": {
           "energy": {
             "value": 567,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "water": {
             "value": 6.5,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "protein": {
             "value": 25.8,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "fat": {
             "value": 49.24,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "carbohydrate_total": {
             "value": 16.13,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "fibre": {
             "value": 8.5,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "ash": {
             "value": 2.33,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "calcium": {
             "value": 92,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "iron": {
             "value": 4.58,
-            "verification": "corroborated"
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 3.27,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 0.0,
+            "verification": "verified",
+            "note": "Assumed zero by the source (insignificant amount)."
           }
         }
       },
@@ -2059,36 +2157,44 @@
       },
       "composition": {
         "source": "usda-sr-legacy-2018",
-        "source_record": "SR Legacy NDB 09138, 'Groundcherries, (cape-gooseberries or poha), raw'",
+        "source_record": "FDC ID 173043 (SR Legacy NDB 09138), 'Groundcherries, (cape-gooseberries or poha), raw'",
         "match": "proxy",
         "values": {
           "energy": {
             "value": 53,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "water": {
             "value": 85.4,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "protein": {
             "value": 1.9,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "fat": {
             "value": 0.7,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "carbohydrate_total": {
             "value": 11.2,
-            "verification": "corroborated"
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.8,
+            "verification": "verified"
           },
           "calcium": {
             "value": 9,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "iron": {
             "value": 1.0,
-            "verification": "corroborated"
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 11.0,
+            "verification": "verified"
           }
         }
       },
@@ -2132,47 +2238,56 @@
       "edible_part": "fruit",
       "food": {
         "description": "Cherimoya, raw",
-        "condition": "fresh",
-        "note": "Fat is omitted because secondary copies of the source record disagree."
+        "condition": "fresh"
       },
       "composition": {
         "source": "usda-sr-legacy-2018",
-        "source_record": "SR Legacy NDB 09062, 'Cherimoya, raw'",
+        "source_record": "FDC ID 173953 (SR Legacy NDB 09062), 'Cherimoya, raw'",
         "match": "direct",
         "values": {
           "energy": {
             "value": 75,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "water": {
-            "value": 79.4,
-            "verification": "corroborated"
+            "value": 79.39,
+            "verification": "verified"
           },
           "protein": {
-            "value": 1.6,
-            "verification": "corroborated"
+            "value": 1.57,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.68,
+            "verification": "verified"
           },
           "carbohydrate_total": {
-            "value": 17.7,
-            "verification": "corroborated"
+            "value": 17.71,
+            "verification": "verified"
           },
           "fibre": {
             "value": 3.0,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "ash": {
             "value": 0.65,
-            "verification": "corroborated",
-            "note": "Corroborated by scaling a per-serving (160 g) listing of the source record to 100 g."
+            "verification": "verified"
           },
           "calcium": {
             "value": 10,
-            "verification": "corroborated",
-            "note": "Corroborated by scaling a per-serving (160 g) listing of the source record to 100 g."
+            "verification": "verified"
           },
           "iron": {
             "value": 0.27,
-            "verification": "corroborated"
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.16,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 12.6,
+            "verification": "verified"
           }
         }
       },
@@ -2425,37 +2540,56 @@
       "edible_part": "fruit",
       "food": {
         "description": "Naranjilla (lulo) pulp, frozen, unsweetened",
-        "condition": "fresh",
-        "note": "Fibre is omitted because secondary copies of the source record disagree."
+        "condition": "fresh"
       },
       "composition": {
         "source": "usda-sr-legacy-2018",
-        "source_record": "FDC ID 167790, 'Naranjilla (lulo) pulp, frozen, unsweetened'",
+        "source_record": "FDC ID 167790 (SR Legacy NDB 09450), 'Naranjilla (lulo) pulp, frozen, unsweetened'",
         "match": "direct",
         "values": {
           "energy": {
             "value": 25,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "water": {
             "value": 93.05,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "protein": {
             "value": 0.44,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "fat": {
             "value": 0.22,
-            "verification": "corroborated"
+            "verification": "verified"
           },
           "carbohydrate_total": {
             "value": 5.9,
-            "verification": "corroborated"
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 1.1,
+            "verification": "verified"
           },
           "ash": {
             "value": 0.39,
-            "verification": "corroborated"
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 8,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.35,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 3.2,
+            "verification": "verified"
           }
         }
       },

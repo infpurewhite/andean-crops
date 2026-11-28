@@ -12,13 +12,15 @@ Merges the explorer (0.2.0–0.3.0) with the work merged into `main` in pull req
 - `names.es`: Spanish common names for every crop, used for display, search and sorting in the Spanish interface.
 - Five crops from pull request 2, with composition pending: ñuña, sacha inchi, camu-camu, prickly pear (tuna) and cushuro. The crop groups `oilseed` and `cyanobacterium` and the edible part `colony` were added for them.
 - Four references re-entered from Crossref records (Akter et al., 2011; El-Mostafa et al., 2014; Gutiérrez, Rosada and Jiménez, 2011; Méndez-Ancca et al., 2023), cited by notes on the new crops. All 15 DOIs match Crossref.
-- Interface support for zinc and vitamin C (labels, table columns and sort options), shown once the components are in the dataset; the schema accepts the component group `vitamin`.
+- Zinc and vitamin C (INFOODS `ZN` and `VITC`), with values for eight of the nine USDA-derived records, shown in cards, table and sort options; the schema accepts the component group `vitamin`. Zero vitamin C values that the source assumes, or that it records without analytical data, carry a note shown as a tooltip.
+- Verification against the primary FoodData Central records (API, 28 November 2026): all 66 previously corroborated values agreed and every value of the nine USDA-derived records is now `verified`. The values left out in 0.3.0 were added (kiwicha, lima-bean and common-bean water; ash for four records; cherimoya fat; naranjilla fibre; calcium and iron where missing), so dry-matter values are now available for kiwicha, lima bean and common bean.
 - `assets/js/i18n.js` with tests for message parity, placeholders, language resolution and label coverage.
 
 ### Changed
 
 - The header, meta description and dataset metadata no longer say "eight Andean crops".
 - The mixed-states warning now mentions fresh fruit.
+- Five values stored rounded are now at source precision (common-bean protein and fat; cherimoya water, protein and total carbohydrate), and every USDA source record gives both its FDC ID and NDB number. Notes about values left out in 0.3.0 were removed.
 
 ### Removed
 
@@ -27,7 +29,6 @@ Merges the explorer (0.2.0–0.3.0) with the work merged into `main` in pull req
 
 ### Not done
 
-- Zinc and vitamin C values: neither FoodData Central nor secondary copies of its records could be reached from the curation environment, and the values in pull request 2 were untraceable.
 - Photographs for the five new crops: Wikimedia Commons image files could not be downloaded. Candidates are listed in the curation backlog.
 
 ## [0.3.0] – 2026-11-13

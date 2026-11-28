@@ -27,13 +27,13 @@ export const LANGUAGE_NAMES = Object.freeze({ en: "English", es: "Español" });
 const EN = {
   "meta.title": "Andean Crops Nutrient Composition Explorer",
   "meta.description":
-    "Proximate composition, energy and selected minerals of Andean crops, with food state, source and verification status for every value.",
+    "Proximate composition, energy, selected minerals and vitamin C of Andean crops, with food state, source and verification status for every value.",
   "skip.results": "Skip to results",
   "lang.label": "Language",
   "header.eyebrow": "Food composition · Open data",
   "header.title": "Andean Crops Nutrient Composition Explorer",
   "header.lede":
-    "Proximate composition, energy and selected minerals of Andean crops. Each value shows the state of the food, its source and how far it has been verified.",
+    "Proximate composition, energy, selected minerals and vitamin C of Andean crops. Each value shows the state of the food, its source and how far it has been verified.",
   "summary.label": "Dataset summary",
   "summary.crops": "Crops",
   "summary.withData": "With composition data",
@@ -195,13 +195,13 @@ const EN = {
 const ES = {
   "meta.title": "Explorador de la composición nutricional de cultivos andinos",
   "meta.description":
-    "Composición proximal, energía y minerales seleccionados de cultivos andinos, con el estado del alimento, la fuente y el nivel de verificación de cada valor.",
+    "Composición proximal, energía, minerales seleccionados y vitamina C de cultivos andinos, con el estado del alimento, la fuente y el nivel de verificación de cada valor.",
   "skip.results": "Ir a los resultados",
   "lang.label": "Idioma",
   "header.eyebrow": "Composición de alimentos · Datos abiertos",
   "header.title": "Explorador de la composición nutricional de cultivos andinos",
   "header.lede":
-    "Composición proximal, energía y minerales seleccionados de cultivos andinos. Cada valor indica el estado del alimento, su fuente y hasta qué punto se ha verificado.",
+    "Composición proximal, energía, minerales seleccionados y vitamina C de cultivos andinos. Cada valor indica el estado del alimento, su fuente y hasta qué punto se ha verificado.",
   "summary.label": "Resumen del conjunto de datos",
   "summary.crops": "Cultivos",
   "summary.withData": "Con datos de composición",

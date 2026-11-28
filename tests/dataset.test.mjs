@@ -54,10 +54,10 @@ describe("validator catches defects", () => {
 
   it("rejects unknown component identifiers and source references", () => {
     const dataset = loadDataset();
-    crop(dataset, "oca").composition.values.vitamin_c = { value: 1, verification: "unverified" };
+    crop(dataset, "oca").composition.values.not_a_component = { value: 1, verification: "unverified" };
     crop(dataset, "maca").notes[0].refs = ["missing-source"];
     const { errors } = validateIntegrity(dataset);
-    assert.ok(errors.some((error) => error.includes('"vitamin_c": unknown component')));
+    assert.ok(errors.some((error) => error.includes('"not_a_component": unknown component')));
     assert.ok(errors.some((error) => error.includes('unknown source "missing-source"')));
   });
 
