@@ -167,7 +167,8 @@
           "enum": [
             "energy",
             "proximate",
-            "mineral"
+            "mineral",
+            "vitamin"
           ]
         },
         "decimals": {
@@ -450,6 +451,10 @@
             "common": {
               "$ref": "#/$defs/nonEmptyText"
             },
+            "es": {
+              "$ref": "#/$defs/nonEmptyText",
+              "description": "Common name in Spanish, shown in the Spanish interface."
+            },
             "alternative": {
               "type": "array",
               "uniqueItems": true,
@@ -499,9 +504,11 @@
             "pseudocereal",
             "cereal",
             "grain_legume",
+            "oilseed",
             "root_tuber",
             "fruit",
-            "vegetable"
+            "vegetable",
+            "cyanobacterium"
           ]
         },
         "edible_part": {
@@ -512,7 +519,8 @@
             "tuber",
             "root",
             "rhizome",
-            "fruit"
+            "fruit",
+            "colony"
           ]
         },
         "food": {

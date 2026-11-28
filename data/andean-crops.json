@@ -2,10 +2,10 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.3.0",
-    "date": "2026-11-13",
-    "description": "Proximate composition, energy and selected minerals of eight Andean crops, with per-value provenance and verification status.",
-    "basis": "All values are per 100 g edible portion of the food in the state described for each crop (dry seed or kernel, dried hypocotyl or fresh tuber). Values are not comparable across these states without conversion.",
+    "version": "0.4.0",
+    "date": "2026-11-28",
+    "description": "Proximate composition, energy and selected minerals of Andean crops, with per-value provenance and verification status.",
+    "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
     "verification_levels": {
       "verified": "Checked against the primary source record by a curator.",
       "corroborated": "Matches the named source record as reproduced by at least one independent secondary copy; the primary record was not accessed.",
@@ -520,6 +520,174 @@
       "pages": "1481–1488",
       "doi": "10.1002/jsfa.2529",
       "record_check": "crossref"
+    },
+    {
+      "id": "akter-2011",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Akter",
+          "given": "M.S."
+        },
+        {
+          "family": "Oh",
+          "given": "S."
+        },
+        {
+          "family": "Eun",
+          "given": "J.-B."
+        },
+        {
+          "family": "Ahmed",
+          "given": "M."
+        }
+      ],
+      "year": 2011,
+      "title": "Nutritional compositions and health promoting phytochemicals of camu-camu (Myrciaria dubia) fruit: a review",
+      "container": "Food Research International",
+      "volume": "44",
+      "issue": "7",
+      "pages": "1728–1732",
+      "record_check": "crossref",
+      "doi": "10.1016/j.foodres.2011.03.045"
+    },
+    {
+      "id": "el-mostafa-2014",
+      "type": "article",
+      "authors": [
+        {
+          "family": "El-Mostafa",
+          "given": "K."
+        },
+        {
+          "family": "El Kharrassi",
+          "given": "Y."
+        },
+        {
+          "family": "Badreddine",
+          "given": "A."
+        },
+        {
+          "family": "Andreoletti",
+          "given": "P."
+        },
+        {
+          "family": "Vamecq",
+          "given": "J."
+        },
+        {
+          "family": "El Kebbaj",
+          "given": "M."
+        },
+        {
+          "family": "Latruffe",
+          "given": "N."
+        },
+        {
+          "family": "Lizard",
+          "given": "G."
+        },
+        {
+          "family": "Nasser",
+          "given": "B."
+        },
+        {
+          "family": "Cherkaoui-Malki",
+          "given": "M."
+        }
+      ],
+      "year": 2014,
+      "title": "Nopal cactus (Opuntia ficus-indica) as a source of bioactive compounds for nutrition, health and disease",
+      "container": "Molecules",
+      "volume": "19",
+      "issue": "9",
+      "pages": "14879–14901",
+      "record_check": "crossref",
+      "doi": "10.3390/molecules190914879"
+    },
+    {
+      "id": "gutierrez-2011",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Gutiérrez",
+          "given": "L.F."
+        },
+        {
+          "family": "Rosada",
+          "given": "L.M."
+        },
+        {
+          "family": "Jiménez",
+          "given": "Á."
+        }
+      ],
+      "year": 2011,
+      "title": "Chemical composition of sacha inchi (Plukenetia volubilis L.) seeds and characteristics of their lipid fraction",
+      "container": "Grasas y Aceites",
+      "volume": "62",
+      "issue": "1",
+      "pages": "76–83",
+      "record_check": "crossref",
+      "doi": "10.3989/gya044510"
+    },
+    {
+      "id": "mendez-ancca-2023",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Méndez-Ancca",
+          "given": "S."
+        },
+        {
+          "family": "Pepe-Victoriano",
+          "given": "R."
+        },
+        {
+          "family": "Gonzales",
+          "given": "H.H.S."
+        },
+        {
+          "family": "Zambrano-Cabanillas",
+          "given": "A.W."
+        },
+        {
+          "family": "Marín-Machuca",
+          "given": "O."
+        },
+        {
+          "family": "Rojas",
+          "given": "J.C.Z."
+        },
+        {
+          "family": "Maquera",
+          "given": "M.M."
+        },
+        {
+          "family": "Huanca",
+          "given": "R.F."
+        },
+        {
+          "family": "Aguilera",
+          "given": "J.G."
+        },
+        {
+          "family": "Zuffo",
+          "given": "A.M."
+        },
+        {
+          "family": "Ratke",
+          "given": "R.F."
+        }
+      ],
+      "year": 2023,
+      "title": "Physicochemical evaluation of cushuro (Nostoc sphaericum Vaucher ex Bornet & Flahault) in the region of Moquegua for food purposes",
+      "container": "Foods",
+      "volume": "12",
+      "issue": "10",
+      "pages": "1939",
+      "record_check": "crossref",
+      "doi": "10.3390/foods12101939"
     }
   ],
   "crops": [
@@ -527,6 +695,7 @@
       "id": "quinoa",
       "names": {
         "common": "Quinoa",
+        "es": "Quinua",
         "alternative": [
           "quinua"
         ]
@@ -633,6 +802,7 @@
       "id": "kiwicha",
       "names": {
         "common": "Kiwicha",
+        "es": "Kiwicha",
         "alternative": [
           "Andean amaranth"
         ]
@@ -727,6 +897,7 @@
       "id": "canihua",
       "names": {
         "common": "Cañihua",
+        "es": "Cañihua",
         "alternative": [
           "kañiwa",
           "cañahua"
@@ -815,6 +986,7 @@
       "id": "tarwi",
       "names": {
         "common": "Tarwi",
+        "es": "Tarwi",
         "alternative": [
           "chocho",
           "Andean lupin"
@@ -908,6 +1080,7 @@
       "id": "maca",
       "names": {
         "common": "Maca",
+        "es": "Maca",
         "alternative": []
       },
       "taxon": {
@@ -1015,6 +1188,7 @@
       "id": "purple-corn",
       "names": {
         "common": "Purple corn",
+        "es": "Maíz morado",
         "alternative": [
           "maíz morado"
         ]
@@ -1103,6 +1277,7 @@
       "id": "mashua",
       "names": {
         "common": "Mashua",
+        "es": "Mashua",
         "alternative": [
           "isaño"
         ]
@@ -1190,6 +1365,7 @@
       "id": "oca",
       "names": {
         "common": "Oca",
+        "es": "Oca",
         "alternative": [
           "New Zealand yam"
         ]
@@ -1275,6 +1451,7 @@
       "id": "potato",
       "names": {
         "common": "Potato",
+        "es": "Papa",
         "alternative": [
           "papa"
         ]
@@ -1347,6 +1524,7 @@
       "id": "ulluco",
       "names": {
         "common": "Ulluco",
+        "es": "Olluco",
         "alternative": [
           "olluco",
           "melloco"
@@ -1389,6 +1567,7 @@
       "id": "yacon",
       "names": {
         "common": "Yacón",
+        "es": "Yacón",
         "alternative": [
           "yacon"
         ]
@@ -1430,6 +1609,7 @@
       "id": "arracacha",
       "names": {
         "common": "Arracacha",
+        "es": "Arracacha",
         "alternative": [
           "racacha",
           "Peruvian parsnip"
@@ -1472,6 +1652,7 @@
       "id": "achira",
       "names": {
         "common": "Achira",
+        "es": "Achira",
         "alternative": [
           "Queensland arrowroot"
         ]
@@ -1513,6 +1694,7 @@
       "id": "chuno",
       "names": {
         "common": "Chuño",
+        "es": "Chuño",
         "alternative": [
           "tunta"
         ]
@@ -1555,6 +1737,7 @@
       "id": "lima-bean",
       "names": {
         "common": "Lima bean",
+        "es": "Pallar",
         "alternative": [
           "pallar"
         ]
@@ -1626,6 +1809,7 @@
       "id": "common-bean",
       "names": {
         "common": "Common bean",
+        "es": "Frijol",
         "alternative": [
           "frijol",
           "poroto"
@@ -1692,9 +1876,41 @@
       }
     },
     {
+      "id": "nuna",
+      "names": {
+        "common": "Ñuña",
+        "es": "Ñuña",
+        "alternative": [
+          "nuña",
+          "popping bean"
+        ]
+      },
+      "taxon": {
+        "genus": "Phaseolus",
+        "species": "vulgaris",
+        "authority": "L.",
+        "family": "Fabaceae",
+        "note": "Ñuñas are popping-bean landraces of the common bean; no infraspecific name is used."
+      },
+      "crop_group": "grain_legume",
+      "edible_part": "seed",
+      "food": {
+        "description": "Seed, dry",
+        "condition": "dry"
+      },
+      "composition": {
+        "status": "pending",
+        "note": "No documented source has been added yet. The values in the dataset merged from pull request 2 could not be traced to a source record, so they were not carried over (see the data audit). The source cited there for ñuña could not be identified.",
+        "values": {}
+      },
+      "notes": [],
+      "flags": []
+    },
+    {
       "id": "peanut",
       "names": {
         "common": "Peanut",
+        "es": "Maní",
         "alternative": [
           "maní"
         ]
@@ -1771,9 +1987,58 @@
       }
     },
     {
+      "id": "sacha-inchi",
+      "names": {
+        "common": "Sacha inchi",
+        "es": "Sacha inchi",
+        "alternative": [
+          "Inca peanut",
+          "sacha peanut",
+          "maní del Inca"
+        ]
+      },
+      "taxon": {
+        "genus": "Plukenetia",
+        "species": "volubilis",
+        "authority": "L.",
+        "family": "Euphorbiaceae"
+      },
+      "crop_group": "oilseed",
+      "edible_part": "seed",
+      "food": {
+        "description": "Seed, dry",
+        "condition": "dry"
+      },
+      "composition": {
+        "status": "pending",
+        "note": "No composition values have been entered yet. Candidate source: Gutiérrez, Rosada and Jiménez (2011), whose abstract reports oil, protein and mineral contents of seeds from Colombia; their full composition table has not yet been checked.",
+        "values": {}
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Seeds from Colombia were reported to contain 41.4 % oil and 24.7 % protein, with potassium, magnesium and calcium as the main minerals.",
+          "refs": [
+            "gutierrez-2011"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The seed oil is dominated by α-linolenic acid (50.8 % of fatty acids) and linoleic acid (33.4 %).",
+          "refs": [
+            "gutierrez-2011"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": []
+    },
+    {
       "id": "cape-gooseberry",
       "names": {
         "common": "Cape gooseberry",
+        "es": "Aguaymanto",
         "alternative": [
           "aguaymanto",
           "uchuva",
@@ -1852,6 +2117,7 @@
       "id": "cherimoya",
       "names": {
         "common": "Cherimoya",
+        "es": "Chirimoya",
         "alternative": [
           "chirimoya"
         ]
@@ -1930,6 +2196,7 @@
       "id": "lucuma",
       "names": {
         "common": "Lúcuma",
+        "es": "Lúcuma",
         "alternative": [
           "lucuma"
         ]
@@ -1970,6 +2237,7 @@
       "id": "tree-tomato",
       "names": {
         "common": "Tree tomato",
+        "es": "Tomate de árbol",
         "alternative": [
           "tamarillo",
           "sachatomate",
@@ -2013,6 +2281,7 @@
       "id": "pepino-dulce",
       "names": {
         "common": "Pepino dulce",
+        "es": "Pepino dulce",
         "alternative": [
           "pepino",
           "sweet pepino"
@@ -2055,6 +2324,7 @@
       "id": "granadilla",
       "names": {
         "common": "Sweet granadilla",
+        "es": "Granadilla",
         "alternative": [
           "granadilla"
         ]
@@ -2096,6 +2366,7 @@
       "id": "tumbo",
       "names": {
         "common": "Banana passionfruit",
+        "es": "Tumbo",
         "alternative": [
           "tumbo",
           "curuba"
@@ -2139,6 +2410,7 @@
       "id": "naranjilla",
       "names": {
         "common": "Naranjilla",
+        "es": "Naranjilla",
         "alternative": [
           "lulo"
         ]
@@ -2204,9 +2476,85 @@
       }
     },
     {
+      "id": "camu-camu",
+      "names": {
+        "common": "Camu-camu",
+        "es": "Camu camu",
+        "alternative": []
+      },
+      "taxon": {
+        "genus": "Myrciaria",
+        "species": "dubia",
+        "authority": "(Kunth) McVaugh",
+        "family": "Myrtaceae"
+      },
+      "crop_group": "fruit",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit pulp, fresh",
+        "condition": "fresh"
+      },
+      "composition": {
+        "status": "pending",
+        "note": "No documented source has been added yet. The values in the dataset merged from pull request 2 could not be traced to a source record, so they were not carried over (see the data audit).",
+        "values": {}
+      },
+      "notes": [
+        {
+          "kind": "bioactive",
+          "text": "The fruit is known for an exceptionally high ascorbic acid (vitamin C) content.",
+          "refs": [
+            "akter-2011"
+          ],
+          "checked": false
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "tuna",
+      "names": {
+        "common": "Prickly pear",
+        "es": "Tuna",
+        "alternative": [
+          "tuna",
+          "Indian fig"
+        ]
+      },
+      "taxon": {
+        "genus": "Opuntia",
+        "species": "ficus-indica",
+        "authority": "(L.) Mill.",
+        "family": "Cactaceae"
+      },
+      "crop_group": "fruit",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit pulp, fresh",
+        "condition": "fresh"
+      },
+      "composition": {
+        "status": "pending",
+        "note": "No documented source has been added yet. The values in the dataset merged from pull request 2 could not be traced to a source record, so they were not carried over (see the data audit).",
+        "values": {}
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "A review of the species highlights its content of polyphenols, vitamins, polyunsaturated fatty acids and amino acids; it covers the cactus as a whole, not the fruit alone.",
+          "refs": [
+            "el-mostafa-2014"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": []
+    },
+    {
       "id": "pacay",
       "names": {
         "common": "Pacay",
+        "es": "Pacay",
         "alternative": [
           "pacae",
           "ice-cream bean"
@@ -2249,6 +2597,7 @@
       "id": "mora",
       "names": {
         "common": "Andean blackberry",
+        "es": "Mora de Castilla",
         "alternative": [
           "mora de Castilla"
         ]
@@ -2290,6 +2639,7 @@
       "id": "sauco",
       "names": {
         "common": "Andean elderberry",
+        "es": "Saúco",
         "alternative": [
           "sauco"
         ]
@@ -2331,6 +2681,7 @@
       "id": "aji-amarillo",
       "names": {
         "common": "Ají amarillo",
+        "es": "Ají amarillo",
         "alternative": [
           "yellow chilli"
         ]
@@ -2373,6 +2724,7 @@
       "id": "rocoto",
       "names": {
         "common": "Rocoto",
+        "es": "Rocoto",
         "alternative": [
           "locoto"
         ]
@@ -2409,6 +2761,46 @@
           "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       }
+    },
+    {
+      "id": "cushuro",
+      "names": {
+        "common": "Cushuro",
+        "es": "Cushuro",
+        "alternative": [
+          "llullucha",
+          "murmunta"
+        ]
+      },
+      "taxon": {
+        "genus": "Nostoc",
+        "species": "sphaericum",
+        "authority": "Vaucher ex Bornet & Flahault",
+        "family": "Nostocaceae",
+        "note": "A cyanobacterium, not a plant, so APG IV does not apply. It is collected from the wild rather than cultivated."
+      },
+      "crop_group": "cyanobacterium",
+      "edible_part": "colony",
+      "food": {
+        "description": "Colonies, dried",
+        "condition": "dried"
+      },
+      "composition": {
+        "status": "pending",
+        "note": "No composition values have been entered yet. Candidate source: Méndez-Ancca et al. (2023), whose abstract reports proximate composition, calcium and iron for colonies from Moquegua, Peru; the full text is needed to confirm the analytical basis (carbohydrate and fibre methods) before values are entered.",
+        "values": {}
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Colonies from Aruntaya (Moquegua, Peru) were reported to contain, per 100 g, 28.2 g protein, 62.1 g carbohydrate, 0.7 g fat, 0.9 g fibre, 7.7 g ash, 377.8 mg calcium and 4.8 mg iron, with 0.2 g moisture, so the analysed material was essentially dry.",
+          "refs": [
+            "mendez-ancca-2023"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": []
     }
   ]
 }
