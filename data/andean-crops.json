@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.7.0",
+    "version": "0.8.0",
     "date": "2026-12-10",
     "description": "Proximate composition, energy, selected minerals and vitamin C of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -4229,6 +4229,83 @@
           "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       }
+    },
+    {
+      "id": "passion-fruit",
+      "names": {
+        "common": "Passion fruit",
+        "es": "Maracuyá",
+        "alternative": [
+          "maracuyá"
+        ]
+      },
+      "taxon": {
+        "genus": "Passiflora",
+        "species": "edulis",
+        "authority": "Sims",
+        "family": "Passifloraceae"
+      },
+      "crop_group": "fruit",
+      "region": "amazonia",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Purple passion fruit, raw",
+        "condition": "fresh",
+        "note": "The source names the purple form, Passiflora edulis f. edulis. The Peruvian tables list maracuyá only as juice (C 43) and in processed drinks."
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 169108 (SR Legacy NDB 09231), 'Passion-fruit, (granadilla), purple, raw'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 97,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 72.93,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 2.2,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.7,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 23.38,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 10.4,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.8,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 12,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 1.6,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 30.0,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": []
     },
     {
       "id": "tuna",

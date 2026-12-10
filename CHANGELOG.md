@@ -2,6 +2,18 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.8.0] – 2026-12-10
+
+### Added
+
+- Passion fruit (*Passiflora edulis*, maracuyá), listed under Amazonia, with 11 values from USDA SR Legacy (FDC ID 169108, SR Legacy NDB 09231, purple passion fruit, raw), all verified against the primary record. The Peruvian tables list maracuyá only as juice (C 43) and in processed drinks, so, as for Andean elderberry in 0.6.0, the USDA record is used. The record was prepared in pull request 6, which is closed; its cassava and cacao records duplicated those already added in 0.7.0, with the same values.
+- Spanish translations of the new food description and food note.
+- A [curation record](docs/data-audit.md#curation-of-passion-fruit) of the source, the region decision and the gaps.
+
+### Not done
+
+- No photograph and no cited source on the use of passion fruit in Bolivia yet (backlog items 11 and 14).
+
 ## [0.7.0] – 2026-12-10
 
 ### Added
