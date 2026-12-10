@@ -2,6 +2,18 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.9.0] – 2026-12-10
+
+### Added
+
+- Five foods from the *Tablas peruanas de composición de alimentos* (11th edn, 2023), with 52 values, all verified against the table rows: sweet potato (*Ipomoea batatas*, camote, U 3, yellow-fleshed), listed under the Andes; and soursop (*Annona muricata*, guanábana, C 22), pineapple (*Ananas comosus*, piña, C 69), caimito (*Pouteria caimito*, C 8) and huito (*Genipa americana*, C 29), listed under Amazonia.
+- Spanish translations of the new food descriptions and food notes.
+- A [curation record](docs/data-audit.md#curation-of-sweet-potato-soursop-pineapple-caimito-and-huito) of the sources and decisions, and a [list of candidates not added](docs/data-audit.md#candidates-not-added) with the reasons.
+
+### Not done
+
+- No photographs, and no cited sources on the use of the four Amazonian foods in Bolivia (backlog items 11 and 14).
+
 ## [0.8.0] – 2026-12-10
 
 ### Added
