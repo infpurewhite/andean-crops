@@ -10,7 +10,7 @@ import {
   localeFor,
   resolveLanguage,
 } from "../assets/js/i18n.js";
-import { CROP_GROUPS, CONDITIONS, SORT_OPTIONS } from "../assets/js/catalogue.js";
+import { CROP_GROUPS, CONDITIONS, REGIONS, SORT_OPTIONS } from "../assets/js/catalogue.js";
 import { BASES } from "../assets/js/nutrition.js";
 import { loadDataset, loadSchema } from "./helpers.mjs";
 
@@ -43,6 +43,7 @@ describe("message catalogue", () => {
     const keys = [
       ...CROP_GROUPS.map((code) => `group.${code}`),
       ...CONDITIONS.map((code) => `condition.${code}`),
+      ...REGIONS.map((code) => `region.${code}`),
       ...Object.keys(SORT_OPTIONS).map((key) => `sort.${key}`),
       ...Object.values(BASES).map((basis) => `basis.${basis}`),
       ...Object.keys(metadata.verification_levels).map((level) => `level.${level}`),
@@ -64,6 +65,7 @@ describe("message catalogue", () => {
     const crop = loadSchema().$defs.crop.properties;
     assert.deepEqual([...CROP_GROUPS].sort(), [...crop.crop_group.enum].sort());
     assert.deepEqual([...CONDITIONS].sort(), [...crop.food.properties.condition.enum].sort());
+    assert.deepEqual([...REGIONS].sort(), [...crop.region.enum].sort());
   });
 });
 

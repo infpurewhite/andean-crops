@@ -1,6 +1,6 @@
 # Andean Crops Nutrient Composition Explorer
 
-A curated, machine-readable dataset and a static web explorer for the proximate composition, energy, selected minerals and vitamin C of 35 crops from the Andes and neighbouring regions of Peru. Every value records the state of the food, its source and how far it has been verified. Plausibility checks run in the browser and in continuous integration. The interface is available in English and Spanish.
+A curated, machine-readable dataset and a static web explorer for the proximate composition, energy, selected minerals and vitamin C of 43 crops: crops of the Andes and neighbouring regions of Peru, and Amazonian foods eaten in Bolivia. Every value records the state of the food, its source and how far it has been verified. Plausibility checks run in the browser and in continuous integration. The interface is available in English and Spanish.
 
 **Live:** <https://anniececy.com/andean-crops/> (a copy made with `npm run site:copy`; `SOURCE.txt` there records the source commit).
 
@@ -12,25 +12,31 @@ The project follows food-composition conventions (FAO/INFOODS component identifi
 - **Shows provenance for every value**: the source record, whether the source food matches the crop directly or is a proxy, and the verification level.
 - **Runs quality checks per crop**: energy recalculated from macronutrients, the sum of proximates, and logical bounds.
 - **Cites its evidence.** Statements on bioactive compounds and antinutrients carry Harvard citations linked to a reference list with DOIs. Statements not yet checked against the source are marked.
-- **Supports search, filters, sorting, card and table views, and shareable URLs.** Search ignores diacritics, so "canihua" finds Cañihua.
+- **Supports search, filters (crop group, region and source status), sorting, card and table views, and shareable URLs.** The region filter separates Andean crops from Amazonian foods. Search ignores diacritics, so "canihua" finds Cañihua.
 - **Works in English and Spanish, one language at a time.** The EN/ES switch (or `?lang=es` in the URL) gives a complete Spanish version: interface, crop names, notes, methods, flags, food descriptions and photo descriptions. Each version shows only its own language, apart from names that are cited as published (titles of works, authors, file names) and local crop names, which are labelled as such. The choice is remembered.
 
-## Data status (version 0.6.0)
+## Data status (version 0.7.0)
 
-The dataset covers 35 crops. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
+The dataset covers 43 crops: 33 listed under the Andes and 10 under Amazonia. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
 
 | Status | Crops | Values |
 |---|---|---|
-| **Peruvian national food composition tables** (Instituto Nacional de Salud, 11th edn, 2023; each record cites its table code) | Cañihua, tarwi, maca, purple corn, mashua, oca, ulluco, yacón, arracacha, achira, chuño, ñuña, sacha inchi, lúcuma, tree tomato, pepino dulce, sweet granadilla, banana passionfruit, camu-camu, prickly pear, pacay, Andean blackberry (proxy), ají amarillo, rocoto, cushuro | 240 |
+| **Peruvian national food composition tables** (Instituto Nacional de Salud, 11th edn, 2023; each record cites its table code) | Cañihua, tarwi, maca, purple corn, mashua, oca, ulluco, yacón, arracacha, achira, chuño, ñuña, sacha inchi, lúcuma, tree tomato, pepino dulce, sweet granadilla, banana passionfruit, camu-camu, prickly pear, pacay, Andean blackberry (proxy), ají amarillo, rocoto, cushuro; Amazonian foods eaten in Bolivia: Brazil nut, cacao, cassava, aguaje, majo, peach palm | 302 |
 | **USDA SR Legacy** (checked against the primary FoodData Central records) | Quinoa, kiwicha (proxy), potato, lima bean, common bean, peanut, cape gooseberry (proxy), cherimoya, naranjilla, Andean elderberry (proxy) | 107 |
 
-All 347 values are `verified` against their primary source record, and no crop is pending.
+| **Pending** (no composition record could be accessed) | Asaí, achachairú | – |
+
+All 409 values are `verified` against their primary source record.
 
 Components a source does not report are left empty. The [methodology](docs/methodology.md) (Section 6.1) explains how each source was used, and the [data audit](docs/data-audit.md) lists the remaining curation backlog. The energy check flags several foods from the Peruvian tables for review because the tables count no energy from fibre; this is a difference in convention, not an error.
 
 Version 0.4.0 merged a second dataset (`data/crops.json`, from pull request 2) into the explorer. None of its values could be traced to a source record, so none were imported; its five extra crops were added, and their values now come from the Peruvian tables. Camu-camu and sacha inchi are Amazonian crops and cushuro is a wild-harvested cyanobacterium, so the dataset is not strictly Andean. The [data audit](docs/data-audit.md#audit-of-the-pull-request-2-dataset) gives the details. Zinc and vitamin C were added from the same primary records; the values in `data/crops.json` were not used.
 
-Photographs come from Wikimedia Commons (CC0, public domain, CC BY or CC BY-SA). Each was checked visually against the species and is credited on its card and in the page's photo-credits section. The five crops added in 0.4.0 have no photograph yet.
+Photographs come from Wikimedia Commons (CC0, public domain, CC BY or CC BY-SA). Each was checked visually against the species and is credited on its card and in the page's photo-credits section. Five crops have no photograph yet: ñuña, sacha inchi, camu-camu, prickly pear and cushuro.
+
+### Amazonian foods eaten in Bolivia (version 0.7.0)
+
+Eight foods of the Amazon lowlands that are eaten in Bolivia were added, each with a photograph: Brazil nut (*castaña*, *almendra*), cacao, cassava (*yuca*), aguaje (*palma real*), majo, peach palm (*tembé*), asaí and achachairú. No Bolivian food composition table could be accessed, so the six records with values come from the Peruvian tables, which describe Peruvian samples of the same species; asaí and achachairú are pending. Where a source could be checked, a cited note documents the food's occurrence or use in Bolivia. The [data audit](docs/data-audit.md#curation-of-amazonian-foods-eaten-in-bolivia) records the evidence and the gaps. Every record now states its region (`andes` or `amazonia`); the explorer's title still names Andean crops.
 
 ## Quick start
 
@@ -100,11 +106,12 @@ tests/                         node:test suites
 
 ## Data model in brief
 
-Each crop record holds its English and Spanish common names, other English names and local names, the taxon (with authority and family), crop group, edible part, a food description and its condition (`dry`, `dried` or `fresh`), and the composition. Each composition value has a number, an optional per-value source and a verification level (`verified`, `corroborated` or `unverified`). Components use FAO/INFOODS tagnames (for example `CHOCDF` for total carbohydrate by difference). Notes are typed (`bioactive`, `antinutrient`, `processing` or `context`), cite sources by identifier and state whether they were checked against those sources. See [docs/methodology.md](docs/methodology.md) for the full specification, and [CONTRIBUTING.md](CONTRIBUTING.md) for how to add or correct data.
+Each crop record holds its English and Spanish common names, other English names and local names, the taxon (with authority and family), crop group, region (`andes` or `amazonia`), edible part, a food description and its condition (`dry`, `dried` or `fresh`), and the composition. Each composition value has a number, an optional per-value source and a verification level (`verified`, `corroborated` or `unverified`). Components use FAO/INFOODS tagnames (for example `CHOCDF` for total carbohydrate by difference). Notes are typed (`bioactive`, `antinutrient`, `processing` or `context`), cite sources by identifier and state whether they were checked against those sources. See [docs/methodology.md](docs/methodology.md) for the full specification, and [CONTRIBUTING.md](CONTRIBUTING.md) for how to add or correct data.
 
 ## Limitations
 
-- Four records are proxies (kiwicha, cape gooseberry, Andean blackberry and Andean elderberry), tarwi is given as the cooked seed and purple corn as flour, as their sources describe them.
+- Four records are proxies (kiwicha, cape gooseberry, Andean blackberry and Andean elderberry), tarwi and peach palm are given cooked and purple corn as flour, as their sources describe them.
+- The Amazonian foods eaten in Bolivia are described by Peruvian samples; Bolivian samples may differ.
 - Values are single figures per 100 g edible portion. They do not show variation between genotypes, growing environments or analytical methods, or changes from processing and cooking.
 - Iron, calcium and zinc are totals; bioavailability (affected by phytate, oxalate and other factors) is not represented. Vitamin C losses in storage, processing and cooking are not represented.
 - Fibre methods differ between sources: undocumented values may be crude fibre, which is not comparable with total dietary fibre.
