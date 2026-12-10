@@ -1,6 +1,6 @@
 # Andean Crops Nutrient Composition Explorer
 
-A curated, machine-readable dataset and a static web explorer for the proximate composition, energy, selected minerals and vitamin C of 35 crops from the Andes and neighbouring regions of Peru. Every value records the state of the food, its source and how far it has been verified. Plausibility checks run in the browser and in continuous integration. The interface is available in English and Spanish.
+A curated, machine-readable dataset and a static web explorer for the proximate composition, energy, selected minerals and vitamin C of 38 crops of Peru, most of them from the Andes and some from the Amazon and other lowlands. Every value records the state of the food, its source and how far it has been verified. Plausibility checks run in the browser and in continuous integration. The interface is available in English and Spanish.
 
 **Live:** <https://anniececy.com/andean-crops/> (a copy made with `npm run site:copy`; `SOURCE.txt` there records the source commit).
 
@@ -15,22 +15,24 @@ The project follows food-composition conventions (FAO/INFOODS component identifi
 - **Supports search, filters, sorting, card and table views, and shareable URLs.** Search ignores diacritics, so "canihua" finds Cañihua.
 - **Works in English and Spanish, one language at a time.** The EN/ES switch (or `?lang=es` in the URL) gives a complete Spanish version: interface, crop names, notes, methods, flags, food descriptions and photo descriptions. Each version shows only its own language, apart from names that are cited as published (titles of works, authors, file names) and local crop names, which are labelled as such. The choice is remembered.
 
-## Data status (version 0.6.0)
+## Data status (version 0.7.0)
 
-The dataset covers 35 crops. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
+The dataset covers 38 crops. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
 
 | Status | Crops | Values |
 |---|---|---|
-| **Peruvian national food composition tables** (Instituto Nacional de Salud, 11th edn, 2023; each record cites its table code) | Cañihua, tarwi, maca, purple corn, mashua, oca, ulluco, yacón, arracacha, achira, chuño, ñuña, sacha inchi, lúcuma, tree tomato, pepino dulce, sweet granadilla, banana passionfruit, camu-camu, prickly pear, pacay, Andean blackberry (proxy), ají amarillo, rocoto, cushuro | 240 |
-| **USDA SR Legacy** (checked against the primary FoodData Central records) | Quinoa, kiwicha (proxy), potato, lima bean, common bean, peanut, cape gooseberry (proxy), cherimoya, naranjilla, Andean elderberry (proxy) | 107 |
+| **Peruvian national food composition tables** (Instituto Nacional de Salud, 11th edn, 2023; each record cites its table code) | Cañihua, tarwi, maca, purple corn, mashua, oca, ulluco, yacón, arracacha, achira, chuño, cassava, ñuña, sacha inchi, cacao, lúcuma, tree tomato, pepino dulce, sweet granadilla, banana passionfruit, camu-camu, prickly pear, pacay, Andean blackberry (proxy), ají amarillo, rocoto, cushuro | 260 |
+| **USDA SR Legacy** (checked against the primary FoodData Central records) | Quinoa, kiwicha (proxy), potato, lima bean, common bean, peanut, cape gooseberry (proxy), cherimoya, naranjilla, passion fruit, Andean elderberry (proxy) | 118 |
 
-All 347 values are `verified` against their primary source record, and no crop is pending.
+All 378 values are `verified` against their primary source record, and no crop is pending.
 
 Components a source does not report are left empty. The [methodology](docs/methodology.md) (Section 6.1) explains how each source was used, and the [data audit](docs/data-audit.md) lists the remaining curation backlog. The energy check flags several foods from the Peruvian tables for review because the tables count no energy from fibre; this is a difference in convention, not an error.
 
 Version 0.4.0 merged a second dataset (`data/crops.json`, from pull request 2) into the explorer. None of its values could be traced to a source record, so none were imported; its five extra crops were added, and their values now come from the Peruvian tables. Camu-camu and sacha inchi are Amazonian crops and cushuro is a wild-harvested cyanobacterium, so the dataset is not strictly Andean. The [data audit](docs/data-audit.md#audit-of-the-pull-request-2-dataset) gives the details. Zinc and vitamin C were added from the same primary records; the values in `data/crops.json` were not used.
 
-Photographs come from Wikimedia Commons (CC0, public domain, CC BY or CC BY-SA). Each was checked visually against the species and is credited on its card and in the page's photo-credits section. The five crops added in 0.4.0 have no photograph yet.
+Version 0.7.0 widened the scope further with three lowland crops, cassava, cacao and passion fruit, for the Pachamama Explorers game, which takes its nutrient values from this dataset. Açaí, the fourth food the game needed, has no record in either source and is not included ([data audit](docs/data-audit.md#audit-of-the-version-070-additions)).
+
+Photographs come from Wikimedia Commons (CC0, public domain, CC BY or CC BY-SA). Each was checked visually against the species and is credited on its card and in the page's photo-credits section. The five crops added in 0.4.0 and the three added in 0.7.0 have no photograph yet.
 
 ## Quick start
 
@@ -93,7 +95,7 @@ data/
   derived/andean-crops-long.csv  Generated long-format table (one row per crop × component)
 docs/
   methodology.md               Data model, formulas, checks, verification, limitations
-  data-audit.md                Audit of version 0.1 and curation backlog
+  data-audit.md                Data audits and curation backlog
 scripts/                       Validation, export, reference check, local server
 tests/                         node:test suites
 ```

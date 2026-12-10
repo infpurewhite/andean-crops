@@ -1,11 +1,12 @@
 # Data audits
 
-This document records two audits:
+This document records three audits:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
+3. [The version 0.7.0 additions](#audit-of-the-version-070-additions) (10 December 2026): cassava, cacao and passion fruit, and açaí, for which no source record was found.
 
-The [curation backlog](#curation-backlog) at the end applies to both.
+The [curation backlog](#curation-backlog) at the end applies to all three.
 
 ## Audit of the version 0.1 dataset
 
@@ -165,6 +166,54 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 
 **Resolution.** The schema gained the crop groups `oilseed` and `cyanobacterium` and the edible part `colony`. Cushuro's taxonomy note states that APG IV does not apply.
 
+## Audit of the version 0.7.0 additions
+
+**Date:** 10 December 2026
+**Scope:** the four foods of the Pachamama Explorers game that had no record in this dataset (açaí, cassava, cacao and passion fruit), requested by the maintainer.
+**Method:** the Peruvian tables (Reyes García, Gómez Sánchez Prieto and Espinoza Barrientos, 2023) were retrieved on 10 December 2026 from the repository record behind handle 20.500.14196/1773 (PDF of 187 pages; SHA-256 `f6b32f1834b9640b533cb06cdca40b4946f331ebbd69b3bd11a59af5e4848485`) and searched row by row. The complete USDA SR Legacy release (U.S. Department of Agriculture, Agricultural Research Service, 2018; CSV files of April 2018, 7,793 foods) was searched by food description. Every value entered was checked against its primary record: for the tables, with two PDF text extractors (pdftotext and pdfplumber), which agreed on all 22 columns of each row, and against the rendered page; for SR Legacy, between the FoodData Central API record and the CSV release. As a control, the same procedure reproduced the stored values of camu-camu (C 9) and cherimoya (FDC ID 173953). Statements marked *[curator knowledge]* were not checked against a source.
+
+### Summary
+
+| # | Finding | Severity | Resolution in 0.7.0 |
+|---|---|---|---|
+| 1 | The tables list cassava in several forms | Low | White yuca, fresh (U 36); the other entries named in the food note |
+| 2 | The tables give cacao only as dried seeds, without fibre or zinc | Low | D 12 entered with fibre and zinc empty; crop group `oilseed`, as in the tables |
+| 3 | The tables give maracuyá only as juice and drinks | Medium | USDA purple passion fruit (FDC ID 169108), a direct match at species level |
+| 4 | Neither source has a record for açaí | Medium | Not added; no values |
+| 5 | The three new crops widen the scope beyond the Andes | Low | Recorded in the methodology (Sections 1 and 9) |
+
+### Findings
+
+#### 1. The tables list cassava in several forms
+
+The tables list yellow yuca, fresh and peeled (U 34), roasted yuca (U 35), white yuca, fresh and peeled (U 36), boiled white yuca (U 37), yuca flour (U 38) and *yuca de moja* (U 81). SR Legacy has "Cassava, raw" (FDC ID 169985). The two fresh entries differ: per 100 g, white yuca has 115 kcal, 65.8 g water and 3.5 g fibre, and yellow yuca 147 kcal, 59.0 g water and 1.8 g fibre.
+
+**Resolution.** U 36 was entered, because the tables also give white yuca boiled (U 37), so that raw and cooked values of one type can be compared; the other entries are named in the food note. The energy check flags the record for review: 115 kcal reported against 127.5 kcal recalculated (+10.9 %), or +4.8 % with fibre counted at 0 kcal/g, as the tables count it (methodology, Section 5.1). Raw cassava contains cyanogenic glycosides and is normally eaten only after peeling and cooking or other processing *[curator knowledge]*. The record has no antinutrient note or `not-eaten-raw` flag yet, because no source for this was checked (backlog item 13).
+
+#### 2. The tables give cacao only as dried seeds, without fibre or zinc
+
+Row D 12, *Cacao, semillas secas*, is the only cacao seed entry; the only other entry naming cacao is a mixed product (L 30, a granulated drink powder with malt, milk, cacao and sugar). SR Legacy has no record for cacao beans or nibs, only cocoa powders, chocolate and cocoa butter. Row D 12 reports no available carbohydrate, fibre or zinc, and does not say whether the seeds were fermented.
+
+**Resolution.** D 12 was entered with fibre and zinc empty, so the energy check cannot run. The tables list the seeds with fats, oils and oilseeds (group D), and the record follows them in the crop group `oilseed`; a classification by use would group cacao with beverage crops *[curator knowledge]*. The food note says that fermentation is not documented.
+
+#### 3. The tables give maracuyá only as juice and drinks
+
+The tables list pure maracuyá juice (C 43), packaged juice (C 123), nectar (C 124) and sweetened drinks (H 30 and SR 12), but not the fruit. SR Legacy has "Passion-fruit, (granadilla), purple, raw" (FDC ID 169108) and purple and yellow passion-fruit juice (FDC IDs 169109 and 169110). The juices do not describe the edible portion of the fruit: per 100 g, the pure juice in the tables has 0.2 g fibre and the purple fruit in SR Legacy 10.4 g. The pure juice (C 43) also reports 3.00 mg iron per 100 g, more than eight times the SR Legacy values for passion-fruit juice (0.24 and 0.36 mg).
+
+**Resolution.** FDC ID 169108 was entered. FoodData Central gives its scientific name as *Passiflora edulis* and, among the record's attributes, the purple form *P. edulis* f. *edulis*. The record is therefore a direct match at species level, as are other records whose cultivar or market type may differ from the crop grown in Peru (methodology, Section 9). For most of its values FoodData Central records no number of analyses.
+
+#### 4. Neither source has a record for açaí
+
+The tables have no entry for açaí or huasaí (*Euterpe*); the palm fruits they list are aguaje (C 5) and ungurahui (C 92), which belong to other genera *[curator knowledge]*. SR Legacy lists only "Beverages, Acai berry drink, fortified" (FDC ID 173175) and "Beverages, V8 V- FUSION Juices, Acai Berry" (FDC ID 174170), manufactured drinks that do not describe the fruit or its pulp.
+
+**Resolution.** Açaí was not added. No value was estimated or taken from another food: the fruit of another palm genus would be a poor proxy, and a fortified drink describes its added nutrients rather than the fruit. The game therefore shows no values for açaí (backlog item 14).
+
+#### 5. The three new crops widen the scope beyond the Andes
+
+Cassava, cacao and passion fruit are grown mainly in the Amazon and other lowlands, not in the high Andes *[curator knowledge]*. They were added at the maintainer's request, because the Pachamama Explorers game takes its nutrient values from this dataset.
+
+**Resolution.** The methodology (Section 1) now describes the scope as crops of Peru centred on the Andes, and states that inclusion does not mean that a crop is Andean; its limitations (Section 9) count six records outside a strict Andean scope. As for camu-camu and sacha inchi (finding 5 of the pull request 2 audit), the existing crop groups suffice.
+
 ## Curation backlog
 
 In priority order:
@@ -180,8 +229,10 @@ In priority order:
 9. **Purple corn.** The carbohydrate (74.2 g) and fibre (7.3 g) values coincide with the USDA SR Legacy record for yellow corn grain, whereas the other values do not *[unverified]*. Check this when replacing the record.
 
 10. ~~Enter cushuro and sacha inchi values from the full texts of the two studies.~~ Superseded in 0.6.0 by the Peruvian tables. **Check the cushuro iron value:** the tables give 83.6 mg/100 g for the dehydrated alga, Méndez-Ancca et al. (2023) 4.76 mg/100 g.
-11. **Add photographs for the five crops added in 0.4.0.** Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment.
+11. **Add photographs for the five crops added in 0.4.0 and the three added in 0.7.0.** Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear, cassava, cacao and passion fruit have not been searched. Image files could not be downloaded from the curation environment.
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
+13. **Document cassava processing.** Add an antinutrient note on cyanogenic glycosides, or a `not-eaten-raw` flag, once a source has been checked.
+14. **Find a primary record for açaí** (*Euterpe oleracea*) fruit or pulp. Candidate: the Brazilian food composition table (TACO), which lists frozen açaí pulp *[unverified]*.
 
 ## References
 
@@ -197,4 +248,6 @@ In priority order:
 - Ortega, O.R., Kliebenstein, D.J., Arbizu, C., Ortega, R. and Quirós, C.F. (2006) 'Glucosinolate survey of cultivated and feral mashua (Tropaeolum tuberosum Ruíz & Pavón) in the Cuzco region of Peru', *Economic Botany*, 60(3), pp. 254–264. doi:10.1663/0013-0001(2006)60[254:GSOCAF]2.0.CO;2
 - Pedreschi, R. and Cisneros-Zevallos, L. (2007) 'Phenolic profiles of Andean purple corn (Zea mays L.)', *Food Chemistry*, 100(3), pp. 956–963. doi:10.1016/j.foodchem.2005.11.004
 - Reyes García, M., Gómez-Sánchez Prieto, I. and Espinoza Barrientos, C. (2017) *Tablas peruanas de composición de alimentos*. 10th edn. Lima: Ministerio de Salud, Instituto Nacional de Salud.
+- Reyes García, M.M., Gómez Sánchez Prieto, V.I. and Espinoza Barrientos, C.M. (2023) *Tablas peruanas de composición de alimentos*. 11th edn (digital version). Lima: Instituto Nacional de Salud. Available at: <https://hdl.handle.net/20.500.14196/1773>
+- U.S. Department of Agriculture, Agricultural Research Service (2018) *USDA National Nutrient Database for Standard Reference, Legacy Release*. Beltsville, MD: Nutrient Data Laboratory, Beltsville Human Nutrition Research Center. Available at: <https://fdc.nal.usda.gov/>
 - Wang, S. and Zhu, F. (2019) 'Chemical composition and health effects of maca (Lepidium meyenii)', *Food Chemistry*, 288, pp. 422–443. doi:10.1016/j.foodchem.2019.02.071

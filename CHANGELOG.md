@@ -2,6 +2,23 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.7.0] – 2026-12-10
+
+### Added
+
+- Three crops for the Pachamama Explorers game, which takes its nutrient values from this dataset: cassava (Peruvian tables, U 36, white yuca, fresh and peeled), cacao (Peruvian tables, D 12, dried seeds) and passion fruit (USDA SR Legacy, FDC ID 169108, purple passion fruit, raw). All are direct matches, and all 31 values are verified against their primary source records. Cacao has no fibre or zinc value, because its source row reports neither.
+- Spanish translations of the new food descriptions and food notes.
+- An audit of the additions in `docs/data-audit.md`, with the candidate records considered for each food, and backlog items for cassava processing and açaí.
+
+### Changed
+
+- Scope: the dataset now includes lowland crops of Peru as well as Andean ones (methodology, Sections 1 and 9). Inclusion does not mean that a crop is Andean.
+- Cacao is in the `oilseed` crop group, as the Peruvian tables list it, so searching for "oleaginosa" now also finds it.
+
+### Not done
+
+- Açaí: neither the Peruvian tables nor USDA SR Legacy has a record for the fruit or its pulp (SR Legacy lists only two manufactured açaí drinks), so no record was added.
+
 ## [0.6.0] – 2026-11-28
 
 ### Added

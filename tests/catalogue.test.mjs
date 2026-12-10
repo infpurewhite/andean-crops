@@ -58,7 +58,7 @@ describe("filterCrops", () => {
   it("searches Spanish names and Spanish crop-group labels", () => {
     const spanishOnly = makeCrop({}, { id: "x", names: { common: "Test", es: "Nombre especial", alternative: [] } });
     assert.deepEqual(ids(filterCrops([spanishOnly], { query: "nombre especial" })), ["x"]);
-    assert.deepEqual(ids(filterCrops(crops, { query: "oleaginosa" })), ["sacha-inchi"]);
+    assert.deepEqual(ids(filterCrops(crops, { query: "oleaginosa" })), ["sacha-inchi", "cacao"]);
     assert.deepEqual(ids(filterCrops(crops, { query: "cianobacteria" })), ["cushuro"]);
   });
 
