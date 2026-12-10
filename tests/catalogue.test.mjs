@@ -55,10 +55,30 @@ describe("filterCrops", () => {
     assert.ok(!sourced.includes("pending"), "pending records are excluded");
   });
 
+  it("filters by region and combines it with the other criteria", () => {
+    const amazonian = filterCrops(crops, { region: "amazonia" });
+    assert.ok(amazonian.length > 0 && amazonian.every((crop) => crop.region === "amazonia"));
+    assert.ok(ids(amazonian).includes("camu-camu"));
+    assert.ok(filterCrops(crops, { region: "andes" }).every((crop) => crop.region === "andes"));
+    assert.equal(
+      filterCrops(crops, { region: "andes" }).length + amazonian.length,
+      crops.length,
+      "every crop belongs to exactly one region",
+    );
+    assert.deepEqual(ids(filterCrops(crops, { region: "amazonia", query: "camu" })), ["camu-camu"]);
+    assert.deepEqual(filterCrops(crops, { region: "andes", query: "camu" }), []);
+  });
+
+  it("searches region labels in both languages", () => {
+    assert.ok(ids(filterCrops(crops, { query: "amazonia" })).includes("sacha-inchi"));
+    assert.ok(ids(filterCrops(crops, { query: "amazonía" })).includes("sacha-inchi"));
+    assert.ok(!ids(filterCrops(crops, { query: "amazonia" })).includes("quinoa"));
+  });
+
   it("searches Spanish names and Spanish crop-group labels", () => {
     const spanishOnly = makeCrop({}, { id: "x", names: { common: "Test", es: "Nombre especial", alternative: [] } });
     assert.deepEqual(ids(filterCrops([spanishOnly], { query: "nombre especial" })), ["x"]);
-    assert.deepEqual(ids(filterCrops(crops, { query: "oleaginosa" })), ["sacha-inchi"]);
+    assert.deepEqual(ids(filterCrops(crops, { query: "oleaginosa" })).sort(), ["brazil-nut", "cacao", "sacha-inchi"]);
     assert.deepEqual(ids(filterCrops(crops, { query: "cianobacteria" })), ["cushuro"]);
   });
 
@@ -77,7 +97,7 @@ describe("filterCrops", () => {
 
 describe("sortCrops", () => {
   it("sorts by name by default", () => {
-    assert.equal(sortCrops(crops, "name", BASES.AS_DESCRIBED)[0].id, "achira");
+    assert.deepEqual(ids(sortCrops(crops, "name", BASES.AS_DESCRIBED)).slice(0, 2), ["achachairu", "achira"]);
   });
 
   it("sorts by the displayed name and collation locale when given", () => {
@@ -145,7 +165,7 @@ describe("distinctConditions", () => {
 
 describe("parseState and serialiseState", () => {
   it("falls back to defaults for invalid parameters", () => {
-    const state = parseState(new URLSearchParams("group=fruit&basis=per-cup&sort=x&view=grid"), GROUPS);
+    const state = parseState(new URLSearchParams("group=fruit&region=pampa&basis=per-cup&sort=x&view=grid"), GROUPS);
     assert.deepEqual(state, { ...DEFAULT_STATE });
   });
 
@@ -153,6 +173,7 @@ describe("parseState and serialiseState", () => {
     const state = {
       query: "oca",
       group: "root_tuber",
+      region: "amazonia",
       basis: BASES.PER_ENERGY,
       sort: "iron-desc",
       view: "table",
@@ -161,6 +182,12 @@ describe("parseState and serialiseState", () => {
     const params = serialiseState(state);
     assert.deepEqual(parseState(params, GROUPS), state);
     assert.equal(serialiseState({ ...DEFAULT_STATE }).toString(), "");
+  });
+
+  it("accepts only the regions it is given", () => {
+    const params = new URLSearchParams("region=amazonia");
+    assert.equal(parseState(params, GROUPS).region, "amazonia");
+    assert.equal(parseState(params, GROUPS, ["andes"]).region, DEFAULT_STATE.region);
   });
 
   it("truncates overlong queries", () => {

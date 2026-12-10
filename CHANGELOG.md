@@ -2,6 +2,20 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.7.0] – 2026-12-10
+
+### Added
+
+- Eight Amazonian foods eaten in Bolivia, each with a checked Wikimedia Commons photograph: Brazil nut, cacao, cassava, aguaje, majo and peach palm, with 62 values from the *Tablas peruanas de composición de alimentos* (11th edn, 2023; table codes D 13, D 12, U 36, C 5, C 92 and C 68), all verified against the primary record; and asaí and achachairú, whose composition is pending.
+- A required `region` field (`andes` or `amazonia`) on every crop record, a region filter in the explorer (`?region=` in the URL), a region tag on each card, a `region` column in the CSV export and a method statement on regions.
+- Eight cited works, all checked against Crossref: on the occurrence or use of these foods in Bolivia (Zuidema and Boot, 2002; Mendieta-Aguilar et al., 2015; Chumacero de Schawe et al., 2013; Paniagua-Zambrana et al., 2017; Ikeda et al., 2022), on the origin of cassava and peach palm (Olsen and Schaal, 1999; Clement et al., 2010) and on cyanogens in cassava (Montagnac et al., 2009).
+- A [curation record](docs/data-audit.md#curation-of-amazonian-foods-eaten-in-bolivia) of the evidence, the decisions and the gaps.
+
+### Changed
+
+- Camu-camu and sacha inchi are listed under Amazonia; all other earlier records under the Andes.
+- The page description and dataset description name Amazonian foods eaten in Bolivia. The explorer's title is unchanged.
+
 ## [0.6.0] – 2026-11-28
 
 ### Added

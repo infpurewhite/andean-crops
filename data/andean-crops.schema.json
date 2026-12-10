@@ -435,6 +435,7 @@
         "names",
         "taxon",
         "crop_group",
+        "region",
         "edible_part",
         "food",
         "composition",
@@ -523,6 +524,13 @@
             "fruit",
             "vegetable",
             "cyanobacterium"
+          ]
+        },
+        "region": {
+          "description": "Natural region the crop is listed under: andes (highlands and inter-Andean valleys) or amazonia (Amazon lowlands, including the Bolivian lowlands of the Amazon basin).",
+          "enum": [
+            "andes",
+            "amazonia"
           ]
         },
         "edible_part": {

@@ -1,11 +1,12 @@
 # Data audits
 
-This document records two audits:
+This document records two audits and one curation record:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
+3. [The Amazonian foods eaten in Bolivia](#curation-of-amazonian-foods-eaten-in-bolivia) (10 December 2026), added in version 0.7.0.
 
-The [curation backlog](#curation-backlog) at the end applies to both.
+The [curation backlog](#curation-backlog) at the end applies to all three.
 
 ## Audit of the version 0.1 dataset
 
@@ -165,6 +166,37 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 
 **Resolution.** The schema gained the crop groups `oilseed` and `cyanobacterium` and the edible part `colony`. Cushuro's taxonomy note states that APG IV does not apply.
 
+## Curation of Amazonian foods eaten in Bolivia
+
+**Date:** 10 December 2026
+**Scope:** eight Amazonian foods eaten in Bolivia, added in version 0.7.0 at the maintainer's request, and the `region` field added to every record.
+**Method:** composition values were taken from the Peruvian national tables (11th edn, 2023) and checked row by row (see the [methodology](methodology.md), Section 6.1). Statements on occurrence in Bolivia were checked against the abstracts of the cited works, retrieved through Crossref. Plants of the World Online and the journal site of one Bolivian article could not be reached from the curation environment.
+
+### Records added
+
+| Crop | Species | Composition | Evidence of occurrence or use in Bolivia |
+|---|---|---|---|
+| Brazil nut | *Bertholletia excelsa* | Peruvian tables, D 13 | Zuidema and Boot (2002): nuts harvested from wild trees in northern Bolivia (abstract) |
+| Cacao | *Theobroma cacao* | Peruvian tables, D 12 (dried seeds) | Chumacero de Schawe et al. (2013): wild and cultivated populations in Bolivia (abstract) |
+| Cassava | *Manihot esculenta* | Peruvian tables, U 36 | None cited *[curator knowledge]*; the note cites its origin on the southern border of the Amazon basin (Olsen and Schaal, 1999) |
+| Aguaje | *Mauritia flexuosa* | Peruvian tables, C 5 | Mendieta-Aguilar, Pacheco and Roldán (2015): Pilón Lajas Biosphere Reserve, Beni (abstract) |
+| Majo | *Oenocarpus bataua* | Peruvian tables, C 92 | None cited (see below) |
+| Peach palm | *Bactris gasipaes* | Peruvian tables, C 68 (boiled) | None cited *[curator knowledge]* |
+| Asaí | *Euterpe precatoria* | Pending | Paniagua-Zambrana, Bussmann and Macía (2017): use in Bolivia and Peru (title only; Crossref has no abstract, so the note is marked as not checked) |
+| Achachairú | *Garcinia humilis* | Pending | Ikeda et al. (2022): "a Bolivian fruit species" (abstract) |
+
+### Decisions
+
+1. **No Bolivian composition source.** The *Tabla boliviana de composición de alimentos* (Ministerio de Salud y Deportes, La Paz, 2005) is cited in other works, but no copy could be found online. The six records with values therefore describe Peruvian samples of the same species; the methodology lists this as a threat to validity.
+2. **Majo.** An article on majo and asaí in northern La Paz (Rodríguez-Fernández and Calle Peralta, 2024, doi:10.53287/vevv4969cq36d) supports its use in Bolivia, but Crossref gives no volume or pages and the journal site could not be reached, so it is not cited.
+3. **Peach palm** is entered as the boiled fruit (C 68), which reports fibre and zinc; the raw-fruit record (C 67) reports fewer components. **Cassava** is the white-fleshed root (U 36); yellow-fleshed cassava (U 34) is named in the food note.
+4. **Crop groups.** Brazil nut and cacao are listed as oilseeds, because the schema has no nut or stimulant group.
+5. **Energy check.** Aguaje, peach palm and cassava are flagged for review by the energy check. With fibre counted at 0 kcal/g, as in the Peruvian tables, their reported energies lie 10.3 %, 10.3 % and 4.8 % below the general-factor recalculation, within the range already documented for these tables.
+6. **Not added.** Cocona (*Solanum sessiliflorum*, Peruvian tables C 16): no source on its occurrence in Bolivia was found. Copoazú (*Theobroma grandiflorum*): neither a composition record nor a Bolivian source was found.
+7. **Names.** Bolivian local names (for example almendra, palma real, majo and tembé) are given from curator knowledge and were not checked against a source. Authorities were not checked against Plants of the World Online (backlog item 7), except that *Garcinia humilis* (Vahl) C.D.Adams follows Ikeda et al. (2022).
+8. **Region of existing records.** Camu-camu and sacha inchi are listed under `amazonia`; all other records from earlier versions under `andes`.
+9. **Photographs.** Eight photographs from Wikimedia Commons (CC BY-SA 3.0 or 4.0) were checked visually against the species and the food. `File:Euterpe precatoria (11034740414).jpg` was rejected because it shows the palm's stilt roots, not its fruit. The asaí photograph shows unripe fruits.
+
 ## Curation backlog
 
 In priority order:
@@ -182,19 +214,29 @@ In priority order:
 10. ~~Enter cushuro and sacha inchi values from the full texts of the two studies.~~ Superseded in 0.6.0 by the Peruvian tables. **Check the cushuro iron value:** the tables give 83.6 mg/100 g for the dehydrated alga, Méndez-Ancca et al. (2023) 4.76 mg/100 g.
 11. **Add photographs for the five crops added in 0.4.0.** Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment.
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
+13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Fill asaí and achachairú from a documented source.
+14. **Sources for occurrence in Bolivia** of cassava, majo and peach palm, and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
 
 ## References
 
 - Akter, M.S., Oh, S., Eun, J.-B. and Ahmed, M. (2011) 'Nutritional compositions and health promoting phytochemicals of camu-camu (Myrciaria dubia) fruit: a review', *Food Research International*, 44(7), pp. 1728–1732. doi:10.1016/j.foodres.2011.03.045
 - Carvajal-Larenas, F.E., Linnemann, A.R., Nout, M.J.R., Koziol, M. and van Boekel, M.A.J.S. (2016) 'Lupinus mutabilis: composition, uses, toxicology, and debittering', *Critical Reviews in Food Science and Nutrition*, 56(9), pp. 1454–1487. doi:10.1080/10408398.2013.772089
+- Chumacero de Schawe, C., Durka, W., Tscharntke, T., Hensen, I. and Kessler, M. (2013) 'Gene flow and genetic diversity in cultivated and wild cacao (Theobroma cacao) in Bolivia', *American Journal of Botany*, 100(11), pp. 2271–2279. doi:10.3732/ajb.1300025
 - Dini, A., Migliuolo, G., Rastrelli, L., Saturnino, P. and Schettino, O. (1994) 'Chemical composition of Lepidium meyenii', *Food Chemistry*, 49(4), pp. 347–349. doi:10.1016/0308-8146(94)90003-5
 - El-Mostafa, K., El Kharrassi, Y., Badreddine, A., Andreoletti, P., Vamecq, J., El Kebbaj, M., Latruffe, N., Lizard, G., Nasser, B. and Cherkaoui-Malki, M. (2014) 'Nopal cactus (Opuntia ficus-indica) as a source of bioactive compounds for nutrition, health and disease', *Molecules*, 19(9), pp. 14879–14901. doi:10.3390/molecules190914879
 - FAO/INFOODS (2012b) *FAO/INFOODS guidelines for food matching – Version 1.2*. Rome: FAO.
 - Gutiérrez, L.F., Rosada, L.M. and Jiménez, Á. (2011) 'Chemical composition of sacha inchi (Plukenetia volubilis L.) seeds and characteristics of their lipid fraction', *Grasas y Aceites*, 62(1), pp. 76–83. doi:10.3989/gya044510
 - He, H.-P., Cai, Y., Sun, M. and Corke, H. (2002) 'Extraction and purification of squalene from Amaranthus grain', *Journal of Agricultural and Food Chemistry*, 50(2), pp. 368–372. doi:10.1021/jf010918p
+- Ikeda, M., Melo, A.M. de, Costa, B.P., Pazzini, I.A.E. and Ribani, R.H. (2022) 'Bibliometric review of achachairu (Garcinia humilis): a promising agent for health and future food applications', *Brazilian Journal of Food Technology*, 25, article e2022060. doi:10.1590/1981-6723.06022
 - Méndez-Ancca, S., Pepe-Victoriano, R., Gonzales, H.H.S., Zambrano-Cabanillas, A.W., Marín-Machuca, O., Rojas, J.C.Z., Maquera, M.M., Huanca, R.F., Aguilera, J.G., Zuffo, A.M. and Ratke, R.F. (2023) 'Physicochemical evaluation of cushuro (Nostoc sphaericum Vaucher ex Bornet & Flahault) in the region of Moquegua for food purposes', *Foods*, 12(10), article 1939. doi:10.3390/foods12101939
+- Mendieta-Aguilar, G., Pacheco, L.F. and Roldán, A.I. (2015) 'Dispersión de semillas de Mauritia flexuosa (Arecaceae) por frugívoros terrestres en Laguna Azul, Beni, Bolivia', *Acta Amazonica*, 45(1), pp. 45–56. doi:10.1590/1809-4392201400283
+- Ministerio de Salud y Deportes (2005) *Tabla boliviana de composición de alimentos*. La Paz: Ministerio de Salud y Deportes. *[Cited in other works; not seen.]*
 - Nowak, V., Du, J. and Charrondière, U.R. (2016) 'Assessment of the nutritional composition of quinoa (Chenopodium quinoa Willd.)', *Food Chemistry*, 193, pp. 47–54.
+- Olsen, K.M. and Schaal, B.A. (1999) 'Evidence on the origin of cassava: phylogeography of Manihot esculenta', *Proceedings of the National Academy of Sciences of the United States of America*, 96(10), pp. 5586–5591. doi:10.1073/pnas.96.10.5586
 - Ortega, O.R., Kliebenstein, D.J., Arbizu, C., Ortega, R. and Quirós, C.F. (2006) 'Glucosinolate survey of cultivated and feral mashua (Tropaeolum tuberosum Ruíz & Pavón) in the Cuzco region of Peru', *Economic Botany*, 60(3), pp. 254–264. doi:10.1663/0013-0001(2006)60[254:GSOCAF]2.0.CO;2
+- Paniagua-Zambrana, N., Bussmann, R.W. and Macía, M.J. (2017) 'The socioeconomic context of the use of Euterpe precatoria Mart. and E. oleracea Mart. in Bolivia and Peru', *Journal of Ethnobiology and Ethnomedicine*, 13, article 32. doi:10.1186/s13002-017-0160-0
 - Pedreschi, R. and Cisneros-Zevallos, L. (2007) 'Phenolic profiles of Andean purple corn (Zea mays L.)', *Food Chemistry*, 100(3), pp. 956–963. doi:10.1016/j.foodchem.2005.11.004
 - Reyes García, M., Gómez-Sánchez Prieto, I. and Espinoza Barrientos, C. (2017) *Tablas peruanas de composición de alimentos*. 10th edn. Lima: Ministerio de Salud, Instituto Nacional de Salud.
+- Rodríguez-Fernández, J.I. and Calle Peralta, J.L. (2024) 'Curculionidos asociados al majo (Oenocarpus bataua) y asaí (Euterpe precatoria) en el norte de La Paz, Bolivia', *CIBUM Scientia*. doi:10.53287/vevv4969cq36d
 - Wang, S. and Zhu, F. (2019) 'Chemical composition and health effects of maca (Lepidium meyenii)', *Food Chemistry*, 288, pp. 422–443. doi:10.1016/j.foodchem.2019.02.071
+- Zuidema, P.A. and Boot, R.G.A. (2002) 'Demography of the Brazil nut tree (Bertholletia excelsa) in the Bolivian Amazon: impact of seed extraction on recruitment and population dynamics', *Journal of Tropical Ecology*, 18(1), pp. 1–31. doi:10.1017/S0266467402002018
