@@ -1,12 +1,13 @@
 # Data audits
 
-This document records two audits and one curation record:
+This document records two audits and two curation records:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
 3. [The Amazonian foods eaten in Bolivia](#curation-of-amazonian-foods-eaten-in-bolivia) (10 December 2026), added in version 0.7.0.
+4. [Passion fruit](#curation-of-passion-fruit) (10 December 2026), added in version 0.8.0.
 
-The [curation backlog](#curation-backlog) at the end applies to all three.
+The [curation backlog](#curation-backlog) at the end applies to all four.
 
 ## Audit of the version 0.1 dataset
 
@@ -197,6 +198,23 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 8. **Region of existing records.** Camu-camu and sacha inchi are listed under `amazonia`; all other records from earlier versions under `andes`.
 9. **Photographs.** Eight photographs from Wikimedia Commons (CC BY-SA 3.0 or 4.0) were checked visually against the species and the food. `File:Euterpe precatoria (11034740414).jpg` was rejected because it shows the palm's stilt roots, not its fruit. The asaí photograph shows unripe fruits.
 
+## Curation of passion fruit
+
+**Date:** 10 December 2026
+**Scope:** passion fruit, added in version 0.8.0 at the maintainer's request.
+**Method:** the record was prepared in pull request 6 and moved onto version 0.7.0 unchanged, apart from the new `region` field. Pull request 6 was closed without merging: it also added cassava and cacao, which version 0.7.0 had already added from the same table rows (U 36 and D 12) with the same values, and it conflicted with version 0.7.0 in eight files.
+
+| Crop | Species | Composition | Evidence of occurrence or use in Bolivia |
+|---|---|---|---|
+| Passion fruit | *Passiflora edulis* | USDA SR Legacy, FDC ID 169108 (purple form, raw) | None cited *[curator knowledge]* |
+
+### Decisions
+
+1. **Source.** The Peruvian tables list maracuyá only as juice (C 43) and in processed drinks, so the fresh fruit comes from USDA SR Legacy, as Andean elderberry does. Its eleven values were compared with the FoodData Central API record and the SR Legacy CSV release in pull request 6 (see the [methodology](methodology.md), Section 6.1); they were not compared again when the record was moved.
+2. **Region.** Passion fruit is listed under `amazonia` as a lowland fruit, alongside the other foods the maintainer asked for at the same time (cassava, cacao and açaí). The region field allows one region per crop.
+3. **Match.** The source names the species and its purple form (f. *edulis*), so the match is direct; the food description and note say that the values describe the purple form.
+4. **Not added.** No photograph was added.
+
 ## Curation backlog
 
 In priority order:
@@ -212,10 +230,10 @@ In priority order:
 9. **Purple corn.** The carbohydrate (74.2 g) and fibre (7.3 g) values coincide with the USDA SR Legacy record for yellow corn grain, whereas the other values do not *[unverified]*. Check this when replacing the record.
 
 10. ~~Enter cushuro and sacha inchi values from the full texts of the two studies.~~ Superseded in 0.6.0 by the Peruvian tables. **Check the cushuro iron value:** the tables give 83.6 mg/100 g for the dehydrated alga, Méndez-Ancca et al. (2023) 4.76 mg/100 g.
-11. **Add photographs for the five crops added in 0.4.0.** Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment.
+11. **Add photographs for the five crops added in 0.4.0.** Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment. Passion fruit, added in 0.8.0, also has no photograph.
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
 13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Fill asaí and achachairú from a documented source.
-14. **Sources for occurrence in Bolivia** of cassava, majo and peach palm, and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
+14. **Sources for occurrence in Bolivia** of cassava, majo, peach palm and passion fruit, and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
 
 ## References
 
