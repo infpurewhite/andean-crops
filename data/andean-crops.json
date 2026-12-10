@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.8.0",
+    "version": "0.9.0",
     "date": "2026-12-10",
     "description": "Proximate composition, energy, selected minerals and vitamin C of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -2424,6 +2424,84 @@
       }
     },
     {
+      "id": "sweet-potato",
+      "names": {
+        "common": "Sweet potato",
+        "es": "Camote",
+        "alternative": [
+          "camote"
+        ]
+      },
+      "taxon": {
+        "genus": "Ipomoea",
+        "species": "batatas",
+        "authority": "(L.) Lam.",
+        "family": "Convolvulaceae"
+      },
+      "crop_group": "root_tuber",
+      "region": "andes",
+      "edible_part": "root",
+      "food": {
+        "description": "Storage root, yellow-fleshed, without skin, fresh",
+        "condition": "fresh",
+        "note": "The same tables also list white (U 4) and purple (U 5) sweet potato."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "U 3, 'Camote amarillo sin cáscara'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 95,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 73.5,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 2.0,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "carbohydrate_total": {
+            "value": 23.4,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 2.9,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 1.1,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 41,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.43,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.4,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 22.46,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": []
+    },
+    {
       "id": "lima-bean",
       "names": {
         "common": "Lima bean",
@@ -3233,6 +3311,82 @@
           "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       }
+    },
+    {
+      "id": "soursop",
+      "names": {
+        "common": "Soursop",
+        "es": "Guanábana",
+        "alternative": [
+          "guanábana"
+        ]
+      },
+      "taxon": {
+        "genus": "Annona",
+        "species": "muricata",
+        "authority": "L.",
+        "family": "Annonaceae"
+      },
+      "crop_group": "fruit",
+      "region": "amazonia",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, fresh",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "C 22, 'Guanábana'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 44,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 84.0,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.9,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.2,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 14.3,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 3.3,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.6,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 38,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.7,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 19.0,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": []
     },
     {
       "id": "lucuma",
@@ -4231,6 +4385,149 @@
       }
     },
     {
+      "id": "caimito",
+      "names": {
+        "common": "Caimito",
+        "es": "Caimito",
+        "alternative_en": [
+          "abiu"
+        ],
+        "alternative": [
+          "caimito"
+        ]
+      },
+      "taxon": {
+        "genus": "Pouteria",
+        "species": "caimito",
+        "authority": "(Ruiz & Pav.) Radlk.",
+        "family": "Sapotaceae"
+      },
+      "crop_group": "fruit",
+      "region": "amazonia",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, fresh",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "C 8, 'Caimito'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 49,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 83.5,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 1.8,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.5,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 13.6,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 2.8,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.6,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 88,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.2,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 13.0,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": []
+    },
+    {
+      "id": "huito",
+      "names": {
+        "common": "Genipap",
+        "es": "Huito",
+        "alternative": [
+          "huito"
+        ]
+      },
+      "taxon": {
+        "genus": "Genipa",
+        "species": "americana",
+        "authority": "L.",
+        "family": "Rubiaceae"
+      },
+      "crop_group": "fruit",
+      "region": "amazonia",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, fresh",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "C 29, 'Huito'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 55,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 83.9,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 1.2,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 14.0,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.8,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 69,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.5,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 1.1,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": []
+    },
+    {
       "id": "passion-fruit",
       "names": {
         "common": "Passion fruit",
@@ -4300,6 +4597,83 @@
           },
           "vitamin_c": {
             "value": 30.0,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": []
+    },
+    {
+      "id": "pineapple",
+      "names": {
+        "common": "Pineapple",
+        "es": "Piña",
+        "alternative": [
+          "piña"
+        ]
+      },
+      "taxon": {
+        "genus": "Ananas",
+        "species": "comosus",
+        "authority": "(L.) Merr.",
+        "family": "Bromeliaceae"
+      },
+      "crop_group": "fruit",
+      "region": "amazonia",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, fresh",
+        "condition": "fresh",
+        "note": "The same tables also list the Golden (C 164), Hawaiian (C 165) and Selva (C 166) varieties."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "C 69, 'Piña'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 33,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 89.3,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.4,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.2,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 9.8,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 1.4,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.3,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 10,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.4,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 19.9,
             "verification": "verified"
           }
         }

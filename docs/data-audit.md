@@ -1,13 +1,14 @@
 # Data audits
 
-This document records two audits and two curation records:
+This document records two audits and three curation records:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
 3. [The Amazonian foods eaten in Bolivia](#curation-of-amazonian-foods-eaten-in-bolivia) (10 December 2026), added in version 0.7.0.
 4. [Passion fruit](#curation-of-passion-fruit) (10 December 2026), added in version 0.8.0.
+5. [Sweet potato, soursop, pineapple, caimito and huito](#curation-of-sweet-potato-soursop-pineapple-caimito-and-huito) (10 December 2026), added in version 0.9.0.
 
-The [curation backlog](#curation-backlog) at the end applies to all four.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all five.
 
 ## Audit of the version 0.1 dataset
 
@@ -215,6 +216,30 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 3. **Match.** The source names the species and its purple form (f. *edulis*), so the match is direct; the food description and note say that the values describe the purple form.
 4. **Not added.** No photograph was added.
 
+## Curation of sweet potato, soursop, pineapple, caimito and huito
+
+**Date:** 10 December 2026
+**Scope:** five foods added in version 0.9.0 by a scheduled curation run.
+**Method:** composition values were taken from the Peruvian national tables (11th edn, 2023), read from the copy in the Instituto Nacional de Salud repository through a text-extraction tool, because direct downloads were blocked in the curation environment. Each row was extracted twice (as a raw line and as labelled column values); the two extractions agree, and each row passed the checks of the [methodology](methodology.md), Section 6.1. No source on occurrence or use was opened in this run.
+
+| Crop | Species | Composition | Evidence of occurrence or use |
+|---|---|---|---|
+| Sweet potato | *Ipomoea batatas* | Peruvian tables, U 3 (yellow-fleshed, without skin) | None cited *[curator knowledge]* |
+| Soursop | *Annona muricata* | Peruvian tables, C 22 | None cited *[curator knowledge]* |
+| Pineapple | *Ananas comosus* | Peruvian tables, C 69 | None cited *[curator knowledge]* |
+| Caimito | *Pouteria caimito* | Peruvian tables, C 8 | None cited *[curator knowledge]* |
+| Huito | *Genipa americana* | Peruvian tables, C 29 | None cited *[curator knowledge]* |
+
+### Decisions
+
+1. **Species.** The tables give common names only. The species were assigned from the Peruvian common names *[curator knowledge]*: caimito as *Pouteria caimito* (in the Caribbean the name also denotes *Chrysophyllum cainito*) and huito as *Genipa americana*. All five are entered as direct matches, as for the other records from these tables. Authorities and families were not checked against Plants of the World Online (backlog item 7).
+2. **Regions.** Soursop, pineapple, caimito and huito are listed under `amazonia` as lowland fruits. Sweet potato is listed under `andes`, as peanut is, although it is also grown in the lowlands; the region field allows one region per crop.
+3. **Choice of row.** Sweet potato is the yellow-fleshed root (U 3), the only fresh sweet-potato row that also reports fibre and zinc; white (U 4) and purple (U 5) sweet potato are named in the food note. Pineapple is the generic row (C 69); the Golden, Hawaiian and Selva rows (C 164–C 166) are named in the food note. Piña Selva (C 166) was not used because it reports zero zinc and phosphorus.
+4. **Gaps.** Components the tables do not report are left empty: zinc for caimito; fibre and zinc for huito. The tables report zero fat for sweet potato; the value carries the standard note. For caimito the tables print 24.00 mg niacin per 100 g, which is implausibly high; niacin is not a component of this dataset, and the components used are unaffected by any column shift that would explain it, but the row should be rechecked against the printed page.
+5. **Energy check.** Soursop, pineapple and caimito are flagged for review by the energy check. With fibre counted at 0 kcal/g, as in the Peruvian tables, their reported energies lie 10.9 %, 10.8 % and 10.7 % below the general-factor recalculation, within the range already documented for these tables. Huito cannot be checked because the tables report no fibre.
+6. **Names.** Only the Spanish names used by the tables are given. No Bolivian local names were added, because none was checked against a source.
+7. **Not added.** No photographs were added.
+
 ## Curation backlog
 
 In priority order:
@@ -230,10 +255,34 @@ In priority order:
 9. **Purple corn.** The carbohydrate (74.2 g) and fibre (7.3 g) values coincide with the USDA SR Legacy record for yellow corn grain, whereas the other values do not *[unverified]*. Check this when replacing the record.
 
 10. ~~Enter cushuro and sacha inchi values from the full texts of the two studies.~~ Superseded in 0.6.0 by the Peruvian tables. **Check the cushuro iron value:** the tables give 83.6 mg/100 g for the dehydrated alga, Méndez-Ancca et al. (2023) 4.76 mg/100 g.
-11. **Add photographs for the five crops added in 0.4.0.** Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment. Passion fruit, added in 0.8.0, also has no photograph.
+11. **Add photographs for the five crops added in 0.4.0.** Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment. Passion fruit, added in 0.8.0, and the five foods added in 0.9.0 also have no photographs.
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
 13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Fill asaí and achachairú from a documented source.
-14. **Sources for occurrence in Bolivia** of cassava, majo, peach palm and passion fruit, and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
+14. **Sources for occurrence in Bolivia** of cassava, majo, peach palm, passion fruit, soursop, pineapple, caimito and huito, and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
+15. **Recheck the caimito row (C 8)** against the printed page: the extracted niacin value (24.00 mg) is implausible (see the 0.9.0 curation record, decision 4).
+
+## Candidates not added
+
+Foods checked during curation and not added, with the reason. Later curation runs skip them unless the reason no longer applies.
+
+| Candidate | Record checked | Reason |
+|---|---|---|
+| Cocona (*Solanum sessiliflorum*) | Peruvian tables, C 16 | No source on its occurrence in Bolivia was found (version 0.7.0). |
+| Copoazú (*Theobroma grandiflorum*) | – | Neither a composition record nor a Bolivian source was found (version 0.7.0). |
+| Caigua (*Cyclanthera pedata*) | Peruvian tables, B 22 | Adding it fails tests that fix the vegetable group to ají amarillo and rocoto and the lowest-energy food to camu-camu (`tests/catalogue.test.mjs`); curation runs may not change tests (0.9.0). |
+| Mountain papaya, papaya arequipeña (*Vasconcellea pubescens*) | Peruvian tables, C 132 | At 17 kcal per 100 g it would become the lowest-energy food and fail the test that fixes camu-camu as lowest; its energy also lies 15 % below the recalculation with fibre at 0 kcal/g, outside the range documented for these tables (0.9.0). |
+| Zapallo (*Cucurbita maxima*) | Peruvian tables, B 89 (zapallo macre) | A vegetable, so it fails the vegetable-group test; the extracted row also places 20.29 in the niacin column and 0.27 in the vitamin C column, which suggests a column shift (0.9.0). |
+| Ashipa (*Pachyrhizus* sp.) | Peruvian tables, U 2 | The name may denote *P. tuberosus* (Amazonian) or *P. ahipa* (Andean); the tables give no species (0.9.0). |
+| Sachapapa (*Dioscorea* sp.) | Peruvian tables, U 32 | The name covers more than one yam species, including the Asian *D. alata*; the tables give no species (0.9.0). |
+| Taperibá (*Spondias* sp.) | Peruvian tables, C 86 | The row, 'Mango ciruelo o taperibá', joins names of two species (*S. dulcis* and *S. mombin*) (0.9.0). |
+| Zapote | Peruvian tables, C 99 | The name may denote *Quararibea cordata* (Amazonian) or *Colicodendron scabridum* (Peruvian coast); the tables give no species (0.9.0). |
+| Uvilla (*Pourouma cecropiifolia*) | Peruvian tables, C 98 | The species could not be confirmed from the table name (0.9.0). |
+| Quillu uncucha (*Xanthosoma* sp.) | Peruvian tables, U 77 | Species not given; a proxy at best (0.9.0). |
+| Pituca or taro (*Colocasia esculenta*) | Peruvian tables, U 28 | An Asian crop, outside the scope (0.9.0). |
+| Mamey (*Mammea americana*) | Peruvian tables, C 39 | A Caribbean fruit, outside the scope (0.9.0). |
+| Avocado, palta (*Persea americana*) | Peruvian tables, C 55 | Domesticated in Mesoamerica; listing it would need a decision on scope by the maintainer (0.9.0). |
+| Yellow potato, papa amarilla | – | Same species as the existing potato record (0.9.0). |
+| Achiote (*Bixa orellana*) | Peruvian tables, L 1 (dried) | A condiment seed; no crop group fits (0.9.0). |
 
 ## References
 
