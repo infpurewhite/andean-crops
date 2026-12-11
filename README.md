@@ -15,7 +15,7 @@ The project follows food-composition conventions (FAO/INFOODS component identifi
 - **Supports search, filters (crop group, region and source status), sorting, card and table views, and shareable URLs.** The region filter separates Andean crops from Amazonian foods. Search ignores diacritics, so "canihua" finds Cañihua.
 - **Works in English and Spanish, one language at a time.** The EN/ES switch (or `?lang=es` in the URL) gives a complete Spanish version: interface, crop names, notes, methods, flags, food descriptions and photo descriptions. Each version shows only its own language, apart from names that are cited as published (titles of works, authors, file names) and local crop names, which are labelled as such. The choice is remembered.
 
-## Data status (version 0.11.0)
+## Data status (version 0.12.0)
 
 The dataset covers 51 crops: 34 listed under the Andes and 17 under Amazonia. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
 
@@ -53,6 +53,10 @@ Guava (*guayaba*) and cashew apple (*marañón*) were added from the Peruvian ta
 ### Photographs for the remaining crops (version 0.11.0)
 
 Photographs were added for the eleven crops that had none: ñuña, sacha inchi, sweet potato, soursop, camu-camu, caimito, huito, passion fruit, pineapple, prickly pear and cushuro. No composition values changed ([data audit](docs/data-audit.md#curation-of-photographs-for-eleven-crops)).
+
+### Yungas and inter-Andean valleys (version 0.12.0)
+
+The scope now names native crops of the Bolivian Yungas and inter-Andean valleys, listed under the Andes. Crops introduced after 1492 remain outside it. The passion-fruit record is named *maracuyá morado* in Spanish, because its values describe the purple form, whereas *maracuyá* in Bolivia usually means the yellow form; it has a clearer photograph ([data audit](docs/data-audit.md#scope-extension-to-the-yungas-and-inter-andean-valleys)).
 
 ## Quick start
 
