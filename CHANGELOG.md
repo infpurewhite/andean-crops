@@ -2,6 +2,18 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.11.0] – 2026-12-11
+
+### Added
+
+- Photographs from Wikimedia Commons for the eleven crops that had none, so every crop now has one: ñuña, sacha inchi, sweet potato, soursop, camu-camu, caimito, huito, passion fruit, pineapple, prickly pear and cushuro. Each was viewed and checked against the species and its edible product; authors and licences (CC BY or CC BY-SA) were read from the file description pages.
+- Spanish translations of the new photo descriptions.
+- A [curation record](docs/data-audit.md#curation-of-photographs-for-eleven-crops) of the files accepted and rejected.
+
+### Unchanged
+
+- No composition values, names or other record fields were changed.
+
 ## [0.10.0] – 2026-12-11
 
 ### Added
