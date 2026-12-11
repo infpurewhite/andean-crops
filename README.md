@@ -15,7 +15,7 @@ The project follows food-composition conventions (FAO/INFOODS component identifi
 - **Supports search, filters (crop group, region and source status), sorting, card and table views, and shareable URLs.** The region filter separates Andean crops from Amazonian foods. Search ignores diacritics, so "canihua" finds Cañihua.
 - **Works in English and Spanish, one language at a time.** The EN/ES switch (or `?lang=es` in the URL) gives a complete Spanish version: interface, crop names, notes, methods, flags, food descriptions and photo descriptions. Each version shows only its own language, apart from names that are cited as published (titles of works, authors, file names) and local crop names, which are labelled as such. The choice is remembered.
 
-## Data status (version 0.10.0)
+## Data status (version 0.11.0)
 
 The dataset covers 51 crops: 34 listed under the Andes and 17 under Amazonia. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
 
@@ -32,7 +32,7 @@ Components a source does not report are left empty. The [methodology](docs/metho
 
 Version 0.4.0 merged a second dataset (`data/crops.json`, from pull request 2) into the explorer. None of its values could be traced to a source record, so none were imported; its five extra crops were added, and their values now come from the Peruvian tables. Camu-camu and sacha inchi are Amazonian crops and cushuro is a wild-harvested cyanobacterium, so the dataset is not strictly Andean. The [data audit](docs/data-audit.md#audit-of-the-pull-request-2-dataset) gives the details. Zinc and vitamin C were added from the same primary records; the values in `data/crops.json` were not used.
 
-Photographs come from Wikimedia Commons (CC0, public domain, CC BY or CC BY-SA). Each was checked visually against the species and is credited on its card and in the page's photo-credits section. Eleven crops have no photograph yet: ñuña, sacha inchi, camu-camu, prickly pear, cushuro, passion fruit, sweet potato, soursop, pineapple, caimito and huito.
+Photographs come from Wikimedia Commons (CC0, public domain, CC BY or CC BY-SA). Each was checked visually against the species and is credited on its card and in the page's photo-credits section. Since version 0.11.0 every crop has a photograph.
 
 ### Amazonian foods eaten in Bolivia (version 0.7.0)
 
@@ -49,6 +49,10 @@ Five foods were added from the Peruvian tables: sweet potato (*camote*), listed 
 ### Guava and cashew apple (version 0.10.0)
 
 Guava (*guayaba*) and cashew apple (*marañón*) were added from the Peruvian tables and listed under Amazonia as lowland fruits, each with a photograph. No source on their use in Bolivia is cited ([data audit](docs/data-audit.md#curation-of-guava-and-cashew-apple)).
+
+### Photographs for the remaining crops (version 0.11.0)
+
+Photographs were added for the eleven crops that had none: ñuña, sacha inchi, sweet potato, soursop, camu-camu, caimito, huito, passion fruit, pineapple, prickly pear and cushuro. No composition values changed ([data audit](docs/data-audit.md#curation-of-photographs-for-eleven-crops)).
 
 ## Quick start
 

@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits and four curation records:
+This document records two audits and five curation records:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -8,8 +8,9 @@ This document records two audits and four curation records:
 4. [Passion fruit](#curation-of-passion-fruit) (10 December 2026), added in version 0.8.0.
 5. [Sweet potato, soursop, pineapple, caimito and huito](#curation-of-sweet-potato-soursop-pineapple-caimito-and-huito) (10 December 2026), added in version 0.9.0.
 6. [Guava and cashew apple](#curation-of-guava-and-cashew-apple) (11 December 2026), added in version 0.10.0.
+7. [Photographs for eleven crops](#curation-of-photographs-for-eleven-crops) (11 December 2026), added in version 0.11.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all six.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seven.
 
 ## Audit of the version 0.1 dataset
 
@@ -263,6 +264,33 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 7. **Names.** Only the Spanish names used by the tables are given. No Bolivian local names were added, because none was checked against a source.
 8. **Photographs.** The thumbnails were fetched through `commons.wikimedia.org/w/thumb.php` (width 960 px), because `upload.wikimedia.org` was not reachable from the curation environment. Accepted: `File:Guava ID.jpg` (whole guavas and halved pink-fleshed fruits at a market in Jakarta; licensed CC BY-SA 2.0 Japan and GFDL, used under CC BY-SA 2.0 JP) and `File:Cashew apple with nut - Caju.jpg` (two ripe cashew apples with their nuts on the tree, Bahia, Brazil; CC BY 2.0, from Flickr). Viewed and not chosen, without a defect: `File:2022-04-05 10 43 34 Guava cut in two pieces in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg` (a halved white-fleshed guava; less representative of the whole fruit) and `File:Cashew Brazil fruit 1.jpg` (a single cashew apple; portrait format). Downloaded and not viewed: `File:Psidium guajava (fruit).jpg` and `File:Anacardium occidentale-- Cashew apple and nut (30853573405).jpg`. None was rejected for showing the wrong species or part.
 
+## Curation of photographs for eleven crops
+
+**Date:** 11 December 2026
+**Scope:** photographs for the eleven crops that had none, added in version 0.11.0 at the maintainer's request. No composition values or other record fields were changed.
+**Method:** candidates were found with the Wikimedia Commons search API. Author and licence were read from each file's description page (extended metadata and wikitext). Thumbnails 960 px wide were fetched through `commons.wikimedia.org/w/thumb.php`, because `upload.wikimedia.org` was not reachable from the curation environment; each was viewed, then resized to 720 px wide and converted to WebP.
+
+| Crop | Accepted file | Author | Licence | What it shows |
+|---|---|---|---|---|
+| Ñuña | `File:Popping beans (Phaseolus vulgaris).jpg` | Crops for the Future | CC BY-SA 3.0 | Dry ñuña seeds of several colours, Urubamba, Peru |
+| Sacha inchi | `File:Plukenetia volubilis (Sacha Inchi) Euphorbiaceae Peru.png` | Michael Hermann | CC BY-SA 3.0 | Green, cut and dried capsules with seeds, INIA Pucallpa, Peru |
+| Sweet potato | `File:Ipomoea batatas - Tubers.jpg` | Filo gèn' | CC BY-SA 4.0 | Storage roots with pale pink and purple skins |
+| Soursop | `File:Annona muricata in Ste-Anne Guadeloupe (3).jpg` | Tournasol7 | CC BY 4.0 | A fruit on the tree |
+| Camu-camu | `File:Fruto de Myrciaria dubia.jpg` | Túllio F | CC BY-SA 4.0 | Ripe fruits on the shrub, Rio Branco, Roraima, Brazil |
+| Caimito | `File:Starr-140925-2018-Pouteria caimito-fruit-Pali o Waipio Huelo-Maui (24616024964).jpg` | Forest and Kim Starr | CC BY 3.0 US | Ripe yellow fruits on the tree, Maui |
+| Huito | `File:Flickr - João de Deus Medeiros - Genipa americana.jpg` | João Medeiros | CC BY 2.0 | A fruit on the tree, Brasília |
+| Passion fruit | `File:Passiflora Edulis Closed Fruit.jpg` | Alexander Klink | CC BY 3.0 | A ripe purple fruit (the purple form described by the USDA record) |
+| Pineapple | `File:Ananas comosus fruit.jpg` | Craig Franklin | CC BY-SA 3.0 AU | A developing fruit on the plant, Brisbane |
+| Prickly pear | `File:Hint inciri - Indian fig - Opuntia ficus-indica 01.JPG` | Zeynel Cebeci | CC BY-SA 4.0 | Ripe fruits on the cladodes, Mersin, Turkey |
+| Cushuro | `File:Cushuro en Huaraz.jpg` | Cbrescia | CC BY-SA 4.0 | Fresh colonies at the market in Huaraz, Peru |
+
+### Decisions
+
+1. **Part and state shown.** Three photographs do not show the food exactly as described, and their alt text says what they show: sacha inchi (capsules with seeds, for a roasted seed), cushuro (fresh colonies, for the dehydrated alga) and pineapple (a fruit still developing on the plant). The sweet-potato photograph shows whole roots with skin; the record describes yellow-fleshed roots without skin.
+2. **Rejected.** `File:Raw sweet potato.jpg` (the roots could not be identified with confidence as sweet potato); `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (empty dried capsules, no seeds visible) and `File:Plukenetia volubilis fruits.JPG` (unripe fruits only); `File:Camu camu.jpg` (shrubs with mostly unripe fruit), `File:Camu-camu - Myrciaria dubia.jpg` (flowers), `File:Camu-camu.JPG` and `File:CAMU CAMU.jpg` (plants and stands without visible fruit); `File:Pouteria caimito MHNT.jpg` (seeds, not eaten); `File:Passiflora edulis fruit on white background.jpg` (yellow-fruited form, whereas the record describes the purple form); `File:Prickly pears.jpg` (a market display in Mexico whose fruits may belong to several *Opuntia* species).
+3. **Viewed and not chosen, without a defect.** `File:Annona muricata fruit Beqa Fiji.jpg`, `File:Genipa americana (18803278680).jpg`, `File:Flickr - brewbooks - Ananas comosus - Pineapple (1).jpg`, `File:Pineapple fruit, April 2023.jpg` and `File:Heaps of ripe pineapples with crowns Khulna fruit market.jpg` (ripe fruits, but people or a busy scene dominate), `File:Opuntia ficus indica Spain.jpg` (cladodes with few fruits) and `File:Opuntia ficus-indica fruits Crete 01.JPG` (portrait format).
+4. **Identification.** Species were checked against each file's description and categories and by eye; none was checked by a botanist. The sweet-potato licence is multi-licensed (GFDL and CC BY-SA 4.0 to 1.0) and is used under CC BY-SA 4.0.
+
 ## Curation backlog
 
 In priority order:
@@ -278,7 +306,7 @@ In priority order:
 9. **Purple corn.** The carbohydrate (74.2 g) and fibre (7.3 g) values coincide with the USDA SR Legacy record for yellow corn grain, whereas the other values do not *[unverified]*. Check this when replacing the record.
 
 10. ~~Enter cushuro and sacha inchi values from the full texts of the two studies.~~ Superseded in 0.6.0 by the Peruvian tables. **Check the cushuro iron value:** the tables give 83.6 mg/100 g for the dehydrated alga, Méndez-Ancca et al. (2023) 4.76 mg/100 g.
-11. **Add photographs for the five crops added in 0.4.0.** Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment. Passion fruit, added in 0.8.0, and the five foods added in 0.9.0 also have no photographs.
+11. ~~Add photographs for the five crops added in 0.4.0.~~ Done in 0.11.0 for these and the six crops added later without one (see the [curation record](#curation-of-photographs-for-eleven-crops)). Earlier note: Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment. Passion fruit, added in 0.8.0, and the five foods added in 0.9.0 also have no photographs.
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
 13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Fill asaí and achachairú from a documented source.
 14. **Sources for occurrence in Bolivia** of cassava, majo, peach palm, passion fruit, soursop, pineapple, caimito, huito, guava and cashew apple, and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
