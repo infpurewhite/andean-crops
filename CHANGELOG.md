@@ -2,6 +2,19 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.10.0] – 2026-12-11
+
+### Added
+
+- Two foods from the *Tablas peruanas de composición de alimentos* (11th edn, 2023), with 21 values, all verified against the table rows and listed under Amazonia: guava (*Psidium guajava*, guayaba, C 23) and cashew apple (*Anacardium occidentale*, marañón, C 44).
+- A photograph of each from Wikimedia Commons: `File:Guava ID.jpg` (Sakurai Midori, CC BY-SA 2.0 JP) and `File:Cashew apple with nut - Caju.jpg` (Ben Tavener, CC BY 2.0).
+- Spanish translations of the new food descriptions, food notes and photo descriptions.
+- A [curation record](docs/data-audit.md#curation-of-guava-and-cashew-apple) of the sources, photographs and decisions, and eight more entries in the [list of candidates not added](docs/data-audit.md#candidates-not-added).
+
+### Not done
+
+- No cited sources on the use of guava and cashew apple in Bolivia (backlog item 14).
+
 ## [0.9.0] – 2026-12-10
 
 ### Added

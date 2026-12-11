@@ -1,14 +1,15 @@
 # Data audits
 
-This document records two audits and three curation records:
+This document records two audits and four curation records:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
 3. [The Amazonian foods eaten in Bolivia](#curation-of-amazonian-foods-eaten-in-bolivia) (10 December 2026), added in version 0.7.0.
 4. [Passion fruit](#curation-of-passion-fruit) (10 December 2026), added in version 0.8.0.
 5. [Sweet potato, soursop, pineapple, caimito and huito](#curation-of-sweet-potato-soursop-pineapple-caimito-and-huito) (10 December 2026), added in version 0.9.0.
+6. [Guava and cashew apple](#curation-of-guava-and-cashew-apple) (11 December 2026), added in version 0.10.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all five.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all six.
 
 ## Audit of the version 0.1 dataset
 
@@ -240,6 +241,28 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 6. **Names.** Only the Spanish names used by the tables are given. No Bolivian local names were added, because none was checked against a source.
 7. **Not added.** No photographs were added.
 
+## Curation of guava and cashew apple
+
+**Date:** 11 December 2026
+**Scope:** two foods added in version 0.10.0 by a scheduled curation run.
+**Method:** composition values were taken from the Peruvian national tables (11th edn, 2023), read from the copy in the Instituto Nacional de Salud repository through a text-extraction tool, because direct downloads were blocked in the curation environment. Each row was extracted twice (as a raw line and as labelled column values); the two extractions agree, and each row passed the checks of the [methodology](methodology.md), Section 6.1. The soursop (C 22) and pineapple (C 69) rows were extracted in the same way as controls and agree with the existing records. Photographs were taken from Wikimedia Commons as 960 px thumbnails, viewed, resized to 720 px and converted to WebP; author and licence were read from each file's description page (wikitext).
+
+| Crop | Species | Composition | Photograph | Evidence of occurrence or use |
+|---|---|---|---|---|
+| Guava | *Psidium guajava* L. (Myrtaceae) | Peruvian tables, C 23, 'Guayaba' | `File:Guava ID.jpg`, Sakurai Midori, CC BY-SA 2.0 JP | None cited *[curator knowledge]* |
+| Cashew apple | *Anacardium occidentale* L. (Anacardiaceae) | Peruvian tables, C 44, 'Marañón' | `File:Cashew apple with nut - Caju.jpg`, Ben Tavener, CC BY 2.0 | None cited *[curator knowledge]* |
+
+### Decisions
+
+1. **Species.** The tables give common names only. Guava was assigned to *Psidium guajava* from 'Guayaba' and cashew apple to *Anacardium occidentale* from 'Marañón' *[curator knowledge]*; both are direct matches, as for the other records from these tables. Authorities and families were not checked against Plants of the World Online (backlog item 7).
+2. **Food and edible part.** 'Marañón' is entered as the cashew apple, the swollen stalk that bears the nut, because the row's water content (87.9 g) is that of a fleshy fruit, not a nut. The schema has no category for a fruit stalk, so `edible_part` is `fruit`; the food description and note say what the food is.
+3. **Choice of row.** Guava is the generic row (C 23); yellow guava with skin (C 24), pink guava (C 25) and green guava (C 26) are named in the food note. C 24 was not used because its energy (13 kcal) would make it the lowest-energy food, which the tests fix as camu-camu, and because its available carbohydrate (1.8 g) is far below the other guava rows.
+4. **Regions.** Both are listed under `amazonia` as lowland fruits, as soursop and pineapple were in version 0.9.0; no source on their use in Bolivia is cited (backlog item 14).
+5. **Gaps and values.** The tables report no zinc for cashew apple, so it is left empty. They report 3.00 mg iron per 100 g for cashew apple, high for a fresh fruit; the two extractions agree, and the value is entered as printed. Vitamin C is 108 mg per 100 g.
+6. **Energy check.** Both are flagged for review by the energy check. With fibre counted at 0 kcal/g, as in the Peruvian tables, their reported energies lie 9.5 % (guava) and 10.0 % (cashew apple) below the general-factor recalculation, within the range already documented for these tables.
+7. **Names.** Only the Spanish names used by the tables are given. No Bolivian local names were added, because none was checked against a source.
+8. **Photographs.** The thumbnails were fetched through `commons.wikimedia.org/w/thumb.php` (width 960 px), because `upload.wikimedia.org` was not reachable from the curation environment. Accepted: `File:Guava ID.jpg` (whole guavas and halved pink-fleshed fruits at a market in Jakarta; licensed CC BY-SA 2.0 Japan and GFDL, used under CC BY-SA 2.0 JP) and `File:Cashew apple with nut - Caju.jpg` (two ripe cashew apples with their nuts on the tree, Bahia, Brazil; CC BY 2.0, from Flickr). Viewed and not chosen, without a defect: `File:2022-04-05 10 43 34 Guava cut in two pieces in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg` (a halved white-fleshed guava; less representative of the whole fruit) and `File:Cashew Brazil fruit 1.jpg` (a single cashew apple; portrait format). Downloaded and not viewed: `File:Psidium guajava (fruit).jpg` and `File:Anacardium occidentale-- Cashew apple and nut (30853573405).jpg`. None was rejected for showing the wrong species or part.
+
 ## Curation backlog
 
 In priority order:
@@ -258,7 +281,7 @@ In priority order:
 11. **Add photographs for the five crops added in 0.4.0.** Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment. Passion fruit, added in 0.8.0, and the five foods added in 0.9.0 also have no photographs.
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
 13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Fill asaí and achachairú from a documented source.
-14. **Sources for occurrence in Bolivia** of cassava, majo, peach palm, passion fruit, soursop, pineapple, caimito and huito, and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
+14. **Sources for occurrence in Bolivia** of cassava, majo, peach palm, passion fruit, soursop, pineapple, caimito, huito, guava and cashew apple, and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
 15. **Recheck the caimito row (C 8)** against the printed page: the extracted niacin value (24.00 mg) is implausible (see the 0.9.0 curation record, decision 4).
 
 ## Candidates not added
@@ -283,6 +306,14 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Avocado, palta (*Persea americana*) | Peruvian tables, C 55 | Domesticated in Mesoamerica; listing it would need a decision on scope by the maintainer (0.9.0). |
 | Yellow potato, papa amarilla | – | Same species as the existing potato record (0.9.0). |
 | Achiote (*Bixa orellana*) | Peruvian tables, L 1 (dried) | A condiment seed; no crop group fits (0.9.0). |
+| Umarí (*Poraqueiba sericea*) | Peruvian tables, C 30 | No source on its occurrence in Bolivia was found; the range given in a secondary source (Wikipedia, read on 11 December 2026) names Venezuela, Colombia, Peru and Brazil (0.10.0). |
+| Macambo (*Theobroma bicolor*) | Peruvian tables, C 38 (pulp) | No source on its occurrence or use in Bolivia was found, as for cocona (0.10.0). |
+| Pajuro (*Erythrina edulis*) | Peruvian tables, B 66 | The row does not say which part or state is described (raw or cooked seed, or pod); its protein (2.1 g per 100 g at 64.4 g water) is low for a legume seed (0.10.0). |
+| Capulí | Peruvian tables, C 10 | The name may denote *Prunus serotina* subsp. *capuli* or, in Peru, *Physalis peruviana*; the tables give no species (0.10.0). |
+| Papaya (*Carica papaya*) | Peruvian tables, C 59 | Domesticated in Mesoamerica; as for avocado, listing it would need a decision on scope by the maintainer (0.10.0). |
+| Tumbo costeño (*Passiflora quadrangularis*) | Peruvian tables, C 88 | At 22 kcal per 100 g it would become the lowest-energy food and fail the test that fixes camu-camu as lowest (0.10.0). |
+| Sancayo (*Corryocactus brevistylus*) | Peruvian tables, C 140 | At 17 kcal per 100 g it would fail the lowest-energy test (0.10.0). |
+| Pitajaya roja | Peruvian tables, C 168 | The name covers several *Selenicereus* (*Hylocereus*) species; the tables give no species (0.10.0). |
 
 ## References
 
