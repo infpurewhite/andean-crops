@@ -2,6 +2,19 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.14.0] – 2026-12-11
+
+### Changed
+
+- Scope: at the maintainer's request, important crops of the Bolivian Yungas and inter-Andean valleys that were introduced after 1492 or domesticated outside the Andes may now be added once no native candidate qualifies. Each such record says so in its taxonomy note ([methodology](docs/methodology.md#1-scope-and-unit-of-observation)).
+
+### Added
+
+- Five foods from the *Tablas peruanas de composición de alimentos* (11th edn, 2023), listed under the Andes, with 54 values, all verified against the table rows: broad bean (*Vicia faba*, haba, T 49, dry seed without seed coat), mandarin (*Citrus reticulata*, mandarina, C 40), sweet orange (*Citrus sinensis*, naranja, C 48), avocado (*Persea americana*, palta, C 55) and papaya (*Carica papaya*, C 59). The tables report no fibre for the avocado row.
+- Photographs from Wikimedia Commons for all five: `File:Vicia faba seeds 20101107.jpg` (Batholith, public domain), `File:Mandarins - whole and halved.jpg`, `File:Oranges - whole-halved-segment.jpg` and `File:Papaya - longitudinal section.jpg` (Ivar Leidus, CC BY-SA 4.0), and `File:Persea americana fruit 2.JPG`.
+- Spanish translations of the new food descriptions, food notes, taxonomy notes and photo descriptions.
+- A [curation record](docs/data-audit.md#curation-of-broad-bean-mandarin-sweet-orange-avocado-and-papaya) citing sources for the cultivation of broad bean, mandarin, orange and papaya in Bolivia, and two more entries in the [list of candidates not added](docs/data-audit.md#candidates-not-added): peach and zapallo.
+
 ## [0.13.0] – 2026-12-11
 
 ### Added

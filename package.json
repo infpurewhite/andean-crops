@@ -1,6 +1,6 @@
 {
   "name": "andean-crops",
-  "version": "0.13.0",
+  "version": "0.14.0",
   "description": "Nutrient composition explorer (English and Spanish) and curated dataset for Andean crops, with per-value provenance and data-quality checks.",
   "private": true,
   "type": "module",
