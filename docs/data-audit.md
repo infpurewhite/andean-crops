@@ -314,6 +314,19 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Tumbo costeño (*Passiflora quadrangularis*) | Peruvian tables, C 88 | At 22 kcal per 100 g it would become the lowest-energy food and fail the test that fixes camu-camu as lowest (0.10.0). |
 | Sancayo (*Corryocactus brevistylus*) | Peruvian tables, C 140 | At 17 kcal per 100 g it would fail the lowest-energy test (0.10.0). |
 | Pitajaya roja | Peruvian tables, C 168 | The name covers several *Selenicereus* (*Hylocereus*) species; the tables give no species (0.10.0). |
+| Anona | Peruvian tables, C 6 | The name may denote *Annona squamosa* or *A. reticulata*; the tables give no species (after 0.10.0, 11 December 2026). |
+| Airampo | Peruvian tables, C 4 | The name covers more than one cactus species (*Tunilla* or *Opuntia*), and the row does not say which part is described (after 0.10.0). |
+| Chambira (*Astrocaryum chambira*) | Peruvian tables, C 11, 'Chambiro' | No source on its occurrence or use in Bolivia was found, as for umarí (after 0.10.0). |
+| Kumuvi, nuzive, pan-meo, purunkari, blanquillo, warr'a, yak'u | Peruvian tables, C 32, C 53, C 58, C 82, C 101, C 141, C 142 | Local names whose species could not be assigned from the table name (after 0.10.0). |
+| Shiwawaco seed (*Dipteryx* sp.) | Peruvian tables, C 84 | The tables give no species (after 0.10.0). |
+| Curao, koshñipa, kuros, cushusho, iguana papa, nopu-zumaca, tallapaqui | Peruvian tables, U 7, U 8, U 9, U 44, U 46, U 48, U 79–U 80 | Local tuber names whose species could not be assigned from the table name (after 0.10.0). |
+| Dale dale (*Goeppertia allouia*) | Peruvian tables, U 45 | Not an Andean crop, and no source on its use in Bolivia was found (after 0.10.0). |
+| Guaba, poroto de cumbasa, frejol ucayalino, pallar del río Manú, gigante rojo, hemico leguminoso, caza o parka | Peruvian tables, T 45–T 46, T 84, T 76, T 83, T 78–T 81, T 82, T 62 | Species could not be assigned from the table name (after 0.10.0). |
+| Hiwicto, kara | Peruvian tables, A 93–A 94, A 95–A 96 | Crop and species could not be assigned from the table name (after 0.10.0). |
+| Faba bean, habas (*Vicia faba*) | Peruvian tables, T 47–T 51 | An Old World crop; as for avocado, listing it would need a decision on scope by the maintainer (after 0.10.0). |
+| Chia (*Salvia hispanica*) | Peruvian tables, D 24 | Domesticated in Mesoamerica; a decision on scope by the maintainer is needed (after 0.10.0). |
+| Cashew nut | Peruvian tables, D 23 | Same species as the existing cashew-apple record (after 0.10.0). |
+| Acerola (*Malpighia emarginata*) | – | A Caribbean fruit, outside the scope; its English name would also sort before achachairú and fail the name-order test in `tests/catalogue.test.mjs` (after 0.10.0). |
 
 ## References
 
