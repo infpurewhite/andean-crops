@@ -1,6 +1,6 @@
 # Andean Crops Nutrient Composition Explorer
 
-A curated, machine-readable dataset and a static web explorer for the proximate composition, energy, selected minerals and vitamin C of 49 crops: crops of the Andes and neighbouring regions of Peru, and Amazonian foods eaten in Bolivia. Every value records the state of the food, its source and how far it has been verified. Plausibility checks run in the browser and in continuous integration. The interface is available in English and Spanish.
+A curated, machine-readable dataset and a static web explorer for the proximate composition, energy, selected minerals and vitamin C of 51 crops: crops of the Andes and neighbouring regions of Peru, and Amazonian foods eaten in Bolivia. Every value records the state of the food, its source and how far it has been verified. Plausibility checks run in the browser and in continuous integration. The interface is available in English and Spanish.
 
 **Live:** <https://anniececy.com/andean-crops/> (a copy made with `npm run site:copy`; `SOURCE.txt` there records the source commit).
 
@@ -15,18 +15,18 @@ The project follows food-composition conventions (FAO/INFOODS component identifi
 - **Supports search, filters (crop group, region and source status), sorting, card and table views, and shareable URLs.** The region filter separates Andean crops from Amazonian foods. Search ignores diacritics, so "canihua" finds Cañihua.
 - **Works in English and Spanish, one language at a time.** The EN/ES switch (or `?lang=es` in the URL) gives a complete Spanish version: interface, crop names, notes, methods, flags, food descriptions and photo descriptions. Each version shows only its own language, apart from names that are cited as published (titles of works, authors, file names) and local crop names, which are labelled as such. The choice is remembered.
 
-## Data status (version 0.9.0)
+## Data status (version 0.10.0)
 
-The dataset covers 49 crops: 34 listed under the Andes and 15 under Amazonia. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
+The dataset covers 51 crops: 34 listed under the Andes and 17 under Amazonia. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
 
 | Status | Crops | Values |
 |---|---|---|
-| **Peruvian national food composition tables** (Instituto Nacional de Salud, 11th edn, 2023; each record cites its table code) | Cañihua, tarwi, maca, purple corn, mashua, oca, ulluco, yacón, arracacha, achira, chuño, sweet potato, ñuña, sacha inchi, lúcuma, tree tomato, pepino dulce, sweet granadilla, banana passionfruit, camu-camu, prickly pear, pacay, Andean blackberry (proxy), ají amarillo, rocoto, cushuro; Amazonian foods eaten in Bolivia: Brazil nut, cacao, cassava, aguaje, majo, peach palm, soursop, pineapple, caimito, huito | 354 |
+| **Peruvian national food composition tables** (Instituto Nacional de Salud, 11th edn, 2023; each record cites its table code) | Cañihua, tarwi, maca, purple corn, mashua, oca, ulluco, yacón, arracacha, achira, chuño, sweet potato, ñuña, sacha inchi, lúcuma, tree tomato, pepino dulce, sweet granadilla, banana passionfruit, camu-camu, prickly pear, pacay, Andean blackberry (proxy), ají amarillo, rocoto, cushuro; Amazonian foods eaten in Bolivia: Brazil nut, cacao, cassava, aguaje, majo, peach palm, soursop, pineapple, caimito, huito, guava, cashew apple | 375 |
 | **USDA SR Legacy** (checked against the primary FoodData Central records) | Quinoa, kiwicha (proxy), potato, lima bean, common bean, peanut, cape gooseberry (proxy), cherimoya, naranjilla, passion fruit, Andean elderberry (proxy) | 118 |
 
 | **Pending** (no composition record could be accessed) | Asaí, achachairú | – |
 
-All 472 values are `verified` against their primary source record.
+All 493 values are `verified` against their primary source record.
 
 Components a source does not report are left empty. The [methodology](docs/methodology.md) (Section 6.1) explains how each source was used, and the [data audit](docs/data-audit.md) lists the remaining curation backlog. The energy check flags several foods from the Peruvian tables for review because the tables count no energy from fibre; this is a difference in convention, not an error.
 
@@ -45,6 +45,10 @@ Passion fruit (*maracuyá*) was added and listed under Amazonia. The Peruvian ta
 ### Sweet potato, soursop, pineapple, caimito and huito (version 0.9.0)
 
 Five foods were added from the Peruvian tables: sweet potato (*camote*), listed under the Andes, and soursop (*guanábana*), pineapple (*piña*), caimito and huito, listed under Amazonia. They have no photographs yet, and no source on the use of the four Amazonian foods in Bolivia is cited ([data audit](docs/data-audit.md#curation-of-sweet-potato-soursop-pineapple-caimito-and-huito)).
+
+### Guava and cashew apple (version 0.10.0)
+
+Guava (*guayaba*) and cashew apple (*marañón*) were added from the Peruvian tables and listed under Amazonia as lowland fruits, each with a photograph. No source on their use in Bolivia is cited ([data audit](docs/data-audit.md#curation-of-guava-and-cashew-apple)).
 
 ## Quick start
 

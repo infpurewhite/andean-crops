@@ -2,8 +2,8 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.9.0",
-    "date": "2026-12-10",
+    "version": "0.10.0",
+    "date": "2026-12-11",
     "description": "Proximate composition, energy, selected minerals and vitamin C of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
     "verification_levels": {
@@ -4680,6 +4680,182 @@
       },
       "notes": [],
       "flags": []
+    },
+    {
+      "id": "guava",
+      "names": {
+        "common": "Guava",
+        "es": "Guayaba",
+        "alternative": [
+          "guayaba"
+        ]
+      },
+      "taxon": {
+        "genus": "Psidium",
+        "species": "guajava",
+        "authority": "L.",
+        "family": "Myrtaceae"
+      },
+      "crop_group": "fruit",
+      "region": "amazonia",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, fresh",
+        "condition": "fresh",
+        "note": "The same tables also list yellow guava with skin (C 24), pink guava (C 25) and green guava (C 26)."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "C 23, 'Guayaba'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 37,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 83.9,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.5,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 14.9,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 5.4,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.6,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 18,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.3,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.23,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 60,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/guava.webp",
+        "alt": "Whole guavas in a basket, four of them cut in half to show the pink flesh",
+        "width": 720,
+        "height": 540,
+        "credit": {
+          "title": "File:Guava ID.jpg",
+          "author": "Sakurai Midori",
+          "licence": "CC BY-SA 2.0 JP",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Guava_ID.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/jp/"
+        }
+      }
+    },
+    {
+      "id": "cashew-apple",
+      "names": {
+        "common": "Cashew apple",
+        "es": "Marañón",
+        "alternative": [
+          "marañón"
+        ]
+      },
+      "taxon": {
+        "genus": "Anacardium",
+        "species": "occidentale",
+        "authority": "L.",
+        "family": "Anacardiaceae"
+      },
+      "crop_group": "fruit",
+      "region": "amazonia",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Cashew apple, fresh",
+        "condition": "fresh",
+        "note": "The cashew apple is the swollen stalk that bears the cashew nut; the nut is not part of this food."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "C 44, 'Marañón'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 35,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 87.9,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.8,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.5,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 10.5,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 2.7,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.3,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 8,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 3,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 108,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/cashew-apple.webp",
+        "alt": "Two ripe cashew apples hanging from a branch, each with its nut below",
+        "width": 720,
+        "height": 482,
+        "credit": {
+          "title": "File:Cashew apple with nut - Caju.jpg",
+          "author": "Ben Tavener",
+          "licence": "CC BY 2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Cashew_apple_with_nut_-_Caju.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      }
     },
     {
       "id": "tuna",
