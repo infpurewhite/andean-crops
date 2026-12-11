@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits and five curation records:
+This document records two audits, five curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -9,8 +9,9 @@ This document records two audits and five curation records:
 5. [Sweet potato, soursop, pineapple, caimito and huito](#curation-of-sweet-potato-soursop-pineapple-caimito-and-huito) (10 December 2026), added in version 0.9.0.
 6. [Guava and cashew apple](#curation-of-guava-and-cashew-apple) (11 December 2026), added in version 0.10.0.
 7. [Photographs for eleven crops](#curation-of-photographs-for-eleven-crops) (11 December 2026), added in version 0.11.0.
+8. [Scope extension to the Yungas and inter-Andean valleys](#scope-extension-to-the-yungas-and-inter-andean-valleys) (11 December 2026), version 0.12.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seven.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all eight.
 
 ## Audit of the version 0.1 dataset
 
@@ -290,6 +291,15 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 2. **Rejected.** `File:Raw sweet potato.jpg` (the roots could not be identified with confidence as sweet potato); `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (empty dried capsules, no seeds visible) and `File:Plukenetia volubilis fruits.JPG` (unripe fruits only); `File:Camu camu.jpg` (shrubs with mostly unripe fruit), `File:Camu-camu - Myrciaria dubia.jpg` (flowers), `File:Camu-camu.JPG` and `File:CAMU CAMU.jpg` (plants and stands without visible fruit); `File:Pouteria caimito MHNT.jpg` (seeds, not eaten); `File:Passiflora edulis fruit on white background.jpg` (yellow-fruited form, whereas the record describes the purple form); `File:Prickly pears.jpg` (a market display in Mexico whose fruits may belong to several *Opuntia* species).
 3. **Viewed and not chosen, without a defect.** `File:Annona muricata fruit Beqa Fiji.jpg`, `File:Genipa americana (18803278680).jpg`, `File:Flickr - brewbooks - Ananas comosus - Pineapple (1).jpg`, `File:Pineapple fruit, April 2023.jpg` and `File:Heaps of ripe pineapples with crowns Khulna fruit market.jpg` (ripe fruits, but people or a busy scene dominate), `File:Opuntia ficus indica Spain.jpg` (cladodes with few fruits) and `File:Opuntia ficus-indica fruits Crete 01.JPG` (portrait format).
 4. **Identification.** Species were checked against each file's description and categories and by eye; none was checked by a botanist. The sweet-potato licence is multi-licensed (GFDL and CC BY-SA 4.0 to 1.0) and is used under CC BY-SA 4.0.
+
+## Scope extension to the Yungas and inter-Andean valleys
+
+**Date:** 11 December 2026
+**Scope:** a decision by the maintainer, recorded in version 0.12.0. No composition values changed.
+
+1. **Scope.** The maintainer asked for fruits, vegetables and other crops of the Yungas and inter-Andean valleys, particularly Bolivian ones, and chose native crops only. Native means domesticated or traditionally harvested in the Andes or the adjacent South American lowlands before 1492. Faba bean, chia, avocado and papaya therefore stay under 'Candidates not added'. New records are listed under `andes`; the schema has no separate Yungas or valley region.
+2. **Tests.** The tests that fixed the vegetable group to ají amarillo and rocoto, the first name in alphabetical order to achachairú, and the lowest-energy food to camu-camu were rewritten to check the behaviour (every filtered crop is a vegetable; names are in order; the first crop has the extreme value). Candidates rejected only for those tests (caigua, tumbo costeño, sancayo) may be reconsidered; mountain papaya and zapallo also had data problems, which still apply.
+3. **Passion fruit.** The record's values (USDA SR Legacy, FDC ID 169108) describe the purple form, *P. edulis* f. *edulis*. The maintainer noted that in Bolivia *maracuyá* usually means the yellow form, so the Spanish name is now *maracuyá morado*; no raw-fruit record for the yellow form was found in the Peruvian tables (C 43 is juice) or in USDA SR Legacy. The photograph `File:Passiflora Edulis Closed Fruit.jpg` (a single wrinkled whole fruit that was hard to recognise) was replaced by `File:Passiflora Edulis Open Fruit2.jpg` (the same photographer's opened purple fruit; CC BY 3.0; author and licence read from the description page; viewed before use). `File:Passion fruit.jpg` (Challiyan, CC BY 3.0) was viewed and rejected because it shows a green-skinned fruit, not the purple form.
 
 ## Curation backlog
 

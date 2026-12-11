@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.12.0] – 2026-12-11
+
+### Changed
+
+- Scope: native crops of the Bolivian Yungas and inter-Andean valleys are named in the [methodology](docs/methodology.md#1-scope-and-unit-of-observation), listed under the Andes; crops introduced after 1492 stay out of scope.
+- Passion fruit: Spanish name *maracuyá morado* (the values describe the purple form; in Bolivia *maracuyá* usually means the yellow form), an extended food note, and a clearer photograph, `File:Passiflora Edulis Open Fruit2.jpg` (Alexander Klink, CC BY 3.0), showing the opened fruit.
+- Tests in `tests/catalogue.test.mjs` that fixed the vegetable group, the first name in alphabetical order and the first crop by energy, protein and iron to particular records now check the filter and sort behaviour instead, so new vegetables and low-energy fruits no longer fail them.
+
 ## [0.11.0] – 2026-12-11
 
 ### Added

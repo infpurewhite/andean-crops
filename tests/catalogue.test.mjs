@@ -43,7 +43,10 @@ describe("filterCrops", () => {
   });
 
   it("filters by crop group and by source status", () => {
-    assert.deepEqual(ids(filterCrops(crops, { group: "vegetable" })), ["aji-amarillo", "rocoto"]);
+    const vegetables = filterCrops(crops, { group: "vegetable" });
+    assert.ok(vegetables.every((crop) => crop.crop_group === "vegetable"));
+    assert.ok(ids(vegetables).includes("aji-amarillo") && ids(vegetables).includes("rocoto"));
+    assert.equal(vegetables.length, crops.filter((crop) => crop.crop_group === "vegetable").length);
     assert.ok(filterCrops(crops, { group: "fruit" }).every((crop) => crop.crop_group === "fruit"));
     const unverified = makeCrop({ energy: 100 }, { id: "unverified" }, "unverified");
     const pending = makeCrop({}, { id: "pending", composition: { status: "pending", note: "Not yet.", values: {} } });
@@ -97,7 +100,10 @@ describe("filterCrops", () => {
 
 describe("sortCrops", () => {
   it("sorts by name by default", () => {
-    assert.deepEqual(ids(sortCrops(crops, "name", BASES.AS_DESCRIBED)).slice(0, 2), ["achachairu", "achira"]);
+    const names = sortCrops(crops, "name", BASES.AS_DESCRIBED).map((crop) => crop.names.common);
+    names.slice(1).forEach((name, i) => {
+      assert.ok(names[i].localeCompare(name, "en-GB", { sensitivity: "base" }) <= 0, `${names[i]} before ${name}`);
+    });
   });
 
   it("sorts by the displayed name and collation locale when given", () => {
@@ -109,14 +115,18 @@ describe("sortCrops", () => {
   });
 
   it("sorts components in the requested direction on the active basis", () => {
-    assert.equal(sortCrops(crops, "protein-desc", BASES.AS_DESCRIBED)[0].id, "cushuro");
-    assert.equal(sortCrops(crops, "energy-asc", BASES.AS_DESCRIBED)[0].id, "camu-camu");
+    const values = (component) =>
+      crops.map((crop) => expressValue(crop, component, BASES.AS_DESCRIBED)).filter((value) => value !== null);
+    const first = (key, component) => expressValue(sortCrops(crops, key, BASES.AS_DESCRIBED)[0], component, BASES.AS_DESCRIBED);
+    assert.equal(first("protein-desc", "protein"), Math.max(...values("protein")));
+    assert.equal(first("energy-asc", "energy"), Math.min(...values("energy")));
   });
 
   it("changes ranking when values are expressed per 100 kcal", () => {
     const asDescribed = ids(sortCrops(crops, "iron-desc", BASES.AS_DESCRIBED));
     const perEnergy = ids(sortCrops(crops, "iron-desc", BASES.PER_ENERGY));
-    assert.equal(asDescribed[0], "cushuro");
+    const iron = crops.map((crop) => expressValue(crop, "iron", BASES.AS_DESCRIBED)).filter((value) => value !== null);
+    assert.equal(expressValue(crops.find((crop) => crop.id === asDescribed[0]), "iron", BASES.AS_DESCRIBED), Math.max(...iron));
     assert.notDeepEqual(asDescribed, perEnergy);
     assert.ok(perEnergy.indexOf("camu-camu") < asDescribed.indexOf("camu-camu"), "low-energy foods rise");
   });
