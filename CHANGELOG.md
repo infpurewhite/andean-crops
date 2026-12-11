@@ -2,6 +2,15 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.13.0] – 2026-12-11
+
+### Added
+
+- Caigua (*Cyclanthera pedata*, also *achocha*), listed under the Andes as a vegetable, from the *Tablas peruanas de composición de alimentos* (11th edn, 2023; B 22, 'Caigua'), with nine values, all verified against the table row. The tables report no fibre or zinc for it.
+- A photograph from Wikimedia Commons: `File:Cyclanthera pedata (caigua, stuffed cucumber), fruit (SaatPilot).jpg` (Steffen Bauer, CC BY 4.0).
+- A Spanish translation of the new photo description.
+- A [curation record](docs/data-audit.md#curation-of-caigua) citing National Research Council (1989) for its cultivation as far south as Bolivia, and five more entries in the [list of candidates not added](docs/data-audit.md#candidates-not-added): zapallo, chiclayo, tumbo costeño, sancayo and arazá.
+
 ## [0.12.0] – 2026-12-11
 
 ### Changed
