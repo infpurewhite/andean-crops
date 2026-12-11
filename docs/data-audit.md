@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, five curation records and one scope decision:
+This document records two audits, six curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -10,8 +10,9 @@ This document records two audits, five curation records and one scope decision:
 6. [Guava and cashew apple](#curation-of-guava-and-cashew-apple) (11 December 2026), added in version 0.10.0.
 7. [Photographs for eleven crops](#curation-of-photographs-for-eleven-crops) (11 December 2026), added in version 0.11.0.
 8. [Scope extension to the Yungas and inter-Andean valleys](#scope-extension-to-the-yungas-and-inter-andean-valleys) (11 December 2026), version 0.12.0.
+9. [Caigua](#curation-of-caigua) (11 December 2026), added in version 0.13.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all eight.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all nine.
 
 ## Audit of the version 0.1 dataset
 
@@ -301,6 +302,26 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 2. **Tests.** The tests that fixed the vegetable group to ají amarillo and rocoto, the first name in alphabetical order to achachairú, and the lowest-energy food to camu-camu were rewritten to check the behaviour (every filtered crop is a vegetable; names are in order; the first crop has the extreme value). Candidates rejected only for those tests (caigua, tumbo costeño, sancayo) may be reconsidered; mountain papaya and zapallo also had data problems, which still apply.
 3. **Passion fruit.** The record's values (USDA SR Legacy, FDC ID 169108) describe the purple form, *P. edulis* f. *edulis*. The maintainer noted that in Bolivia *maracuyá* usually means the yellow form, so the Spanish name is now *maracuyá morado*; no raw-fruit record for the yellow form was found in the Peruvian tables (C 43 is juice) or in USDA SR Legacy. The photograph `File:Passiflora Edulis Closed Fruit.jpg` (a single wrinkled whole fruit that was hard to recognise) was replaced by `File:Passiflora Edulis Open Fruit2.jpg` (the same photographer's opened purple fruit; CC BY 3.0; author and licence read from the description page; viewed before use). `File:Passion fruit.jpg` (Challiyan, CC BY 3.0) was viewed and rejected because it shows a green-skinned fruit, not the purple form.
 
+## Curation of caigua
+
+**Date:** 11 December 2026
+**Scope:** one food added in version 0.13.0 by a scheduled curation run, the first under the scope extension to the Yungas and inter-Andean valleys.
+**Method:** composition values were taken from the Peruvian national tables (11th edn, 2023), read from the copy in the Instituto Nacional de Salud repository through a text-extraction tool, because direct downloads were blocked in the curation environment. The row was extracted twice (as a raw line and as labelled column values); the two extractions agree, and the row passed the checks of the [methodology](methodology.md), Section 6.1, that it reports. The soursop row (C 22) was extracted in the same way as a control and agrees with the existing record, which confirms the column order (zinc before iron). The photograph was taken from Wikimedia Commons as a 960 px thumbnail through `commons.wikimedia.org/w/thumb.php`, viewed, resized to 720 px and converted to WebP; author and licence were read from the file's description page (wikitext).
+
+| Crop | Species | Composition | Photograph | Evidence of occurrence or use in Bolivia |
+|---|---|---|---|---|
+| Caigua | *Cyclanthera pedata* (L.) Schrad. (Cucurbitaceae) | Peruvian tables, B 22, 'Caigua' | `File:Cyclanthera pedata (caigua, stuffed cucumber), fruit (SaatPilot).jpg`, Steffen Bauer, CC BY 4.0 | National Research Council (1989, pp. 203–210): "the crop is cultivated from Mexico to Bolivia" and "grows prolifically in mountainous valleys up to 2,000 m elevation"; "Achocha is undoubtedly of South American origin" |
+
+### Decisions
+
+1. **Species and scope.** The tables give common names only. 'Caigua' was assigned to *Cyclanthera pedata*, the species to which National Research Council (1989) gives the names *achocha* and *caihua* *[curator knowledge for the assignment]*. The same source states its South American origin, so it meets the native rule of the [methodology](methodology.md), Section 1. It is listed under `andes` as a vegetable of the Andean valleys. The authority and family were not checked against Plants of the World Online (backlog item 7).
+2. **Choice of row.** The generic row (B 22) was used. 'Caigua serrana' (B 23) was not used, because the table name does not show whether it is the same species or a highland form; both rows report neither fibre nor zinc. Caigua had been rejected in version 0.9.0 only because of the tests that fixed the vegetable group and the lowest-energy food; these tests were rewritten in version 0.12.0, and at 15 kcal per 100 g caigua is now the lowest-energy food.
+3. **Gaps and checks.** The tables report neither available carbohydrate nor dietary fibre, so fibre is left empty and the carbohydrate and energy checks cannot run; zinc is not reported. The proximate sum is 100.0 g. With fibre unknown, the general-factor recalculation gives 17.0 kcal against the reported 15 kcal (13 % above, counting all carbohydrate as available); the check is not applied because fibre is unknown.
+4. **Food.** The tables do not say whether the fruit is immature or mature; the record describes the fresh fruit, as the table does.
+5. **Names.** *Achocha* and *caihua* are given as local names from National Research Council (1989), which calls *achocha* a Quechua word. The Bolivian spelling *achojcha* was not added, because it was not checked against a source.
+6. **Photographs.** Accepted: `File:Cyclanthera pedata (caigua, stuffed cucumber), fruit (SaatPilot).jpg` (several pale-green fruits with soft spines on the vine; own work by Steffen Bauer, 17 November 2026, CC BY 4.0; the description names the species with authority). Viewed and not chosen, without a defect: `File:Fruto inmaduro de Achojcha.jpg` (a single immature fruit, portrait format) and `File:Cyclanthera pedata - Ačokča -4.jpg` (a single small young fruit). Downloaded and not viewed: `File:Cyclanthera pedata (Achuqcha).jpg`. Author and licence of the unchosen files were not read, because the Commons API refused repeated requests (HTTP 429) during the run.
+7. **Other candidates.** Five other candidates were checked in this run and not added; they are listed under [candidates not added](#candidates-not-added): zapallo, chiclayo, tumbo costeño, sancayo and arazá. Only one food qualified, so fewer than five were added.
+
 ## Curation backlog
 
 In priority order:
@@ -365,6 +386,11 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Chia (*Salvia hispanica*) | Peruvian tables, D 24 | Domesticated in Mesoamerica; a decision on scope by the maintainer is needed (after 0.10.0). |
 | Cashew nut | Peruvian tables, D 23 | Same species as the existing cashew-apple record (after 0.10.0). |
 | Acerola (*Malpighia emarginata*) | – | A Caribbean fruit, outside the scope; its English name would also sort before achachairú and fail the name-order test in `tests/catalogue.test.mjs` (after 0.10.0). |
+| Zapallo (*Cucurbita maxima*) | Peruvian tables, B 87–B 89, B 124; USDA SR Legacy 'Squash, winter, hubbard, raw' (not opened) | The species is native (National Research Council, 1989, gives its centre of diversity as northern Argentina, Bolivia, southern Peru and northern Chile; Kates et al., 2021, give South American domestication from subsp. *andreana*), but the Peruvian zapallo rows are unusable (B 89 macre shows the column shift noted in 0.9.0; B 124 criollo reports zero phosphorus and its species is not given; B 88 loche and B 87 italiano are other species) and the USDA record could not be opened in the curation environment, where FoodData Central and the ARS download host were blocked. Reconsider when the primary USDA record can be opened (version 0.13.0). |
+| Chiclayo, lacayote (*Cucurbita ficifolia*) | Peruvian tables, B 40, 'Chiclayo, calabaza' | National Research Council (1989, pp. 203–210) describes it as an "import" from Mexico to the Andes; its native status is unresolved (version 0.13.0). |
+| Tumbo costeño (*Passiflora quadrangularis*) | Peruvian tables, C 88 | Reconsidered after the test change: its place of domestication is not established (GRIN taxonomy, read through the ILRI genebank mirror on 11 December 2026: "probable origin neotropics"), so it cannot be shown to meet the native rule; the row also reports no fibre or zinc (version 0.13.0). |
+| Sancayo (*Corryocactus brevistylus*) | Peruvian tables, C 140 | Reconsidered after the test change: its native range is given as the inter-Andean valleys of southern Peru and northern Chile (Wikipedia, read on 11 December 2026); no source on its occurrence in Bolivia was found (version 0.13.0). |
+| Arazá (*Eugenia stipitata*) | – | The Peruvian tables have no arazá row, and FoodData Central could not be reached from the curation environment (version 0.13.0). |
 
 ## References
 
@@ -377,9 +403,11 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Gutiérrez, L.F., Rosada, L.M. and Jiménez, Á. (2011) 'Chemical composition of sacha inchi (Plukenetia volubilis L.) seeds and characteristics of their lipid fraction', *Grasas y Aceites*, 62(1), pp. 76–83. doi:10.3989/gya044510
 - He, H.-P., Cai, Y., Sun, M. and Corke, H. (2002) 'Extraction and purification of squalene from Amaranthus grain', *Journal of Agricultural and Food Chemistry*, 50(2), pp. 368–372. doi:10.1021/jf010918p
 - Ikeda, M., Melo, A.M. de, Costa, B.P., Pazzini, I.A.E. and Ribani, R.H. (2022) 'Bibliometric review of achachairu (Garcinia humilis): a promising agent for health and future food applications', *Brazilian Journal of Food Technology*, 25, article e2022060. doi:10.1590/1981-6723.06022
+- Kates, H.R., López Anido, F., Sánchez-de la Vega, G., Eguiarte, L.E., Soltis, P.S. and Soltis, D.E. (2021) 'Targeted sequencing suggests wild-crop gene flow is central to different genetic consequences of two independent pumpkin domestications', *Frontiers in Ecology and Evolution*, 9, article 618380. doi:10.3389/fevo.2021.618380
 - Méndez-Ancca, S., Pepe-Victoriano, R., Gonzales, H.H.S., Zambrano-Cabanillas, A.W., Marín-Machuca, O., Rojas, J.C.Z., Maquera, M.M., Huanca, R.F., Aguilera, J.G., Zuffo, A.M. and Ratke, R.F. (2023) 'Physicochemical evaluation of cushuro (Nostoc sphaericum Vaucher ex Bornet & Flahault) in the region of Moquegua for food purposes', *Foods*, 12(10), article 1939. doi:10.3390/foods12101939
 - Mendieta-Aguilar, G., Pacheco, L.F. and Roldán, A.I. (2015) 'Dispersión de semillas de Mauritia flexuosa (Arecaceae) por frugívoros terrestres en Laguna Azul, Beni, Bolivia', *Acta Amazonica*, 45(1), pp. 45–56. doi:10.1590/1809-4392201400283
 - Ministerio de Salud y Deportes (2005) *Tabla boliviana de composición de alimentos*. La Paz: Ministerio de Salud y Deportes. *[Cited in other works; not seen.]*
+- National Research Council (1989) 'Squashes and their relatives', in *Lost crops of the Incas: little-known plants of the Andes with promise for worldwide cultivation*. Washington, DC: National Academy Press, pp. 203–210. Available at: <https://books.nap.edu/read/1398/chapter/24>
 - Nowak, V., Du, J. and Charrondière, U.R. (2016) 'Assessment of the nutritional composition of quinoa (Chenopodium quinoa Willd.)', *Food Chemistry*, 193, pp. 47–54.
 - Olsen, K.M. and Schaal, B.A. (1999) 'Evidence on the origin of cassava: phylogeography of Manihot esculenta', *Proceedings of the National Academy of Sciences of the United States of America*, 96(10), pp. 5586–5591. doi:10.1073/pnas.96.10.5586
 - Ortega, O.R., Kliebenstein, D.J., Arbizu, C., Ortega, R. and Quirós, C.F. (2006) 'Glucosinolate survey of cultivated and feral mashua (Tropaeolum tuberosum Ruíz & Pavón) in the Cuzco region of Peru', *Economic Botany*, 60(3), pp. 254–264. doi:10.1663/0013-0001(2006)60[254:GSOCAF]2.0.CO;2
