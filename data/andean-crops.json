@@ -2,9 +2,9 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.14.0",
-    "date": "2026-12-11",
-    "description": "Proximate composition, energy, selected minerals and vitamin C of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
+    "version": "0.15.0",
+    "date": "2026-12-21",
+    "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
     "verification_levels": {
       "verified": "Checked against the primary source record by a curator.",
@@ -42,6 +42,14 @@
         "refs": [
           "greenfield-southgate-2003",
           "fao-infoods-2012-checking"
+        ]
+      },
+      {
+        "id": "vitamin-a",
+        "text": "Vitamin A is stored as each source reports it, in two components: retinol equivalents (RE) from the Peruvian tables, which count one-sixth of β-carotene, and retinol activity equivalents (RAE) from USDA, which count one-twelfth. The two are not interchangeable; for plant foods, which contain no retinol, RE is twice RAE.",
+        "refs": [
+          "ins-2023-tpca",
+          "usda-sr-legacy-2018"
         ]
       }
     ]
@@ -136,6 +144,51 @@
       "group": "mineral",
       "decimals": 1,
       "description": "Total zinc; bioavailability is not represented."
+    },
+    {
+      "id": "vitamin_a_re",
+      "label": "Vitamin A (retinol equivalents)",
+      "unit": "µg",
+      "infoods": "VITA",
+      "group": "vitamin",
+      "decimals": 0,
+      "description": "Vitamin A as retinol equivalents (RE): retinol plus one-sixth of β-carotene and one-twelfth of other provitamin A carotenoids, as defined by the Peruvian tables. Not interchangeable with retinol activity equivalents (RAE); for foods without retinol, RE is twice RAE."
+    },
+    {
+      "id": "vitamin_a_rae",
+      "label": "Vitamin A (retinol activity equivalents)",
+      "unit": "µg",
+      "infoods": "VITA_RAE",
+      "group": "vitamin",
+      "decimals": 0,
+      "description": "Vitamin A as retinol activity equivalents (RAE): retinol plus one-twelfth of β-carotene and one-twenty-fourth of other provitamin A carotenoids, as reported by USDA. Not interchangeable with retinol equivalents (RE); for foods without retinol, RAE is half of RE."
+    },
+    {
+      "id": "thiamine",
+      "label": "Thiamine",
+      "unit": "mg",
+      "infoods": "THIA",
+      "group": "vitamin",
+      "decimals": 2,
+      "description": "Thiamine (vitamin B1) as reported by the source; losses during storage, processing and cooking are not represented."
+    },
+    {
+      "id": "riboflavin",
+      "label": "Riboflavin",
+      "unit": "mg",
+      "infoods": "RIBF",
+      "group": "vitamin",
+      "decimals": 2,
+      "description": "Riboflavin (vitamin B2) as reported by the source; losses during storage, processing and cooking are not represented."
+    },
+    {
+      "id": "niacin",
+      "label": "Niacin",
+      "unit": "mg",
+      "infoods": "NIA",
+      "group": "vitamin",
+      "decimals": 2,
+      "description": "Preformed niacin (vitamin B3) as reported by the source; niacin that the body can make from tryptophan is not included."
     },
     {
       "id": "vitamin_c",
@@ -1016,6 +1069,22 @@
           "zinc": {
             "value": 3.1,
             "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 1,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.36,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.318,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.52,
+            "verification": "verified"
           }
         }
       },
@@ -1128,6 +1197,23 @@
             "value": 2.87,
             "verification": "verified"
           },
+          "vitamin_a_rae": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.116,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.2,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.923,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 4.2,
             "verification": "verified"
@@ -1231,6 +1317,18 @@
           },
           "iron": {
             "value": 10.8,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.62,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.51,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.2,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -1343,6 +1441,23 @@
             "value": 1.38,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.01,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.34,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.95,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 0.0,
             "verification": "verified",
@@ -1438,6 +1553,14 @@
           },
           "iron": {
             "value": 14.7,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.2,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.35,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -1662,6 +1785,22 @@
             "value": 0.28,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 12,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.02,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.03,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.82,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 42.06,
             "verification": "verified"
@@ -1764,6 +1903,23 @@
           },
           "zinc": {
             "value": 0.14,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.01,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.06,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.61,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -1871,6 +2027,23 @@
             "value": 0.3,
             "verification": "verified"
           },
+          "vitamin_a_rae": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Recorded as zero by the source without analytical data points."
+          },
+          "thiamine": {
+            "value": 0.081,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.032,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.061,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 19.7,
             "verification": "verified"
@@ -1953,6 +2126,22 @@
             "value": 1.1,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 5,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.05,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.03,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.2,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 11.5,
             "verification": "verified"
@@ -2032,6 +2221,22 @@
           },
           "iron": {
             "value": 0.3,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 12,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.02,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.11,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.34,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -2126,6 +2331,22 @@
             "value": 0.11,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 186,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.35,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.09,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.7,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 0.0,
             "verification": "verified",
@@ -2210,6 +2431,14 @@
             "value": 0.7,
             "verification": "verified"
           },
+          "thiamine": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.05,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 0.7,
             "verification": "verified"
@@ -2289,6 +2518,18 @@
           },
           "iron": {
             "value": 0.9,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.13,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.17,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 3.4,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -2382,6 +2623,23 @@
           },
           "zinc": {
             "value": 0.63,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.05,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.41,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.98,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -2492,6 +2750,22 @@
             "value": 0.4,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 517,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.14,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.03,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.67,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 22.46,
             "verification": "verified"
@@ -2579,6 +2853,23 @@
           },
           "zinc": {
             "value": 2.83,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Recorded as zero by the source without analytical data points."
+          },
+          "thiamine": {
+            "value": 0.507,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.202,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.537,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -2671,6 +2962,23 @@
           },
           "zinc": {
             "value": 3.63,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.747,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.213,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.455,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -2767,6 +3075,11 @@
             "value": 2.22,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
           "vitamin_c": {
             "value": 5.0,
             "verification": "verified"
@@ -2854,6 +3167,23 @@
           },
           "zinc": {
             "value": 3.27,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Recorded as zero by the source without analytical data points."
+          },
+          "thiamine": {
+            "value": 0.64,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.135,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 12.066,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -2951,6 +3281,22 @@
             "value": 3.14,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 3,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.34,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.31,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 3.4,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 2.4,
             "verification": "verified"
@@ -3033,6 +3379,10 @@
           },
           "calcium": {
             "value": 267,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.58,
             "verification": "verified"
           }
         }
@@ -3142,6 +3492,23 @@
             "value": 4.06,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.75,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.17,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.48,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 2.7,
             "verification": "verified"
@@ -3232,6 +3599,23 @@
           },
           "iron": {
             "value": 3.6,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.17,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.14,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.7,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -3328,6 +3712,22 @@
             "value": 1.0,
             "verification": "verified"
           },
+          "vitamin_a_rae": {
+            "value": 36,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.11,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 2.8,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 11.0,
             "verification": "verified"
@@ -3422,6 +3822,23 @@
             "value": 0.16,
             "verification": "verified"
           },
+          "vitamin_a_rae": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.101,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.131,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.644,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 12.6,
             "verification": "verified"
@@ -3511,6 +3928,23 @@
             "value": 0.1,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.05,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.06,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.69,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 19.0,
             "verification": "verified"
@@ -3596,6 +4030,22 @@
             "value": 0.79,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 292,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.01,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.14,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.96,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 0.77,
             "verification": "verified"
@@ -3678,6 +4128,22 @@
           },
           "iron": {
             "value": 0.2,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 300,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.2,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -3765,6 +4231,22 @@
             "value": 0.3,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 28,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.05,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.58,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 29.7,
             "verification": "verified"
@@ -3848,6 +4330,23 @@
           },
           "iron": {
             "value": 1.28,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.11,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.13,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 2.14,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -3935,6 +4434,22 @@
           },
           "iron": {
             "value": 0.28,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 2,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.02,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.11,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 4.56,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -4026,6 +4541,23 @@
             "value": 0.1,
             "verification": "verified"
           },
+          "vitamin_a_rae": {
+            "value": 28,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.045,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "niacin": {
+            "value": 1.45,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 3.2,
             "verification": "verified"
@@ -4103,6 +4635,23 @@
           },
           "iron": {
             "value": 0.5,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.01,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.61,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -4209,6 +4758,23 @@
             "value": 0.4,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 740,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.05,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "niacin": {
+            "value": 0.72,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 1.68,
             "verification": "verified"
@@ -4303,6 +4869,18 @@
           },
           "iron": {
             "value": 0.9,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 8,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.06,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.68,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -4400,6 +4978,22 @@
           },
           "zinc": {
             "value": 0.98,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 108,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.11,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.2,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 2.49,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -4608,6 +5202,19 @@
             "value": 0.2,
             "verification": "verified"
           },
+          "thiamine": {
+            "value": 0.01,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.02,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 24,
+            "verification": "verified",
+            "note": "As printed by the source (24.00 mg, checked on the page image); implausibly high for a fresh fruit and possibly a misprint."
+          },
           "vitamin_c": {
             "value": 13.0,
             "verification": "verified"
@@ -4687,6 +5294,23 @@
           },
           "iron": {
             "value": 0.5,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.03,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.33,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.54,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -4779,6 +5403,23 @@
             "value": 0.1,
             "verification": "verified"
           },
+          "vitamin_a_rae": {
+            "value": 64,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Recorded as zero by the source without analytical data points."
+          },
+          "riboflavin": {
+            "value": 0.13,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.5,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 30.0,
             "verification": "verified"
@@ -4867,6 +5508,22 @@
           },
           "zinc": {
             "value": 0.1,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 3,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.06,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.27,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -4959,6 +5616,22 @@
             "value": 0.23,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 31,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.44,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 60,
             "verification": "verified"
@@ -5043,6 +5716,22 @@
           },
           "iron": {
             "value": 3,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 15,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.05,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.05,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.96,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -5138,6 +5827,22 @@
             "value": 0.12,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 2,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.01,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.36,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 19.5,
             "verification": "verified"
@@ -5231,6 +5936,23 @@
             "value": 0.4,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.02,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.07,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.5,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 1.4,
             "verification": "verified"
@@ -5318,6 +6040,23 @@
           },
           "zinc": {
             "value": 0.29,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 4,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.03,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "niacin": {
+            "value": 1.37,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -5412,6 +6151,22 @@
           },
           "zinc": {
             "value": 0.11,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 30,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.07,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.06,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.5,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -5509,6 +6264,22 @@
             "value": 0.07,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 34,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.06,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.05,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.3,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 48.7,
             "verification": "verified"
@@ -5602,6 +6373,22 @@
             "value": 0.07,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 11,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.09,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.36,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 92.3,
             "verification": "verified"
@@ -5687,6 +6474,22 @@
           },
           "zinc": {
             "value": 0.64,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 7,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.03,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.82,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -5779,6 +6582,22 @@
             "value": 0.07,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 11,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.03,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.07,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.41,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 47.7,
             "verification": "verified"
@@ -5862,6 +6681,22 @@
             "value": 0.9,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 445,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.06,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.58,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.25,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 60.0,
             "verification": "verified"
@@ -5941,6 +6776,22 @@
           },
           "iron": {
             "value": 0.5,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 35,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.01,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.14,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.15,
             "verification": "verified"
           },
           "vitamin_c": {
@@ -6028,6 +6879,22 @@
             "value": 0.9,
             "verification": "verified"
           },
+          "vitamin_a_re": {
+            "value": 9,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.02,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.02,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.17,
+            "verification": "verified"
+          },
           "vitamin_c": {
             "value": 11.4,
             "verification": "verified"
@@ -6109,6 +6976,14 @@
           },
           "iron": {
             "value": 83.6,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.2,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.41,
             "verification": "verified"
           },
           "vitamin_c": {

@@ -156,12 +156,13 @@
           "enum": [
             "g",
             "mg",
+            "µg",
             "kcal"
           ]
         },
         "infoods": {
           "type": "string",
-          "pattern": "^[A-Z]+$"
+          "pattern": "^[A-Z]+(?:_[A-Z]+)?$"
         },
         "group": {
           "enum": [
