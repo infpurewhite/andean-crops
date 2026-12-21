@@ -18,7 +18,7 @@ export const SCHEMA_URL = new URL("../../data/andean-crops.schema.json", import.
 const REPO_ROOT = new URL("../../", import.meta.url);
 
 /** Upper plausibility bounds per 100 g edible portion, by unit. */
-const UNIT_MAXIMA = Object.freeze({ g: 100, mg: 100_000, kcal: 900 });
+const UNIT_MAXIMA = Object.freeze({ g: 100, mg: 100_000, "µg": 100_000_000, kcal: 900 });
 
 /**
  * Read and parse a JSON file.

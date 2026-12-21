@@ -2,6 +2,21 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.15.0] – 2026-12-21
+
+### Added
+
+- Four vitamins for every record with composition data (200 values, all verified): vitamin A, thiamine (B1), riboflavin (B2) and niacin (B3). Values for the 44 records from the *Tablas peruanas de composición de alimentos* were extracted twice from the published PDF, and the extractions agree with each other and with all 438 values already in the dataset for those rows; values for the 11 USDA records come from the SR Legacy CSV release (April 2018). See the [curation record](docs/data-audit.md#curation-of-vitamin-a-thiamine-riboflavin-and-niacin).
+- Vitamin A is stored as each source reports it: `vitamin_a_re` (retinol equivalents, Peruvian tables) and `vitamin_a_rae` (retinol activity equivalents, USDA). For plant foods RE = 2 × RAE.
+- A method note on the two vitamin A expressions, with its Spanish translation, and Spanish labels for the new components.
+- Tests: no record mixes RE and RAE, each source keeps its own expression, and every zero carries a note.
+
+### Changed
+
+- Schema: units may be `µg`; INFOODS tagnames may contain one underscore (`VITA_RAE`). Validation caps µg values at 100 000 000 µg per 100 g.
+- The explorer shows the new vitamins in the crop detail and the composition table.
+- Caimito niacin (24.00 mg) is entered as printed, with a note that it is implausible; the backlog asks the Instituto Nacional de Salud to confirm it.
+
 ## [0.14.0] – 2026-12-11
 
 ### Changed

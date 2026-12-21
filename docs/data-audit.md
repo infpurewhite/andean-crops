@@ -347,6 +347,21 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 6. **Names.** Only the Spanish names used by the tables are given (*haba*, *mandarina*, *naranja*, *palta*, *papaya*). No Quechua, Aymara or other Bolivian names were added, because none was checked against a source.
 7. **Photographs.** Accepted: `File:Mandarins - whole and halved.jpg` and `File:Oranges - whole-halved-segment.jpg` (whole and halved fruits with a peeled segment; Ivar Leidus, CC BY-SA 4.0); `File:Papaya - longitudinal section.jpg` (a ripe fruit cut lengthwise; Ivar Leidus, CC BY-SA 4.0); `File:Vicia faba seeds 20101107.jpg` (dry seeds with their seed coats, whereas the record describes seeds without coat, as the alt text says; Batholith, public domain, PD-self); `File:Persea americana fruit 2.JPG` (two ripe dark-skinned fruits on the tree, Réunion; multi-licensed GFDL and CC BY-SA 3.0 to 1.0, used under CC BY-SA 3.0). Rejected: `File:Avocado with cross section edit.jpg` (licensed under GFDL 1.2 only, which the photograph rules do not allow) and `File:Orange fruit (Citrus × sinensis).jpg` (a single green, blemished fruit that is hard to recognise). Commons refused many API requests (HTTP 429) during the run, so other search results were not viewed.
 
+## Curation of vitamin A, thiamine, riboflavin and niacin
+
+**Date:** 21 December 2026
+**Scope:** four vitamins added in version 0.15.0 to the 55 records with composition data (200 values), so that the vitamin content of each food can be compared beyond vitamin C.
+**Method:** for the 44 records from the Peruvian tables, the published PDF was downloaded from the Instituto Nacional de Salud repository and each row was extracted twice, as a laid-out text line and as words placed in columns by their position under the unit row; the two extractions agree, and all 438 values already in the dataset for these rows equal the extracted values. For the 11 USDA records, the values were read from the SR Legacy CSV release (April 2018). See the [methodology](methodology.md), Section 6.1.
+
+### Decisions
+
+1. **Components.** Vitamin A, thiamine, riboflavin and niacin were added because both sources report them for most records. The Peruvian tables' folic-acid column is empty for 43 of the 44 rows used, so folate was not added; sodium, potassium and phosphorus were out of scope for this run.
+2. **Vitamin A expressions.** The Peruvian tables report retinol equivalents (RE; β-carotene counted at one-sixth), and the USDA records report retinol activity equivalents (RAE; one-twelfth). The two are stored as separate components (`vitamin_a_re`, `vitamin_a_rae`) rather than converted, because three USDA records (groundcherries, elderberries and cranberry beans) give no carotenoid breakdown and a conversion would be a calculated value, not a reported one. For plant foods, which contain no retinol, RE = 2 × RAE; users comparing across sources must apply this conversion and say so. The `VITA_RAE` tagname follows the INFOODS convention for RAE *[not checked against the INFOODS tagname list in this run]*.
+3. **Caimito niacin.** The caimito row (C 8) prints 24.00 mg niacin per 100 g, checked on a rendering of the page; the other fruits in the dataset report 0.27–4.56 mg. The value is entered as printed, with a note that it is implausible and possibly a misprint (backlog item 15).
+4. **Zeros.** Zeros from the Peruvian tables carry the standard note (not present, or below the detection limit). USDA zeros carry a note chosen from the value's derivation code and number of data points: assumed zero (code Z), recorded without analytical data points (no data points), or reported as zero (analytical).
+5. **Plausibility.** No plausibility check exists for vitamins beyond the unit maxima. Values other than caimito niacin were not screened against other sources; some differ markedly from USDA values for related foods (for example riboflavin in cassava, 0.41 mg against 0.048 mg in the USDA SR Legacy record for raw cassava, FDC ID 169985). Such differences may reflect cultivar, sample or method and are not corrected.
+6. **Display.** The explorer lists the new components in the crop detail and in the composition table; no new sort options were added, because RE and RAE cannot be ranked together.
+
 ## Curation backlog
 
 In priority order:
@@ -366,7 +381,7 @@ In priority order:
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
 13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Fill asaí and achachairú from a documented source.
 14. **Sources for occurrence in Bolivia** of cassava, majo, peach palm, passion fruit, soursop, pineapple, caimito, huito, guava and cashew apple, and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
-15. **Recheck the caimito row (C 8)** against the printed page: the extracted niacin value (24.00 mg) is implausible (see the 0.9.0 curation record, decision 4).
+15. **Caimito niacin (C 8).** The page, rechecked in 0.15.0, prints 24.00 mg, which is implausible for a fresh fruit (see the 0.9.0 curation record, decision 4, and the [vitamin curation record](#curation-of-vitamin-a-thiamine-riboflavin-and-niacin), decision 3). Ask the Instituto Nacional de Salud whether it is a misprint.
 16. **Scope of introduced crops.** Confirm or reverse the reading of the maintainer's instruction in the [0.14.0 curation record](#curation-of-broad-bean-mandarin-sweet-orange-avocado-and-papaya), decision 1, and update the scheduled run's instructions to match.
 
 ## Candidates not added

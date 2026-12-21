@@ -38,6 +38,24 @@ describe("shipped dataset", () => {
     }
   });
 
+  it("keeps vitamin A in the expression its source reports (RE from INS, RAE from USDA)", () => {
+    const expected = { "ins-2023-tpca": "vitamin_a_re", "usda-sr-legacy-2018": "vitamin_a_rae" };
+    for (const record of loadDataset().crops.filter((c) => c.composition.status !== "pending")) {
+      const { source, values } = record.composition;
+      const present = ["vitamin_a_re", "vitamin_a_rae"].filter((id) => values[id]);
+      assert.ok(present.length <= 1, `${record.id} mixes RE and RAE`);
+      if (present.length === 1) assert.equal(present[0], expected[source], `${record.id} (${source})`);
+    }
+  });
+
+  it("notes every reported zero", () => {
+    for (const record of loadDataset().crops) {
+      for (const [id, entry] of Object.entries(record.composition.values)) {
+        if (entry.value === 0) assert.ok(entry.note, `${record.id} ${id} is zero without a note`);
+      }
+    }
+  });
+
   it("keeps the derived CSV in sync with the JSON (run `npm run export`)", () => {
     const csv = readFileSync(new URL("../data/derived/andean-crops-long.csv", import.meta.url), "utf8");
     assert.equal(csv, toCsv(tidyRows(loadDataset())));
