@@ -2,6 +2,20 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.16.0] – 2026-12-23
+
+### Added
+
+- Five foods from the *Tablas peruanas de composición de alimentos* (11th edn, 2023), listed under the Andes, with 68 values, all verified against the table rows. Three are native: huacatay (*Tagetes minuta*, B 48), paico (*Dysphania ambrosioides*, B 65) and mountain papaya (*Vasconcellea pubescens*, papaya arequipeña, C 132). Two are Old World crops of the valleys, included under the scope decision of version 0.14.0: pea (*Pisum sativum*, arveja, T 2, fresh) and grape (*Vitis vinifera*, uva negra, C 96). See the [curation record](docs/data-audit.md#curation-of-huacatay-paico-mountain-papaya-pea-and-grape).
+- Photographs from Wikimedia Commons for all five, credited in the photo-credits list.
+- Three references for the origin of the native foods, compared with their abstracts, and Spanish translations of all new text.
+- Schema: `edible_part` accepts `leaf`.
+
+### Changed
+
+- Paico vitamin A (3 µg RE) is entered as printed, with a note that it is implausibly low.
+- The README's value counts, which still described version 0.14.0, now match the dataset.
+
 ## [0.15.0] – 2026-12-21
 
 ### Added

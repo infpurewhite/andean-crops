@@ -2,8 +2,8 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.15.0",
-    "date": "2026-12-21",
+    "version": "0.16.0",
+    "date": "2026-12-23",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
     "verification_levels": {
@@ -999,6 +999,77 @@
       "volume": "25",
       "pages": "e2022060",
       "doi": "10.1590/1981-6723.06022",
+      "record_check": "crossref"
+    },
+    {
+      "id": "jamali-nasimi-2014",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Jamali",
+          "given": "S."
+        },
+        {
+          "family": "Nasimi",
+          "given": "Z."
+        }
+      ],
+      "year": 2014,
+      "title": "First report of black-foot disease, caused by Cylindrocarpon destructans, on ornamental marigold (Tagetes minuta) in Iran",
+      "container": "Journal of Plant Protection Research",
+      "volume": "54",
+      "pages": "139–143",
+      "doi": "10.2478/jppr-2014-0022",
+      "record_check": "crossref"
+    },
+    {
+      "id": "park-2012",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Park",
+          "given": "M.J."
+        },
+        {
+          "family": "Cho",
+          "given": "S.E."
+        },
+        {
+          "family": "Wolcan",
+          "given": "S."
+        },
+        {
+          "family": "Shin",
+          "given": "H.D."
+        }
+      ],
+      "year": 2012,
+      "title": "First report of powdery mildew caused by Erysiphe betae on the invasive weed Dysphania ambrosioides in Korea",
+      "container": "Plant Disease",
+      "volume": "96",
+      "pages": "592",
+      "doi": "10.1094/pdis-11-11-1003",
+      "record_check": "crossref"
+    },
+    {
+      "id": "rifqi-chasani-2024",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Rifqi",
+          "given": "M.S."
+        },
+        {
+          "family": "Chasani",
+          "given": "A.R."
+        }
+      ],
+      "year": 2024,
+      "title": "Diversity and phenetic relationship of mountain papaya (Vasconcellea pubescens) in Dieng Plateau based on morphological marker",
+      "container": "Journal of Tropical Biodiversity and Biotechnology",
+      "volume": "9",
+      "pages": "88061",
+      "doi": "10.22146/jtbb.88061",
       "record_check": "crossref"
     }
   ],
@@ -3315,6 +3386,117 @@
           "author": "Batholith",
           "licence": "Public domain",
           "source_url": "https://commons.wikimedia.org/wiki/File:Vicia_faba_seeds_20101107.jpg"
+        }
+      }
+    },
+    {
+      "id": "pea",
+      "names": {
+        "common": "Pea",
+        "es": "Arveja",
+        "alternative_en": [
+          "green pea",
+          "garden pea"
+        ],
+        "alternative": [
+          "arveja"
+        ]
+      },
+      "taxon": {
+        "genus": "Pisum",
+        "species": "sativum",
+        "authority": "L.",
+        "family": "Fabaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "grain_legume",
+      "region": "andes",
+      "edible_part": "seed",
+      "food": {
+        "description": "Seed, fresh, without pod",
+        "condition": "fresh",
+        "note": "The same tables also list dry peas without seed coat (T 3), dry green split peas (T 86) and pea flour (T 60)."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "T 2, 'Arveja, fresca sin vaina'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 85,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 72.6,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 7.1,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.6,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 18.8,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 5.1,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.9,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 27,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 1.7,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 1.24,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 38,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.28,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.18,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 2.15,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 22.3,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/pea.webp",
+        "alt": "Shelled fresh green peas in a metal bowl",
+        "width": 720,
+        "height": 480,
+        "credit": {
+          "title": "File:Pea-shelled.JPG",
+          "author": "Potatohai",
+          "licence": "CC BY 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pea-shelled.JPG",
+          "licence_url": "https://creativecommons.org/licenses/by/3.0/"
         }
       }
     },
@@ -6621,6 +6803,216 @@
       }
     },
     {
+      "id": "mountain-papaya",
+      "names": {
+        "common": "Mountain papaya",
+        "es": "Papaya arequipeña",
+        "alternative_en": [
+          "mountain pawpaw",
+          "highland papaya"
+        ],
+        "alternative": [
+          "papaya arequipeña"
+        ]
+      },
+      "taxon": {
+        "genus": "Vasconcellea",
+        "species": "pubescens",
+        "authority": "A.DC.",
+        "family": "Caricaceae",
+        "note": "Also named Vasconcellea cundinamarcensis and Carica pubescens."
+      },
+      "crop_group": "fruit",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, fresh",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "C 132, 'Papaya arequipeña'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 17,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 94.4,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 1.0,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.3,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 3.7,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 0.5,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.7,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.3,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "vitamin_c": {
+            "value": 34.45,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Vasconcellea pubescens is native to the Andean highlands.",
+          "refs": [
+            "rifqi-chasani-2024"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/mountain-papaya.webp",
+        "alt": "Ripe yellow and unripe green mountain papayas on the trunk of the tree",
+        "width": 720,
+        "height": 1280,
+        "credit": {
+          "title": "File:Vasconcellea pubescens 359521187.jpg",
+          "author": "John Ocampo",
+          "licence": "CC BY 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Vasconcellea_pubescens_359521187.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      }
+    },
+    {
+      "id": "grape",
+      "names": {
+        "common": "Grape",
+        "es": "Uva",
+        "alternative_en": [
+          "black grape"
+        ],
+        "alternative": [
+          "uva negra"
+        ]
+      },
+      "taxon": {
+        "genus": "Vitis",
+        "species": "vinifera",
+        "authority": "L.",
+        "family": "Vitaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "fruit",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Black grapes, fresh",
+        "condition": "fresh",
+        "note": "The same tables also list white (C 93), Borgoña (C 94), Italia (C 95), Quebranta (C 97) and Red Globe (C 170) grapes."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "C 96, 'Uva negra'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 63,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 81.2,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.2,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 18.1,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 0.9,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.4,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 6,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 2.2,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.07,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 3,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.05,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.15,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 2.2,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/grape.webp",
+        "alt": "Bunch of ripe black grapes on the vine",
+        "width": 720,
+        "height": 720,
+        "credit": {
+          "title": "File:Baga-cacho.jpg",
+          "author": "Fanerofito",
+          "licence": "CC BY-SA 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Baga-cacho.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
       "id": "aji-amarillo",
       "names": {
         "common": "Ají amarillo",
@@ -6914,6 +7306,236 @@
           "licence": "CC BY 4.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Cyclanthera_pedata_%28caigua,_stuffed_cucumber%29,_fruit_%28SaatPilot%29.jpg",
           "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      }
+    },
+    {
+      "id": "huacatay",
+      "names": {
+        "common": "Huacatay",
+        "es": "Huacatay",
+        "alternative_en": [
+          "Peruvian black mint"
+        ],
+        "alternative": [
+          "huacatay"
+        ]
+      },
+      "taxon": {
+        "genus": "Tagetes",
+        "species": "minuta",
+        "authority": "L.",
+        "family": "Asteraceae"
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "leaf",
+      "food": {
+        "description": "Leaves, fresh, without stems",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "B 48, 'Huacatay sin tallo'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 50,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 83.4,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 5.0,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.8,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 8.8,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 2.0,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 412,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 8.7,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 426,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.06,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.27,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.47,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 17.1,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Tagetes minuta is native to southern South America and is used as a condiment and in a refreshing beverage.",
+          "refs": [
+            "jamali-nasimi-2014"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/huacatay.webp",
+        "alt": "Huacatay leaf with narrow, finely toothed leaflets, on the plant",
+        "width": 720,
+        "height": 480,
+        "credit": {
+          "title": "File:Tagetes minuta leaf.jpg",
+          "author": "Arthur Chapman",
+          "licence": "CC BY 2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Tagetes_minuta_leaf.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      }
+    },
+    {
+      "id": "paico",
+      "names": {
+        "common": "Paico",
+        "es": "Paico",
+        "alternative_en": [
+          "epazote",
+          "Mexican tea"
+        ],
+        "alternative": [
+          "paico"
+        ]
+      },
+      "taxon": {
+        "genus": "Dysphania",
+        "species": "ambrosioides",
+        "authority": "(L.) Mosyakin & Clemants",
+        "family": "Amaranthaceae",
+        "note": "Formerly Chenopodium ambrosioides L."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "leaf",
+      "food": {
+        "description": "Herb, fresh",
+        "condition": "fresh",
+        "note": "The same tables also list paico leaves (B 115), a row that reports no iron and an implausible niacin value (77.29 mg per 100 g)."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "B 65, 'Paico'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 41,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 81.7,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 5.0,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 1.1,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 9.2,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 3.8,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 3.0,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 459,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 6.3,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 1.1,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 3,
+            "verification": "verified",
+            "note": "As printed by the source; implausibly low for a green leafy herb (the same tables give 506 µg for paico leaves, B 115)."
+          },
+          "thiamine": {
+            "value": 0.11,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.42,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.12,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 34.7,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Dysphania ambrosioides is native to southern Mexico, Central America and South America, and is used as a herb, tea and food.",
+          "refs": [
+            "park-2012"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/paico.webp",
+        "alt": "Young paico shoot with narrow, coarsely toothed leaves",
+        "width": 720,
+        "height": 405,
+        "credit": {
+          "title": "File:Hojas de Paico (Dysphania ambrosioides).jpg",
+          "author": "Pisofrix",
+          "licence": "CC BY-SA 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Hojas_de_Paico_%28Dysphania_ambrosioides%29.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       }
     },

@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, seven curation records and one scope decision:
+This document records two audits, nine curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -12,8 +12,10 @@ This document records two audits, seven curation records and one scope decision:
 8. [Scope extension to the Yungas and inter-Andean valleys](#scope-extension-to-the-yungas-and-inter-andean-valleys) (11 December 2026), version 0.12.0.
 9. [Caigua](#curation-of-caigua) (11 December 2026), added in version 0.13.0.
 10. [Broad bean, mandarin, sweet orange, avocado and papaya](#curation-of-broad-bean-mandarin-sweet-orange-avocado-and-papaya) (11 December 2026), added in version 0.14.0 with a scope decision.
+11. [Vitamin A, thiamine, riboflavin and niacin](#curation-of-vitamin-a-thiamine-riboflavin-and-niacin) (21 December 2026), added in version 0.15.0.
+12. [Huacatay, paico, mountain papaya, pea and grape](#curation-of-huacatay-paico-mountain-papaya-pea-and-grape) (23 December 2026), added in version 0.16.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all ten.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all twelve.
 
 ## Audit of the version 0.1 dataset
 
@@ -362,6 +364,33 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 5. **Plausibility.** No plausibility check exists for vitamins beyond the unit maxima. Values other than caimito niacin were not screened against other sources; some differ markedly from USDA values for related foods (for example riboflavin in cassava, 0.41 mg against 0.048 mg in the USDA SR Legacy record for raw cassava, FDC ID 169985). Such differences may reflect cultivar, sample or method and are not corrected.
 6. **Display.** The explorer lists the new components in the crop detail and in the composition table; no new sort options were added, because RE and RAE cannot be ranked together.
 
+## Curation of huacatay, paico, mountain papaya, pea and grape
+
+**Date:** 23 December 2026
+**Scope:** five foods (68 values) added in version 0.16.0 by a scheduled curation run.
+**Method:** the PDF of the Peruvian tables was downloaded from the Instituto Nacional de Salud repository (SHA-256 as in the [methodology](methodology.md), Section 6.1) and each row was extracted twice, as a laid-out text line and as words placed in columns by their position under the unit row. The two extractions agree in all 22 columns; the soursop (C 22) and avocado (C 55) rows were extracted as controls and equal the existing records. Photographs were taken from Wikimedia Commons, viewed, resized to 720 px and converted to WebP; author and licence were read from each file's description page.
+
+| Crop | Species | Composition | Photograph | Evidence of origin |
+|---|---|---|---|---|
+| Huacatay | *Tagetes minuta* L. (Asteraceae) | B 48, 'Huacatay sin tallo' | `File:Tagetes minuta leaf.jpg`, Arthur Chapman, CC BY 2.0 | Jamali and Nasimi (2014), abstract: "a species native to southern South America, is used as a condiment" |
+| Paico | *Dysphania ambrosioides* (L.) Mosyakin & Clemants (Amaranthaceae) | B 65, 'Paico' | `File:Hojas de Paico (Dysphania ambrosioides).jpg`, Pisofrix, CC BY-SA 4.0 | Park et al. (2012), abstract: "native to Central America, South America, and southern Mexico" |
+| Mountain papaya | *Vasconcellea pubescens* A.DC. (Caricaceae) | C 132, 'Papaya arequipeña' | `File:Vasconcellea pubescens 359521187.jpg`, John Ocampo, CC BY 4.0 | Rifqi and Chasani (2024), abstract: "native to the Andean highlands" |
+| Pea | *Pisum sativum* L. (Fabaceae) | T 2, 'Arveja, fresca sin vaina' | `File:Pea-shelled.JPG`, Potatohai, CC BY 3.0 | Not native; scope decision of version 0.14.0 |
+| Grape | *Vitis vinifera* L. (Vitaceae) | C 96, 'Uva negra' | `File:Baga-cacho.jpg`, Fanerofito, CC BY-SA 4.0 | Not native; scope decision of version 0.14.0 |
+
+### Decisions
+
+1. **Native candidates first.** The 0.14.0 record states that no native row remained in group B. That was incomplete: huacatay and paico had not been assessed. They are herbs, entered as vegetables because the tables list them among vegetables. Achiote remains excluded: the tables list it under miscellaneous foods (group L), and no crop group fits it.
+2. **Mountain papaya reconsidered.** It was rejected in 0.9.0 because it would fail the lowest-energy test, which no longer fixes a crop, and because its energy lies 15 % from the general-factor recalculation. The tables calculate energy with food-specific Atwater factors (Table 4; fruits: 3.36, 8.37 and 3.60 kcal/g), which give 17.7 kcal from the row's available carbohydrate against the printed 17 kcal (72 kJ, or 17.2 kcal). Neither reason still applies. The row reports no calcium, zinc, thiamine, riboflavin or niacin.
+3. **Introduced crops.** No other native candidate qualified, so pea and grape were added under the 0.14.0 scope decision, which the maintainer has not yet confirmed explicitly (backlog item 16).
+4. **Choice of row.** Paico is the whole-herb row (B 65), because the leaf row (B 115) reports no iron and prints 77.29 mg niacin. Pea is the fresh seed, the form shown in the photograph; it is the only fresh food among the grain legumes, so per-100 g comparisons with dry seeds need the dry-matter basis. Grape is 'uva negra', because 'uva borgoña' (C 94) may be a *Vitis labrusca* hybrid *[curator knowledge]*.
+5. **Paico vitamin A.** B 65 prints 3 µg RE, whereas B 115 prints 506 µg for the leaves. The value is entered as printed, with a note that it is implausibly low (backlog item 17).
+6. **Energy check.** Paico, mountain papaya, pea and grape are flagged for review. With fibre counted at 0 kcal/g, their energies lie 20 %, 13 %, 4 % and 11 % below the general-factor recalculation. For paico the tables' own factors for vegetables reproduce the printed value (40.7 against 41 kcal).
+7. **Species and names.** The tables give common names only; the species were assigned by the curator *[curator knowledge]*. Authorities and synonyms were not checked against Plants of the World Online (backlog item 7).
+8. **Bolivia.** No source on the use of these foods in Bolivia could be opened: the journal and herbarium sites found by web search are blocked in the curation environment. None is cited (backlog item 14).
+9. **Sources.** The three articles concern plant pathology and morphology; they support only the short statements on origin and use, which were compared with the abstracts held by Crossref.
+10. **Photographs.** Rejected: `File:PAPAYA.jpg`, filed on Commons under *Vasconcellea pubescens* but apparently showing *Carica papaya*; `File:Huacatay.jpg`, a seedling in a pot.
+
 ## Curation backlog
 
 In priority order:
@@ -380,9 +409,10 @@ In priority order:
 11. ~~Add photographs for the five crops added in 0.4.0.~~ Done in 0.11.0 for these and the six crops added later without one (see the [curation record](#curation-of-photographs-for-eleven-crops)). Earlier note: Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment. Passion fruit, added in 0.8.0, and the five foods added in 0.9.0 also have no photographs.
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
 13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Fill asaí and achachairú from a documented source.
-14. **Sources for occurrence in Bolivia** of cassava, majo, peach palm, passion fruit, soursop, pineapple, caimito, huito, guava and cashew apple, and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
+14. **Sources for occurrence in Bolivia** of cassava, majo, peach palm, passion fruit, soursop, pineapple, caimito, huito, guava, cashew apple, huacatay, paico, mountain papaya, pea and grape, and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
 15. **Caimito niacin (C 8).** The page, rechecked in 0.15.0, prints 24.00 mg, which is implausible for a fresh fruit (see the 0.9.0 curation record, decision 4, and the [vitamin curation record](#curation-of-vitamin-a-thiamine-riboflavin-and-niacin), decision 3). Ask the Instituto Nacional de Salud whether it is a misprint.
 16. **Scope of introduced crops.** Confirm or reverse the reading of the maintainer's instruction in the [0.14.0 curation record](#curation-of-broad-bean-mandarin-sweet-orange-avocado-and-papaya), decision 1, and update the scheduled run's instructions to match.
+17. **Paico vitamin A (B 65).** The tables print 3 µg RE, against 506 µg for paico leaves (B 115). Ask the Instituto Nacional de Salud whether it is a misprint.
 
 ## Candidates not added
 
@@ -434,6 +464,13 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Arazá (*Eugenia stipitata*) | – | The Peruvian tables have no arazá row, and FoodData Central could not be reached from the curation environment (version 0.13.0). |
 | Peach, durazno (*Prunus persica*) | Peruvian tables, C 7, 'Durazno-Melocotón' | Considered under the 0.14.0 scope decision. The row reports no calcium, phosphorus or zinc, and its values after iron appear shifted: 0.77 falls in the vitamin C column, a value close to that of peach niacin rather than vitamin C, so the minerals and vitamin C cannot be assigned with confidence (version 0.14.0). |
 | Zapallo (*Cucurbita maxima*) | USDA SR Legacy 'Squash, winter, hubbard, raw' (not opened) | Still not opened: FoodData Central is a JavaScript application whose API and download hosts were blocked in the curation environment, and only secondary copies of the record were found (version 0.14.0). |
+| Mountain papaya (*Vasconcellea pubescens*) | Peruvian tables, C 132 | Added in version 0.16.0; the reasons given in 0.9.0 no longer apply. |
+| Zapallo (*Cucurbita maxima*) | USDA SR Legacy 'Squash, winter, hubbard, raw' (not opened) | The FoodData Central API is now reachable, but its shared demonstration key was over its request limit. Retry in a later run (version 0.16.0). |
+| Cocona (*Solanum sessiliflorum*) | Peruvian tables, C 16 | A web search points to a herbarium specimen from Pando, Bolivia (New York Botanical Garden, record 335038 or 863969), but the record could not be opened. Reconsider when it can be read (version 0.16.0). |
+| Siuca culantro | Peruvian tables, B 78 | Probably *Eryngium foetidum* (*sacha culantro*), but no source confirms the name 'siuca culantro', and none on its use in Bolivia was found (version 0.16.0). |
+| Muña | Peruvian tables, B 59 (dried) | The name covers several *Minthostachys* species; the tables give no species (version 0.16.0). |
+| Mastuerzo leaves | Peruvian tables, B 57 | The name may denote *Tropaeolum majus* or a *Lepidium* species; the tables give no species (version 0.16.0). |
+| Ají charapita | Peruvian tables, B 90 | Assigned to *Capsicum chinense* or *C. frutescens* by different authors *[curator knowledge]*; no source on its use in Bolivia was found (version 0.16.0). |
 
 ## References
 
@@ -447,6 +484,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Gutiérrez, L.F., Rosada, L.M. and Jiménez, Á. (2011) 'Chemical composition of sacha inchi (Plukenetia volubilis L.) seeds and characteristics of their lipid fraction', *Grasas y Aceites*, 62(1), pp. 76–83. doi:10.3989/gya044510
 - He, H.-P., Cai, Y., Sun, M. and Corke, H. (2002) 'Extraction and purification of squalene from Amaranthus grain', *Journal of Agricultural and Food Chemistry*, 50(2), pp. 368–372. doi:10.1021/jf010918p
 - Ikeda, M., Melo, A.M. de, Costa, B.P., Pazzini, I.A.E. and Ribani, R.H. (2022) 'Bibliometric review of achachairu (Garcinia humilis): a promising agent for health and future food applications', *Brazilian Journal of Food Technology*, 25, article e2022060. doi:10.1590/1981-6723.06022
+- Jamali, S. and Nasimi, Z. (2014) 'First report of black-foot disease, caused by Cylindrocarpon destructans, on ornamental marigold (Tagetes minuta) in Iran', *Journal of Plant Protection Research*, 54(2), pp. 139–143. doi:10.2478/jppr-2014-0022
 - Kates, H.R., López Anido, F., Sánchez-de la Vega, G., Eguiarte, L.E., Soltis, P.S. and Soltis, D.E. (2021) 'Targeted sequencing suggests wild-crop gene flow is central to different genetic consequences of two independent pumpkin domestications', *Frontiers in Ecology and Evolution*, 9, article 618380. doi:10.3389/fevo.2021.618380
 - Mamani Pucho, A. and Ticona Aliaga, J. (2019) 'Evaluación del comportamiento agronómico de la variedad "Red Lady" en la producción de papaya (Carica papaya L.), en la localidad de Bajo Inicua, del municipio de Palos Blancos', *Apthapi*, 5(1), pp. 1464–1473. doi:10.53287/uyqi6428kz89f *[DOI as printed; not checked in Crossref]*
 - Mendieta-Aguilar, G., Pacheco, L.F. and Roldán, A.I. (2015) 'Dispersión de semillas de Mauritia flexuosa (Arecaceae) por frugívoros terrestres en Laguna Azul, Beni, Bolivia', *Acta Amazonica*, 45(1), pp. 45–56. doi:10.1590/1809-4392201400283
@@ -457,8 +495,10 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Olsen, K.M. and Schaal, B.A. (1999) 'Evidence on the origin of cassava: phylogeography of Manihot esculenta', *Proceedings of the National Academy of Sciences of the United States of America*, 96(10), pp. 5586–5591. doi:10.1073/pnas.96.10.5586
 - Ortega, O.R., Kliebenstein, D.J., Arbizu, C., Ortega, R. and Quirós, C.F. (2006) 'Glucosinolate survey of cultivated and feral mashua (Tropaeolum tuberosum Ruíz & Pavón) in the Cuzco region of Peru', *Economic Botany*, 60(3), pp. 254–264. doi:10.1663/0013-0001(2006)60[254:GSOCAF]2.0.CO;2
 - Paniagua-Zambrana, N., Bussmann, R.W. and Macía, M.J. (2017) 'The socioeconomic context of the use of Euterpe precatoria Mart. and E. oleracea Mart. in Bolivia and Peru', *Journal of Ethnobiology and Ethnomedicine*, 13, article 32. doi:10.1186/s13002-017-0160-0
+- Park, M.J., Cho, S.E., Wolcan, S. and Shin, H.D. (2012) 'First report of powdery mildew caused by Erysiphe betae on the invasive weed Dysphania ambrosioides in Korea', *Plant Disease*, 96(4), p. 592. doi:10.1094/pdis-11-11-1003
 - Pedreschi, R. and Cisneros-Zevallos, L. (2007) 'Phenolic profiles of Andean purple corn (Zea mays L.)', *Food Chemistry*, 100(3), pp. 956–963. doi:10.1016/j.foodchem.2005.11.004
 - Reyes García, M., Gómez-Sánchez Prieto, I. and Espinoza Barrientos, C. (2017) *Tablas peruanas de composición de alimentos*. 10th edn. Lima: Ministerio de Salud, Instituto Nacional de Salud.
+- Rifqi, M.S. and Chasani, A.R. (2024) 'Diversity and phenetic relationship of mountain papaya (Vasconcellea pubescens) in Dieng Plateau based on morphological marker', *Journal of Tropical Biodiversity and Biotechnology*, 9(2), article 88061. doi:10.22146/jtbb.88061
 - Rodríguez-Fernández, J.I. and Calle Peralta, J.L. (2024) 'Curculionidos asociados al majo (Oenocarpus bataua) y asaí (Euterpe precatoria) en el norte de La Paz, Bolivia', *CIBUM Scientia*. doi:10.53287/vevv4969cq36d
 - Romero-Condori, G., Cuba-Cueva, N., Nova-Pinedo, M. and Mamani-Sánchez, B. (2020) 'Influencia de las fases lunares en el injerto de mandarina criolla' *[full title not checked]*, *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 7(1), pp. 40–47. Available at: <https://riiarn.umsa.bo/index.php/RIIARn/article/download/142/124/403>
 - Wang, S. and Zhu, F. (2019) 'Chemical composition and health effects of maca (Lepidium meyenii)', *Food Chemistry*, 288, pp. 422–443. doi:10.1016/j.foodchem.2019.02.071
