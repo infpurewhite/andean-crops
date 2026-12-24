@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, ten curation records and one scope decision:
+This document records two audits, eleven curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -15,8 +15,9 @@ This document records two audits, ten curation records and one scope decision:
 11. [Vitamin A, thiamine, riboflavin and niacin](#curation-of-vitamin-a-thiamine-riboflavin-and-niacin) (21 December 2026), added in version 0.15.0.
 12. [Huacatay, paico, mountain papaya, pea and grape](#curation-of-huacatay-paico-mountain-papaya-pea-and-grape) (23 December 2026), added in version 0.16.0.
 13. [Tomato, onion, garlic, carrot and mango](#curation-of-tomato-onion-garlic-carrot-and-mango) (24 December 2026), added in version 0.17.0.
+14. [Barley, taro, fig and quince](#curation-of-barley-taro-fig-and-quince) (24 December 2026), added in version 0.18.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all thirteen.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fourteen.
 
 ## Audit of the version 0.1 dataset
 
@@ -417,6 +418,29 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 7. **Species and names.** The tables give common names only; the species were assigned by the curator *[curator knowledge]* and not checked against Plants of the World Online (backlog item 7).
 8. **Photographs.** Rejected: `File:Bright red tomato and cross section.jpg` and `File:Mango and cross sections.jpg` (licensed only under GFDL 1.2 or a non-commercial licence).
 
+## Curation of barley, taro, fig and quince
+
+**Date:** 24 December 2026
+**Scope:** four foods (60 values) added in version 0.18.0 by a scheduled curation run.
+**Method:** as for version 0.16.0: the same PDF of the Peruvian tables, two independent extractions that agree in all 22 columns, and two control rows (soursop, C 22; cassava, U 36) that equal the existing records. Photographs were taken from Wikimedia Commons, viewed, resized to 720 px and converted to WebP; author and licence were read from each file's description page.
+
+| Crop | Species | Composition | Photograph |
+|---|---|---|---|
+| Barley | *Hordeum vulgare* L. (Poaceae) | A 12, 'Cebada con cáscara' | `File:Barley Seeds with Husk.jpg`, Sanjay Acharya, CC BY-SA 4.0 |
+| Taro | *Colocasia esculenta* (L.) Schott (Araceae) | U 28, 'Pituca o taro' | `File:Taro Root, Eddoe or Colocasia Esculenta.jpg`, စာကလေး, CC0 1.0 |
+| Fig | *Ficus carica* L. (Moraceae) | C 27, 'Higo negro' | `File:Figs (Closeup).jpeg`, Dmitri Popov, CC BY-SA 3.0 |
+| Quince | *Cydonia oblonga* Mill. (Rosaceae) | C 47, 'Membrillo' | `File:Quinces (22282176435).jpg`, madras91, CC BY 2.0 |
+
+### Decisions
+
+1. **Scope.** No further native candidate qualified. The four crops are introduced and rest on the 0.14.0 scope decision, not yet confirmed by the maintainer (backlog item 16). Sixteen of the 71 crops have now been added on that basis.
+2. **Four, not five.** Wheat, banana, grapefruit and beetroot were checked and not added (see [candidates not added](#candidates-not-added)); no weaker candidate was used to reach five.
+3. **Taro reconsidered.** It was rejected in 0.9.0 as an Asian crop outside the scope; the 0.14.0 decision admits such crops.
+4. **Choice of row.** Barley is the grain with husk (A 12), the least processed row; it is not the form usually eaten, and the processed rows are named in the food note. Fig is the only fresh fig row.
+5. **Importance.** The crops were chosen as crops of the highlands, valleys and Yungas *[curator knowledge]*; no source on their cultivation in Bolivia could be opened (backlog item 14).
+6. **Energy check.** All four are flagged for review. With fibre counted at 0 kcal/g, their energies lie 3 % (barley), 6 % (taro), 10 % (fig) and 11 % (quince) below the general-factor recalculation, within the range documented for these tables.
+7. **Species and names.** The tables give common names only; the species were assigned by the curator *[curator knowledge]* and not checked against Plants of the World Online (backlog item 7).
+
 ## Curation backlog
 
 In priority order:
@@ -435,7 +459,7 @@ In priority order:
 11. ~~Add photographs for the five crops added in 0.4.0.~~ Done in 0.11.0 for these and the six crops added later without one (see the [curation record](#curation-of-photographs-for-eleven-crops)). Earlier note: Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment. Passion fruit, added in 0.8.0, and the five foods added in 0.9.0 also have no photographs.
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
 13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Fill asaí and achachairú from a documented source.
-14. **Sources for occurrence in Bolivia** of cassava, majo, peach palm, passion fruit, soursop, pineapple, caimito, huito, guava, cashew apple, huacatay, paico, mountain papaya, pea, grape, tomato, onion, garlic, carrot and mango, and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
+14. **Sources for occurrence in Bolivia** of cassava, majo, peach palm, passion fruit, soursop, pineapple, caimito, huito, guava, cashew apple, huacatay, paico, mountain papaya, pea, grape, tomato, onion, garlic, carrot, mango, barley, taro, fig and quince, and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
 15. **Caimito niacin (C 8).** The page, rechecked in 0.15.0, prints 24.00 mg, which is implausible for a fresh fruit (see the 0.9.0 curation record, decision 4, and the [vitamin curation record](#curation-of-vitamin-a-thiamine-riboflavin-and-niacin), decision 3). Ask the Instituto Nacional de Salud whether it is a misprint.
 16. **Scope of introduced crops.** Confirm or reverse the reading of the maintainer's instruction in the [0.14.0 curation record](#curation-of-broad-bean-mandarin-sweet-orange-avocado-and-papaya), decision 1, and update the scheduled run's instructions to match.
 17. **Paico vitamin A (B 65).** The tables print 3 µg RE, against 506 µg for paico leaves (B 115). Ask the Instituto Nacional de Salud whether it is a misprint.
@@ -497,6 +521,10 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Muña | Peruvian tables, B 59 (dried) | The name covers several *Minthostachys* species; the tables give no species (version 0.16.0). |
 | Mastuerzo leaves | Peruvian tables, B 57 | The name may denote *Tropaeolum majus* or a *Lepidium* species; the tables give no species (version 0.16.0). |
 | Ají charapita | Peruvian tables, B 90 | Assigned to *Capsicum chinense* or *C. frutescens* by different authors *[curator knowledge]*; no source on its use in Bolivia was found (version 0.16.0). |
+| Wheat, trigo | Peruvian tables, A 73 | The name may denote bread wheat (*Triticum aestivum*) or durum wheat (*T. durum*); the tables give no species (version 0.18.0). |
+| Banana, plátano de seda | Peruvian tables, C 71 | Search results conflict on whether *seda* is an AAA (*Musa acuminata*) or an AAB clone, and none could be opened, so the species cannot be assigned (version 0.18.0). |
+| Grapefruit, toronja | Peruvian tables, C 87 | The name may denote *Citrus* × *paradisi* or *C. maxima* *[curator knowledge]*; the tables give no species (version 0.18.0). |
+| Beetroot, betarraga | Peruvian tables, U 31 | The row prints 51.78 mg vitamin C, which appears too high for beetroot *[curator knowledge]*; confirm before entry (version 0.18.0). |
 
 ## References
 

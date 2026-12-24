@@ -1,10 +1,10 @@
 # Methodology
 
-This document specifies how the dataset is structured, how values are expressed and checked, and what the verification levels mean. It applies to dataset version 0.17.0.
+This document specifies how the dataset is structured, how values are expressed and checked, and what the verification levels mean. It applies to dataset version 0.18.0.
 
 ## 1. Scope and unit of observation
 
-The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.17.0 covers 67 crops in eight crop groups and two natural regions. 65 crops have composition values, 54 from the Peruvian national food composition tables and eleven from USDA SR Legacy (Section 6.1); two are pending (Section 6.4).
+The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.18.0 covers 71 crops in eight crop groups and two natural regions. 69 crops have composition values, 58 from the Peruvian national food composition tables and eleven from USDA SR Legacy (Section 6.1); two are pending (Section 6.4).
 
 The scope is crops of the Andes and, since version 0.7.0, Amazonian foods eaten in Bolivia. Each record states its natural region (`andes` or `amazonia`). Camu-camu and sacha inchi, added in version 0.4.0, are Amazonian crops and are listed under `amazonia`; prickly pear was domesticated in Mexico, and cushuro is a cyanobacterium collected from the wild (see the [data audit](data-audit.md#audit-of-the-pull-request-2-dataset)). The eight Amazonian foods added in version 0.7.0 are described in the [data audit](data-audit.md#curation-of-amazonian-foods-eaten-in-bolivia). Passion fruit, added in version 0.8.0 at the maintainer's request, is listed under `amazonia` as a lowland fruit; no source on its use in Bolivia is cited yet (see the [data audit](data-audit.md#curation-of-passion-fruit)). Version 0.9.0 added sweet potato, listed under `andes`, and soursop, pineapple, caimito and huito, listed under `amazonia` as lowland fruits; no source on the use of these four in Bolivia is cited yet (see the [data audit](data-audit.md#curation-of-sweet-potato-soursop-pineapple-caimito-and-huito)). Version 0.10.0 added guava and cashew apple, listed under `amazonia` as lowland fruits, also without a cited source on their use in Bolivia (see the [data audit](data-audit.md#curation-of-guava-and-cashew-apple)).
 
@@ -17,6 +17,8 @@ A record describes the food in the state given by its source, which is not neces
 Version 0.16.0 added three native foods, huacatay (*Tagetes minuta*), paico (*Dysphania ambrosioides*) and mountain papaya (*Vasconcellea pubescens*), and, because no other native candidate qualified in that run, two Old World crops of the valleys, pea (*Pisum sativum*) and grape (*Vitis vinifera*) (see the [data audit](data-audit.md#curation-of-huacatay-paico-mountain-papaya-pea-and-grape)).
 
 Version 0.17.0 added five introduced crops, tomato (*Solanum lycopersicum*), onion (*Allium cepa*), garlic (*Allium sativum*), carrot (*Daucus carota*) and mango (*Mangifera indica*), because no further native candidate qualified (see the [data audit](data-audit.md#curation-of-tomato-onion-garlic-carrot-and-mango)).
+
+Version 0.18.0 added four introduced crops on the same basis: barley (*Hordeum vulgare*), taro (*Colocasia esculenta*), fig (*Ficus carica*) and quince (*Cydonia oblonga*) (see the [data audit](data-audit.md#curation-of-barley-taro-fig-and-quince)).
 
 ## 2. Data model
 
@@ -134,6 +136,8 @@ In version 0.16.0, five records were entered from the same PDF of the Peruvian t
 
 In version 0.17.0, five records were entered from the same PDF by the same two methods on 24 December 2026: tomato (B 79), onion (B 29), garlic (B 13), carrot (B 85) and mango (C 41). The two extractions agree in all 22 columns for the five rows and for the two control rows (soursop, C 22; caigua, B 22), which equal the existing records. Every proximate sum is 100.0 g, and available carbohydrate plus fibre equals total carbohydrate within 0.1 g.
 
+In version 0.18.0, four records were entered from the same PDF by the same two methods on 24 December 2026: barley (A 12), taro (U 28), fig (C 27) and quince (C 47). The two extractions agree in all 22 columns for the four rows and for the two control rows (soursop, C 22; cassava, U 36), which equal the existing records. Every proximate sum is 100.0 g, and available carbohydrate plus fibre equals total carbohydrate.
+
 In version 0.4.0 the nine USDA-derived records were compared value by value with the primary records retrieved from the FoodData Central API on 28 November 2026, and all their values are `verified`. All 66 values that version 0.3.0 had `corroborated` against secondary copies agreed with the primary records; five had been stored rounded (common-bean protein and fat; cherimoya water, protein and total carbohydrate) and are now given at source precision. The same records supplied 30 further values: zinc and vitamin C, and the water, ash, fat, fibre, calcium and iron values that version 0.3.0 had left out because secondary copies disagreed or did not report them. Components missing from a primary record (vitamin C for quinoa; fibre and zinc for groundcherries) are left empty. Where the source records zero vitamin C without analytical data, or assumes zero, the value carries a note saying so.
 
 In version 0.3.0, before the API could be used, values were `corroborated` against secondary copies of the records found by web search (13 November 2026).
@@ -153,7 +157,7 @@ In version 0.3.0, before the API could be used, values were `corroborated` again
 
 ### 6.4 Pending composition
 
-A crop is listed with `composition.status: "pending"` when no documented source could be accessed. Two crops are pending in version 0.17.0: asaí (*Euterpe precatoria*) and achachairú (*Garcinia humilis*). A pending crop's card shows the crop, its food state and a photograph, but no values. Validation rejects pending records that carry values. No value is ever estimated, copied from a product label or taken from memory to fill a gap.
+A crop is listed with `composition.status: "pending"` when no documented source could be accessed. Two crops are pending in version 0.18.0: asaí (*Euterpe precatoria*) and achachairú (*Garcinia humilis*). A pending crop's card shows the crop, its food state and a photograph, but no values. Validation rejects pending records that carry values. No value is ever estimated, copied from a product label or taken from memory to fill a gap.
 
 ### 6.5 Photographs
 
@@ -170,7 +174,7 @@ Names are binomials with author abbreviations; plant families follow APG IV (for
 ## 9. Threats to validity and limitations
 
 - **Source validity.** Every value traces to a primary source record. The Peruvian tables compile data accumulated over many editions; analytical dates, sample sizes and laboratories are not given per value. Sources can disagree widely: for dried cushuro the tables give 83.6 mg iron per 100 g, a study of colonies from Moquegua 4.8 mg (see the note on that crop).
-- **Scope.** Cushuro falls outside a strict definition of a crop, and prickly pear is an introduced crop (Section 1). From version 0.14.0, broad bean, mandarin, sweet orange, avocado, papaya from version 0.16.0, pea and grape, and from version 0.17.0, tomato, onion, garlic, carrot and mango are included as important crops of the Yungas and valleys although they are not Andean domesticates; the region filter lists them under the Andes. The region field lists each crop under one region, although several (for example peanut, cassava and cacao) are grown in both. Passion fruit, soursop, pineapple, caimito, huito, guava and cashew apple are listed under Amazonia as lowland fruits, without a cited source on their use in Bolivia; sweet potato is listed under the Andes, although it is also grown in the lowlands.
+- **Scope.** Cushuro falls outside a strict definition of a crop, and prickly pear is an introduced crop (Section 1). From version 0.14.0, broad bean, mandarin, sweet orange, avocado, papaya from version 0.16.0, pea and grape, from version 0.17.0, tomato, onion, garlic, carrot and mango, and from version 0.18.0, barley, taro, fig and quince are included as important crops of the Yungas and valleys although they are not Andean domesticates; the region filter lists them under the Andes. The region field lists each crop under one region, although several (for example peanut, cassava and cacao) are grown in both. Passion fruit, soursop, pineapple, caimito, huito, guava and cashew apple are listed under Amazonia as lowland fruits, without a cited source on their use in Bolivia; sweet potato is listed under the Andes, although it is also grown in the lowlands.
 - **Coverage.** USDA SR Legacy describes market foods (for example cranberry-type beans or unspecified potato cultivars), which may differ from Andean landraces; its passion-fruit record describes the purple form. Some USDA records do not report every component (Section 6.1).
 - **Construct validity.** Composition per 100 g of raw or dried food is not nutritional value as eaten. Processing (debittering, washing, sun exposure, cooking), edible-portion definitions and bioavailability (for example, iron with phytate, or calcium with oxalate) all intervene.
 - **Variability.** Single values hide variation between genotypes, growing environments and seasons. No ranges, sample sizes or uncertainty estimates are available yet.

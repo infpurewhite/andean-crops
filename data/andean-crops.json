@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.17.0",
+    "version": "0.18.0",
     "date": "2026-12-24",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -1855,6 +1855,114 @@
       }
     },
     {
+      "id": "barley",
+      "names": {
+        "common": "Barley",
+        "es": "Cebada",
+        "alternative": [
+          "cebada"
+        ]
+      },
+      "taxon": {
+        "genus": "Hordeum",
+        "species": "vulgare",
+        "authority": "L.",
+        "family": "Poaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "cereal",
+      "region": "andes",
+      "edible_part": "seed",
+      "food": {
+        "description": "Grain, dry, with husk",
+        "condition": "dry",
+        "note": "The same tables also list pearled barley (A 17 and A 18), peeled barley for mote (A 15) and toasted barley flour (A 14, máchica)."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "A 12, 'Cebada con cáscara'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 284,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 9.7,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 8.4,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 2.0,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 77.5,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 17.3,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 2.4,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 61,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 4.58,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 2.78,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 54,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.24,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.08,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 7.86,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          }
+        }
+      },
+      "notes": [],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/barley.webp",
+        "alt": "Pile of barley grains with their husks",
+        "width": 720,
+        "height": 714,
+        "credit": {
+          "title": "File:Barley Seeds with Husk.jpg",
+          "author": "Sanjay Acharya",
+          "licence": "CC BY-SA 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Barley_Seeds_with_Husk.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
       "id": "mashua",
       "names": {
         "common": "Mashua",
@@ -2917,6 +3025,117 @@
           "licence": "CC BY-SA 4.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Ipomoea_batatas_-_Tubers.jpg",
           "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
+      "id": "taro",
+      "names": {
+        "common": "Taro",
+        "es": "Pituca",
+        "alternative_en": [
+          "eddoe"
+        ],
+        "alternative": [
+          "pituca",
+          "taro"
+        ]
+      },
+      "taxon": {
+        "genus": "Colocasia",
+        "species": "esculenta",
+        "authority": "(L.) Schott",
+        "family": "Araceae",
+        "note": "An Asian crop introduced to South America after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "root_tuber",
+      "region": "andes",
+      "edible_part": "tuber",
+      "food": {
+        "description": "Corm, fresh",
+        "condition": "fresh",
+        "note": "The same tables also list taro flour (U 29)."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "U 28, 'Pituca o taro'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 82,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 73.7,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 1.6,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.5,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 23.2,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 4.1,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 1.0,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 50,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 1.2,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.23,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 4,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.03,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.06,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.72,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 4.4,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/taro.webp",
+        "alt": "Whole unpeeled taro corms of different sizes",
+        "width": 720,
+        "height": 531,
+        "credit": {
+          "title": "File:Taro Root, Eddoe or Colocasia Esculenta.jpg",
+          "author": "စာကလေး",
+          "licence": "CC0 1.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Taro_Root,_Eddoe_or_Colocasia_Esculenta.jpg",
+          "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       }
     },
@@ -7177,6 +7396,222 @@
           "licence": "CC BY-SA 4.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg",
           "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
+      "id": "fig",
+      "names": {
+        "common": "Fig",
+        "es": "Higo",
+        "alternative_en": [
+          "common fig"
+        ],
+        "alternative": [
+          "higo negro"
+        ]
+      },
+      "taxon": {
+        "genus": "Ficus",
+        "species": "carica",
+        "authority": "L.",
+        "family": "Moraceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "fruit",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Black figs, fresh",
+        "condition": "fresh",
+        "note": "The same tables also list dried figs (C 28)."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "C 27, 'Higo negro'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 65,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 78.0,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.9,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 19.9,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 2.9,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 1.1,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 58,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.8,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.15,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 7,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.05,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.52,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 2.9,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/fig.webp",
+        "alt": "Ripe purple figs at a market",
+        "width": 720,
+        "height": 480,
+        "credit": {
+          "title": "File:Figs (Closeup).jpeg",
+          "author": "Dmitri Popov",
+          "licence": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Figs_%28Closeup%29.jpeg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      }
+    },
+    {
+      "id": "quince",
+      "names": {
+        "common": "Quince",
+        "es": "Membrillo",
+        "alternative": [
+          "membrillo"
+        ]
+      },
+      "taxon": {
+        "genus": "Cydonia",
+        "species": "oblonga",
+        "authority": "Mill.",
+        "family": "Rosaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "fruit",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, fresh",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "C 47, 'Membrillo'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 36,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 86.9,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.3,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 11.5,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 1.9,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 1.2,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 9,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.7,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 2,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.02,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.07,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.23,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 12.5,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/quince.webp",
+        "alt": "Ripe yellow quinces in a glass bowl",
+        "width": 720,
+        "height": 482,
+        "credit": {
+          "title": "File:Quinces (22282176435).jpg",
+          "author": "madras91",
+          "licence": "CC BY 2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Quinces_%2822282176435%29.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by/2.0/"
         }
       }
     },

@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.18.0] – 2026-12-24
+
+### Added
+
+- Four introduced crops from the *Tablas peruanas de composición de alimentos* (11th edn, 2023), listed under the Andes under the scope decision of version 0.14.0, with 60 values, all verified against the table rows: barley (*Hordeum vulgare*, cebada, A 12), taro (*Colocasia esculenta*, pituca, U 28), fig (*Ficus carica*, higo negro, C 27) and quince (*Cydonia oblonga*, membrillo, C 47). See the [curation record](docs/data-audit.md#curation-of-barley-taro-fig-and-quince).
+- Photographs from Wikimedia Commons for all four and Spanish translations of all new text.
+
 ## [0.17.0] – 2026-12-24
 
 ### Added
