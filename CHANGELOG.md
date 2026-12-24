@@ -9,6 +9,10 @@ All notable changes are documented here. The format follows [Keep a Changelog](h
 - Five foods from the *Tablas peruanas de composición de alimentos* (11th edn, 2023) with 71 values, all verified against the table rows. Two are native Amazonian foods recorded in Bolivia, listed under `amazonia`: annatto (*Bixa orellana*, achiote, L 1) and cocona (*Solanum sessiliflorum*, C 16). Three are included under the scope decision of version 0.14.0 and listed under `andes`: oats (*Avena sativa*, A 7), cowpea (*Vigna unguiculata*, T 20) and cucumber (*Cucumis sativus*, B 67). See the [curation record](docs/data-audit.md#curation-of-annatto-cocona-oats-cowpea-and-cucumber).
 - Photographs from Wikimedia Commons for all five, four references whose cited passages were read in the full text, and Spanish translations of all new text.
 
+### Changed
+
+- Data audit: backlog item 16 is closed. The maintainer confirmed on 24 December 2026 that non-native crops stay in scope (decision of version 0.14.0).
+
 ## [0.20.0] – 2026-12-24
 
 ### Added
