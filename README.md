@@ -1,6 +1,6 @@
 # Andean Crops Nutrient Composition Explorer
 
-A curated, machine-readable dataset and a static web explorer for the proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of 76 crops: crops of the Andes and neighbouring regions of Peru, important crops of the Bolivian Yungas and inter-Andean valleys, and Amazonian foods eaten in Bolivia. Every value records the state of the food, its source and how far it has been verified. Plausibility checks run in the browser and in continuous integration. The interface is available in English and Spanish.
+A curated, machine-readable dataset and a static web explorer for the proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of 81 crops: crops of the Andes and neighbouring regions of Peru, important crops of the Bolivian Yungas and inter-Andean valleys, and Amazonian foods eaten in Bolivia. Every value records the state of the food, its source and how far it has been verified. Plausibility checks run in the browser and in continuous integration. The interface is available in English and Spanish.
 
 **Live:** <https://anniececy.com/andean-crops/> (a copy made with `npm run site:copy`; `SOURCE.txt` there records the source commit).
 
@@ -15,17 +15,17 @@ The project follows food-composition conventions (FAO/INFOODS component identifi
 - **Supports search, filters (crop group, region and source status), sorting, card and table views, and shareable URLs.** The region filter separates Andean crops from Amazonian foods. Search ignores diacritics, so "canihua" finds Cañihua.
 - **Works in English and Spanish, one language at a time.** The EN/ES switch (or `?lang=es` in the URL) gives a complete Spanish version: interface, crop names, notes, methods, flags, food descriptions and photo descriptions. Each version shows only its own language, apart from names that are cited as published (titles of works, authors, file names) and local crop names, which are labelled as such. The choice is remembered.
 
-## Data status (version 0.19.0)
+## Data status (version 0.20.0)
 
-The dataset covers 76 crops: 59 listed under the Andes and 17 under Amazonia. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
+The dataset covers 81 crops: 64 listed under the Andes and 17 under Amazonia. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
 
 | Status | Crops | Values |
 |---|---|---|
-| **Peruvian national food composition tables** (Instituto Nacional de Salud, 11th edn, 2023; each record cites its table code) | Cañihua, tarwi, maca, purple corn, mashua, oca, ulluco, yacón, arracacha, achira, chuño, sweet potato, ñuña, sacha inchi, lúcuma, tree tomato, pepino dulce, sweet granadilla, banana passionfruit, camu-camu, prickly pear, pacay, Andean blackberry (proxy), ají amarillo, rocoto, caigua, huacatay, paico, mountain papaya, loche squash, cushuro; crops of the Yungas and valleys introduced after 1492 or domesticated outside the Andes: broad bean, mandarin, sweet orange, avocado, papaya, pea, grape, tomato, onion, garlic, carrot, mango, barley, taro, fig, quince, strawberry, chickpea; Amazonian foods eaten in Bolivia: Brazil nut, cacao, cassava, aguaje, majo, peach palm, soursop, pineapple, caimito, huito, guava, cashew apple | 842 |
+| **Peruvian national food composition tables** (Instituto Nacional de Salud, 11th edn, 2023; each record cites its table code) | Cañihua, tarwi, maca, purple corn, mashua, oca, ulluco, yacón, arracacha, achira, chuño, sweet potato, ñuña, sacha inchi, lúcuma, tree tomato, pepino dulce, sweet granadilla, banana passionfruit, camu-camu, prickly pear, pacay, Andean blackberry (proxy), ají amarillo, rocoto, caigua, huacatay, paico, mountain papaya, loche squash, sanky, cushuro; crops of the Yungas and valleys introduced after 1492, domesticated outside the Andes or of unknown origin: broad bean, mandarin, sweet orange, avocado, papaya, pea, grape, tomato, onion, garlic, carrot, mango, barley, taro, fig, quince, strawberry, chickpea, fig-leaf gourd, giant granadilla, lettuce, watermelon; Amazonian foods eaten in Bolivia: Brazil nut, cacao, cassava, aguaje, majo, peach palm, soursop, pineapple, caimito, huito, guava, cashew apple | 910 |
 | **USDA SR Legacy** (checked against the primary FoodData Central records) | Quinoa, kiwicha (proxy), potato, lima bean, common bean, peanut, cape gooseberry (proxy), cherimoya, naranjilla, passion fruit, Andean elderberry (proxy), zapallo (hubbard squash), walusa | 192 |
 | **Pending** (no composition record could be accessed) | Asaí, achachairú | – |
 
-All 1034 values are `verified` against their primary source record.
+All 1102 values are `verified` against their primary source record.
 
 Components a source does not report are left empty. The [methodology](docs/methodology.md) (Section 6.1) explains how each source was used, and the [data audit](docs/data-audit.md) lists the remaining curation backlog. The energy check flags several foods from the Peruvian tables for review because the tables count no energy from fibre; this is a difference in convention, not an error.
 
@@ -80,6 +80,10 @@ Four more introduced crops were added from the Peruvian tables, each with a phot
 ### Zapallo, loche squash, walusa, strawberry and chickpea (version 0.19.0)
 
 Three native crops (zapallo and walusa from USDA SR Legacy, loche squash from the Peruvian tables) and two introduced ones (strawberry and chickpea, Peruvian tables) were added, each with a photograph. The zapallo values describe hubbard squash sold in the United States, not an Andean variety. Pitanga was checked and not added ([data audit](docs/data-audit.md#curation-of-zapallo-loche-squash-walusa-strawberry-and-chickpea)).
+
+### Sanky, fig-leaf gourd, giant granadilla, lettuce and watermelon (version 0.20.0)
+
+One native Andean cactus fruit (sanky) and four crops included under the 0.14.0 scope decision were added from the Peruvian tables, each with a photograph. Sanky, fig-leaf gourd and giant granadilla had been rejected earlier for reasons that no longer apply. White cabbage was checked and not added ([data audit](docs/data-audit.md#curation-of-sanky-fig-leaf-gourd-giant-granadilla-lettuce-and-watermelon)).
 
 ## Quick start
 

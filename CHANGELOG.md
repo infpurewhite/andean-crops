@@ -2,6 +2,17 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.20.0] – 2026-12-24
+
+### Added
+
+- Five foods from the *Tablas peruanas de composición de alimentos* (11th edn, 2023), listed under the Andes, with 68 values, all verified against the table rows. One is native: sanky (*Corryocactus brevistylus*, sancayo, C 140). Four are included under the scope decision of version 0.14.0: fig-leaf gourd (*Cucurbita ficifolia*, lacayote, B 40), giant granadilla (*Passiflora quadrangularis*, tumbo costeño, C 88), lettuce (*Lactuca sativa*, B 55) and watermelon (*Citrullus lanatus*, C 83). See the [curation record](docs/data-audit.md#curation-of-sanky-fig-leaf-gourd-giant-granadilla-lettuce-and-watermelon).
+- Photographs from Wikimedia Commons for all five, two references compared with their abstracts, and Spanish translations of all new text.
+
+### Fixed
+
+- Methodology, Section 1: the number of crops with USDA values was not updated in 0.19.0 (eleven instead of thirteen).
+
 ## [0.19.0] – 2026-12-24
 
 ### Added

@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.19.0",
+    "version": "0.20.0",
     "date": "2026-12-24",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -1220,6 +1220,68 @@
       "volume": "45",
       "pages": "1006–1013",
       "doi": "10.21273/HORTSCI.45.7.1006",
+      "record_check": "crossref"
+    },
+    {
+      "id": "rojas-2018",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Rojas",
+          "given": "T."
+        },
+        {
+          "family": "Gómez",
+          "given": "S."
+        },
+        {
+          "family": "Fuentes Campos",
+          "given": "M.E."
+        },
+        {
+          "family": "Contreras-López",
+          "given": "E."
+        },
+        {
+          "family": "Muñoz Jáuregui",
+          "given": "A.M."
+        }
+      ],
+      "year": 2018,
+      "title": "Extracción asistida por ultrasonido de compuestos fenólicos de la cáscara de sanky (Corryocactus brevistylus)",
+      "container": "Revista de la Sociedad Química del Perú",
+      "volume": "85",
+      "pages": "258–267",
+      "doi": "10.37761/rsqp.v85i2.82",
+      "record_check": "crossref"
+    },
+    {
+      "id": "moreno-quiroga-2023",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Moreno-Quiroga",
+          "given": "G."
+        },
+        {
+          "family": "Alba-Jiménez",
+          "given": "J.E."
+        },
+        {
+          "family": "Aquino-Bolaños",
+          "given": "E.N."
+        },
+        {
+          "family": "Chávez-Servia",
+          "given": "J.L."
+        }
+      ],
+      "year": 2023,
+      "title": "Phenolic compounds and antioxidant activity in Cucurbita ficifolia fruits, an underrated fruit",
+      "container": "Frontiers in Nutrition",
+      "volume": "9",
+      "pages": "1029826",
+      "doi": "10.3389/fnut.2022.1029826",
       "record_check": "crossref"
     }
   ],
@@ -5250,6 +5312,111 @@
       }
     },
     {
+      "id": "giant-granadilla",
+      "names": {
+        "common": "Giant granadilla",
+        "es": "Tumbo costeño",
+        "alternative_en": [
+          "badea"
+        ],
+        "alternative": [
+          "badea",
+          "tumbo costeño",
+          "tumbo gigante"
+        ]
+      },
+      "taxon": {
+        "genus": "Passiflora",
+        "species": "quadrangularis",
+        "authority": "L.",
+        "family": "Passifloraceae",
+        "note": "Probably from tropical America, but its place of domestication is not established; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "fruit",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, fresh",
+        "condition": "fresh",
+        "note": "Not the same fruit as the banana passionfruit (Passiflora tripartita), which is also called tumbo."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "C 88, 'Tumbo costeño'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 22,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 93.3,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.4,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "carbohydrate_total": {
+            "value": 5.8,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.5,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 11,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.4,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 6,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.01,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.47,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 34.4,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/giant-granadilla.webp",
+        "alt": "Whole and halved giant granadilla showing the pulp around the seeds",
+        "width": 720,
+        "height": 611,
+        "credit": {
+          "title": "File:Badea.jpg",
+          "author": "Fibonacci",
+          "licence": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Badea.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      }
+    },
+    {
       "id": "naranjilla",
       "names": {
         "common": "Naranjilla",
@@ -6650,6 +6817,102 @@
       }
     },
     {
+      "id": "sancayo",
+      "names": {
+        "common": "Sanky",
+        "es": "Sancayo",
+        "alternative": [
+          "sancayo",
+          "sanky"
+        ]
+      },
+      "taxon": {
+        "genus": "Corryocactus",
+        "species": "brevistylus",
+        "authority": "(K.Schum. ex Vaupel) Britton & Rose",
+        "family": "Cactaceae"
+      },
+      "crop_group": "fruit",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, fresh",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "C 140, 'Sancayo'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 17,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 94.0,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.8,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.6,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 4.0,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 1.3,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.7,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.16,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "vitamin_c": {
+            "value": 53.84,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "The plant is a cactus that grows in the Andes of Peru, where local communities eat its fruit.",
+          "refs": [
+            "rojas-2018"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/sancayo.webp",
+        "alt": "Cut sanky fruit showing white pulp with small black seeds",
+        "width": 720,
+        "height": 564,
+        "credit": {
+          "title": "File:Sankyinte.jpg",
+          "author": "Perunatural",
+          "licence": "CC BY-SA 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Sankyinte.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
       "id": "pacay",
       "names": {
         "common": "Pacay",
@@ -8045,6 +8308,112 @@
       }
     },
     {
+      "id": "watermelon",
+      "names": {
+        "common": "Watermelon",
+        "es": "Sandía",
+        "alternative": [
+          "sandía"
+        ]
+      },
+      "taxon": {
+        "genus": "Citrullus",
+        "species": "lanatus",
+        "authority": "(Thunb.) Matsum. & Nakai",
+        "family": "Cucurbitaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "fruit",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, fresh",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "C 83, 'Sandia'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 23,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 93.0,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.7,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 5.9,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 0.4,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.3,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 6,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.3,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 28,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.06,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.18,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 3.0,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/watermelon.webp",
+        "alt": "Whole and halved watermelons with red flesh and dark seeds",
+        "width": 720,
+        "height": 489,
+        "credit": {
+          "title": "File:Watermelons.jpg",
+          "author": "Steve Evans",
+          "licence": "CC BY 2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Watermelons.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      }
+    },
+    {
       "id": "aji-amarillo",
       "names": {
         "common": "Ají amarillo",
@@ -8570,6 +8939,127 @@
           "author": "Tiia Monto",
           "licence": "CC BY-SA 4.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Butternut_squash.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
+      "id": "lacayote",
+      "names": {
+        "common": "Fig-leaf gourd",
+        "es": "Lacayote",
+        "alternative_en": [
+          "Malabar gourd"
+        ],
+        "alternative": [
+          "lacayote",
+          "chiclayo",
+          "cayote",
+          "alcayota"
+        ]
+      },
+      "taxon": {
+        "genus": "Cucurbita",
+        "species": "ficifolia",
+        "authority": "Bouché",
+        "family": "Cucurbitaceae",
+        "note": "Domesticated in Mesoamerica, not in the Andes; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, fresh",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "B 40, 'Chiclayo, calabaza'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 16,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 93.2,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.6,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 5.6,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 1.7,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.5,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 13,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.2,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.74,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 3,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.08,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.05,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.19,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 3.7,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Native to Mesoamerica; today it is grown in temperate zones from Mexico to South America.",
+          "refs": [
+            "moreno-quiroga-2023"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/lacayote.webp",
+        "alt": "Whole fig-leaf gourds, green with white markings, on the plant",
+        "width": 720,
+        "height": 540,
+        "credit": {
+          "title": "File:Гарбуз фіголистковий Cucurbita ficifolia - плоди.jpg",
+          "author": "Zenon Sych",
+          "licence": "CC BY-SA 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D1%80%D0%B1%D1%83%D0%B7_%D1%84%D1%96%D0%B3%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BA%D0%BE%D0%B2%D0%B8%D0%B9_Cucurbita_ficifolia_-_%D0%BF%D0%BB%D0%BE%D0%B4%D0%B8.jpg",
           "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       }
@@ -9243,6 +9733,113 @@
           "licence": "CC0 1.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Carrot_bunches.jpg",
           "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      }
+    },
+    {
+      "id": "lettuce",
+      "names": {
+        "common": "Lettuce",
+        "es": "Lechuga",
+        "alternative": [
+          "lechuga"
+        ]
+      },
+      "taxon": {
+        "genus": "Lactuca",
+        "species": "sativa",
+        "authority": "L.",
+        "family": "Asteraceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "leaf",
+      "food": {
+        "description": "Round lettuce, leaves, fresh",
+        "condition": "fresh",
+        "note": "The same tables also list other types of lettuce (B 53, B 54, B 112 and B 128), with much less vitamin A in the iceberg type (B 53)."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "B 55, 'Lechuga redonda'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 8,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 95.7,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 1.3,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.2,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 2.1,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 1.3,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.7,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 47,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 1.0,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.18,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 370,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.06,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.05,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.48,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 7.4,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/lettuce.webp",
+        "alt": "Heads of butterhead lettuce growing in a field",
+        "width": 720,
+        "height": 444,
+        "credit": {
+          "title": "File:Lettuce (4988502260).jpg",
+          "author": "Dwight Sipler",
+          "licence": "CC BY 2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Lettuce_%284988502260%29.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by/2.0/"
         }
       }
     },
