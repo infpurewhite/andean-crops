@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.28.0",
+    "version": "0.29.0",
     "date": "2026-12-24",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -1632,6 +1632,36 @@
       "language": "es"
     },
     {
+      "id": "agrecol-2025",
+      "type": "report",
+      "authors": [
+        {
+          "literal": "Fundación AGRECOL Andes"
+        }
+      ],
+      "year": 2025,
+      "title": "Organizaciones económicas ecológicas de Seibas y Quinori brillan en la Feria de San Juan Bautista del municipio de Pasorapa",
+      "publisher": "Fundación AGRECOL Andes",
+      "url": "https://www.agrecolandes.org/organizaciones-economicas-ecologicas-de-seibas-y-quinori-brillan-en-la-feria-de-san-juan-bautista-del-municipio-de-pasorapa/",
+      "record_check": "indexed-record",
+      "language": "es"
+    },
+    {
+      "id": "agrecol-2022",
+      "type": "report",
+      "authors": [
+        {
+          "literal": "GreenMarked"
+        }
+      ],
+      "year": 2022,
+      "title": "Agroecología y arboricultura social para hacer frente a la crisis climática",
+      "publisher": "Fundación AGRECOL Andes",
+      "url": "https://www.agrecolandes.org/agroecologia-y-arboricultura-social-para-hacer-frente-a-la-crisis-climatica/",
+      "record_check": "indexed-record",
+      "language": "es"
+    },
+    {
       "id": "alem-2018",
       "type": "report",
       "authors": [
@@ -1662,6 +1692,48 @@
       "url": "https://www.agrecolandes.org/productores-y-consumidores-ecologicos-dos-caminos-por-encontrarse/",
       "record_check": "indexed-record",
       "language": "es"
+    },
+    {
+      "id": "larranaga-2017",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Larranaga",
+          "given": "N."
+        },
+        {
+          "family": "Albertazzi",
+          "given": "F.J."
+        },
+        {
+          "family": "Fontecha",
+          "given": "G."
+        },
+        {
+          "family": "Palmieri",
+          "given": "M."
+        },
+        {
+          "family": "Rainer",
+          "given": "H."
+        },
+        {
+          "family": "van Zonneveld",
+          "given": "M."
+        },
+        {
+          "family": "Hormaza",
+          "given": "J.I."
+        }
+      ],
+      "year": 2017,
+      "title": "A Mesoamerican origin of cherimoya (Annona cherimola Mill.): Implications for the conservation of plant genetic resources",
+      "container": "Molecular Ecology",
+      "volume": "26",
+      "issue": "16",
+      "pages": "4116–4130",
+      "doi": "10.1111/mec.14157",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -3265,7 +3337,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Offered by organic producers at the 2025 farm fair of Pasorapa, Cochabamba, Bolivia.",
+          "refs": [
+            "agrecol-2025"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/ulluco.webp",
@@ -3889,7 +3970,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Offered by organic producers at the 2025 farm fair of Pasorapa, Cochabamba, Bolivia.",
+          "refs": [
+            "agrecol-2025"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/sweet-potato.webp",
@@ -5875,7 +5965,24 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Trees of this species were given to farming communities around Cochabamba, Bolivia, to plant.",
+          "refs": [
+            "agrecol-2022"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "A genetic study of 1,765 accessions suggests that the crop arose in Mesoamerica, contrary to earlier reports; pre-Columbian cultures used it as food.",
+          "refs": [
+            "larranaga-2017"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/cherimoya.webp",
@@ -9118,6 +9225,126 @@
       }
     },
     {
+      "id": "lime",
+      "names": {
+        "common": "Lime",
+        "es": "Lima persa",
+        "alternative_en": [
+          "Persian lime"
+        ],
+        "alternative": [
+          "limón persa",
+          "lima de Tahití"
+        ]
+      },
+      "taxon": {
+        "genus": "Citrus",
+        "species": "latifolia",
+        "authority": "(Yu.Tanaka) Tanaka",
+        "family": "Rutaceae",
+        "note": "A hybrid of Asian citrus fruits, also written Citrus × latifolia, introduced to South America after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "fruit",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, fresh",
+        "condition": "fresh",
+        "note": "The source gives analytical data points only for water, zinc and vitamin C."
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 168155 (SR Legacy NDB 09159), 'Limes, raw'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 30,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 88.26,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.7,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.2,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 10.54,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 2.8,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.3,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 33,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.6,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.11,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 2,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.03,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.02,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.2,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 29.1,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Trees of this species were given to farming communities around Cochabamba, Bolivia, to plant.",
+          "refs": [
+            "agrecol-2022"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/lime.webp",
+        "alt": "Green Persian lime held in a hand",
+        "width": 720,
+        "height": 540,
+        "credit": {
+          "title": "File:Starr-130504-4383-Citrus latifolia-Tahitian lime fruit-Hawea Pl Olinda-Maui (25092330352).jpg",
+          "author": "Forest and Kim Starr",
+          "licence": "CC BY 3.0 US",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Starr-130504-4383-Citrus_latifolia-Tahitian_lime_fruit-Hawea_Pl_Olinda-Maui_%2825092330352%29.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by/3.0/us/"
+        }
+      }
+    },
+    {
       "id": "grapefruit",
       "names": {
         "common": "Grapefruit",
@@ -9233,6 +9460,127 @@
       }
     },
     {
+      "id": "pomelo",
+      "names": {
+        "common": "Pomelo",
+        "es": "Pampelmusa",
+        "alternative_en": [
+          "pummelo"
+        ],
+        "alternative": [
+          "pomelo",
+          "pummelo"
+        ]
+      },
+      "taxon": {
+        "genus": "Citrus",
+        "species": "maxima",
+        "authority": "(Burm.) Merr.",
+        "family": "Rutaceae",
+        "note": "An Asian crop introduced to South America after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "fruit",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, fresh",
+        "condition": "fresh",
+        "note": "The source gives no analytical data points for protein, fat, ash, fibre, thiamine, riboflavin and niacin."
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 167754 (SR Legacy NDB 09295), 'Pummelo, raw'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 38,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 89.1,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.76,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 9.62,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 1,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.48,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 4,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.11,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.08,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.034,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.027,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.22,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 61,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "The fruit is eaten as a remedy in San Pablo de Huacareta, in the valleys of Chuquisaca, Bolivia.",
+          "refs": [
+            "quiroga-2012"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/pomelo.webp",
+        "alt": "Whole pomelo with peeled segments",
+        "width": 720,
+        "height": 540,
+        "credit": {
+          "title": "File:Pomelo fruit.jpg",
+          "author": "Ivar Leidus",
+          "licence": "CC BY-SA 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pomelo_fruit.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
       "id": "avocado",
       "names": {
         "common": "Avocado",
@@ -9319,7 +9667,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Trees of this species were given to farming communities around Cochabamba, Bolivia, to plant.",
+          "refs": [
+            "agrecol-2022"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/avocado.webp",
@@ -11445,7 +11802,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Offered by organic producers at the 2025 farm fair of Pasorapa, Cochabamba, Bolivia.",
+          "refs": [
+            "agrecol-2025"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/caigua.webp",
@@ -13652,6 +14018,125 @@
           "author": "David Monniaux",
           "licence": "CC BY-SA 3.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Aniseed_p1160018.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      }
+    },
+    {
+      "id": "peppermint",
+      "names": {
+        "common": "Peppermint",
+        "es": "Menta",
+        "alternative_en": [
+          "mint"
+        ],
+        "alternative": [
+          "hierbabuena",
+          "hierba buena"
+        ]
+      },
+      "taxon": {
+        "genus": "Mentha",
+        "species": "piperita",
+        "authority": "L.",
+        "family": "Lamiaceae",
+        "note": "A hybrid of Old World mints, also written Mentha × piperita, introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "leaf",
+      "food": {
+        "description": "Leaves, raw",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 173474 (SR Legacy NDB 02064), 'Peppermint, fresh'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 70,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 78.65,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 3.75,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.94,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 14.89,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 8,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 1.76,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 243,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 5.08,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 1.11,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 212,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.082,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.266,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.706,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 31.8,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Recorded among the medicinal plants used in San Pablo de Huacareta, in the valleys of Chuquisaca, Bolivia.",
+          "refs": [
+            "quiroga-2012"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/peppermint.webp",
+        "alt": "Peppermint plants in a garden",
+        "width": 720,
+        "height": 479,
+        "credit": {
+          "title": "File:Mentha piperita - Pfefferminze.jpg",
+          "author": "Simon Eugster",
+          "licence": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Mentha_piperita_-_Pfefferminze.jpg",
           "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       }

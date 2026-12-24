@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.29.0] – 2026-12-24
+
+### Added
+
+- Three introduced crops from USDA SR Legacy with 45 values, all verified and included under the scope decision of version 0.14.0: lime (*Citrus* × *latifolia*, FDC ID 168155), pomelo (*Citrus maxima*, 167754) and peppermint (*Mentha* × *piperita*, 173474). Each has a photograph, a Bolivian source naming the species, and Spanish translations. See the [curation record](docs/data-audit.md#curation-of-lime-pomelo-and-peppermint).
+- A Bolivian source on five existing records: caigua, sweet potato, ulluco, avocado and cherimoya.
+- A note on cherimoya: a genetic study suggests a Mesoamerican origin.
+
 ## [0.28.0] – 2026-12-24
 
 ### Added
