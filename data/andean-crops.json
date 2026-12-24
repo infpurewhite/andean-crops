@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.20.0",
+    "version": "0.21.0",
     "date": "2026-12-24",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -1283,6 +1283,178 @@
       "pages": "1029826",
       "doi": "10.3389/fnut.2022.1029826",
       "record_check": "crossref"
+    },
+    {
+      "id": "vilar-2014",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Vilar",
+          "given": "D.A."
+        },
+        {
+          "family": "Vilar",
+          "given": "M.S.A."
+        },
+        {
+          "family": "Moura",
+          "given": "T.F.A.L."
+        },
+        {
+          "family": "Raffin",
+          "given": "F.N."
+        },
+        {
+          "family": "Oliveira",
+          "given": "M.R."
+        },
+        {
+          "family": "Franco",
+          "given": "C.F.O."
+        },
+        {
+          "family": "de Athayde-Filho",
+          "given": "P.F."
+        },
+        {
+          "family": "Diniz",
+          "given": "M.F.F.M."
+        },
+        {
+          "family": "Barbosa-Filho",
+          "given": "J.M."
+        }
+      ],
+      "year": 2014,
+      "title": "Traditional uses, chemical constituents, and biological activities of Bixa orellana L.: a review",
+      "container": "The Scientific World Journal",
+      "volume": "2014",
+      "pages": "857292",
+      "doi": "10.1155/2014/857292",
+      "record_check": "crossref"
+    },
+    {
+      "id": "paniagua-zambrana-2017-chacobo",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Paniagua-Zambrana",
+          "given": "N.Y."
+        },
+        {
+          "family": "Bussmann",
+          "given": "R.W."
+        },
+        {
+          "family": "Hart",
+          "given": "R.E."
+        },
+        {
+          "family": "Moya Huanca",
+          "given": "A.L."
+        },
+        {
+          "family": "Ortiz Soria",
+          "given": "G."
+        },
+        {
+          "family": "Ortiz Vaca",
+          "given": "M."
+        },
+        {
+          "family": "Ortiz Álvarez",
+          "given": "D."
+        },
+        {
+          "family": "Soria Morán",
+          "given": "J."
+        },
+        {
+          "family": "Soria Morán",
+          "given": "M."
+        },
+        {
+          "family": "Chávez",
+          "given": "S."
+        },
+        {
+          "family": "Chávez Moreno",
+          "given": "B."
+        },
+        {
+          "family": "Chávez Moreno",
+          "given": "G."
+        },
+        {
+          "family": "Roca",
+          "given": "O."
+        },
+        {
+          "family": "Siripi",
+          "given": "E."
+        }
+      ],
+      "year": 2017,
+      "title": "Traditional knowledge hiding in plain sight – twenty-first century ethnobotany of the Chácobo in Beni, Bolivia",
+      "container": "Journal of Ethnobiology and Ethnomedicine",
+      "volume": "13",
+      "pages": "57",
+      "doi": "10.1186/s13002-017-0179-2",
+      "record_check": "crossref"
+    },
+    {
+      "id": "kaunda-2019",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Kaunda",
+          "given": "J.S."
+        },
+        {
+          "family": "Zhang",
+          "given": "Y.-J."
+        }
+      ],
+      "year": 2019,
+      "title": "The genus Solanum: an ethnopharmacological, phytochemical and biological properties review",
+      "container": "Natural Products and Bioprospecting",
+      "volume": "9",
+      "pages": "77–137",
+      "doi": "10.1007/s13659-019-0201-6",
+      "record_check": "crossref"
+    },
+    {
+      "id": "cocarico-2026",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Cocarico",
+          "given": "S."
+        },
+        {
+          "family": "Rivera",
+          "given": "D."
+        },
+        {
+          "family": "Beck",
+          "given": "S."
+        },
+        {
+          "family": "Rivera-Obón",
+          "given": "D.J."
+        },
+        {
+          "family": "Obón",
+          "given": "C."
+        }
+      ],
+      "year": 2026,
+      "title": "From tradition to nutrition: wild and cultivated Aymara food plants as sustainable resources in the Andean neotropics of Bolivia",
+      "container": "Frontiers in Nutrition",
+      "volume": "13",
+      "pages": "1826362",
+      "doi": "10.3389/fnut.2026.1826362",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -2110,6 +2282,124 @@
           "licence": "CC BY-SA 4.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Barley_Seeds_with_Husk.jpg",
           "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
+      "id": "oats",
+      "names": {
+        "common": "Oats",
+        "es": "Avena",
+        "alternative": [
+          "avena"
+        ]
+      },
+      "taxon": {
+        "genus": "Avena",
+        "species": "sativa",
+        "authority": "L.",
+        "family": "Poaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "cereal",
+      "region": "andes",
+      "edible_part": "seed",
+      "food": {
+        "description": "Rolled oats, raw",
+        "condition": "dry",
+        "note": "The flakes are made from dehusked grain; the tables do not list the whole grain."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "A 7, 'Avena, hojuela cruda'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 333,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 8.8,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 13.3,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 4.0,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 72.2,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 10.6,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 1.7,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 49,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 4.1,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 3.97,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.15,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.09,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.0,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Among the European crops that have complemented the traditional crops of Aymara communities in the Bolivian Altiplano.",
+          "refs": [
+            "cocarico-2026"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/oats.webp",
+        "alt": "Pile of raw rolled oats",
+        "width": 720,
+        "height": 589,
+        "credit": {
+          "title": "File:Haferflocken.jpg",
+          "author": "MarkusHagenlocher",
+          "licence": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Haferflocken.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       }
     },
@@ -4156,6 +4446,127 @@
       }
     },
     {
+      "id": "cowpea",
+      "names": {
+        "common": "Cowpea",
+        "es": "Frijol castilla",
+        "alternative_en": [
+          "black-eyed pea"
+        ],
+        "alternative": [
+          "frejol castilla",
+          "caupí"
+        ]
+      },
+      "taxon": {
+        "genus": "Vigna",
+        "species": "unguiculata",
+        "authority": "(L.) Walp.",
+        "family": "Fabaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "grain_legume",
+      "region": "andes",
+      "edible_part": "seed",
+      "food": {
+        "description": "Seed, dry, raw",
+        "condition": "dry",
+        "note": "The same tables also list the boiled seed (T 64)."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "T 20, 'Frejol castilla'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 227,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 13.3,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 23.3,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 2.7,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 56.9,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 26.4,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 3.9,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 97,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 6.65,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 3.96,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.5,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.44,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.57,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 2.1,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the seeds.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/cowpea.webp",
+        "alt": "Dry cream-coloured cowpeas with black eyes",
+        "width": 720,
+        "height": 480,
+        "credit": {
+          "title": "File:BlackEyedPeas.JPG",
+          "author": "Toby Hudson",
+          "licence": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:BlackEyedPeas.JPG",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      }
+    },
+    {
       "id": "sacha-inchi",
       "names": {
         "common": "Sacha inchi",
@@ -6075,6 +6486,114 @@
           "licence": "CC BY-SA 4.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Achacha_fruits_and_seed.jpg",
           "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
+      "id": "cocona",
+      "names": {
+        "common": "Cocona",
+        "es": "Cocona",
+        "alternative_en": [
+          "peach tomato"
+        ],
+        "alternative": [
+          "cocona"
+        ]
+      },
+      "taxon": {
+        "genus": "Solanum",
+        "species": "sessiliflorum",
+        "authority": "Dunal",
+        "family": "Solanaceae"
+      },
+      "crop_group": "fruit",
+      "region": "amazonia",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, fresh",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "C 16, 'Cocona'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 42,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 88.5,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.9,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.7,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 9.2,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.7,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 16,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 1.5,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 23,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.06,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 2.25,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 4.5,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "A review of the genus Solanum gives its distribution as Peru, Colombia, Venezuela, Bolivia and Mexico.",
+          "refs": [
+            "kaunda-2019"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/cocona.webp",
+        "alt": "Whole yellow cocona fruit beside cut pieces",
+        "width": 720,
+        "height": 654,
+        "credit": {
+          "title": "File:Cocona.JPG",
+          "author": "Dtarazona",
+          "licence": "Public domain",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Cocona.JPG"
         }
       }
     },
@@ -9295,6 +9814,123 @@
       }
     },
     {
+      "id": "achiote",
+      "names": {
+        "common": "Annatto",
+        "es": "Achiote",
+        "alternative": [
+          "achiote",
+          "urucú"
+        ]
+      },
+      "taxon": {
+        "genus": "Bixa",
+        "species": "orellana",
+        "authority": "L.",
+        "family": "Bixaceae"
+      },
+      "crop_group": "vegetable",
+      "region": "amazonia",
+      "edible_part": "seed",
+      "food": {
+        "description": "Seed, dried",
+        "condition": "dried",
+        "note": "The table name does not state the part; the seed is the part used as a condiment and colouring."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "L 1, 'Achiote seco'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 388,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 3.1,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 11.3,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 5.3,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 74.9,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 5.4,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 11,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 5.6,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 61,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.45,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.16,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.97,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Native to South America, more specifically the Amazon region; the seeds are used as a condiment and food colouring.",
+          "refs": [
+            "vilar-2014"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, use the seeds as food.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/achiote.webp",
+        "alt": "Opened annatto pod with dried red seeds",
+        "width": 720,
+        "height": 495,
+        "credit": {
+          "title": "File:Achiote Urucu.jpg",
+          "author": "Grupo Colombio",
+          "licence": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Achiote_Urucu.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      }
+    },
+    {
       "id": "tomato",
       "names": {
         "common": "Tomato",
@@ -9840,6 +10476,122 @@
           "licence": "CC BY 2.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Lettuce_%284988502260%29.jpg",
           "licence_url": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      }
+    },
+    {
+      "id": "cucumber",
+      "names": {
+        "common": "Cucumber",
+        "es": "Pepino",
+        "alternative": [
+          "pepino",
+          "pepinillo"
+        ]
+      },
+      "taxon": {
+        "genus": "Cucumis",
+        "species": "sativus",
+        "authority": "L.",
+        "family": "Cucurbitaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, peeled, fresh",
+        "condition": "fresh",
+        "note": "Not the same fruit as the pepino dulce (Solanum muricatum)."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "B 67, 'Pepinillo sin cáscara'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 9,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 96.4,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.5,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 2.6,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 0.7,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.4,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 20,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.3,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.17,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 4,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.03,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.09,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 12.6,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/cucumber.webp",
+        "alt": "Cucumbers of different sizes on the plant, with yellow flowers",
+        "width": 720,
+        "height": 1034,
+        "credit": {
+          "title": "File:ARS cucumber.jpg",
+          "author": "Stephen Ausmus, USDA ARS",
+          "licence": "Public domain",
+          "source_url": "https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg"
         }
       }
     },
