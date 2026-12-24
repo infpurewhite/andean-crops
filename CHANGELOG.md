@@ -2,6 +2,90 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.24.0] – 2026-12-24
+
+### Added
+
+- Five foods from USDA SR Legacy with 74 values, all verified against the FoodData Central records and included under the scope decision of version 0.14.0: banana (*Musa acuminata*, FDC ID 173944), plantain (*Musa* × *paradisiaca*, green, 168215), lemon (*Citrus limon*, 167746), peach (*Prunus persica*, 169928) and wheat (*Triticum aestivum*, hard red winter, 168890). None is native. See the [curation record](docs/data-audit.md#curation-of-banana-plantain-lemon-peach-and-wheat).
+- Photographs from Wikimedia Commons for all five, one new reference on bananas in the Chapare, and Spanish translations of all new text.
+
+### Fixed
+
+- Walusa water (73.06 g, was 73.1) and total carbohydrate (23.63 g, was 23.6): the fourth significant figure is restored from the FoodData Central detail record.
+
+## [0.23.0] – 2026-12-24
+
+### Added
+
+- Three foods from the *Tablas peruanas de composición de alimentos* (11th edn, 2023) with 42 values, all verified against the table rows and included under the scope decision of version 0.14.0: rice (*Oryza sativa*, A 3), ginger (*Zingiber officinale*, B 111) and turmeric (*Curcuma longa*, L 3). None is native. See the [curation record](docs/data-audit.md#curation-of-rice-ginger-and-turmeric).
+- Photographs from Wikimedia Commons for all three, one new reference on an agroforestry trial in Bolivia, and Spanish translations of all new text.
+
+## [0.22.0] – 2026-12-24
+
+### Added
+
+- Five foods from the *Tablas peruanas de composición de alimentos* (11th edn, 2023) with 74 values, all verified against the table rows and included under the scope decision of version 0.14.0: carambola (*Averrhoa carambola*, C 102), tamarind (*Tamarindus indica*, C 85), celery (*Apium graveolens*, B 17), parsley (*Petroselinum crispum*, B 68) and basil (*Ocimum basilicum*, B 14). None is native. See the [curation record](docs/data-audit.md#curation-of-carambola-tamarind-celery-parsley-and-basil).
+- Photographs from Wikimedia Commons for all five, one new reference on the valleys of Chuquisaca, and Spanish translations of all new text.
+
+## [0.21.0] – 2026-12-24
+
+### Added
+
+- Five foods from the *Tablas peruanas de composición de alimentos* (11th edn, 2023) with 71 values, all verified against the table rows. Two are native Amazonian foods recorded in Bolivia, listed under `amazonia`: annatto (*Bixa orellana*, achiote, L 1) and cocona (*Solanum sessiliflorum*, C 16). Three are included under the scope decision of version 0.14.0 and listed under `andes`: oats (*Avena sativa*, A 7), cowpea (*Vigna unguiculata*, T 20) and cucumber (*Cucumis sativus*, B 67). See the [curation record](docs/data-audit.md#curation-of-annatto-cocona-oats-cowpea-and-cucumber).
+- Photographs from Wikimedia Commons for all five, four references whose cited passages were read in the full text, and Spanish translations of all new text.
+
+### Changed
+
+- Data audit: backlog item 16 is closed. The maintainer confirmed on 24 December 2026 that non-native crops stay in scope (decision of version 0.14.0).
+
+## [0.20.0] – 2026-12-24
+
+### Added
+
+- Five foods from the *Tablas peruanas de composición de alimentos* (11th edn, 2023), listed under the Andes, with 68 values, all verified against the table rows. One is native: sanky (*Corryocactus brevistylus*, sancayo, C 140). Four are included under the scope decision of version 0.14.0: fig-leaf gourd (*Cucurbita ficifolia*, lacayote, B 40), giant granadilla (*Passiflora quadrangularis*, tumbo costeño, C 88), lettuce (*Lactuca sativa*, B 55) and watermelon (*Citrullus lanatus*, C 83). See the [curation record](docs/data-audit.md#curation-of-sanky-fig-leaf-gourd-giant-granadilla-lettuce-and-watermelon).
+- Photographs from Wikimedia Commons for all five, two references compared with their abstracts, and Spanish translations of all new text.
+
+### Fixed
+
+- Methodology, Section 1: the number of crops with USDA values was not updated in 0.19.0 (eleven instead of thirteen).
+
+## [0.19.0] – 2026-12-24
+
+### Added
+
+- Three native crops, listed under the Andes: zapallo (*Cucurbita maxima*, USDA SR Legacy, FDC ID 168475, hubbard squash), loche squash (*Cucurbita moschata*, zapallo loche, Peruvian tables, B 88) and walusa (*Xanthosoma sagittifolium*, yautia, USDA SR Legacy, FDC ID 169401).
+- Two introduced crops from the Peruvian tables, included under the scope decision of version 0.14.0: strawberry (*Fragaria* × *ananassa*, frutilla, C 18) and chickpea (*Cicer arietinum*, garbanzo, T 44). The five crops add 75 values, all verified. See the [curation record](docs/data-audit.md#curation-of-zapallo-loche-squash-walusa-strawberry-and-chickpea).
+- Photographs from Wikimedia Commons for all five (the loche record shows butternut squash, the same species), three references compared with their abstracts, and Spanish translations of all new text.
+
+## [0.18.0] – 2026-12-24
+
+### Added
+
+- Four introduced crops from the *Tablas peruanas de composición de alimentos* (11th edn, 2023), listed under the Andes under the scope decision of version 0.14.0, with 60 values, all verified against the table rows: barley (*Hordeum vulgare*, cebada, A 12), taro (*Colocasia esculenta*, pituca, U 28), fig (*Ficus carica*, higo negro, C 27) and quince (*Cydonia oblonga*, membrillo, C 47). See the [curation record](docs/data-audit.md#curation-of-barley-taro-fig-and-quince).
+- Photographs from Wikimedia Commons for all four and Spanish translations of all new text.
+
+## [0.17.0] – 2026-12-24
+
+### Added
+
+- Five introduced crops from the *Tablas peruanas de composición de alimentos* (11th edn, 2023), listed under the Andes under the scope decision of version 0.14.0, with 75 values, all verified against the table rows: tomato (*Solanum lycopersicum*, B 79), onion (*Allium cepa*, cebolla, B 29), garlic (*Allium sativum*, ajo, B 13), carrot (*Daucus carota*, zanahoria, B 85) and mango (*Mangifera indica*, C 41). See the [curation record](docs/data-audit.md#curation-of-tomato-onion-garlic-carrot-and-mango).
+- Photographs from Wikimedia Commons for all five, one reference on the domestication of tomato, and Spanish translations of all new text.
+- Schema: `edible_part` accepts `bulb`.
+
+## [0.16.0] – 2026-12-23
+
+### Added
+
+- Five foods from the *Tablas peruanas de composición de alimentos* (11th edn, 2023), listed under the Andes, with 68 values, all verified against the table rows. Three are native: huacatay (*Tagetes minuta*, B 48), paico (*Dysphania ambrosioides*, B 65) and mountain papaya (*Vasconcellea pubescens*, papaya arequipeña, C 132). Two are Old World crops of the valleys, included under the scope decision of version 0.14.0: pea (*Pisum sativum*, arveja, T 2, fresh) and grape (*Vitis vinifera*, uva negra, C 96). See the [curation record](docs/data-audit.md#curation-of-huacatay-paico-mountain-papaya-pea-and-grape).
+- Photographs from Wikimedia Commons for all five, credited in the photo-credits list.
+- Three references for the origin of the native foods, compared with their abstracts, and Spanish translations of all new text.
+- Schema: `edible_part` accepts `leaf`.
+
+### Changed
+
+- Paico vitamin A (3 µg RE) is entered as printed, with a note that it is implausibly low.
+- The README's value counts, which still described version 0.14.0, now match the dataset.
+
 ## [0.15.0] – 2026-12-21
 
 ### Added
