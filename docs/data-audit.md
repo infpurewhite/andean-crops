@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, eighteen curation records and one scope decision:
+This document records two audits, nineteen curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -23,8 +23,9 @@ This document records two audits, eighteen curation records and one scope decisi
 19. [Rice, ginger and turmeric](#curation-of-rice-ginger-and-turmeric) (24 December 2026), added in version 0.23.0.
 20. [Banana, plantain, lemon, peach and wheat](#curation-of-banana-plantain-lemon-peach-and-wheat) (24 December 2026), added in version 0.24.0.
 21. [Grapefruit, apple, pear, apricot and beetroot](#curation-of-grapefruit-apple-pear-apricot-and-beetroot) (24 December 2026), added in version 0.25.0.
+22. [Chia and sesame](#curation-of-chia-and-sesame) (24 December 2026), added in version 0.26.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all twenty-one.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all twenty-two.
 
 ## Audit of the version 0.1 dataset
 
@@ -630,6 +631,25 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 | [Éxito en la implementación de parcelas agroforestales en Vinto](https://www.agrecolandes.org/exito-en-la-implementacion-de-parcelas-agroforestales-en-vinto-a-5-anos-de-iniciado-el-trabajo/) | Searched by crop name | Not cited. Names apple, peach and prickly pear in Vinto |
 | [Fortalecimiento de capacidades productivas, SPG Cercado](https://www.agrecolandes.org/fortalecimiento-de-capacidades-productivas-y-de-comercializacion-en-familias-de-agricultores-ecologicos-del-spg-cercado/) (2020) | Crop list read | Beetroot. Also names chard, celery, pea, onion, lettuce, rocoto (*locoto*), potato, radish and carrot |
 
+## Curation of chia and sesame
+
+**Date:** 24 December 2026
+**Scope:** two foods (29 values) added in version 0.26.0, at the maintainer's request.
+**Method:** as for version 0.25.0: the FoodData Central detail record, the search endpoint and a copy of SR28 agree for both foods, and the cherimoya control equals the existing record in all 15 components. Both proximate sums are within 0.01 g of 100 g. The photographs were viewed before use.
+
+| Crop | Species (as named by USDA) | Composition | Evidence for Bolivia | Photograph |
+|---|---|---|---|---|
+| Chia | *Salvia hispanica* L. (Lamiaceae) | FDC ID 170554, 'Seeds, chia seeds, dried' | Piepenstock and Céspedes S. (2018, p. 40): certified in Santa Cruz and Chuquisaca, 2014 | `File:Salvia hispanica seeds.jpg`, MaRoKa, CC0 1.0 |
+| Sesame | *Sesamum indicum* L. (Pedaliaceae) | FDC ID 170150, 'Seeds, sesame seeds, whole, dried' | Same source and page: certified in La Paz and Santa Cruz, 2014 | `File:Sesame Seeds 20201029-NRCS-LSC-0243 (50674030426).jpg`, U.S. Department of Agriculture, public domain |
+
+### Decisions
+
+1. **Test.** `tests/catalogue.test.mjs` expected a search for 'oleaginosa' to return exactly Brazil nut, cacao and sacha inchi. On 24 December 2026 the maintainer approved rewriting it. It now checks that the search returns the whole oilseed group and nothing else, whatever crops the group holds.
+2. **Scope.** Neither crop is native: chia was domesticated in Mesoamerica and sesame in the Old World *[curator knowledge]*. 45 of the 106 crops now rest on the 0.14.0 scope decision; with prickly pear, 46 are introduced or of unresolved origin and 60 are native or traditionally harvested.
+3. **Region.** The 0.14.0 rule lists such crops under `andes`. The source places most of the production in the eastern lowlands (Chiquitanía, pp. 120–127), and names Chuquisaca and La Paz only as departments. The records therefore do not describe either crop as important in the Yungas or valleys.
+4. **Zeros and gaps.** Sesame vitamin A is a rounded zero (5 µg β-carotene) and carries a note; vitamin C is a reported zero with four data points. Chia has no vitamin A value in RAE and is left empty.
+5. **Few samples.** Chia water and ash rest on one data point each, and most of its minerals and vitamins on two or three.
+
 ## Curation backlog
 
 In priority order:
@@ -659,7 +679,7 @@ In priority order:
 22. **Evidence for the Yungas and valleys.** Decide whether carambola and tamarind stay, because their only Bolivian source is from the lowlands (Beni). Read the full text of Rüegg et al. (2025) to confirm rice, ginger and turmeric in Alto Beni.
 23. ~~Read the USDA records of banana, plantain, lemon, peach and wheat.~~ Done in 0.24.0. Swiss chard (NDB 11147) remains available as a candidate.
 24. **Pear.** Find a second Bolivian source, because the only one lists it without a separating comma (see the [0.25.0 curation record](#curation-of-grapefruit-apple-pear-apricot-and-beetroot), decision 4). The producer guide at `www.guia.agrecolandes.org` was blocked in the curation environment.
-25. **Search test and oilseeds.** `tests/catalogue.test.mjs` expects a search for 'oleaginosa' to return only Brazil nut, cacao and sacha inchi, which blocks chia and sesame. If the maintainer wants these crops, rewrite the test to check the behaviour, as for item 20.
+25. ~~Rewrite the oilseed search test, which blocked chia and sesame.~~ Done in 0.26.0 with the maintainer's approval.
 
 ## Candidates not added
 
@@ -746,8 +766,8 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Wheat (*Triticum aestivum*) | USDA SR Legacy, NDB 20071 to 20075 | Reconsidered: USDA names the species, and Cocarico et al. (2026) name it among the European introductions to Aymara farming in Bolivia. A wheat class must be chosen. Added in version 0.24.0. |
 | Swiss chard (*Beta vulgaris*) | USDA SR Legacy, NDB 11147, 'Chard, swiss, raw' | Reconsidered as a reserve: avoids the doubtful iron value of the Peruvian row (B 1); Cocarico et al. (2026) name it with wheat. Not yet entered (version 0.24.0). |
 | Grapefruit; beetroot | USDA SR Legacy, FDC ID 174673 and 169145 | Added in version 0.25.0; the USDA records avoid the doubts about the Peruvian rows (C 87, U 31). |
-| Chia (*Salvia hispanica*) | USDA SR Legacy, FDC ID 170554, 'Seeds, chia seeds, dried' | Record read and Bolivian source found (Piepenstock and Céspedes S., 2018, p. 40), but as an oilseed it fails the test that fixes that group to Brazil nut, cacao and sacha inchi; curation runs may not change tests (version 0.25.0, backlog item 25). |
-| Sesame (*Sesamum indicum*) | USDA SR Legacy, FDC ID 170150, 'Seeds, sesame seeds, whole, dried' | As for chia: Bolivian source found (same page), blocked by the oilseed test (version 0.25.0). |
+| Chia (*Salvia hispanica*) | USDA SR Legacy, FDC ID 170554, 'Seeds, chia seeds, dried' | Record read and Bolivian source found (Piepenstock and Céspedes S., 2018, p. 40), but as an oilseed it fails the test that fixes that group to Brazil nut, cacao and sacha inchi; curation runs may not change tests (version 0.25.0). Added in version 0.26.0 after the maintainer approved a change to the test. |
+| Sesame (*Sesamum indicum*) | USDA SR Legacy, FDC ID 170150, 'Seeds, sesame seeds, whole, dried' | As for chia: Bolivian source found (same page), blocked by the oilseed test (version 0.25.0). Added in version 0.26.0. |
 | Eggplant, spinach, lentil | USDA SR Legacy, FDC ID 169228, 168462, 172420 (not opened) | None of the four AGRECOL documents read names them, and a web search restricted to that site found no page for them (version 0.25.0). |
 | Pitanga (*Eugenia uniflora*); macambo (*Theobroma bicolor*) | USDA SR Legacy, FDC ID 169129; Peruvian tables, C 38 | Searched again; still no source on use in Bolivia that could be opened (version 0.25.0). |
 
