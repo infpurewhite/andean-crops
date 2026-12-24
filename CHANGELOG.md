@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.25.0] – 2026-12-24
+
+### Added
+
+- Five foods from USDA SR Legacy with 75 values, all verified against the FoodData Central records and included under the scope decision of version 0.14.0: grapefruit (*Citrus* × *paradisi*, FDC ID 174673), apple (*Malus domestica*, with skin, 171688), pear (*Pyrus communis*, 169118), apricot (*Prunus armeniaca*, 171697) and beetroot (*Beta vulgaris*, 169145). None is native. See the [curation record](docs/data-audit.md#curation-of-grapefruit-apple-pear-apricot-and-beetroot).
+- Photographs from Wikimedia Commons for all five, two references from Fundación AGRECOL Andes that show the crops are grown in Bolivia, and Spanish translations of all new text.
+
 ## [0.24.0] – 2026-12-24
 
 ### Added
