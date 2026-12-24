@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, eleven curation records and one scope decision:
+This document records two audits, twelve curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -16,8 +16,9 @@ This document records two audits, eleven curation records and one scope decision
 12. [Huacatay, paico, mountain papaya, pea and grape](#curation-of-huacatay-paico-mountain-papaya-pea-and-grape) (23 December 2026), added in version 0.16.0.
 13. [Tomato, onion, garlic, carrot and mango](#curation-of-tomato-onion-garlic-carrot-and-mango) (24 December 2026), added in version 0.17.0.
 14. [Barley, taro, fig and quince](#curation-of-barley-taro-fig-and-quince) (24 December 2026), added in version 0.18.0.
+15. [Zapallo, loche squash, walusa, strawberry and chickpea](#curation-of-zapallo-loche-squash-walusa-strawberry-and-chickpea) (24 December 2026), added in version 0.19.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fourteen.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifteen.
 
 ## Audit of the version 0.1 dataset
 
@@ -441,6 +442,30 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 6. **Energy check.** All four are flagged for review. With fibre counted at 0 kcal/g, their energies lie 3 % (barley), 6 % (taro), 10 % (fig) and 11 % (quince) below the general-factor recalculation, within the range documented for these tables.
 7. **Species and names.** The tables give common names only; the species were assigned by the curator *[curator knowledge]* and not checked against Plants of the World Online (backlog item 7).
 
+## Curation of zapallo, loche squash, walusa, strawberry and chickpea
+
+**Date:** 24 December 2026
+**Scope:** five foods (75 values) added in version 0.19.0 by a scheduled curation run.
+**Method:** the three Peruvian rows were extracted as for version 0.16.0: the same PDF, two independent extractions that agree in all 22 columns, and one control row (soursop, C 22) that equals the existing record. The two USDA records were read from the FoodData Central API search endpoint and compared with a copy of the preceding release, SR28 (npm package `fda-nutrient-database`); cherimoya (NDB 09062) and passion fruit (NDB 09231) served as controls and equal the existing records in all 15 components. The stored values were then compared with the source files by script. Photographs were taken from Wikimedia Commons, viewed, resized to 720 px and converted to WebP; author and licence were read from each file's description page.
+
+| Crop | Species | Composition | Photograph |
+|---|---|---|---|
+| Zapallo | *Cucurbita maxima* Duchesne (Cucurbitaceae) | USDA FDC ID 168475 (NDB 11489), 'Squash, winter, hubbard, raw' | `File:Cucurbita maxima corte de camote de valor comercial - pulpa cavidad seminal semillas.jpg`, Zorka Ostojic Espinoza, CC BY 2.0 |
+| Loche squash | *Cucurbita moschata* Duchesne (Cucurbitaceae) | Peruvian tables, B 88, 'Zapallo loche' | `File:Butternut squash.jpg`, Tiia Monto, CC BY-SA 4.0 |
+| Walusa | *Xanthosoma sagittifolium* (L.) Schott (Araceae) | USDA FDC ID 169401 (NDB 11991), 'Yautia (tannier), raw' | `File:White yautia at Church Fruit Farm BK NYC.jpg`, Wil540 art, CC BY 4.0 |
+| Strawberry | *Fragaria* × *ananassa* Duchesne ex Rozier (Rosaceae) | Peruvian tables, C 18, 'Fresa' | `File:Fragaria × ananassa.JPG`, Alpsdake, CC BY-SA 3.0 |
+| Chickpea | *Cicer arietinum* L. (Fabaceae) | Peruvian tables, T 44, 'Garbanzo' | `File:Chickpeas 2.jpg`, Tiia Monto, CC BY-SA 4.0 |
+
+### Decisions
+
+1. **Scope.** Three crops meet the native rule. *C. maxima* was domesticated in South America (López-Anido, 2021, abstract), and loche is a pre-Columbian squash of the northern coast of Peru (Saldaña et al., 2024, abstract of a preprint, not peer reviewed). Walusa was treated as native to tropical South America *[curator knowledge]*. Strawberry and chickpea are introduced and rest on the 0.14.0 scope decision, not yet confirmed by the maintainer (backlog item 16); eighteen of the 76 crops have now been added on that basis. Strawberry has one South American parent, *F. chiloensis* (Hancock et al., 2010, abstract).
+2. **Zapallo reconsidered.** The candidate had waited since 0.13.0 for its USDA record, which could be read in this run. It describes hubbard squash sold in the United States; the species matches, the variety does not, and the food note says so. The Peruvian zapallo rows remain unused for the reasons given in earlier versions.
+3. **USDA precision.** The API's search endpoint returns three significant figures. For walusa it gives 73.1 g water and 23.6 g carbohydrate, where the SR28 copy gives 73.06 g and 23.63 g. The API values were entered, because the API is the primary record. The detail endpoint could not be read (request limit; backlog item 18).
+4. **Walusa vitamin A.** USDA reports 0 µg RAE but 5 µg β-carotene, which is about 0.4 µg RAE; the zero carries its own note instead of the standard one.
+5. **Loche photograph.** No photograph of loche was found on Commons. The photograph shows butternut squash, which USDA assigns to the same species; the alt text and the food note say so (backlog item 19).
+6. **Names.** *Walusa* as the Bolivian name of *X. sagittifolium* and the Bolivian use of the five crops are *[curator knowledge]*; no source could be opened (backlog item 14). The species of strawberry and chickpea were assigned from the common names in the tables *[curator knowledge]*.
+7. **Energy check.** Zapallo and walusa pass. With fibre counted at 0 kcal/g, the reported energies of the Peruvian rows lie 3 % (chickpea), 10 % (strawberry) and 14 % (loche squash) below the general-factor recalculation. All three are reproduced within 1 kcal by the food-specific factors of the tables (legumes, fruit and vegetables respectively) applied to available carbohydrate.
+
 ## Curation backlog
 
 In priority order:
@@ -459,10 +484,12 @@ In priority order:
 11. ~~Add photographs for the five crops added in 0.4.0.~~ Done in 0.11.0 for these and the six crops added later without one (see the [curation record](#curation-of-photographs-for-eleven-crops)). Earlier note: Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment. Passion fruit, added in 0.8.0, and the five foods added in 0.9.0 also have no photographs.
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
 13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Fill asaí and achachairú from a documented source.
-14. **Sources for occurrence in Bolivia** of cassava, majo, peach palm, passion fruit, soursop, pineapple, caimito, huito, guava, cashew apple, huacatay, paico, mountain papaya, pea, grape, tomato, onion, garlic, carrot, mango, barley, taro, fig and quince, and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
+14. **Sources for occurrence in Bolivia** of cassava, majo, peach palm, passion fruit, soursop, pineapple, caimito, huito, guava, cashew apple, huacatay, paico, mountain papaya, pea, grape, tomato, onion, garlic, carrot, mango, barley, taro, fig, quince, zapallo, walusa, strawberry and chickpea, and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
 15. **Caimito niacin (C 8).** The page, rechecked in 0.15.0, prints 24.00 mg, which is implausible for a fresh fruit (see the 0.9.0 curation record, decision 4, and the [vitamin curation record](#curation-of-vitamin-a-thiamine-riboflavin-and-niacin), decision 3). Ask the Instituto Nacional de Salud whether it is a misprint.
 16. **Scope of introduced crops.** Confirm or reverse the reading of the maintainer's instruction in the [0.14.0 curation record](#curation-of-broad-bean-mandarin-sweet-orange-avocado-and-papaya), decision 1, and update the scheduled run's instructions to match.
 17. **Paico vitamin A (B 65).** The tables print 3 µg RE, against 506 µg for paico leaves (B 115). Ask the Instituto Nacional de Salud whether it is a misprint.
+18. **USDA detail records.** Read zapallo (FDC ID 168475) and walusa (FDC ID 169401) from the FoodData Central detail endpoint when the request limit allows, and restore the fourth significant figure where it exists. A personal API key would remove the limit.
+19. **Loche photograph.** Replace the butternut photograph if a freely licensed photograph of loche becomes available.
 
 ## Candidates not added
 
@@ -525,6 +552,8 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Banana, plátano de seda | Peruvian tables, C 71 | Search results conflict on whether *seda* is an AAA (*Musa acuminata*) or an AAB clone, and none could be opened, so the species cannot be assigned (version 0.18.0). |
 | Grapefruit, toronja | Peruvian tables, C 87 | The name may denote *Citrus* × *paradisi* or *C. maxima* *[curator knowledge]*; the tables give no species (version 0.18.0). |
 | Beetroot, betarraga | Peruvian tables, U 31 | The row prints 51.78 mg vitamin C, which appears too high for beetroot *[curator knowledge]*; confirm before entry (version 0.18.0). |
+| Zapallo (*Cucurbita maxima*) | USDA SR Legacy, FDC ID 168475 | Added in version 0.19.0; the record could be read. |
+| Pitanga (*Eugenia uniflora*) | USDA SR Legacy, FDC ID 169129 | No source on its occurrence or use in Bolivia was found, as for umarí; one abstract (DOI 10.35537/10915/20800) names Brazil, Paraguay and north-western Argentina. The record also reports no fibre or zinc (version 0.19.0). |
 
 ## References
 
@@ -536,10 +565,12 @@ Foods checked during curation and not added, with the reason. Later curation run
 - El-Mostafa, K., El Kharrassi, Y., Badreddine, A., Andreoletti, P., Vamecq, J., El Kebbaj, M., Latruffe, N., Lizard, G., Nasser, B. and Cherkaoui-Malki, M. (2014) 'Nopal cactus (Opuntia ficus-indica) as a source of bioactive compounds for nutrition, health and disease', *Molecules*, 19(9), pp. 14879–14901. doi:10.3390/molecules190914879
 - FAO/INFOODS (2012b) *FAO/INFOODS guidelines for food matching – Version 1.2*. Rome: FAO.
 - Gutiérrez, L.F., Rosada, L.M. and Jiménez, Á. (2011) 'Chemical composition of sacha inchi (Plukenetia volubilis L.) seeds and characteristics of their lipid fraction', *Grasas y Aceites*, 62(1), pp. 76–83. doi:10.3989/gya044510
+- Hancock, J.F., Finn, C.E., Luby, J.J., Dale, A., Callow, P.W. and Serçe, S. (2010) 'Reconstruction of the strawberry, Fragaria ×ananassa, using genotypes of F. virginiana and F. chiloensis', *HortScience*, 45(7), pp. 1006–1013. doi:10.21273/HORTSCI.45.7.1006.
 - He, H.-P., Cai, Y., Sun, M. and Corke, H. (2002) 'Extraction and purification of squalene from Amaranthus grain', *Journal of Agricultural and Food Chemistry*, 50(2), pp. 368–372. doi:10.1021/jf010918p
 - Ikeda, M., Melo, A.M. de, Costa, B.P., Pazzini, I.A.E. and Ribani, R.H. (2022) 'Bibliometric review of achachairu (Garcinia humilis): a promising agent for health and future food applications', *Brazilian Journal of Food Technology*, 25, article e2022060. doi:10.1590/1981-6723.06022
 - Jamali, S. and Nasimi, Z. (2014) 'First report of black-foot disease, caused by Cylindrocarpon destructans, on ornamental marigold (Tagetes minuta) in Iran', *Journal of Plant Protection Research*, 54(2), pp. 139–143. doi:10.2478/jppr-2014-0022
 - Kates, H.R., López Anido, F., Sánchez-de la Vega, G., Eguiarte, L.E., Soltis, P.S. and Soltis, D.E. (2021) 'Targeted sequencing suggests wild-crop gene flow is central to different genetic consequences of two independent pumpkin domestications', *Frontiers in Ecology and Evolution*, 9, article 618380. doi:10.3389/fevo.2021.618380
+- López-Anido, F.S. (2021) 'Cultivar-groups in Cucurbita maxima Duchesne: diversity and possible domestication pathways', *Diversity*, 13(8), 354. doi:10.3390/d13080354.
 - Mamani Pucho, A. and Ticona Aliaga, J. (2019) 'Evaluación del comportamiento agronómico de la variedad "Red Lady" en la producción de papaya (Carica papaya L.), en la localidad de Bajo Inicua, del municipio de Palos Blancos', *Apthapi*, 5(1), pp. 1464–1473. doi:10.53287/uyqi6428kz89f *[DOI as printed; not checked in Crossref]*
 - Mendieta-Aguilar, G., Pacheco, L.F. and Roldán, A.I. (2015) 'Dispersión de semillas de Mauritia flexuosa (Arecaceae) por frugívoros terrestres en Laguna Azul, Beni, Bolivia', *Acta Amazonica*, 45(1), pp. 45–56. doi:10.1590/1809-4392201400283
 - Ministerio de Salud y Deportes (2005) *Tabla boliviana de composición de alimentos*. La Paz: Ministerio de Salud y Deportes. *[Cited in other works; not seen.]*
@@ -556,5 +587,6 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Rifqi, M.S. and Chasani, A.R. (2024) 'Diversity and phenetic relationship of mountain papaya (Vasconcellea pubescens) in Dieng Plateau based on morphological marker', *Journal of Tropical Biodiversity and Biotechnology*, 9(2), article 88061. doi:10.22146/jtbb.88061
 - Rodríguez-Fernández, J.I. and Calle Peralta, J.L. (2024) 'Curculionidos asociados al majo (Oenocarpus bataua) y asaí (Euterpe precatoria) en el norte de La Paz, Bolivia', *CIBUM Scientia*. doi:10.53287/vevv4969cq36d
 - Romero-Condori, G., Cuba-Cueva, N., Nova-Pinedo, M. and Mamani-Sánchez, B. (2020) 'Influencia de las fases lunares en el injerto de mandarina criolla' *[full title not checked]*, *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 7(1), pp. 40–47. Available at: <https://riiarn.umsa.bo/index.php/RIIARn/article/download/142/124/403>
+- Saldaña, C.L., Estrada, R., Suca, E., Cruz, C., Vilcara, E. and Arbizu, C.I. (2024) 'Complete chloroplast genome of a Peruvian landrace of Cucurbita moschata, loche, and its comparative analysis with other relative species', *Research Square* [preprint]. doi:10.21203/rs.3.rs-5034257/v1.
 - Wang, S. and Zhu, F. (2019) 'Chemical composition and health effects of maca (Lepidium meyenii)', *Food Chemistry*, 288, pp. 422–443. doi:10.1016/j.foodchem.2019.02.071
 - Zuidema, P.A. and Boot, R.G.A. (2002) 'Demography of the Brazil nut tree (Bertholletia excelsa) in the Bolivian Amazon: impact of seed extraction on recruitment and population dynamics', *Journal of Tropical Ecology*, 18(1), pp. 1–31. doi:10.1017/S0266467402002018

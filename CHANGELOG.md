@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.19.0] – 2026-12-24
+
+### Added
+
+- Three native crops, listed under the Andes: zapallo (*Cucurbita maxima*, USDA SR Legacy, FDC ID 168475, hubbard squash), loche squash (*Cucurbita moschata*, zapallo loche, Peruvian tables, B 88) and walusa (*Xanthosoma sagittifolium*, yautia, USDA SR Legacy, FDC ID 169401).
+- Two introduced crops from the Peruvian tables, included under the scope decision of version 0.14.0: strawberry (*Fragaria* × *ananassa*, frutilla, C 18) and chickpea (*Cicer arietinum*, garbanzo, T 44). The five crops add 75 values, all verified. See the [curation record](docs/data-audit.md#curation-of-zapallo-loche-squash-walusa-strawberry-and-chickpea).
+- Photographs from Wikimedia Commons for all five (the loche record shows butternut squash, the same species), three references compared with their abstracts, and Spanish translations of all new text.
+
 ## [0.18.0] – 2026-12-24
 
 ### Added
