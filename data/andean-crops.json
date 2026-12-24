@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.30.0",
+    "version": "0.31.0",
     "date": "2026-12-24",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -1673,6 +1673,36 @@
       "title": "Agroecología y arboricultura social para hacer frente a la crisis climática",
       "publisher": "Fundación AGRECOL Andes",
       "url": "https://www.agrecolandes.org/agroecologia-y-arboricultura-social-para-hacer-frente-a-la-crisis-climatica/",
+      "record_check": "indexed-record",
+      "language": "es"
+    },
+    {
+      "id": "agrecol-2022-feria",
+      "type": "report",
+      "authors": [
+        {
+          "literal": "Fundación AGRECOL Andes"
+        }
+      ],
+      "year": 2022,
+      "title": "Se realizó con éxito 5ta. Feria de la Agricultura Urbana y Periurbana en Cochabamba",
+      "publisher": "Fundación AGRECOL Andes",
+      "url": "https://www.agrecolandes.org/se-realizo-con-exito-5ta-feria-de-la-agricultura-urbana-y-periurbana-en-cochabamba/",
+      "record_check": "indexed-record",
+      "language": "es"
+    },
+    {
+      "id": "agrecol-2026",
+      "type": "report",
+      "authors": [
+        {
+          "literal": "Fundación AGRECOL Andes"
+        }
+      ],
+      "year": 2026,
+      "title": "Cochabamba vibró con la Feria Elemental",
+      "publisher": "Fundación AGRECOL Andes",
+      "url": "https://www.agrecolandes.org/cochabamba-vibro-con-la-feria-elemental/",
       "record_check": "indexed-record",
       "language": "es"
     },
@@ -3877,6 +3907,14 @@
             "olsen-schaal-1999"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown by farmers in the Bolivian Yungas (source, p. 130).",
+          "refs": [
+            "agrecol-2018"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -4218,7 +4256,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Grown by farmers in the Bolivian Yungas (source, p. 130).",
+          "refs": [
+            "agrecol-2018"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/walusa.webp",
@@ -4978,7 +5025,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "One of the main vegetables of ecological family farms in Cercado, in the valley of Cochabamba, Bolivia.",
+          "refs": [
+            "agrecol-2020"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/pea.webp",
@@ -5223,6 +5279,126 @@
           "licence": "CC BY-SA 3.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:BlackEyedPeas.JPG",
           "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      }
+    },
+    {
+      "id": "soybean",
+      "names": {
+        "common": "Soybean",
+        "es": "Soya",
+        "alternative_en": [
+          "soya bean"
+        ],
+        "alternative": [
+          "soja"
+        ]
+      },
+      "taxon": {
+        "genus": "Glycine",
+        "species": "max",
+        "authority": "(L.) Merr.",
+        "family": "Fabaceae",
+        "note": "An Asian crop introduced to South America after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "grain_legume",
+      "region": "andes",
+      "edible_part": "seed",
+      "food": {
+        "description": "Seed, dry, raw",
+        "condition": "dry",
+        "note": "The same tables also list cooked soybeans (T 73), soy flour (T 74, T 75) and tofu (T 88)."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "T 36, 'Frejol soya'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 369,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 9.5,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 33.7,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 18.7,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 32.7,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 9.3,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 5.4,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 314,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 7.42,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 4.36,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.73,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.41,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 2.6,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 6,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Grown by farmers in the Chapare, Bolivia (source, p. 129).",
+          "refs": [
+            "agrecol-2018"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/soybean.webp",
+        "alt": "Pile of dry yellow soybeans",
+        "width": 720,
+        "height": 469,
+        "credit": {
+          "title": "File:CSIRO ScienceImage 3272 Soybeans.jpg",
+          "author": "Amy Wilson, CSIRO",
+          "licence": "CC BY 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3272_Soybeans.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by/3.0/"
         }
       }
     },
@@ -5780,6 +5956,123 @@
           "author": "Pkraemer",
           "licence": "CC BY-SA 4.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Cocoa_beans_in_Guadeloupe.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
+      "id": "coconut",
+      "names": {
+        "common": "Coconut",
+        "es": "Coco",
+        "alternative": [
+          "coco"
+        ]
+      },
+      "taxon": {
+        "genus": "Cocos",
+        "species": "nucifera",
+        "authority": "L.",
+        "family": "Arecaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "oilseed",
+      "region": "andes",
+      "edible_part": "seed",
+      "food": {
+        "description": "Flesh (kernel), raw",
+        "condition": "fresh",
+        "note": "The shell, brown skin and water are left out."
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 170169 (SR Legacy NDB 12104), 'Nuts, coconut meat, raw'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 354,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 46.99,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 3.33,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 33.49,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 15.23,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 9,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.97,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 14,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 2.43,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 1.1,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.066,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.02,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.54,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 3.3,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Grown by farmers in the Chapare, Bolivia (source, p. 129).",
+          "refs": [
+            "agrecol-2018"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/coconut.webp",
+        "alt": "Coconut split into two halves showing the white flesh",
+        "width": 720,
+        "height": 525,
+        "credit": {
+          "title": "File:Coconut on white background.jpg",
+          "author": "Filo gèn'",
+          "licence": "CC BY-SA 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Coconut_on_white_background.jpg",
           "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       }
@@ -7897,7 +8190,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Grown by farmers in the Bolivian Yungas (source, p. 130).",
+          "refs": [
+            "agrecol-2018"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/pineapple.webp",
@@ -10374,6 +10676,123 @@
       }
     },
     {
+      "id": "pomegranate",
+      "names": {
+        "common": "Pomegranate",
+        "es": "Granada",
+        "alternative": [
+          "granada"
+        ]
+      },
+      "taxon": {
+        "genus": "Punica",
+        "species": "granatum",
+        "authority": "L.",
+        "family": "Lythraceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "fruit",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fleshy seeds (arils), raw",
+        "condition": "fresh",
+        "note": "The skin and inner membranes are left out."
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 169134 (SR Legacy NDB 09286), 'Pomegranates, raw'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 83,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 77.93,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 1.67,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 1.17,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 18.7,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 4,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.53,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 10,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.3,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.35,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.067,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.053,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.293,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 10.2,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Sold by a producer from Aiquile at a farmers' fair in Cochabamba, Bolivia, in 2026.",
+          "refs": [
+            "agrecol-2026"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/pomegranate.webp",
+        "alt": "Whole pomegranate beside an open piece with red arils",
+        "width": 720,
+        "height": 480,
+        "credit": {
+          "title": "File:Pomegranate fruit - whole and piece with arils.jpg",
+          "author": "Ivar Leidus",
+          "licence": "CC BY-SA 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pomegranate_fruit_-_whole_and_piece_with_arils.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
       "id": "apple",
       "names": {
         "common": "Apple",
@@ -11941,6 +12360,14 @@
           "text": "Domesticated in South America about 9000–7000 years ago from the wild subspecies andreana.",
           "refs": [
             "lopez-anido-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown by farmers in the Bolivian Yungas (source, p. 130).",
+          "refs": [
+            "agrecol-2018"
           ],
           "checked": true
         }
@@ -13803,6 +14230,124 @@
           "licence": "CC BY-SA 4.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Broccoli_in_a_firm_of_West_Bengal_01.jpg",
           "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
+      "id": "cauliflower",
+      "names": {
+        "common": "Cauliflower",
+        "es": "Coliflor",
+        "alternative": [
+          "coliflor"
+        ]
+      },
+      "taxon": {
+        "genus": "Brassica",
+        "species": "oleracea",
+        "authority": "L.",
+        "infraspecific": "var. botrytis",
+        "family": "Brassicaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "flower",
+      "food": {
+        "description": "Flower head, raw",
+        "condition": "fresh",
+        "note": "The leaf stalks and core are left out."
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 169986 (SR Legacy NDB 11135), 'Cauliflower, raw'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 25,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 92.07,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 1.92,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.28,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 4.97,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 2,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.76,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 22,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.42,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.27,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.05,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.06,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.507,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 48.2,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Offered by organic producers at an urban farming fair in Cochabamba, Bolivia, in 2022.",
+          "refs": [
+            "agrecol-2022-feria"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/cauliflower.webp",
+        "alt": "White cauliflower head with leaves",
+        "width": 720,
+        "height": 576,
+        "credit": {
+          "title": "File:Chou-fleur 02.jpg",
+          "author": "Coyau",
+          "licence": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Chou-fleur_02.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       }
     },

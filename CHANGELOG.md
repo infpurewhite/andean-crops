@@ -2,6 +2,17 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.31.0] – 2026-12-24
+
+### Added
+
+- Four introduced crops with 60 values, all verified and included under the scope decision of version 0.14.0: soybean (*Glycine max*, Peruvian tables T 36), coconut (*Cocos nucifera*, FDC ID 170169), cauliflower (*Brassica oleracea* var. *botrytis*, 169986) and pomegranate (*Punica granatum*, 169134). Each has a photograph, a Bolivian source and Spanish translations. See the [curation record](docs/data-audit.md#curation-of-soybean-coconut-cauliflower-and-pomegranate).
+- A Bolivian source on five existing records: cassava, pineapple, walusa, zapallo and pea.
+
+### Fixed
+
+- The audit said that the Peruvian tables have no row for radish. They have one (B 73, 'Rabanitos'). The radish values, from USDA, do not change.
+
 ## [0.30.0] – 2026-12-24
 
 ### Added
