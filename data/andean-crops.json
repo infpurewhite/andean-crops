@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.29.0",
+    "version": "0.30.0",
     "date": "2026-12-24",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -1613,6 +1613,21 @@
       "title": "Fortalecimiento de capacidades productivas y de comercialización en familias de agricultores ecológicos del SPG Cercado",
       "publisher": "Fundación AGRECOL Andes",
       "url": "https://www.agrecolandes.org/fortalecimiento-de-capacidades-productivas-y-de-comercializacion-en-familias-de-agricultores-ecologicos-del-spg-cercado/",
+      "record_check": "indexed-record",
+      "language": "es"
+    },
+    {
+      "id": "agrecol-2020-helada",
+      "type": "report",
+      "authors": [
+        {
+          "literal": "Fundación AGRECOL Andes"
+        }
+      ],
+      "year": 2020,
+      "title": "Helada afecta a la agricultura familiar periurbana en Cochabamba",
+      "publisher": "Fundación AGRECOL Andes",
+      "url": "https://www.agrecolandes.org/helada-afecta-a-la-agricultura-familiar-periurbana-en-cochabamba/",
       "record_check": "indexed-record",
       "language": "es"
     },
@@ -13103,6 +13118,121 @@
       }
     },
     {
+      "id": "radish",
+      "names": {
+        "common": "Radish",
+        "es": "Rábano",
+        "alternative": [
+          "rabanito"
+        ]
+      },
+      "taxon": {
+        "genus": "Raphanus",
+        "species": "sativus",
+        "authority": "L.",
+        "family": "Brassicaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "root",
+      "food": {
+        "description": "Root, raw",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 169276 (SR Legacy NDB 11429), 'Radishes, raw'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 16,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 95.27,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.68,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 3.4,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 1.6,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.55,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 25,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.34,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.28,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.012,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.039,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.254,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 14.8,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "One of the main vegetables of ecological family farms in Cercado, in the valley of Cochabamba, Bolivia.",
+          "refs": [
+            "agrecol-2020"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/radish.webp",
+        "alt": "Bunch of red radishes with leaves",
+        "width": 720,
+        "height": 621,
+        "credit": {
+          "title": "File:Radish.jpg",
+          "author": "Felixphoto",
+          "licence": "Public domain",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Radish.jpg"
+        }
+      }
+    },
+    {
       "id": "lettuce",
       "names": {
         "common": "Lettuce",
@@ -13440,6 +13570,239 @@
           "licence": "CC BY 3.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Spinach_leaves.jpg",
           "licence_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      }
+    },
+    {
+      "id": "cabbage",
+      "names": {
+        "common": "Cabbage",
+        "es": "Repollo",
+        "alternative": [
+          "col"
+        ]
+      },
+      "taxon": {
+        "genus": "Brassica",
+        "species": "oleracea",
+        "authority": "L.",
+        "infraspecific": "var. capitata",
+        "family": "Brassicaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "leaf",
+      "food": {
+        "description": "Head, raw",
+        "condition": "fresh",
+        "note": "The outer leaves and core are left out."
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 169975 (SR Legacy NDB 11109), 'Cabbage, raw'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 25,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 92.18,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 1.28,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 5.8,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 2.5,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.64,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 40,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.47,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.18,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 5,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.061,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.234,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 36.6,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Sold by producers from Comarapa at a farmers' fair in Cochabamba, Bolivia.",
+          "refs": [
+            "agrecol-2019-feria"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/cabbage.webp",
+        "alt": "Two green cabbages with open outer leaves",
+        "width": 720,
+        "height": 513,
+        "credit": {
+          "title": "File:Cabbage.jpg",
+          "author": "Bill Tarpenning (USDA)",
+          "licence": "Public domain",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Cabbage.jpg"
+        }
+      }
+    },
+    {
+      "id": "broccoli",
+      "names": {
+        "common": "Broccoli",
+        "es": "Brócoli",
+        "alternative": [
+          "brécol"
+        ]
+      },
+      "taxon": {
+        "genus": "Brassica",
+        "species": "oleracea",
+        "authority": "Plenck",
+        "infraspecific": "var. italica",
+        "family": "Brassicaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "flower",
+      "food": {
+        "description": "Flower head and stalk, raw",
+        "condition": "fresh",
+        "note": "The leaves and tough stalks are left out."
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 170379 (SR Legacy NDB 11090), 'Broccoli, raw'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 34,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 89.3,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 2.82,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.37,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 6.64,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 2.6,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.87,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 47,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.73,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.41,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 31,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.071,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.117,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.639,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 89.2,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Among the crops of family farms around the city of Cochabamba, Bolivia, damaged by frost in July 2020.",
+          "refs": [
+            "agrecol-2020-helada"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/broccoli.webp",
+        "alt": "Broccoli head on the plant among its leaves",
+        "width": 720,
+        "height": 480,
+        "credit": {
+          "title": "File:Broccoli in a firm of West Bengal 01.jpg",
+          "author": "Pinakpani",
+          "licence": "CC BY-SA 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Broccoli_in_a_firm_of_West_Bengal_01.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       }
     },

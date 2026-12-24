@@ -2,6 +2,17 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.30.0] – 2026-12-24
+
+### Added
+
+- Three introduced crops of the cabbage family from USDA SR Legacy with 45 values, all verified and included under the scope decision of version 0.14.0: cabbage (*Brassica oleracea* var. *capitata*, FDC ID 169975), broccoli (*B. oleracea* var. *italica*, 170379) and radish (*Raphanus sativus*, 169276). Each has a photograph, a Bolivian source and Spanish translations. See the [curation record](docs/data-audit.md#curation-of-cabbage-broccoli-and-radish).
+- `flower` as a value of `edible_part` in the schema, needed for broccoli.
+
+### Changed
+
+- The search test for the family Brassicaceae, with the maintainer's agreement. It expected maca alone; it now expects every crop of the family and nothing else.
+
 ## [0.29.0] – 2026-12-24
 
 ### Added
