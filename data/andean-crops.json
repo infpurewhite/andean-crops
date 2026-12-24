@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.23.0",
+    "version": "0.24.0",
     "date": "2026-12-24",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -1517,6 +1517,39 @@
       "pages": "76",
       "doi": "10.1007/s13593-025-01073-8",
       "record_check": "crossref"
+    },
+    {
+      "id": "tejerina-1997",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Tejerina",
+          "given": "J.C."
+        },
+        {
+          "family": "Meriles",
+          "given": "G."
+        },
+        {
+          "family": "Stover",
+          "given": "R.H."
+        },
+        {
+          "family": "Ploetz",
+          "given": "R.C."
+        },
+        {
+          "family": "Romanoff",
+          "given": "S."
+        }
+      ],
+      "year": 1997,
+      "title": "First report of black Sigatoka in Bolivia",
+      "container": "Plant Disease",
+      "volume": "81",
+      "pages": "1332",
+      "doi": "10.1094/pdis.1997.81.11.1332c",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -2344,6 +2377,123 @@
           "licence": "CC BY-SA 4.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Barley_Seeds_with_Husk.jpg",
           "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
+      "id": "wheat",
+      "names": {
+        "common": "Wheat",
+        "es": "Trigo",
+        "alternative": [
+          "trigo"
+        ]
+      },
+      "taxon": {
+        "genus": "Triticum",
+        "species": "aestivum",
+        "authority": "L.",
+        "family": "Poaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "cereal",
+      "region": "andes",
+      "edible_part": "kernel",
+      "food": {
+        "description": "Whole kernels, hard red winter class, uncooked",
+        "condition": "dry"
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 168890 (SR Legacy NDB 20072), 'Wheat, hard red winter'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 327,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 13.1,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 12.61,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 1.54,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 71.18,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 12.2,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 1.57,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 29,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 3.19,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 2.65,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Rounded to zero by the source, which reports 5 µg β-carotene (about 0.4 µg RAE)."
+          },
+          "thiamine": {
+            "value": 0.383,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.115,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 5.464,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Recorded as zero by the source without analytical data points."
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "One of the European introductions that complement the traditional crops of Aymara farming in Bolivia.",
+          "refs": [
+            "cocarico-2026"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/wheat.webp",
+        "alt": "Wheat kernels",
+        "width": 720,
+        "height": 505,
+        "credit": {
+          "title": "File:Wheat grain.jpg",
+          "author": "Denis Bastianelli, CIRAD",
+          "licence": "CC BY 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Wheat_grain.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by/3.0/"
         }
       }
     },
@@ -3793,7 +3943,7 @@
             "verification": "verified"
           },
           "water": {
-            "value": 73.1,
+            "value": 73.06,
             "verification": "verified"
           },
           "protein": {
@@ -3805,7 +3955,7 @@
             "verification": "verified"
           },
           "carbohydrate_total": {
-            "value": 23.6,
+            "value": 23.63,
             "verification": "verified"
           },
           "fibre": {
@@ -7184,6 +7334,232 @@
       }
     },
     {
+      "id": "banana",
+      "names": {
+        "common": "Banana",
+        "es": "Banano",
+        "alternative": [
+          "guineo"
+        ]
+      },
+      "taxon": {
+        "genus": "Musa",
+        "species": "acuminata",
+        "authority": "Colla",
+        "family": "Musaceae",
+        "note": "An Asian crop introduced to South America after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "fruit",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, fresh",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 173944 (SR Legacy NDB 09040), 'Bananas, raw'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 89,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 74.91,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 1.09,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.33,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 22.84,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 2.6,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.82,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 5,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.26,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.15,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 3,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.031,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.073,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.665,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 8.7,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Grown in the Chapare, Bolivia, where surveys in 1997 found Cavendish clones to be the most widespread bananas.",
+          "refs": [
+            "tejerina-1997"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/banana.webp",
+        "alt": "Hand of ripe yellow bananas",
+        "width": 720,
+        "height": 480,
+        "credit": {
+          "title": "File:Bananas white background DS.jpg",
+          "author": "Augustus Binu",
+          "licence": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Bananas_white_background_DS.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      }
+    },
+    {
+      "id": "plantain",
+      "names": {
+        "common": "Plantain",
+        "es": "Plátano",
+        "alternative": [
+          "plátano macho"
+        ]
+      },
+      "taxon": {
+        "genus": "Musa",
+        "species": "paradisiaca",
+        "authority": "L.",
+        "family": "Musaceae",
+        "note": "A hybrid of Asian origin, also written Musa × paradisiaca, introduced to South America after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "fruit",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Green (unripe) fruit, raw",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 168215 (SR Legacy NDB 09542), 'Plantains, green, raw'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 152,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 61.1,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 1.25,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.07,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 36.66,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 2.2,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.92,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 2,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.75,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.18,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.55,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 20.2,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "French and Horn plantains are grown in the Chapare, Bolivia.",
+          "refs": [
+            "tejerina-1997"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/plantain.webp",
+        "alt": "Green plantains in a box",
+        "width": 720,
+        "height": 540,
+        "credit": {
+          "title": "File:Plantains.jpg",
+          "author": "Daegis",
+          "licence": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Plantains.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      }
+    },
+    {
       "id": "guava",
       "names": {
         "common": "Guava",
@@ -8143,6 +8519,121 @@
       }
     },
     {
+      "id": "lemon",
+      "names": {
+        "common": "Lemon",
+        "es": "Limón",
+        "alternative": [
+          "limón"
+        ]
+      },
+      "taxon": {
+        "genus": "Citrus",
+        "species": "limon",
+        "authority": "(L.) Osbeck",
+        "family": "Rutaceae",
+        "note": "An Asian crop introduced to South America after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "fruit",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Flesh without peel, raw",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 167746 (SR Legacy NDB 09150), 'Lemons, raw, without peel'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 29,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 88.98,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 1.1,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.3,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 9.32,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 2.8,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.3,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 26,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.6,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.06,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 1,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.02,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 53,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "The fruit is eaten as a remedy in San Pablo de Huacareta, in the valleys of Chuquisaca, Bolivia.",
+          "refs": [
+            "quiroga-2012"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/lemon.webp",
+        "alt": "Whole and halved lemons",
+        "width": 720,
+        "height": 509,
+        "credit": {
+          "title": "File:Lemon.jpg",
+          "author": "André Karwath",
+          "licence": "CC BY-SA 2.5",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Lemon.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/"
+        }
+      }
+    },
+    {
       "id": "avocado",
       "names": {
         "common": "Avocado",
@@ -8881,6 +9372,120 @@
           "licence": "CC BY 2.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Quinces_%2822282176435%29.jpg",
           "licence_url": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      }
+    },
+    {
+      "id": "peach",
+      "names": {
+        "common": "Peach",
+        "es": "Durazno",
+        "alternative": [
+          "melocotón"
+        ]
+      },
+      "taxon": {
+        "genus": "Prunus",
+        "species": "persica",
+        "authority": "(L.) Batsch",
+        "family": "Rosaceae",
+        "note": "An Asian crop introduced to South America after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "fruit",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Yellow-fleshed fruit, raw",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 169928 (SR Legacy NDB 09236), 'Peaches, yellow, raw'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 39,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 88.87,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.91,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.25,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 9.54,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 1.5,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.43,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 6,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.25,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.17,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 16,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.024,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.031,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.806,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 6.6,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Recorded among the medicinal plants used in San Pablo de Huacareta, in the valleys of Chuquisaca, Bolivia.",
+          "refs": [
+            "quiroga-2012"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/peach.webp",
+        "alt": "Peaches, one cut open to show the stone",
+        "width": 720,
+        "height": 491,
+        "credit": {
+          "title": "File:Autumn Red peaches.jpg",
+          "author": "Jack Dykinga, USDA Agricultural Research Service",
+          "licence": "Public domain",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Autumn_Red_peaches.jpg"
         }
       }
     },

@@ -2,6 +2,17 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.24.0] – 2026-12-24
+
+### Added
+
+- Five foods from USDA SR Legacy with 74 values, all verified against the FoodData Central records and included under the scope decision of version 0.14.0: banana (*Musa acuminata*, FDC ID 173944), plantain (*Musa* × *paradisiaca*, green, 168215), lemon (*Citrus limon*, 167746), peach (*Prunus persica*, 169928) and wheat (*Triticum aestivum*, hard red winter, 168890). None is native. See the [curation record](docs/data-audit.md#curation-of-banana-plantain-lemon-peach-and-wheat).
+- Photographs from Wikimedia Commons for all five, one new reference on bananas in the Chapare, and Spanish translations of all new text.
+
+### Fixed
+
+- Walusa water (73.06 g, was 73.1) and total carbohydrate (23.63 g, was 23.6): the fourth significant figure is restored from the FoodData Central detail record.
+
 ## [0.23.0] – 2026-12-24
 
 ### Added

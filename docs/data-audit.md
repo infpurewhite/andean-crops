@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, sixteen curation records and one scope decision:
+This document records two audits, seventeen curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -21,8 +21,9 @@ This document records two audits, sixteen curation records and one scope decisio
 17. [Annatto, cocona, oats, cowpea and cucumber](#curation-of-annatto-cocona-oats-cowpea-and-cucumber) (24 December 2026), added in version 0.21.0.
 18. [Carambola, tamarind, celery, parsley and basil](#curation-of-carambola-tamarind-celery-parsley-and-basil) (24 December 2026), added in version 0.22.0.
 19. [Rice, ginger and turmeric](#curation-of-rice-ginger-and-turmeric) (24 December 2026), added in version 0.23.0.
+20. [Banana, plantain, lemon, peach and wheat](#curation-of-banana-plantain-lemon-peach-and-wheat) (24 December 2026), added in version 0.24.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all nineteen.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all twenty.
 
 ## Audit of the version 0.1 dataset
 
@@ -568,6 +569,31 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 7. **Species and names.** The tables give common names only; the species were assigned by the curator *[curator knowledge]*.
 8. **Evidence for two earlier crops.** Coconut was left out because its only Bolivian source is from the lowlands. Carambola and tamarind (version 0.22.0) rest on the same kind of evidence; whether to keep them is open for the maintainer (backlog item 22).
 
+## Curation of banana, plantain, lemon, peach and wheat
+
+**Date:** 24 December 2026
+**Scope:** five foods (74 values) added in version 0.24.0, and two walusa values corrected.
+**Method:** the SR Legacy records were read from the FoodData Central detail endpoint with a personal API key supplied by the maintainer, which is stored outside the repository. Each was compared by script with a separate read through the search endpoint (rounded to three significant figures) and, except plantain, with a copy of the preceding release, SR28 (npm package `fda-nutrient-database`), which gives identical values. Cherimoya (FDC ID 173953) served as the control and equals the existing record in all 15 components. The stored values were then compared with the detail records by script. Photographs were taken from Wikimedia Commons, viewed, resized to 720 px (plantain also cropped) and converted to WebP; author and licence were read from each file's description page.
+
+| Crop | Species (as named by USDA) | Composition | Photograph |
+|---|---|---|---|
+| Banana | *Musa acuminata* Colla (Musaceae) | FDC ID 173944, 'Bananas, raw' | `File:Bananas white background DS.jpg`, Augustus Binu, CC BY-SA 3.0 |
+| Plantain | *Musa* × *paradisiaca* L. (Musaceae) | FDC ID 168215, 'Plantains, green, raw' | `File:Plantains.jpg`, Daegis, CC BY-SA 3.0 |
+| Lemon | *Citrus limon* (L.) Osbeck (Rutaceae) | FDC ID 167746, 'Lemons, raw, without peel' | `File:Lemon.jpg`, André Karwath, CC BY-SA 2.5 |
+| Peach | *Prunus persica* (L.) Batsch (Rosaceae) | FDC ID 169928, 'Peaches, yellow, raw' | `File:Autumn Red peaches.jpg`, Jack Dykinga, USDA ARS, public domain |
+| Wheat | *Triticum aestivum* L. (Poaceae) | FDC ID 168890, 'Wheat, hard red winter' | `File:Wheat grain.jpg`, Denis Bastianelli, CIRAD, CC BY 3.0 |
+
+### Decisions
+
+1. **Why USDA.** The Peruvian rows for these crops name no species (banana, lemon, wheat), appear shifted (peach) or print a doubtful zero for vitamin C (plantain). The USDA records avoid each problem but describe foods sold in the United States, so they match by species, not by place.
+2. **Scope.** The five crops are introduced and rest on the 0.14.0 scope decision; 38 of the 99 crops have now been added on that basis.
+3. **Banana and plantain.** Tejerina et al. (1997), abstract only, report both in the Chapare, the humid lowland at the foot of the Andes in Cochabamba *[curator knowledge]*. The banana note refers to Cavendish clones; USDA does not name a cultivar.
+4. **Green plantain.** Of two raw records, green (168215) was chosen because all its measured components are marked analytical, whereas fibre in the yellow record (169130) is imputed. The green record gives no vitamin A, so it is left empty; the yellow one gives 56 µg RAE.
+5. **Lemon and peach.** Quiroga et al. (2012) record both as medicinal plants in Huacareta: the lemon fruit is eaten, but only the leaves of peach are used. The evidence for peach as a food crop there is therefore indirect.
+6. **Wheat.** Cocarico et al. (2026) name wheat among the European introductions to Aymara farming; that is the Altiplano, not the Yungas or valleys. No source names the class grown in Bolivia. Hard red winter was chosen because its fibre is not marked as imputed. Zero vitamin A is a rounded value (5 µg β-carotene), and zero vitamin C has no data points; both carry notes.
+7. **Energy check.** Only lemon is flagged. USDA uses factors specific to lemon (3.36, 8.37 and 2.48 kcal/g for protein, fat and total carbohydrate), which reproduce the reported value (29.3 against 29 kcal).
+8. **Walusa and zapallo.** The detail records were read (backlog item 18). Zapallo equals the stored record. Walusa water and total carbohydrate had been rounded by the search endpoint and are corrected to 73.06 and 23.63 g.
+
 ## Curation backlog
 
 In priority order:
@@ -590,12 +616,12 @@ In priority order:
 15. **Caimito niacin (C 8).** The page, rechecked in 0.15.0, prints 24.00 mg, which is implausible for a fresh fruit (see the 0.9.0 curation record, decision 4, and the [vitamin curation record](#curation-of-vitamin-a-thiamine-riboflavin-and-niacin), decision 3). Ask the Instituto Nacional de Salud whether it is a misprint.
 16. **Scope of introduced crops: closed.** On 24 December 2026 the maintainer confirmed that the scheduled runs keep adding non-native crops, as read in the [0.14.0 curation record](#curation-of-broad-bean-mandarin-sweet-orange-avocado-and-papaya), decision 1. The scheduled run's instructions already say so. The curation records above that call the decision unconfirmed were written before this date.
 17. **Paico vitamin A (B 65).** The tables print 3 µg RE, against 506 µg for paico leaves (B 115). Ask the Instituto Nacional de Salud whether it is a misprint.
-18. **USDA detail records.** Read zapallo (FDC ID 168475) and walusa (FDC ID 169401) from the FoodData Central detail endpoint when the request limit allows, and restore the fourth significant figure where it exists. A personal API key would remove the limit.
+18. ~~Read zapallo and walusa from the FoodData Central detail endpoint.~~ Done in 0.24.0: zapallo is unchanged; two walusa values regained their fourth significant figure.
 19. **Loche photograph.** Replace the butternut photograph if a freely licensed photograph of loche becomes available.
 20. **Search test and Brassicaceae.** `tests/catalogue.test.mjs` expects a search for 'brassicaceae' to return maca only, which blocks cabbage, cauliflower, broccoli, radish and turnip. If the maintainer wants these crops, rewrite the test to check the behaviour, as was done for other tests in 0.12.0.
 21. **Bolivian sources from the Chácobo study.** The species list of Paniagua-Zambrana, Bussmann et al. (2017) also names cassava, majo, peach palm, asaí (*Euterpe precatoria*), caimito, huito, cashew apple, walusa, mango, onion, carrot and watermelon as food in Beni. Add context notes to these records after reading each entry; this closes part of item 14. The article is in the PubMed Central open-access collection (PMC5634836).
 22. **Evidence for the Yungas and valleys.** Decide whether carambola and tamarind stay, because their only Bolivian source is from the lowlands (Beni). Read the full text of Rüegg et al. (2025) to confirm rice, ginger and turmeric in Alto Beni.
-23. **Crops waiting only for USDA values.** Read the SR Legacy records of banana, plantain, lemon, peach and wheat (reserve: Swiss chard) with one batch request to the FoodData Central API. On 24 December 2026 the shared demonstration key allowed ten requests and was blocked until about 16:15 UTC. The same request can settle item 18. The evidence is in [candidates not added](#candidates-not-added), under 'version 0.23.0, second check'.
+23. ~~Read the USDA records of banana, plantain, lemon, peach and wheat.~~ Done in 0.24.0. Swiss chard (NDB 11147) remains available as a candidate.
 
 ## Candidates not added
 
@@ -675,12 +701,12 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Plantain, plátano bellaco (*Musa* AAB) | Peruvian tables, C 135 | The cultivar can now be assigned (AAB; Robles-Cueva et al., 2025, abstract, doi:10.57188/manglar.2025.042), but the row prints 0.00 mg vitamin C, whereas green plantain (C 78) prints 10.40 mg. The USDA record is the alternative; its API was rate-limited in this run (version 0.23.0). |
 | Lentil, coriander, melon, pomegranate | Peruvian tables, T 52, B 39, C 45, C 19 | Complete rows, but no source that could be opened shows them as crops of the Bolivian Yungas or valleys (version 0.23.0). |
 | Spinach, espinaca (*Spinacia oleracea*) | Peruvian tables, B 44, B 45 | The one Bolivian source found is on a site that could not be reached; two rows (*blanca* and *negra*) also need a choice (version 0.23.0). |
-| Banana (*Musa acuminata*) | USDA SR Legacy, NDB 09040, 'Bananas, raw' | Reconsidered: USDA names the species, and Tejerina et al. (1997, abstract, doi:10.1094/PDIS.1997.81.11.1332C) report Cavendish bananas across the Chapare, Bolivia. Not added because the API was over its request limit (version 0.23.0, second check). |
-| Plantain (*Musa* × *paradisiaca*) | USDA SR Legacy, NDB 09542 (green, raw) or 09277 (yellow, raw) | Reconsidered: USDA names the species, and the same abstract reports French and Horn plantain in the Chapare. Both records were read once through the API search; the detail record, needed for the second extraction, was over the request limit (version 0.23.0, second check). |
-| Lemon (*Citrus limon*) | USDA SR Legacy, NDB 09150, 'Lemons, raw, without peel' | USDA names the species, unlike the Peruvian row (C 34). Quiroga et al. (2012) record the fruit as eaten, for medicinal purposes, in Huacareta, Chuquisaca. Not added because of the request limit (version 0.23.0, second check). |
-| Peach, durazno (*Prunus persica*) | USDA SR Legacy, NDB 09236, 'Peaches, yellow, raw' | Reconsidered: avoids the shifted Peruvian row (C 7). Quiroga et al. (2012) list the leaves as medicinal in Huacareta. Not added because of the request limit (version 0.23.0, second check). |
-| Wheat (*Triticum aestivum*) | USDA SR Legacy, NDB 20071 to 20075 | Reconsidered: USDA names the species, and Cocarico et al. (2026) name it among the European introductions to Aymara farming in Bolivia. A wheat class must be chosen. Not added because of the request limit (version 0.23.0, second check). |
-| Swiss chard (*Beta vulgaris*) | USDA SR Legacy, NDB 11147, 'Chard, swiss, raw' | Reconsidered as a reserve: avoids the doubtful iron value of the Peruvian row (B 1); Cocarico et al. (2026) name it with wheat. Not added because of the request limit (version 0.23.0, second check). |
+| Banana (*Musa acuminata*) | USDA SR Legacy, NDB 09040, 'Bananas, raw' | Reconsidered: USDA names the species, and Tejerina et al. (1997, abstract, doi:10.1094/PDIS.1997.81.11.1332C) report Cavendish bananas across the Chapare, Bolivia. Added in version 0.24.0. |
+| Plantain (*Musa* × *paradisiaca*) | USDA SR Legacy, NDB 09542 (green, raw) or 09277 (yellow, raw) | Reconsidered: USDA names the species, and the same abstract reports French and Horn plantain in the Chapare. Added in version 0.24.0. |
+| Lemon (*Citrus limon*) | USDA SR Legacy, NDB 09150, 'Lemons, raw, without peel' | USDA names the species, unlike the Peruvian row (C 34). Quiroga et al. (2012) record the fruit as eaten, for medicinal purposes, in Huacareta, Chuquisaca. Added in version 0.24.0. |
+| Peach, durazno (*Prunus persica*) | USDA SR Legacy, NDB 09236, 'Peaches, yellow, raw' | Reconsidered: avoids the shifted Peruvian row (C 7). Quiroga et al. (2012) list the leaves as medicinal in Huacareta. Added in version 0.24.0. |
+| Wheat (*Triticum aestivum*) | USDA SR Legacy, NDB 20071 to 20075 | Reconsidered: USDA names the species, and Cocarico et al. (2026) name it among the European introductions to Aymara farming in Bolivia. A wheat class must be chosen. Added in version 0.24.0. |
+| Swiss chard (*Beta vulgaris*) | USDA SR Legacy, NDB 11147, 'Chard, swiss, raw' | Reconsidered as a reserve: avoids the doubtful iron value of the Peruvian row (B 1); Cocarico et al. (2026) name it with wheat. Not yet entered (version 0.24.0). |
 
 ## References
 
@@ -722,6 +748,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Romero-Condori, G., Cuba-Cueva, N., Nova-Pinedo, M. and Mamani-Sánchez, B. (2020) 'Influencia de las fases lunares en el injerto de mandarina criolla' *[full title not checked]*, *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 7(1), pp. 40–47. Available at: <https://riiarn.umsa.bo/index.php/RIIARn/article/download/142/124/403>
 - Rüegg, J., Saj, S., Schneidewind, U., Milz, J., Schneider, M. and Armengot, L. (2025) 'Competitive yields in organic and agroforestry cacao cropping systems: results from 15 years of a long-term systems comparison trial in Bolivia', *Agronomy for Sustainable Development*, 45, article 76. doi:10.1007/s13593-025-01073-8.
 - Saldaña, C.L., Estrada, R., Suca, E., Cruz, C., Vilcara, E. and Arbizu, C.I. (2024) 'Complete chloroplast genome of a Peruvian landrace of Cucurbita moschata, loche, and its comparative analysis with other relative species', *Research Square* [preprint]. doi:10.21203/rs.3.rs-5034257/v1.
+- Tejerina, J.C., Meriles, G., Stover, R.H., Ploetz, R.C. and Romanoff, S. (1997) 'First report of black Sigatoka in Bolivia', *Plant Disease*, 81(11), p. 1332. doi:10.1094/PDIS.1997.81.11.1332C.
 - Vilar, D.A. et al. (2014) 'Traditional uses, chemical constituents, and biological activities of Bixa orellana L.: a review', *The Scientific World Journal*, 2014, 857292. doi:10.1155/2014/857292.
 - Wang, S. and Zhu, F. (2019) 'Chemical composition and health effects of maca (Lepidium meyenii)', *Food Chemistry*, 288, pp. 422–443. doi:10.1016/j.foodchem.2019.02.071
 - Zuidema, P.A. and Boot, R.G.A. (2002) 'Demography of the Brazil nut tree (Bertholletia excelsa) in the Bolivian Amazon: impact of seed extraction on recruitment and population dynamics', *Journal of Tropical Ecology*, 18(1), pp. 1–31. doi:10.1017/S0266467402002018
