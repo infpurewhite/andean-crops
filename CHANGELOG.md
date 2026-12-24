@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.28.0] – 2026-12-24
+
+### Added
+
+- Four introduced crops with 60 values, all verified and included under the scope decision of version 0.14.0: melon (*Cucumis melo*, Peruvian tables C 45), and from USDA SR Legacy bell pepper (*Capsicum annuum*, green, FDC ID 170427), leek (*Allium ampeloprasum*, 169246) and anise (*Pimpinella anisum*, seed, 171316). Each has a photograph, a Bolivian source and Spanish translations. See the [curation record](docs/data-audit.md#curation-of-bell-pepper-melon-leek-and-anise).
+- A Bolivian source on five existing records: tomato, onion, grape, mango and watermelon.
+
 ## [0.27.0] – 2026-12-24
 
 ### Added
