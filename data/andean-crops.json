@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.21.0",
+    "version": "0.22.0",
     "date": "2026-12-24",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -1454,6 +1454,31 @@
       "volume": "13",
       "pages": "1826362",
       "doi": "10.3389/fnut.2026.1826362",
+      "record_check": "crossref"
+    },
+    {
+      "id": "quiroga-2012",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Quiroga",
+          "given": "R."
+        },
+        {
+          "family": "Meneses",
+          "given": "L."
+        },
+        {
+          "family": "Bussmann",
+          "given": "R.W."
+        }
+      ],
+      "year": 2012,
+      "title": "Medicinal ethnobotany in Huacareta (Chuquisaca, Bolivia)",
+      "container": "Journal of Ethnobiology and Ethnomedicine",
+      "volume": "8",
+      "pages": "29",
+      "doi": "10.1186/1746-4269-8-29",
       "record_check": "crossref"
     }
   ],
@@ -8933,6 +8958,236 @@
       }
     },
     {
+      "id": "carambola",
+      "names": {
+        "common": "Carambola",
+        "es": "Carambola",
+        "alternative_en": [
+          "star fruit"
+        ],
+        "alternative": [
+          "fruta estrella"
+        ]
+      },
+      "taxon": {
+        "genus": "Averrhoa",
+        "species": "carambola",
+        "authority": "L.",
+        "family": "Oxalidaceae",
+        "note": "An Asian crop introduced to South America after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "fruit",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, fresh",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "C 102, 'Carambola'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 23,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 91.7,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 1.0,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.5,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 6.5,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 2.0,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.3,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 5,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 1.16,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.12,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 5,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.08,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 22.67,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/carambola.webp",
+        "alt": "Whole and cut carambolas showing the star-shaped section",
+        "width": 720,
+        "height": 348,
+        "credit": {
+          "title": "File:Carambola cut.jpg",
+          "author": "Fibonacci",
+          "licence": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carambola_cut.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      }
+    },
+    {
+      "id": "tamarind",
+      "names": {
+        "common": "Tamarind",
+        "es": "Tamarindo",
+        "alternative": [
+          "tamarindo"
+        ]
+      },
+      "taxon": {
+        "genus": "Tamarindus",
+        "species": "indica",
+        "authority": "L.",
+        "family": "Fabaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "fruit",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Pulp of the ripe pod",
+        "condition": "fresh",
+        "note": "The table name does not state the part or state; the water content (31.4 g per 100 g) fits the sticky pulp of the ripe pod."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "C 85, 'Tamarindo'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 221,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 31.4,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 2.8,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.6,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 62.5,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 5.1,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 2.7,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 74,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 1.0,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 2,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.43,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.15,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 1.94,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 3.5,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/tamarind.webp",
+        "alt": "Brown tamarind pod on the tree",
+        "width": 720,
+        "height": 405,
+        "credit": {
+          "title": "File:A tamarind fruit.jpg",
+          "author": "Sridhar Rao",
+          "licence": "CC BY-SA 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:A_tamarind_fruit.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
       "id": "aji-amarillo",
       "names": {
         "common": "Ají amarillo",
@@ -10592,6 +10847,350 @@
           "author": "Stephen Ausmus, USDA ARS",
           "licence": "Public domain",
           "source_url": "https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg"
+        }
+      }
+    },
+    {
+      "id": "celery",
+      "names": {
+        "common": "Celery",
+        "es": "Apio",
+        "alternative": [
+          "apio"
+        ]
+      },
+      "taxon": {
+        "genus": "Apium",
+        "species": "graveolens",
+        "authority": "L.",
+        "family": "Apiaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "leaf",
+      "food": {
+        "description": "Leaf stalks without blades, fresh",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "B 17, 'Apio, tallo sin hojas'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 8,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 94.0,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 1.0,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.2,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 3.8,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 2.8,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.9,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 91,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 1.2,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.21,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 22,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.03,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.08,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.23,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 7.99,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Recorded among the medicinal plants used in San Pablo de Huacareta, in the valleys of Chuquisaca, Bolivia.",
+          "refs": [
+            "quiroga-2012"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/celery.webp",
+        "alt": "Bunches of celery with stalks and leaves in a crate",
+        "width": 720,
+        "height": 540,
+        "credit": {
+          "title": "File:Celery 1.jpg",
+          "author": "Lombroso",
+          "licence": "Public domain",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Celery_1.jpg"
+        }
+      }
+    },
+    {
+      "id": "parsley",
+      "names": {
+        "common": "Parsley",
+        "es": "Perejil",
+        "alternative": [
+          "perejil"
+        ]
+      },
+      "taxon": {
+        "genus": "Petroselinum",
+        "species": "crispum",
+        "authority": "(Mill.) Fuss",
+        "family": "Apiaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "leaf",
+      "food": {
+        "description": "Leaves without stalks, fresh",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "B 68, 'Perejil sin tallo'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 41,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 82.0,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 4.8,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.7,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 9.9,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 3.3,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 2.6,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 202,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 8.7,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 1.07,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 421,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.07,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.32,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 2.87,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 95.8,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Recorded among the medicinal plants used in San Pablo de Huacareta, in the valleys of Chuquisaca, Bolivia.",
+          "refs": [
+            "quiroga-2012"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/parsley.webp",
+        "alt": "Parsley plant with flat leaves",
+        "width": 720,
+        "height": 540,
+        "credit": {
+          "title": "File:20170126Petroselinum crispum1.jpg",
+          "author": "AnRo0002",
+          "licence": "CC0 1.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:20170126Petroselinum_crispum1.jpg",
+          "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      }
+    },
+    {
+      "id": "basil",
+      "names": {
+        "common": "Basil",
+        "es": "Albahaca",
+        "alternative": [
+          "albahaca"
+        ]
+      },
+      "taxon": {
+        "genus": "Ocimum",
+        "species": "basilicum",
+        "authority": "L.",
+        "family": "Lamiaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "leaf",
+      "food": {
+        "description": "Leaves without stalks, fresh",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "B 14, 'Albahaca sin tallo'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 29,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 86.7,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 2.9,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 1.2,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 7.3,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 3.9,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 1.9,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 325,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 5.3,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.85,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 264,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.13,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.95,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 20.0,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Recorded among the medicinal plants used in San Pablo de Huacareta, in the valleys of Chuquisaca, Bolivia.",
+          "refs": [
+            "quiroga-2012"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/basil.webp",
+        "alt": "Fresh green basil leaves",
+        "width": 720,
+        "height": 480,
+        "credit": {
+          "title": "File:Basil leaves.jpg",
+          "author": "Paul Goyette",
+          "licence": "CC BY-SA 2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Basil_leaves.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/"
         }
       }
     },

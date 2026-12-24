@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.22.0] – 2026-12-24
+
+### Added
+
+- Five foods from the *Tablas peruanas de composición de alimentos* (11th edn, 2023) with 74 values, all verified against the table rows and included under the scope decision of version 0.14.0: carambola (*Averrhoa carambola*, C 102), tamarind (*Tamarindus indica*, C 85), celery (*Apium graveolens*, B 17), parsley (*Petroselinum crispum*, B 68) and basil (*Ocimum basilicum*, B 14). None is native. See the [curation record](docs/data-audit.md#curation-of-carambola-tamarind-celery-parsley-and-basil).
+- Photographs from Wikimedia Commons for all five, one new reference on the valleys of Chuquisaca, and Spanish translations of all new text.
+
 ## [0.21.0] – 2026-12-24
 
 ### Added

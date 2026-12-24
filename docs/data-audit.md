@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, fourteen curation records and one scope decision:
+This document records two audits, fifteen curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -19,8 +19,9 @@ This document records two audits, fourteen curation records and one scope decisi
 15. [Zapallo, loche squash, walusa, strawberry and chickpea](#curation-of-zapallo-loche-squash-walusa-strawberry-and-chickpea) (24 December 2026), added in version 0.19.0.
 16. [Sanky, fig-leaf gourd, giant granadilla, lettuce and watermelon](#curation-of-sanky-fig-leaf-gourd-giant-granadilla-lettuce-and-watermelon) (24 December 2026), added in version 0.20.0.
 17. [Annatto, cocona, oats, cowpea and cucumber](#curation-of-annatto-cocona-oats-cowpea-and-cucumber) (24 December 2026), added in version 0.21.0.
+18. [Carambola, tamarind, celery, parsley and basil](#curation-of-carambola-tamarind-celery-parsley-and-basil) (24 December 2026), added in version 0.22.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventeen.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all eighteen.
 
 ## Audit of the version 0.1 dataset
 
@@ -517,6 +518,32 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 6. **Energy check.** Against general factors with fibre counted at 0 kcal/g, the reported energies of annatto and oats agree within 2 %; cowpea lies 5 % and cucumber 14 % lower, and both are reproduced within 1 kcal by the food-specific factors of the tables (legumes, vegetables) applied to available carbohydrate. The check cannot run for annatto and cocona in the dataset, because fibre is not reported.
 7. **Species and names.** The tables give common names only; the species were assigned by the curator *[curator knowledge]*.
 
+## Curation of carambola, tamarind, celery, parsley and basil
+
+**Date:** 24 December 2026
+**Scope:** five foods (74 values) added in version 0.22.0 by a scheduled curation run.
+**Method:** as for version 0.16.0: the same PDF of the Peruvian tables, two independent extractions that agree in all 22 columns, and one control row (soursop, C 22) that equals the existing record. The stored values were then compared with the table rows by script. Photographs were taken from Wikimedia Commons, viewed, resized to 720 px and converted to WebP; author and licence were read from each file's description page. The cited passages were read in the full text held by the PubMed Central open-access collection.
+
+| Crop | Species | Composition | Photograph |
+|---|---|---|---|
+| Carambola | *Averrhoa carambola* L. (Oxalidaceae) | C 102, 'Carambola' | `File:Carambola cut.jpg`, Fibonacci, CC BY-SA 3.0 |
+| Tamarind | *Tamarindus indica* L. (Fabaceae) | C 85, 'Tamarindo' | `File:A tamarind fruit.jpg`, Sridhar Rao, CC BY-SA 4.0 |
+| Celery | *Apium graveolens* L. (Apiaceae) | B 17, 'Apio, tallo sin hojas' | `File:Celery 1.jpg`, Lombroso, public domain |
+| Parsley | *Petroselinum crispum* (Mill.) Fuss (Apiaceae) | B 68, 'Perejil sin tallo' | `File:20170126Petroselinum crispum1.jpg`, AnRo0002, CC0 1.0 |
+| Basil | *Ocimum basilicum* L. (Lamiaceae) | B 14, 'Albahaca sin tallo' | `File:Basil leaves.jpg`, Paul Goyette, CC BY-SA 2.0 |
+
+### Decisions
+
+1. **Scope.** The names of all vegetable, fruit, root and legume rows of the tables were read again, and no further native candidate qualified. The five crops are introduced and rest on the 0.14.0 scope decision, which the maintainer confirmed on 24 December 2026; thirty of the 91 crops have now been added on that basis.
+2. **Sources for Bolivia.** Celery, parsley and basil are listed among the medicinal plants of San Pablo de Huacareta, in the valleys of Chuquisaca (Quiroga, Meneses and Bussmann, 2012); the study does not describe them as food. Carambola and tamarind are recorded as food of the Chácobo in Beni (Paniagua-Zambrana, Bussmann et al., 2017), which is lowland; growing in the Yungas and valleys is *[curator knowledge]*.
+3. **Two slips in the Huacareta table.** It gives *Apium graveolens* the local name 'Perejil' (parsley) and marks *Petroselinum crispum* as native. The scientific names were followed, and both crops are treated as introduced *[curator knowledge]*. The evidence for celery is therefore weaker.
+4. **Tamarind.** The table name states neither part nor state. The water content (31.4 g per 100 g) fits the pulp of the ripe pod, and the food note says so.
+5. **Celery part.** The dataset has no term for leaf stalks; they are entered as `leaf`, and the description names the stalks.
+6. **Photograph rejected.** `File:Au marché - persil.JPG` is titled parsley, but the leaves look like coriander.
+7. **Gaps.** The tables report no niacin for carambola.
+8. **Energy check.** Against general factors with fibre counted at 0 kcal/g, the reported energies lie 10 % (tamarind) to 21 % (parsley) lower. All five are reproduced within 1 kcal by the food-specific factors of the tables (fruit or vegetables) applied to available carbohydrate.
+9. **Species and names.** The tables give common names only; the species were assigned by the curator *[curator knowledge]*.
+
 ## Curation backlog
 
 In priority order:
@@ -615,6 +642,9 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Macambo (*Theobroma bicolor*) | Peruvian tables, C 38 (pulp) | A web search excerpt of a 2026 article (DOI 10.3390/fermentation12010041) names Bolivia; its abstract does not, and the full text could not be opened (version 0.21.0). |
 | Anise, anís | Peruvian tables, L 16 | The row is marked as imputed from the INCAP tables (2012), so it is not a primary record (version 0.21.0). |
 | Chard, acelga (*Beta vulgaris*) | Peruvian tables, B 1 | The row prints 14.40 mg iron for the leaves against 0.50 mg for the stalks (B 2), which appears too high *[curator knowledge]*; confirm before entry (version 0.21.0). |
+| Red bell pepper, pimiento rojo (*Capsicum annuum*) | Peruvian tables, B 69 | The row prints 200 µg vitamin A (RE) but 450 µg β-carotene, which gives only 75 µg at the 6:1 ratio that other rows follow; confirm before entry (version 0.22.0). |
+| Oregano, fennel, hierbabuena | Peruvian tables, B 62, B 110, B 47 | Several components are not reported, and hierbabuena prints 0.0 g fibre and a common name that covers more than one *Mentha* species; more complete rows were preferred (version 0.22.0). |
+| Janchoy, jetka, manchay, pirca, chijchipa, chullcos, llampun cjana, atago | Peruvian tables, B 49, B 50, B 56, B 70, B 103, B 104, B 113, B 126 | Local names whose species could not be assigned from the table name; some may be native greens (version 0.22.0). |
 
 ## References
 
@@ -647,6 +677,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Paniagua-Zambrana, N.Y., Bussmann, R.W. et al. (2017) 'Traditional knowledge hiding in plain sight – twenty-first century ethnobotany of the Chácobo in Beni, Bolivia', *Journal of Ethnobiology and Ethnomedicine*, 13, article 57. doi:10.1186/s13002-017-0179-2.
 - Park, M.J., Cho, S.E., Wolcan, S. and Shin, H.D. (2012) 'First report of powdery mildew caused by Erysiphe betae on the invasive weed Dysphania ambrosioides in Korea', *Plant Disease*, 96(4), p. 592. doi:10.1094/pdis-11-11-1003
 - Pedreschi, R. and Cisneros-Zevallos, L. (2007) 'Phenolic profiles of Andean purple corn (Zea mays L.)', *Food Chemistry*, 100(3), pp. 956–963. doi:10.1016/j.foodchem.2005.11.004
+- Quiroga, R., Meneses, L. and Bussmann, R.W. (2012) 'Medicinal ethnobotany in Huacareta (Chuquisaca, Bolivia)', *Journal of Ethnobiology and Ethnomedicine*, 8, article 29. doi:10.1186/1746-4269-8-29.
 - Razifard, H., Ramos, A., Della Valle, A.L., Bodary, C., Goetz, E., Manser, E.J., Li, X., Zhang, L., Visa, S., Tieman, D., van der Knaap, E. and Caicedo, A.L. (2020) 'Genomic evidence for complex domestication history of the cultivated tomato in Latin America', *Molecular Biology and Evolution*, 37(4), pp. 1118–1132. doi:10.1093/molbev/msz297
 - Reyes García, M., Gómez-Sánchez Prieto, I. and Espinoza Barrientos, C. (2017) *Tablas peruanas de composición de alimentos*. 10th edn. Lima: Ministerio de Salud, Instituto Nacional de Salud.
 - Rifqi, M.S. and Chasani, A.R. (2024) 'Diversity and phenetic relationship of mountain papaya (Vasconcellea pubescens) in Dieng Plateau based on morphological marker', *Journal of Tropical Biodiversity and Biotechnology*, 9(2), article 88061. doi:10.22146/jtbb.88061
