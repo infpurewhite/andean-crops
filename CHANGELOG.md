@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.27.0] – 2026-12-24
+
+### Added
+
+- Two leaf vegetables from USDA SR Legacy with 30 values, all verified against the FoodData Central records and included under the scope decision of version 0.14.0: Swiss chard (*Beta vulgaris*, FDC ID 169991) and spinach (*Spinacia oleracea*, 168462). Neither is native. Each has a photograph, a Bolivian source and Spanish translations. See the [curation record](docs/data-audit.md#curation-of-swiss-chard-and-spinach).
+- A source for cultivation in the Bolivian Yungas on five existing records: carambola, lemon, sweet orange, papaya and guava.
+
 ## [0.26.0] – 2026-12-24
 
 ### Added

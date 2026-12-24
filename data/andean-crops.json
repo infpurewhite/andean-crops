@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.26.0",
+    "version": "0.27.0",
     "date": "2026-12-24",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -1568,6 +1568,21 @@
       "title": "Diagnóstico de producción ecológica en Bolivia e identificación de necesidades de capacitación",
       "publisher": "Fundación AGRECOL Andes",
       "url": "https://www.agrecolandes.org/wp-content/uploads/2019/02/diagnostico-produccion-ecologica_final.pdf",
+      "record_check": "indexed-record",
+      "language": "es"
+    },
+    {
+      "id": "agrecol-2019",
+      "type": "report",
+      "authors": [
+        {
+          "literal": "Fundación AGRECOL Andes"
+        }
+      ],
+      "year": 2019,
+      "title": "Se establecerán puntos de venta de producción ecológica en la zona Sur de Cochabamba",
+      "publisher": "Fundación AGRECOL Andes",
+      "url": "https://www.agrecolandes.org/se-estableceran-puntos-de-venta-de-produccion-ecologica-en-la-zona-sur-de-cochabamba/",
       "record_check": "indexed-record",
       "language": "es"
     },
@@ -8030,7 +8045,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Grown in the cacao agroforestry plots of the Bolivian Yungas (source, p. 131).",
+          "refs": [
+            "agrecol-2018"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/guava.webp",
@@ -8883,7 +8907,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Grown in the cacao agroforestry plots of the Bolivian Yungas (source, p. 131).",
+          "refs": [
+            "agrecol-2018"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/orange.webp",
@@ -8990,6 +9023,14 @@
         }
       },
       "notes": [
+        {
+          "kind": "context",
+          "text": "Grown in the cacao agroforestry plots of the Bolivian Yungas (source, p. 131), where the fruit is listed as limones.",
+          "refs": [
+            "agrecol-2018"
+          ],
+          "checked": true
+        },
         {
           "kind": "context",
           "text": "The fruit is eaten as a remedy in San Pablo de Huacareta, in the valleys of Chuquisaca, Bolivia.",
@@ -9322,7 +9363,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Grown in the cacao agroforestry plots of the Bolivian Yungas (source, p. 131).",
+          "refs": [
+            "agrecol-2018"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/papaya.webp",
@@ -10642,6 +10692,14 @@
         }
       },
       "notes": [
+        {
+          "kind": "context",
+          "text": "Grown in the cacao agroforestry plots of the Bolivian Yungas (source, p. 131).",
+          "refs": [
+            "agrecol-2018"
+          ],
+          "checked": true
+        },
         {
           "kind": "context",
           "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit.",
@@ -12326,6 +12384,240 @@
           "licence": "CC BY 2.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Lettuce_%284988502260%29.jpg",
           "licence_url": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      }
+    },
+    {
+      "id": "chard",
+      "names": {
+        "common": "Swiss chard",
+        "es": "Acelga",
+        "alternative_en": [
+          "chard"
+        ],
+        "alternative": [
+          "acelga"
+        ]
+      },
+      "taxon": {
+        "genus": "Beta",
+        "species": "vulgaris",
+        "authority": "L.",
+        "family": "Amaranthaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "leaf",
+      "food": {
+        "description": "Leaves, raw",
+        "condition": "fresh",
+        "note": "The same species as beetroot, grown for its leaves. The source does not state whether the stalks are included."
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 169991 (SR Legacy NDB 11147), 'Chard, swiss, raw'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 19,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 92.66,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 1.8,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.2,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 3.74,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 1.6,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 1.6,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 51,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 1.8,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.36,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 306,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.09,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.4,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 30,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Grown organically for market by a peri-urban women producers' group in Cochabamba, Bolivia.",
+          "refs": [
+            "agrecol-2019"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/chard.webp",
+        "alt": "Row of chard plants in a vegetable garden",
+        "width": 720,
+        "height": 540,
+        "credit": {
+          "title": "File:Acelgas.jpg",
+          "author": "Arturo3",
+          "licence": "CC BY-SA 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Acelgas.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
+      "id": "spinach",
+      "names": {
+        "common": "Spinach",
+        "es": "Espinaca",
+        "alternative": [
+          "espinaca"
+        ]
+      },
+      "taxon": {
+        "genus": "Spinacia",
+        "species": "oleracea",
+        "authority": "L.",
+        "family": "Amaranthaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "leaf",
+      "food": {
+        "description": "Leaves, raw",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 168462 (SR Legacy NDB 11457), 'Spinach, raw'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 23,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 91.4,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 2.86,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.39,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 3.63,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 2.2,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 1.72,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 99,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 2.71,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.53,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 469,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.078,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.189,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.724,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 28.1,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Grown organically for market by a peri-urban women producers' group in Cochabamba, Bolivia.",
+          "refs": [
+            "agrecol-2019"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/spinach.webp",
+        "alt": "Pot of spinach leaves without stems",
+        "width": 720,
+        "height": 532,
+        "credit": {
+          "title": "File:Spinach leaves.jpg",
+          "author": "Nillerdk",
+          "licence": "CC BY 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Spinach_leaves.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by/3.0/"
         }
       }
     },
