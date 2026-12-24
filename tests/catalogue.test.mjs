@@ -81,7 +81,9 @@ describe("filterCrops", () => {
   it("searches Spanish names and Spanish crop-group labels", () => {
     const spanishOnly = makeCrop({}, { id: "x", names: { common: "Test", es: "Nombre especial", alternative: [] } });
     assert.deepEqual(ids(filterCrops([spanishOnly], { query: "nombre especial" })), ["x"]);
-    assert.deepEqual(ids(filterCrops(crops, { query: "oleaginosa" })).sort(), ["brazil-nut", "cacao", "sacha-inchi"]);
+    const oilseeds = ids(crops.filter((crop) => crop.crop_group === "oilseed")).sort();
+    assert.ok(oilseeds.includes("sacha-inchi"));
+    assert.deepEqual(ids(filterCrops(crops, { query: "oleaginosa" })).sort(), oilseeds, "the label finds the whole group and nothing else");
     assert.deepEqual(ids(filterCrops(crops, { query: "cianobacteria" })), ["cushuro"]);
   });
 

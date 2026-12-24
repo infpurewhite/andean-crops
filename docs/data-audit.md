@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, seventeen curation records and one scope decision:
+This document records two audits, nineteen curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -22,8 +22,10 @@ This document records two audits, seventeen curation records and one scope decis
 18. [Carambola, tamarind, celery, parsley and basil](#curation-of-carambola-tamarind-celery-parsley-and-basil) (24 December 2026), added in version 0.22.0.
 19. [Rice, ginger and turmeric](#curation-of-rice-ginger-and-turmeric) (24 December 2026), added in version 0.23.0.
 20. [Banana, plantain, lemon, peach and wheat](#curation-of-banana-plantain-lemon-peach-and-wheat) (24 December 2026), added in version 0.24.0.
+21. [Grapefruit, apple, pear, apricot and beetroot](#curation-of-grapefruit-apple-pear-apricot-and-beetroot) (24 December 2026), added in version 0.25.0.
+22. [Chia and sesame](#curation-of-chia-and-sesame) (24 December 2026), added in version 0.26.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all twenty.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all twenty-two.
 
 ## Audit of the version 0.1 dataset
 
@@ -594,6 +596,60 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 7. **Energy check.** Only lemon is flagged. USDA uses factors specific to lemon (3.36, 8.37 and 2.48 kcal/g for protein, fat and total carbohydrate), which reproduce the reported value (29.3 against 29 kcal).
 8. **Walusa and zapallo.** The detail records were read (backlog item 18). Zapallo equals the stored record. Walusa water and total carbohydrate had been rounded by the search endpoint and are corrected to 73.06 and 23.63 g.
 
+## Curation of grapefruit, apple, pear, apricot and beetroot
+
+**Date:** 24 December 2026
+**Scope:** five foods (75 values) added in version 0.25.0.
+**Method:** the SR Legacy records were read from the FoodData Central detail endpoint and compared by script with a separate read through the search endpoint (rounded to three significant figures) and with a copy of SR28 (npm package `fda-nutrient-database`). All three agree. Cherimoya (FDC ID 173953) served as the control and equals the existing record in all 15 components. Every proximate sum is within 0.01 g of 100 g, and all five records pass the energy check. Photographs were taken from Wikimedia Commons, viewed, resized to at most 720 px and converted to WebP; author and licence were read from the Commons API.
+
+| Crop | Species (as named by USDA) | Composition | Evidence for Bolivia | Photograph |
+|---|---|---|---|---|
+| Grapefruit | *Citrus paradisi* Macfad. (Rutaceae) | FDC ID 174673, 'Grapefruit, raw, pink and red, all areas' | Piepenstock and Céspedes S. (2018, p. 131): cacao plots of the Yungas; also p. 92, Amazon | `File:Grapefruits - whole-halved-segments.jpg`, Ivar Leidus, CC BY-SA 4.0 |
+| Apple | *Malus domestica* Borkh. (Rosaceae) | FDC ID 171688, 'Apples, raw, with skin' | Same source, p. 100: a main perennial crop of the valleys; also p. 105 | `File:Red Apple.jpg`, Abhijit Tembhekar, CC BY 2.0 |
+| Pear | *Pyrus communis* L. (Rosaceae) | FDC ID 169118, 'Pears, raw' | Same source, p. 105: a grower in Camargo | `File:Pears.jpg`, Keith Weller, USDA ARS, public domain |
+| Apricot | *Prunus armeniaca* L. (Rosaceae) | FDC ID 171697, 'Apricots, raw' | Same source, p. 105: the same grower, as *albarillos* | `File:Apricots.jpg`, Fir0002, CC BY-SA 3.0 |
+| Beetroot | *Beta vulgaris* L. (Amaranthaceae) | FDC ID 169145, 'Beets, raw' | Fundación AGRECOL Andes (2020): a main vegetable of family farms in Cercado, Cochabamba | `File:Beets-Bundle.jpg`, Evan-Amos, CC0 1.0 |
+
+### Decisions
+
+1. **Scope.** No native candidate qualified (see decision 6), so the five crops rest on the 0.14.0 scope decision for introduced crops, which the maintainer confirmed on 24 December 2026. 43 of the 104 crops have now been added on that basis. With prickly pear, which predates the rule, 44 crops are not native to the region or have an unresolved origin, and 60 are native or traditionally harvested there.
+2. **Page numbers.** They are the printed ones; the PDF page is one higher. The page of the 2020 article is not numbered.
+3. **Grapefruit.** The source gives only the common name *toronja*, which can also mean pomelo (*Citrus maxima*) *[curator knowledge]*. The composition record is certain about the species; the evidence for Bolivia is a match by common name.
+4. **Pear and apricot.** Both rest on one grower's list: "durazno, tuna, uva, ciruelo, albarillos, higo pera, manzana y otros". A comma appears to be missing between *higo* (fig) and *pera* (pear); the list was read as two fruits. This is the weakest evidence of the five, and a second source should be found (backlog item 24). *Albarillo* is a common name of *Prunus armeniaca*, seen only in a web search excerpt.
+5. **Beetroot.** The Peruvian row (U 31) prints a doubtful 51.78 mg vitamin C; the USDA record gives 4.9 mg and is used instead.
+6. **Native candidates.** Pitanga and macambo were searched again. Search excerpts name Bolivia as part of their range, but no source on their use there could be opened (`dialnet.unirioja.es`, `api.gbif.org` and `www.ebi.ac.uk` are blocked in the curation environment). Copoazú is named by the diagnostic (pp. 92–93) but still has no composition record.
+7. **Imputed values.** USDA reports no data points for vitamin A in any of the five records, and several apricot and beetroot values have no derivation code. They are entered as reported.
+
+### Documents read from www.agrecolandes.org
+
+Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` asks.
+
+| Document | Read | Use |
+|---|---|---|
+| [Diagnóstico de producción ecológica en Bolivia](https://www.agrecolandes.org/wp-content/uploads/2019/02/diagnostico-produccion-ecologica_final.pdf) (2018) | Whole text searched by crop name; passages on pp. 40, 92–93, 100–102, 105, 120–121, 129 and 131 read | Grapefruit, apple, pear and apricot. Also evidence for later use: p. 131 names *carambola*, *limones*, *naranja*, *papaya*, *guayaba* and *plátano* in the Yungas; p. 100 names potato, barley, wheat, maize, broad bean, pea, peach and grape in the valleys; p. 105 plum (*ciruelo*); p. 40 chia (Santa Cruz, Chuquisaca) and sesame (La Paz, Santa Cruz) |
+| [Sistemas agroforestales y prácticas agroecológicas](https://www.agrecolandes.org/wp-content/uploads/2019/01/SISTEMAS-AGROFORESTALES-opt.pdf) (Boletín Temático 2, 2019) | Searched by crop name; p. 5 read | Not cited. A table of species recommended for the valleys of Vinto names apple, peach, chard, celery, parsley and others |
+| [Éxito en la implementación de parcelas agroforestales en Vinto](https://www.agrecolandes.org/exito-en-la-implementacion-de-parcelas-agroforestales-en-vinto-a-5-anos-de-iniciado-el-trabajo/) | Searched by crop name | Not cited. Names apple, peach and prickly pear in Vinto |
+| [Fortalecimiento de capacidades productivas, SPG Cercado](https://www.agrecolandes.org/fortalecimiento-de-capacidades-productivas-y-de-comercializacion-en-familias-de-agricultores-ecologicos-del-spg-cercado/) (2020) | Crop list read | Beetroot. Also names chard, celery, pea, onion, lettuce, rocoto (*locoto*), potato, radish and carrot |
+
+## Curation of chia and sesame
+
+**Date:** 24 December 2026
+**Scope:** two foods (29 values) added in version 0.26.0, at the maintainer's request.
+**Method:** as for version 0.25.0: the FoodData Central detail record, the search endpoint and a copy of SR28 agree for both foods, and the cherimoya control equals the existing record in all 15 components. Both proximate sums are within 0.01 g of 100 g. The photographs were viewed before use.
+
+| Crop | Species (as named by USDA) | Composition | Evidence for Bolivia | Photograph |
+|---|---|---|---|---|
+| Chia | *Salvia hispanica* L. (Lamiaceae) | FDC ID 170554, 'Seeds, chia seeds, dried' | Piepenstock and Céspedes S. (2018, p. 40): certified in Santa Cruz and Chuquisaca, 2014 | `File:Salvia hispanica seeds.jpg`, MaRoKa, CC0 1.0 |
+| Sesame | *Sesamum indicum* L. (Pedaliaceae) | FDC ID 170150, 'Seeds, sesame seeds, whole, dried' | Same source and page: certified in La Paz and Santa Cruz, 2014 | `File:Sesame Seeds 20201029-NRCS-LSC-0243 (50674030426).jpg`, U.S. Department of Agriculture, public domain |
+
+### Decisions
+
+1. **Test.** `tests/catalogue.test.mjs` expected a search for 'oleaginosa' to return exactly Brazil nut, cacao and sacha inchi. On 24 December 2026 the maintainer approved rewriting it. It now checks that the search returns the whole oilseed group and nothing else, whatever crops the group holds.
+2. **Scope.** Neither crop is native: chia was domesticated in Mesoamerica and sesame in the Old World *[curator knowledge]*. 45 of the 106 crops now rest on the 0.14.0 scope decision; with prickly pear, 46 are introduced or of unresolved origin and 60 are native or traditionally harvested.
+3. **Region.** The 0.14.0 rule lists such crops under `andes`. The source places most of the production in the eastern lowlands (Chiquitanía, pp. 120–127), and names Chuquisaca and La Paz only as departments. The records therefore do not describe either crop as important in the Yungas or valleys.
+4. **Zeros and gaps.** Sesame vitamin A is a rounded zero (5 µg β-carotene) and carries a note; vitamin C is a reported zero with four data points. Chia has no vitamin A value in RAE and is left empty.
+5. **Few samples.** Chia water and ash rest on one data point each, and most of its minerals and vitamins on two or three.
+
 ## Curation backlog
 
 In priority order:
@@ -622,6 +678,8 @@ In priority order:
 21. **Bolivian sources from the Chácobo study.** The species list of Paniagua-Zambrana, Bussmann et al. (2017) also names cassava, majo, peach palm, asaí (*Euterpe precatoria*), caimito, huito, cashew apple, walusa, mango, onion, carrot and watermelon as food in Beni. Add context notes to these records after reading each entry; this closes part of item 14. The article is in the PubMed Central open-access collection (PMC5634836).
 22. **Evidence for the Yungas and valleys.** Decide whether carambola and tamarind stay, because their only Bolivian source is from the lowlands (Beni). Read the full text of Rüegg et al. (2025) to confirm rice, ginger and turmeric in Alto Beni.
 23. ~~Read the USDA records of banana, plantain, lemon, peach and wheat.~~ Done in 0.24.0. Swiss chard (NDB 11147) remains available as a candidate.
+24. **Pear.** Find a second Bolivian source, because the only one lists it without a separating comma (see the [0.25.0 curation record](#curation-of-grapefruit-apple-pear-apricot-and-beetroot), decision 4). The producer guide at `www.guia.agrecolandes.org` was blocked in the curation environment.
+25. ~~Rewrite the oilseed search test, which blocked chia and sesame.~~ Done in 0.26.0 with the maintainer's approval.
 
 ## Candidates not added
 
@@ -707,6 +765,11 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Peach, durazno (*Prunus persica*) | USDA SR Legacy, NDB 09236, 'Peaches, yellow, raw' | Reconsidered: avoids the shifted Peruvian row (C 7). Quiroga et al. (2012) list the leaves as medicinal in Huacareta. Added in version 0.24.0. |
 | Wheat (*Triticum aestivum*) | USDA SR Legacy, NDB 20071 to 20075 | Reconsidered: USDA names the species, and Cocarico et al. (2026) name it among the European introductions to Aymara farming in Bolivia. A wheat class must be chosen. Added in version 0.24.0. |
 | Swiss chard (*Beta vulgaris*) | USDA SR Legacy, NDB 11147, 'Chard, swiss, raw' | Reconsidered as a reserve: avoids the doubtful iron value of the Peruvian row (B 1); Cocarico et al. (2026) name it with wheat. Not yet entered (version 0.24.0). |
+| Grapefruit; beetroot | USDA SR Legacy, FDC ID 174673 and 169145 | Added in version 0.25.0; the USDA records avoid the doubts about the Peruvian rows (C 87, U 31). |
+| Chia (*Salvia hispanica*) | USDA SR Legacy, FDC ID 170554, 'Seeds, chia seeds, dried' | Record read and Bolivian source found (Piepenstock and Céspedes S., 2018, p. 40), but as an oilseed it fails the test that fixes that group to Brazil nut, cacao and sacha inchi; curation runs may not change tests (version 0.25.0). Added in version 0.26.0 after the maintainer approved a change to the test. |
+| Sesame (*Sesamum indicum*) | USDA SR Legacy, FDC ID 170150, 'Seeds, sesame seeds, whole, dried' | As for chia: Bolivian source found (same page), blocked by the oilseed test (version 0.25.0). Added in version 0.26.0. |
+| Eggplant, spinach, lentil | USDA SR Legacy, FDC ID 169228, 168462, 172420 (not opened) | None of the four AGRECOL documents read names them, and a web search restricted to that site found no page for them (version 0.25.0). |
+| Pitanga (*Eugenia uniflora*); macambo (*Theobroma bicolor*) | USDA SR Legacy, FDC ID 169129; Peruvian tables, C 38 | Searched again; still no source on use in Bolivia that could be opened (version 0.25.0). |
 
 ## References
 
@@ -718,6 +781,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Dini, A., Migliuolo, G., Rastrelli, L., Saturnino, P. and Schettino, O. (1994) 'Chemical composition of Lepidium meyenii', *Food Chemistry*, 49(4), pp. 347–349. doi:10.1016/0308-8146(94)90003-5
 - El-Mostafa, K., El Kharrassi, Y., Badreddine, A., Andreoletti, P., Vamecq, J., El Kebbaj, M., Latruffe, N., Lizard, G., Nasser, B. and Cherkaoui-Malki, M. (2014) 'Nopal cactus (Opuntia ficus-indica) as a source of bioactive compounds for nutrition, health and disease', *Molecules*, 19(9), pp. 14879–14901. doi:10.3390/molecules190914879
 - FAO/INFOODS (2012b) *FAO/INFOODS guidelines for food matching – Version 1.2*. Rome: FAO.
+- Fundación AGRECOL Andes (2020) *Fortalecimiento de capacidades productivas y de comercialización en familias de agricultores ecológicos del SPG Cercado*. Available at: <https://www.agrecolandes.org/fortalecimiento-de-capacidades-productivas-y-de-comercializacion-en-familias-de-agricultores-ecologicos-del-spg-cercado/>
 - Gutiérrez, L.F., Rosada, L.M. and Jiménez, Á. (2011) 'Chemical composition of sacha inchi (Plukenetia volubilis L.) seeds and characteristics of their lipid fraction', *Grasas y Aceites*, 62(1), pp. 76–83. doi:10.3989/gya044510
 - Hancock, J.F., Finn, C.E., Luby, J.J., Dale, A., Callow, P.W. and Serçe, S. (2010) 'Reconstruction of the strawberry, Fragaria ×ananassa, using genotypes of F. virginiana and F. chiloensis', *HortScience*, 45(7), pp. 1006–1013. doi:10.21273/HORTSCI.45.7.1006.
 - He, H.-P., Cai, Y., Sun, M. and Corke, H. (2002) 'Extraction and purification of squalene from Amaranthus grain', *Journal of Agricultural and Food Chemistry*, 50(2), pp. 368–372. doi:10.1021/jf010918p
@@ -739,6 +803,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Paniagua-Zambrana, N.Y., Bussmann, R.W. et al. (2017) 'Traditional knowledge hiding in plain sight – twenty-first century ethnobotany of the Chácobo in Beni, Bolivia', *Journal of Ethnobiology and Ethnomedicine*, 13, article 57. doi:10.1186/s13002-017-0179-2.
 - Park, M.J., Cho, S.E., Wolcan, S. and Shin, H.D. (2012) 'First report of powdery mildew caused by Erysiphe betae on the invasive weed Dysphania ambrosioides in Korea', *Plant Disease*, 96(4), p. 592. doi:10.1094/pdis-11-11-1003
 - Pedreschi, R. and Cisneros-Zevallos, L. (2007) 'Phenolic profiles of Andean purple corn (Zea mays L.)', *Food Chemistry*, 100(3), pp. 956–963. doi:10.1016/j.foodchem.2005.11.004
+- Piepenstock, A. and Céspedes S., L. (2018) *Diagnóstico de producción ecológica en Bolivia e identificación de necesidades de capacitación*. Cochabamba: Fundación AGRECOL Andes. Available at: <https://www.agrecolandes.org/wp-content/uploads/2019/02/diagnostico-produccion-ecologica_final.pdf>
 - Quiroga, R., Meneses, L. and Bussmann, R.W. (2012) 'Medicinal ethnobotany in Huacareta (Chuquisaca, Bolivia)', *Journal of Ethnobiology and Ethnomedicine*, 8, article 29. doi:10.1186/1746-4269-8-29.
 - Razifard, H., Ramos, A., Della Valle, A.L., Bodary, C., Goetz, E., Manser, E.J., Li, X., Zhang, L., Visa, S., Tieman, D., van der Knaap, E. and Caicedo, A.L. (2020) 'Genomic evidence for complex domestication history of the cultivated tomato in Latin America', *Molecular Biology and Evolution*, 37(4), pp. 1118–1132. doi:10.1093/molbev/msz297
 - Reyes García, M., Gómez-Sánchez Prieto, I. and Espinoza Barrientos, C. (2017) *Tablas peruanas de composición de alimentos*. 10th edn. Lima: Ministerio de Salud, Instituto Nacional de Salud.
