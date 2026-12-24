@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, nine curation records and one scope decision:
+This document records two audits, ten curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -14,8 +14,9 @@ This document records two audits, nine curation records and one scope decision:
 10. [Broad bean, mandarin, sweet orange, avocado and papaya](#curation-of-broad-bean-mandarin-sweet-orange-avocado-and-papaya) (11 December 2026), added in version 0.14.0 with a scope decision.
 11. [Vitamin A, thiamine, riboflavin and niacin](#curation-of-vitamin-a-thiamine-riboflavin-and-niacin) (21 December 2026), added in version 0.15.0.
 12. [Huacatay, paico, mountain papaya, pea and grape](#curation-of-huacatay-paico-mountain-papaya-pea-and-grape) (23 December 2026), added in version 0.16.0.
+13. [Tomato, onion, garlic, carrot and mango](#curation-of-tomato-onion-garlic-carrot-and-mango) (24 December 2026), added in version 0.17.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all twelve.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all thirteen.
 
 ## Audit of the version 0.1 dataset
 
@@ -391,6 +392,31 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 9. **Sources.** The three articles concern plant pathology and morphology; they support only the short statements on origin and use, which were compared with the abstracts held by Crossref.
 10. **Photographs.** Rejected: `File:PAPAYA.jpg`, filed on Commons under *Vasconcellea pubescens* but apparently showing *Carica papaya*; `File:Huacatay.jpg`, a seedling in a pot.
 
+## Curation of tomato, onion, garlic, carrot and mango
+
+**Date:** 24 December 2026
+**Scope:** five foods (75 values) added in version 0.17.0 by a scheduled curation run.
+**Method:** as for version 0.16.0: the same PDF of the Peruvian tables (same SHA-256), two independent extractions that agree in all 22 columns, and two control rows (soursop, C 22; caigua, B 22) that equal the existing records. Photographs were taken from Wikimedia Commons, viewed, resized to 720 px and converted to WebP; author and licence were read from each file's description page.
+
+| Crop | Species | Composition | Photograph |
+|---|---|---|---|
+| Tomato | *Solanum lycopersicum* L. (Solanaceae) | B 79, 'Tomate' | `File:Tomato je.jpg`, Softeis, CC BY-SA 3.0 |
+| Onion | *Allium cepa* L. (Amaryllidaceae) | B 29, 'Cebolla de cabeza' | `File:Closeup view of onion collection.jpg`, Vivo78, CC0 1.0 |
+| Garlic | *Allium sativum* L. (Amaryllidaceae) | B 13, 'Ajo sin cáscara' | `File:3 Garlics.jpg`, Felipe Gabaldón, CC BY 2.0 |
+| Carrot | *Daucus carota* L. (Apiaceae) | B 85, 'Zanahoria' | `File:Carrot bunches.jpg`, Jeffery Martin, CC0 1.0 |
+| Mango | *Mangifera indica* L. (Anacardiaceae) | C 41, 'Mango' | `File:Mangos - single and halved.jpg`, Ivar Leidus, CC BY-SA 4.0 |
+
+### Decisions
+
+1. **Scope.** No further native candidate qualified: zapallo still needs the USDA record (the API's shared demonstration key was again over its limit), and the others listed under [candidates not added](#candidates-not-added) lack an identifiable species or a source. The five crops are introduced and rest on the 0.14.0 scope decision, not yet confirmed by the maintainer (backlog item 16). Twelve of the 67 crops have now been added on that basis.
+2. **Choice of crops.** They were chosen as widely grown valley or Yungas crops *[curator knowledge]*. No source on their cultivation in Bolivia could be opened (backlog item 14).
+3. **Tomato.** Razifard et al. (2020), abstract, describe a semidomesticated form (var. *cerasiforme*) in South America and full domestication in Mesoamerica as the earlier view, and report that many cultivated traits arose in the South American form. The record says that tomato is not an Andean domesticate and cites this history in a note.
+4. **Choice of row.** The generic row was used for each crop; named cultivars and forms are listed in the food notes. The onion row does not state the bulb colour, and the photograph shows red onions. The garlic values describe peeled cloves, and the photograph shows whole and opened bulbs.
+5. **Crop group.** Carrot, onion and garlic are entered as vegetables, as in the tables (group B), although carrot is a root.
+6. **Energy check.** All except carrot and mango lie more than 13 % below the general-factor recalculation with fibre at 0 kcal/g (garlic and onion 15 %, tomato 14 %; mango 10 %, carrot 8 %). The tables' own factors reproduce the printed values within 1 kcal, so they are entered as printed.
+7. **Species and names.** The tables give common names only; the species were assigned by the curator *[curator knowledge]* and not checked against Plants of the World Online (backlog item 7).
+8. **Photographs.** Rejected: `File:Bright red tomato and cross section.jpg` and `File:Mango and cross sections.jpg` (licensed only under GFDL 1.2 or a non-commercial licence).
+
 ## Curation backlog
 
 In priority order:
@@ -409,7 +435,7 @@ In priority order:
 11. ~~Add photographs for the five crops added in 0.4.0.~~ Done in 0.11.0 for these and the six crops added later without one (see the [curation record](#curation-of-photographs-for-eleven-crops)). Earlier note: Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment. Passion fruit, added in 0.8.0, and the five foods added in 0.9.0 also have no photographs.
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
 13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Fill asaí and achachairú from a documented source.
-14. **Sources for occurrence in Bolivia** of cassava, majo, peach palm, passion fruit, soursop, pineapple, caimito, huito, guava, cashew apple, huacatay, paico, mountain papaya, pea and grape, and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
+14. **Sources for occurrence in Bolivia** of cassava, majo, peach palm, passion fruit, soursop, pineapple, caimito, huito, guava, cashew apple, huacatay, paico, mountain papaya, pea, grape, tomato, onion, garlic, carrot and mango, and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
 15. **Caimito niacin (C 8).** The page, rechecked in 0.15.0, prints 24.00 mg, which is implausible for a fresh fruit (see the 0.9.0 curation record, decision 4, and the [vitamin curation record](#curation-of-vitamin-a-thiamine-riboflavin-and-niacin), decision 3). Ask the Instituto Nacional de Salud whether it is a misprint.
 16. **Scope of introduced crops.** Confirm or reverse the reading of the maintainer's instruction in the [0.14.0 curation record](#curation-of-broad-bean-mandarin-sweet-orange-avocado-and-papaya), decision 1, and update the scheduled run's instructions to match.
 17. **Paico vitamin A (B 65).** The tables print 3 µg RE, against 506 µg for paico leaves (B 115). Ask the Instituto Nacional de Salud whether it is a misprint.
@@ -497,6 +523,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Paniagua-Zambrana, N., Bussmann, R.W. and Macía, M.J. (2017) 'The socioeconomic context of the use of Euterpe precatoria Mart. and E. oleracea Mart. in Bolivia and Peru', *Journal of Ethnobiology and Ethnomedicine*, 13, article 32. doi:10.1186/s13002-017-0160-0
 - Park, M.J., Cho, S.E., Wolcan, S. and Shin, H.D. (2012) 'First report of powdery mildew caused by Erysiphe betae on the invasive weed Dysphania ambrosioides in Korea', *Plant Disease*, 96(4), p. 592. doi:10.1094/pdis-11-11-1003
 - Pedreschi, R. and Cisneros-Zevallos, L. (2007) 'Phenolic profiles of Andean purple corn (Zea mays L.)', *Food Chemistry*, 100(3), pp. 956–963. doi:10.1016/j.foodchem.2005.11.004
+- Razifard, H., Ramos, A., Della Valle, A.L., Bodary, C., Goetz, E., Manser, E.J., Li, X., Zhang, L., Visa, S., Tieman, D., van der Knaap, E. and Caicedo, A.L. (2020) 'Genomic evidence for complex domestication history of the cultivated tomato in Latin America', *Molecular Biology and Evolution*, 37(4), pp. 1118–1132. doi:10.1093/molbev/msz297
 - Reyes García, M., Gómez-Sánchez Prieto, I. and Espinoza Barrientos, C. (2017) *Tablas peruanas de composición de alimentos*. 10th edn. Lima: Ministerio de Salud, Instituto Nacional de Salud.
 - Rifqi, M.S. and Chasani, A.R. (2024) 'Diversity and phenetic relationship of mountain papaya (Vasconcellea pubescens) in Dieng Plateau based on morphological marker', *Journal of Tropical Biodiversity and Biotechnology*, 9(2), article 88061. doi:10.22146/jtbb.88061
 - Rodríguez-Fernández, J.I. and Calle Peralta, J.L. (2024) 'Curculionidos asociados al majo (Oenocarpus bataua) y asaí (Euterpe precatoria) en el norte de La Paz, Bolivia', *CIBUM Scientia*. doi:10.53287/vevv4969cq36d

@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.17.0] – 2026-12-24
+
+### Added
+
+- Five introduced crops from the *Tablas peruanas de composición de alimentos* (11th edn, 2023), listed under the Andes under the scope decision of version 0.14.0, with 75 values, all verified against the table rows: tomato (*Solanum lycopersicum*, B 79), onion (*Allium cepa*, cebolla, B 29), garlic (*Allium sativum*, ajo, B 13), carrot (*Daucus carota*, zanahoria, B 85) and mango (*Mangifera indica*, C 41). See the [curation record](docs/data-audit.md#curation-of-tomato-onion-garlic-carrot-and-mango).
+- Photographs from Wikimedia Commons for all five, one reference on the domestication of tomato, and Spanish translations of all new text.
+- Schema: `edible_part` accepts `bulb`.
+
 ## [0.16.0] – 2026-12-23
 
 ### Added

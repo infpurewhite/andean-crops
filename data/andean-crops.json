@@ -2,8 +2,8 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.16.0",
-    "date": "2026-12-23",
+    "version": "0.17.0",
+    "date": "2026-12-24",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
     "verification_levels": {
@@ -1070,6 +1070,67 @@
       "volume": "9",
       "pages": "88061",
       "doi": "10.22146/jtbb.88061",
+      "record_check": "crossref"
+    },
+    {
+      "id": "razifard-2020",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Razifard",
+          "given": "H."
+        },
+        {
+          "family": "Ramos",
+          "given": "A."
+        },
+        {
+          "family": "Della Valle",
+          "given": "A.L."
+        },
+        {
+          "family": "Bodary",
+          "given": "C."
+        },
+        {
+          "family": "Goetz",
+          "given": "E."
+        },
+        {
+          "family": "Manser",
+          "given": "E.J."
+        },
+        {
+          "family": "Li",
+          "given": "X."
+        },
+        {
+          "family": "Zhang",
+          "given": "L."
+        },
+        {
+          "family": "Visa",
+          "given": "S."
+        },
+        {
+          "family": "Tieman",
+          "given": "D."
+        },
+        {
+          "family": "van der Knaap",
+          "given": "E."
+        },
+        {
+          "family": "Caicedo",
+          "given": "A.L."
+        }
+      ],
+      "year": 2020,
+      "title": "Genomic evidence for complex domestication history of the cultivated tomato in Latin America",
+      "container": "Molecular Biology and Evolution",
+      "volume": "37",
+      "pages": "1118–1132",
+      "doi": "10.1093/molbev/msz297",
       "record_check": "crossref"
     }
   ],
@@ -7013,6 +7074,113 @@
       }
     },
     {
+      "id": "mango",
+      "names": {
+        "common": "Mango",
+        "es": "Mango",
+        "alternative": [
+          "mango"
+        ]
+      },
+      "taxon": {
+        "genus": "Mangifera",
+        "species": "indica",
+        "authority": "L.",
+        "family": "Anacardiaceae",
+        "note": "An Asian crop introduced to South America after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "fruit",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, fresh",
+        "condition": "fresh",
+        "note": "The same tables also list named cultivars, among them Criollo (C 151), Edward (C 152), Kafro (C 154) and Kent (C 155)."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "C 41, 'Mango'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 54,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 83.0,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.4,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.2,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 15.9,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 1.8,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.5,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 17,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.4,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 38,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.03,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.11,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.39,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 24.8,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/mango.webp",
+        "alt": "A whole mango beside one cut in half to show the orange-yellow flesh",
+        "width": 720,
+        "height": 480,
+        "credit": {
+          "title": "File:Mangos - single and halved.jpg",
+          "author": "Ivar Leidus",
+          "licence": "CC BY-SA 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
       "id": "aji-amarillo",
       "names": {
         "common": "Ají amarillo",
@@ -7536,6 +7704,448 @@
           "licence": "CC BY-SA 4.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Hojas_de_Paico_%28Dysphania_ambrosioides%29.jpg",
           "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
+    },
+    {
+      "id": "tomato",
+      "names": {
+        "common": "Tomato",
+        "es": "Tomate",
+        "alternative": [
+          "tomate"
+        ]
+      },
+      "taxon": {
+        "genus": "Solanum",
+        "species": "lycopersicum",
+        "authority": "L.",
+        "family": "Solanaceae",
+        "note": "Domesticated in Mesoamerica, not in the Andes; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, fresh",
+        "condition": "fresh",
+        "note": "The same tables also list Italian tomato (B 80), round tomato with skin (B 120) and Italian tomato without seeds or skin (B 132)."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "B 79, 'Tomate'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 15,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 94.2,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.8,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.2,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 4.3,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 1.2,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.5,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 7,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.6,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.17,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 42,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.06,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.62,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 18.4,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Many traits typical of cultivated tomatoes arose in partially domesticated South American forms (var. cerasiforme), which later spread northwards.",
+          "refs": [
+            "razifard-2020"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/tomato.webp",
+        "alt": "Four ripe red tomatoes on the stem",
+        "width": 720,
+        "height": 599,
+        "credit": {
+          "title": "File:Tomato je.jpg",
+          "author": "Softeis",
+          "licence": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      }
+    },
+    {
+      "id": "onion",
+      "names": {
+        "common": "Onion",
+        "es": "Cebolla",
+        "alternative_en": [
+          "bulb onion"
+        ],
+        "alternative": [
+          "cebolla de cabeza"
+        ]
+      },
+      "taxon": {
+        "genus": "Allium",
+        "species": "cepa",
+        "authority": "L.",
+        "family": "Amaryllidaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "bulb",
+      "food": {
+        "description": "Bulb, fresh",
+        "condition": "fresh",
+        "note": "The same tables also list white (B 26), Chilean (B 27), American (B 101) and perilla (B 102) onions; the row does not state the colour of the bulb."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "B 29, 'Cebolla de cabeza'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 40,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 86.3,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 1.4,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.2,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 11.3,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 1.4,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.8,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 20,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 1.2,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.16,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.03,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.06,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.22,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 4.9,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/onion.webp",
+        "alt": "Pile of red onions at a market",
+        "width": 720,
+        "height": 1019,
+        "credit": {
+          "title": "File:Closeup view of onion collection.jpg",
+          "author": "Vivo78",
+          "licence": "CC0 1.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Closeup_view_of_onion_collection.jpg",
+          "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      }
+    },
+    {
+      "id": "garlic",
+      "names": {
+        "common": "Garlic",
+        "es": "Ajo",
+        "alternative": [
+          "ajo"
+        ]
+      },
+      "taxon": {
+        "genus": "Allium",
+        "species": "sativum",
+        "authority": "L.",
+        "family": "Amaryllidaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "bulb",
+      "food": {
+        "description": "Cloves, fresh, peeled",
+        "condition": "fresh",
+        "note": "The same tables also list the Barranquino (B 94) and Napuri (B 95) varieties."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "B 13, 'Ajo sin cáscara'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 121,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 61.4,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 5.6,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.8,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 30.4,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 2.1,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 1.8,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 94,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 1.7,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 1.16,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.14,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.07,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.42,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 9.1,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/garlic.webp",
+        "alt": "Three garlic bulbs, two of them opened to show the unpeeled cloves",
+        "width": 720,
+        "height": 480,
+        "credit": {
+          "title": "File:3 Garlics.jpg",
+          "author": "Felipe Gabaldón",
+          "licence": "CC BY 2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:3_Garlics.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      }
+    },
+    {
+      "id": "carrot",
+      "names": {
+        "common": "Carrot",
+        "es": "Zanahoria",
+        "alternative": [
+          "zanahoria"
+        ]
+      },
+      "taxon": {
+        "genus": "Daucus",
+        "species": "carota",
+        "authority": "L.",
+        "family": "Apiaceae",
+        "note": "An Old World crop introduced to the Andes after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "root",
+      "food": {
+        "description": "Root, fresh",
+        "condition": "fresh",
+        "note": "The same tables also list carrot flour (B 86)."
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "B 85, 'Zanahoria'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 19,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 90.2,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 1.0,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.3,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 7.6,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 4.1,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.9,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 51,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.3,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.15,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 1092,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.18,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 3.23,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/carrot.webp",
+        "alt": "Bunches of orange carrots on a shop shelf",
+        "width": 720,
+        "height": 540,
+        "credit": {
+          "title": "File:Carrot bunches.jpg",
+          "author": "Jeffery Martin",
+          "licence": "CC0 1.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carrot_bunches.jpg",
+          "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       }
     },
