@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, fifteen curation records and one scope decision:
+This document records two audits, sixteen curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -20,8 +20,9 @@ This document records two audits, fifteen curation records and one scope decisio
 16. [Sanky, fig-leaf gourd, giant granadilla, lettuce and watermelon](#curation-of-sanky-fig-leaf-gourd-giant-granadilla-lettuce-and-watermelon) (24 December 2026), added in version 0.20.0.
 17. [Annatto, cocona, oats, cowpea and cucumber](#curation-of-annatto-cocona-oats-cowpea-and-cucumber) (24 December 2026), added in version 0.21.0.
 18. [Carambola, tamarind, celery, parsley and basil](#curation-of-carambola-tamarind-celery-parsley-and-basil) (24 December 2026), added in version 0.22.0.
+19. [Rice, ginger and turmeric](#curation-of-rice-ginger-and-turmeric) (24 December 2026), added in version 0.23.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all eighteen.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all nineteen.
 
 ## Audit of the version 0.1 dataset
 
@@ -544,6 +545,29 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 8. **Energy check.** Against general factors with fibre counted at 0 kcal/g, the reported energies lie 10 % (tamarind) to 21 % (parsley) lower. All five are reproduced within 1 kcal by the food-specific factors of the tables (fruit or vegetables) applied to available carbohydrate.
 9. **Species and names.** The tables give common names only; the species were assigned by the curator *[curator knowledge]*.
 
+## Curation of rice, ginger and turmeric
+
+**Date:** 24 December 2026
+**Scope:** three foods (42 values) added in version 0.23.0 by a scheduled curation run.
+**Method:** as for version 0.16.0: the same PDF of the Peruvian tables, two independent extractions that agree in all 22 columns, and one control row (soursop, C 22) that equals the existing record. The turmeric name is printed on separate lines from its values, so the shared row code and the two printed lines of the name were also checked by eye. The stored values were then compared with the table rows by script. Photographs were taken from Wikimedia Commons, viewed, resized to 720 px (rice also cropped) and converted to WebP; author and licence were read from each file's description page.
+
+| Crop | Species | Composition | Photograph |
+|---|---|---|---|
+| Rice | *Oryza sativa* L. (Poaceae) | A 3, 'Arroz blanco corriente' | `File:Long grain rice.jpg`, Gaurav Dhwaj Khadka, CC BY-SA 4.0 |
+| Ginger | *Zingiber officinale* Roscoe (Zingiberaceae) | B 111, 'Kión sin cáscara' | `File:Ingwer 2 fcm.jpg`, Frank C. Müller, CC BY-SA 3.0 |
+| Turmeric | *Curcuma longa* L. (Zingiberaceae) | L 3, 'Azafrán de raíz, cúrcuma o palillo fresco, sin cáscara' | `File:Curcuma longa roots.jpg`, Simon A. Eugster, CC BY-SA 3.0 |
+
+### Decisions
+
+1. **Three, not five.** Coconut, plantain, lentil, spinach, coriander, melon and pomegranate were also checked and not added (see [candidates not added](#candidates-not-added)). No native candidate qualified. The three crops rest on the 0.14.0 scope decision; 33 of the 94 crops have now been added on that basis.
+2. **Rice.** Paniagua-Zambrana, Bussmann et al. (2017), full text, report that rice has become the staple food of the Chácobo of Beni. That is lowland evidence. A search excerpt of the full text of Rüegg et al. (2025) also names rice among the crops that farmers of Alto Beni, in the Yungas foothills, grow to eat and sell; the full text could not be opened, so the record does not cite it for this. The row is raw white rice, entered as `dry`.
+3. **Ginger and turmeric.** Rüegg et al. (2025) name both as high-value crops combined with cacao in a 15-year trial in Bolivia. Only the abstract, as deposited with Crossref, could be read; it does not state where in Bolivia the trial lies. The Chácobo study also records ginger as food.
+4. **Gaps and zeros.** The tables report no fibre for rice and no fibre or zinc for turmeric, so these are left empty. Vitamin A in rice and turmeric, vitamin C in turmeric and riboflavin in ginger are printed as zero and carry the standard zero note.
+5. **Energy check.** It cannot run for rice and turmeric without fibre. With all carbohydrate counted as available, their reported energies lie 3 % above and 6 % below the general-factor recalculation. Ginger is flagged for review; with fibre counted at 0 kcal/g it lies 4 % lower, and the tables' factors for other roots reproduce it (48.9 against 49 kcal).
+6. **Turmeric photograph.** It shows ground turmeric beside the fresh rhizome; the values are for the fresh rhizome only.
+7. **Species and names.** The tables give common names only; the species were assigned by the curator *[curator knowledge]*.
+8. **Evidence for two earlier crops.** Coconut was left out because its only Bolivian source is from the lowlands. Carambola and tamarind (version 0.22.0) rest on the same kind of evidence; whether to keep them is open for the maintainer (backlog item 22).
+
 ## Curation backlog
 
 In priority order:
@@ -570,6 +594,7 @@ In priority order:
 19. **Loche photograph.** Replace the butternut photograph if a freely licensed photograph of loche becomes available.
 20. **Search test and Brassicaceae.** `tests/catalogue.test.mjs` expects a search for 'brassicaceae' to return maca only, which blocks cabbage, cauliflower, broccoli, radish and turnip. If the maintainer wants these crops, rewrite the test to check the behaviour, as was done for other tests in 0.12.0.
 21. **Bolivian sources from the Chácobo study.** The species list of Paniagua-Zambrana, Bussmann et al. (2017) also names cassava, majo, peach palm, asaí (*Euterpe precatoria*), caimito, huito, cashew apple, walusa, mango, onion, carrot and watermelon as food in Beni. Add context notes to these records after reading each entry; this closes part of item 14. The article is in the PubMed Central open-access collection (PMC5634836).
+22. **Evidence for the Yungas and valleys.** Decide whether carambola and tamarind stay, because their only Bolivian source is from the lowlands (Beni). Read the full text of Rüegg et al. (2025) to confirm rice, ginger and turmeric in Alto Beni.
 
 ## Candidates not added
 
@@ -645,6 +670,10 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Red bell pepper, pimiento rojo (*Capsicum annuum*) | Peruvian tables, B 69 | The row prints 200 µg vitamin A (RE) but 450 µg β-carotene, which gives only 75 µg at the 6:1 ratio that other rows follow; confirm before entry (version 0.22.0). |
 | Oregano, fennel, hierbabuena | Peruvian tables, B 62, B 110, B 47 | Several components are not reported, and hierbabuena prints 0.0 g fibre and a common name that covers more than one *Mentha* species; more complete rows were preferred (version 0.22.0). |
 | Janchoy, jetka, manchay, pirca, chijchipa, chullcos, llampun cjana, atago | Peruvian tables, B 49, B 50, B 56, B 70, B 103, B 104, B 113, B 126 | Local names whose species could not be assigned from the table name; some may be native greens (version 0.22.0). |
+| Coconut, coco (*Cocos nucifera*) | Peruvian tables, C 14 | Complete enough, but the only Bolivian source found is on the Chácobo of the lowlands; two searches found no evidence for the Yungas or valleys (version 0.23.0). |
+| Plantain, plátano bellaco (*Musa* AAB) | Peruvian tables, C 135 | The cultivar can now be assigned (AAB; Robles-Cueva et al., 2025, abstract, doi:10.57188/manglar.2025.042), but the row prints 0.00 mg vitamin C, whereas green plantain (C 78) prints 10.40 mg. The USDA record is the alternative; its API was rate-limited in this run (version 0.23.0). |
+| Lentil, coriander, melon, pomegranate | Peruvian tables, T 52, B 39, C 45, C 19 | Complete rows, but no source that could be opened shows them as crops of the Bolivian Yungas or valleys (version 0.23.0). |
+| Spinach, espinaca (*Spinacia oleracea*) | Peruvian tables, B 44, B 45 | The one Bolivian source found is on a site that could not be reached; two rows (*blanca* and *negra*) also need a choice (version 0.23.0). |
 
 ## References
 
@@ -684,6 +713,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Rodríguez-Fernández, J.I. and Calle Peralta, J.L. (2024) 'Curculionidos asociados al majo (Oenocarpus bataua) y asaí (Euterpe precatoria) en el norte de La Paz, Bolivia', *CIBUM Scientia*. doi:10.53287/vevv4969cq36d
 - Rojas, T., Gómez, S., Fuentes Campos, M.E., Contreras-López, E. and Muñoz Jáuregui, A.M. (2018) 'Extracción asistida por ultrasonido de compuestos fenólicos de la cáscara de sanky (Corryocactus brevistylus)', *Revista de la Sociedad Química del Perú*, 85(2), pp. 258–267. doi:10.37761/rsqp.v85i2.82.
 - Romero-Condori, G., Cuba-Cueva, N., Nova-Pinedo, M. and Mamani-Sánchez, B. (2020) 'Influencia de las fases lunares en el injerto de mandarina criolla' *[full title not checked]*, *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 7(1), pp. 40–47. Available at: <https://riiarn.umsa.bo/index.php/RIIARn/article/download/142/124/403>
+- Rüegg, J., Saj, S., Schneidewind, U., Milz, J., Schneider, M. and Armengot, L. (2025) 'Competitive yields in organic and agroforestry cacao cropping systems: results from 15 years of a long-term systems comparison trial in Bolivia', *Agronomy for Sustainable Development*, 45, article 76. doi:10.1007/s13593-025-01073-8.
 - Saldaña, C.L., Estrada, R., Suca, E., Cruz, C., Vilcara, E. and Arbizu, C.I. (2024) 'Complete chloroplast genome of a Peruvian landrace of Cucurbita moschata, loche, and its comparative analysis with other relative species', *Research Square* [preprint]. doi:10.21203/rs.3.rs-5034257/v1.
 - Vilar, D.A. et al. (2014) 'Traditional uses, chemical constituents, and biological activities of Bixa orellana L.: a review', *The Scientific World Journal*, 2014, 857292. doi:10.1155/2014/857292.
 - Wang, S. and Zhu, F. (2019) 'Chemical composition and health effects of maca (Lepidium meyenii)', *Food Chemistry*, 288, pp. 422–443. doi:10.1016/j.foodchem.2019.02.071

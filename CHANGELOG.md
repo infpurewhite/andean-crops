@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.23.0] – 2026-12-24
+
+### Added
+
+- Three foods from the *Tablas peruanas de composición de alimentos* (11th edn, 2023) with 42 values, all verified against the table rows and included under the scope decision of version 0.14.0: rice (*Oryza sativa*, A 3), ginger (*Zingiber officinale*, B 111) and turmeric (*Curcuma longa*, L 3). None is native. See the [curation record](docs/data-audit.md#curation-of-rice-ginger-and-turmeric).
+- Photographs from Wikimedia Commons for all three, one new reference on an agroforestry trial in Bolivia, and Spanish translations of all new text.
+
 ## [0.22.0] – 2026-12-24
 
 ### Added

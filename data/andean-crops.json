@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.22.0",
+    "version": "0.23.0",
     "date": "2026-12-24",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -1480,6 +1480,43 @@
       "pages": "29",
       "doi": "10.1186/1746-4269-8-29",
       "record_check": "crossref"
+    },
+    {
+      "id": "ruegg-2025",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Rüegg",
+          "given": "J."
+        },
+        {
+          "family": "Saj",
+          "given": "S."
+        },
+        {
+          "family": "Schneidewind",
+          "given": "U."
+        },
+        {
+          "family": "Milz",
+          "given": "J."
+        },
+        {
+          "family": "Schneider",
+          "given": "M."
+        },
+        {
+          "family": "Armengot",
+          "given": "L."
+        }
+      ],
+      "year": 2025,
+      "title": "Competitive yields in organic and agroforestry cacao cropping systems: results from 15 years of a long-term systems comparison trial in Bolivia",
+      "container": "Agronomy for Sustainable Development",
+      "volume": "45",
+      "pages": "76",
+      "doi": "10.1007/s13593-025-01073-8",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -2425,6 +2462,118 @@
           "licence": "CC BY-SA 3.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Haferflocken.jpg",
           "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      }
+    },
+    {
+      "id": "rice",
+      "names": {
+        "common": "Rice",
+        "es": "Arroz",
+        "alternative": [
+          "arroz"
+        ]
+      },
+      "taxon": {
+        "genus": "Oryza",
+        "species": "sativa",
+        "authority": "L.",
+        "family": "Poaceae",
+        "note": "An Asian crop introduced to South America after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "cereal",
+      "region": "andes",
+      "edible_part": "kernel",
+      "food": {
+        "description": "White rice, raw",
+        "condition": "dry"
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "A 3, 'Arroz blanco corriente'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 358,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 13.4,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 7.8,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.7,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 77.6,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.5,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 6,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 1.04,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 1.51,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.11,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 2.19,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 0.9,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "The staple food of the Chácobo people of Beni, in the Bolivian Amazon, where it has moved cassava and maize to a secondary role.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/rice.webp",
+        "alt": "Raw white long-grain rice",
+        "width": 720,
+        "height": 540,
+        "credit": {
+          "title": "File:Long grain rice.jpg",
+          "author": "Gaurav Dhwaj Khadka",
+          "licence": "CC BY-SA 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Long_grain_rice.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       }
     },
@@ -11191,6 +11340,232 @@
           "licence": "CC BY-SA 2.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Basil_leaves.jpg",
           "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+        }
+      }
+    },
+    {
+      "id": "ginger",
+      "names": {
+        "common": "Ginger",
+        "es": "Jengibre",
+        "alternative": [
+          "kion"
+        ]
+      },
+      "taxon": {
+        "genus": "Zingiber",
+        "species": "officinale",
+        "authority": "Roscoe",
+        "family": "Zingiberaceae",
+        "note": "An Asian crop introduced to South America after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "rhizome",
+      "food": {
+        "description": "Rhizome, peeled, fresh",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "B 111, 'Kión sin cáscara'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 49,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 84.9,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.1,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.4,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 13.7,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 2.0,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.8,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 12,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.25,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.44,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 18,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.04,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "niacin": {
+            "value": 0.35,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 0.93,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Grown with cacao in a 15-year agroforestry trial in Bolivia, which describes it as a high-value crop.",
+          "refs": [
+            "ruegg-2025"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/ginger.webp",
+        "alt": "Fresh ginger rhizome beside a knife",
+        "width": 720,
+        "height": 514,
+        "credit": {
+          "title": "File:Ingwer 2 fcm.jpg",
+          "author": "Frank C. Müller",
+          "licence": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ingwer_2_fcm.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      }
+    },
+    {
+      "id": "turmeric",
+      "names": {
+        "common": "Turmeric",
+        "es": "Cúrcuma",
+        "alternative": [
+          "palillo",
+          "azafrán de raíz"
+        ]
+      },
+      "taxon": {
+        "genus": "Curcuma",
+        "species": "longa",
+        "authority": "L.",
+        "family": "Zingiberaceae",
+        "note": "An Asian crop introduced to South America after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "rhizome",
+      "food": {
+        "description": "Rhizome, peeled, fresh",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "ins-2023-tpca",
+        "source_record": "L 3, 'Azafrán de raíz, cúrcuma o palillo fresco, sin cáscara'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 71,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 80.3,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 1.3,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.4,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 16.7,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 1.3,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 32,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.9,
+            "verification": "verified"
+          },
+          "vitamin_a_re": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.01,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.05,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.36,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 0.0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Grown with cacao in a 15-year agroforestry trial in Bolivia, which describes it as a high-value crop.",
+          "refs": [
+            "ruegg-2025"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/turmeric.webp",
+        "alt": "Turmeric rhizome, whole, sliced and ground",
+        "width": 720,
+        "height": 296,
+        "credit": {
+          "title": "File:Curcuma longa roots.jpg",
+          "author": "Simon A. Eugster",
+          "licence": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Curcuma_longa_roots.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       }
     },
