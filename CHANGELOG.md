@@ -2,6 +2,16 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.34.8] – 2026-12-25
+
+### Changed
+
+- Rice, ulluco, oats, quinoa and carrot gained another Bolivian source; the one for rice is from the Yungas. No crop was added and no value changed. See the [curation record](docs/data-audit.md#totora-evidence-for-four-crops).
+
+### Fixed
+
+- The release date shown in the page footer, which had stayed at 24 December 2026.
+
 ## [0.34.7] – 2026-12-25
 
 ### Changed
