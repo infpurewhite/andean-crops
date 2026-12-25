@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, forty-eight curation records and one scope decision:
+This document records two audits, forty-nine curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -53,8 +53,9 @@ This document records two audits, forty-eight curation records and one scope dec
 49. [Evidence for yacon, achira, arracacha, beetroot and cabbage](#evidence-for-yacon-achira-arracacha-beetroot-and-cabbage) (25 December 2026), added in version 0.44.0.
 50. [Curation of rye, and evidence for five crops](#curation-of-rye-and-evidence-for-five-crops) (25 December 2026), added in version 0.45.0.
 51. [Official figures for five crops](#official-figures-for-five-crops) (25 December 2026), added in version 0.46.0.
+52. [Academic sources for five crops](#academic-sources-for-five-crops) (25 December 2026), added in version 0.48.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifty-one.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifty-two.
 
 ## Audit of the version 0.1 dataset
 
@@ -1402,14 +1403,37 @@ Quince also gains the 2024–2025 area: 41.0 ha, of which 19.4 ha in Tarija and 
 4. **Lima bean not placed.** Freyre et al. (1996, doi:10.1007/BF02861451) collected cultivated *Phaseolus lunatus* on an expedition to Cochabamba, Chuquisaca and Tarija, according to a search summary of the abstract. The article was blocked and Crossref holds no abstract, so it was not read and is not cited in the dataset. It may also give a place for ñuña.
 5. **Searches.** Ten Crossref searches and several web searches found no usable evidence for the seven crops of backlog item 26, or places for camu-camu, sweet granadilla, cape gooseberry and ñuña. One Crossref search, for mountain papaya, failed. No new document was opened and no news page was used.
 
+## Academic sources for five crops
+
+**Scope:** the unchecked statements for tarwi, maca and oca, and Bolivian articles for potato and peanut, in version 0.48.0. No crop was added and no nutrient value changed.
+
+| Article | Read | Used for |
+|---|---|---|
+| Cortés-Avendaño et al. (2020) | Full text (PubMed Central, PMC7266797) | Tarwi: alkaloids and debittering |
+| Villacrés et al. (2020) | Abstract (Crossref) | Tarwi: fatty acids |
+| Gonzales (2012), already cited | Full text (PubMed Central, PMC3184420) | Maca: glucosinolates, macaenes and macamides |
+| Zhang et al. (2020) | Abstract (Crossref) | Maca: main glucosinolate; macamides and drying |
+| Albihn and Savage (2001) | Abstract (Crossref) | Oca: oxalate |
+| Castañeta et al. (2022) | Full text (SciELO Bolivia) | Oca: sun exposure; Omasuyos |
+| Churqui Fuentes et al. (2014), already cited | Species list, pp. 187–193 | Potato, p. 193; peanut, p. 189 |
+
+### Decisions
+
+1. **Two reviews not read.** Carvajal-Larenas et al. (2016) and Wang and Zhu (2019) are blocked here and have no abstract in Crossref. The statements that relied on them now cite articles that were read. Carvajal-Larenas et al. is no longer cited in the dataset. Wang and Zhu is still cited for the limited clinical evidence on maca; that statement was not rechecked in this run.
+2. **Tarwi alkaloids corrected.** The earlier note named hydroxylupanines. Cortés-Avendaño et al. did not find 13-hydroxylupanine in their ten ecotypes, although earlier work had reported it, so the note names only lupanine (77.2 % of the alkaloids on average) and sparteine (9.9 %).
+3. **Tarwi fatty acids narrowed.** The abstract gives fatty-acid groups for one variety, INIAP-450, after processing. It does not name oleic or linoleic acid, so the note no longer does.
+4. **Oca oxalate corrected.** No article that was read measured a fall in oxalate in the sun. Castañeta et al. measured soluble solids, colour, moisture, pH and acidity, and only suggest that oxalic acid breaks down. The note now reports what was measured: more oxalate in the skin than in the flesh, less after boiling, and a sweeter tuber after 5 to 10 days in the sun.
+5. **Oca in Omasuyos.** The tubers were grown for the study at Apuvillque, at about 4,000 m; the coordinates on the map are those of the article.
+6. **Camu-camu left for the next run.** The limit of five new documents was reached. A candidate is Arellano-Acuña et al. (2016, doi:10.17268/sci.agropecu.2016.04.08), whose abstract covers both the vitamin C content and the presence in Bolivia.
+
 ## Curation backlog
 
 In priority order:
 
 1. ~~Replace the six undocumented records and fill the 20 pending records from the Peruvian national tables.~~ Done in 0.6.0 from the 11th edition (2023), retrieved from the Instituto Nacional de Salud repository: 25 records with table codes; Andean elderberry, which the tables lack, uses a USDA proxy. See the methodology, Section 6.1, for the choices made (cañihua variety, cooked tarwi, purple-corn flour). The tables are published under CC BY-NC-ND 3.0 US; the values are cited with attribution for non-commercial research and teaching.
 2. ~~Verify the nine USDA-derived records against the primary FoodData Central records and add the values left out in 0.3.0.~~ Done in 0.4.0 through the FoodData Central API: all 66 values agreed (five were stored rounded), 30 values were added including zinc and vitamin C, and every value from these records is `verified`. Cape-gooseberry fibre is not reported by the primary record.
-3. **Check unchecked statements** against full texts: Carvajal-Larenas et al. (2016) for tarwi, and Wang and Zhu (2019) for maca.
-4. **Complete the oca oxalate citation.** Candidate: the *Plant Foods for Human Nutrition* article "Influence of sunlight exposure and traditional dehydration on chemical and nutritional properties of *Oxalis tuberosa* (oca) tubers" (authors and DOI to be confirmed; record: <https://open-science.unesco.org/records/5qafs-aef94>).
+3. **Check unchecked statements.** ~~Tarwi, maca and oca.~~ Done in 0.48.0 (see the [curation record](#academic-sources-for-five-crops)). Camu-camu (ascorbic acid, Akter et al., 2011) remains; for a source that can be read, see decision 6 of that record.
+4. ~~**Complete the oca oxalate citation.**~~ Done in 0.48.0 with Albihn and Savage (2001). The article on sunlight and dehydration (doi:10.1007/s11130-025-01330-x) could not be read; it may show that oxalate falls in the sun.
 5. ~~Add the DOI for Nowak, Du and Charrondière (2016).~~ Done in 0.3.0 (doi:10.1016/j.foodchem.2015.02.111, checked in Crossref).
 6. ~~Run `npm run check:references`.~~ Done in 0.3.0: all 11 DOIs match Crossref.
 7. **Confirm taxonomic names** against World Flora Online or Plants of the World Online.
@@ -1439,6 +1463,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
+30. **Crops without a peer-reviewed article.** At version 0.48.0, 38 crops cite none among their notes. Churqui Fuentes et al. (2014) can serve for common bean, chickpea, soybean, broad bean, pineapple, guava, passion fruit, avocado, papaya, orange, grapefruit, apple, apricot and broccoli.
 
 ## Candidates not added
 
@@ -1555,16 +1580,19 @@ Foods checked during curation and not added, with the reason. Later curation run
 
 - ABI (2017) 'Mandarina y la naranja, los principales cítricos que produce Bolivia', *Los Tiempos*, 28 July. Available at: <https://www.lostiempos.com/node/384966>
 - Akter, M.S., Oh, S., Eun, J.-B. and Ahmed, M. (2011) 'Nutritional compositions and health promoting phytochemicals of camu-camu (Myrciaria dubia) fruit: a review', *Food Research International*, 44(7), pp. 1728–1732. doi:10.1016/j.foodres.2011.03.045
+- Albihn, P.B.E. and Savage, G.P. (2001) 'The effect of cooking on the location and concentration of oxalate in three cultivars of New Zealand-grown oca (Oxalis tuberosa Mol)', *Journal of the Science of Food and Agriculture*, 81(10), pp. 1027–1033. doi:10.1002/jsfa.890
 - Alem, M. (2022) *Construir un futuro compartido para todas las formas de vida*. Fundación AGRECOL Andes. Available at: <https://www.agrecolandes.org/construir-un-futuro-compartido-para-todas-las-formas-de-vida/>
 - Alem, M., Naranjo, H., Piepenstock, A., Castellón, R. and Cárdenas, A. (2018) *Productores y consumidores ecológicos: dos caminos por encontrarse*. Fundación AGRECOL Andes, reproduced from the magazine LEISA. Available at: <https://www.agrecolandes.org/productores-y-consumidores-ecologicos-dos-caminos-por-encontrarse/>
 - Angles, R., Buchon, P., Valero, M.A., Bargues, M.D. and Mas-Coma, S. (2022) 'One Health Action against Human Fascioliasis in the Bolivian Altiplano: Food, Water, Housing, Behavioural Traditions, Social Aspects, and Livestock Management Linked to Disease Transmission and Infection Sources', *International Journal of Environmental Research and Public Health*, 19(3), article 1120. doi:10.3390/ijerph19031120.
 - Beck, S.G., Fuentes, A.F., López, C.L., Cuba-Orozco, E. and Gallegos, S.C. (2024) 'Los bosques montanos húmedos de la serranía de Apa-Apa (Sud Yungas, La Paz, Bolivia): un centro de diversidad de plantas y fuente esencial de agua', *Ecología en Bolivia*, 59(2), pp. 85–151. Available at: https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1605-25282024000200085 (Accessed: 25 December 2026).
 - Blanco Villacorta, M.W. (2019) 'Determinación del efecto del humus de lombriz en el cultivo de rúcula (Eruca sativa Mill.) en la Estación Experimental Patacamaya', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 6(2), pp. 60–65. Available at: <https://riiarn.umsa.bo/index.php/RIIARn/article/view/128>
 - Carvajal-Larenas, F.E., Linnemann, A.R., Nout, M.J.R., Koziol, M. and van Boekel, M.A.J.S. (2016) 'Lupinus mutabilis: composition, uses, toxicology, and debittering', *Critical Reviews in Food Science and Nutrition*, 56(9), pp. 1454–1487. doi:10.1080/10408398.2013.772089
+- Castañeta, G., Castañeta, R. and Peñarrieta, J.M. (2022) 'Cambios fisicoquímicos por exposición a la radiación solar en tubérculos de Oxalis tuberosa, “oca” cultivados en Bolivia', *Revista Boliviana de Química*, 39(2), pp. 18–29. doi:10.34098/2078-3949.39.2.3
 - Choque Colque, V. (2026) 'Factores edafoclimáticos y fitoquímicos del maíz morado (Zea mays L.): revisión de su potencial productivo en Santa Cruz, Bolivia', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 13(1), pp. 100–116. doi:10.53287/vrfy2674xo35e.
 - Chumacero de Schawe, C., Durka, W., Tscharntke, T., Hensen, I. and Kessler, M. (2013) 'Gene flow and genetic diversity in cultivated and wild cacao (Theobroma cacao) in Bolivia', *American Journal of Botany*, 100(11), pp. 2271–2279. doi:10.3732/ajb.1300025
 - Churqui Fuentes, M., Lozano Ajata, R., Serrano, M. and Céspedes Llave, A.A. (2014) 'Evaluación de la agrobiodiversidad en los agroecosistemas del PN-ANMI Serranía del Iñao (Bolivia, Chuquisaca)', *Acta Nova*, 6(3), pp. 165–193. Available at: https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892014000100002 (Accessed: 25 December 2026).
 - Cocarico, S., Rivera, D., Beck, S., Rivera-Obón, D.J. and Obón, C. (2026) 'From tradition to nutrition: wild and cultivated Aymara food plants as sustainable resources in the Andean neotropics of Bolivia', *Frontiers in Nutrition*, 13, 1826362. doi:10.3389/fnut.2026.1826362.
+- Cortés-Avendaño, P., Tarvainen, M., Suomela, J.-P., Glorio-Paulet, P., Yang, B. and Repo-Carrasco-Valencia, R. (2020) 'Profile and content of residual alkaloids in ten ecotypes of Lupinus mutabilis Sweet after aqueous debittering process', *Plant Foods for Human Nutrition*, 75(2), pp. 184–191. doi:10.1007/s11130-020-00799-y
 - Dini, A., Migliuolo, G., Rastrelli, L., Saturnino, P. and Schettino, O. (1994) 'Chemical composition of Lepidium meyenii', *Food Chemistry*, 49(4), pp. 347–349. doi:10.1016/0308-8146(94)90003-5
 - El-Mostafa, K., El Kharrassi, Y., Badreddine, A., Andreoletti, P., Vamecq, J., El Kebbaj, M., Latruffe, N., Lizard, G., Nasser, B. and Cherkaoui-Malki, M. (2014) 'Nopal cactus (Opuntia ficus-indica) as a source of bioactive compounds for nutrition, health and disease', *Molecules*, 19(9), pp. 14879–14901. doi:10.3390/molecules190914879
 - Espejo Quispe, F. and Pozo Velázquez, E. (2023) 'Identificación de malezas asociadas al cultivo de la sábila (Aloe vera barbadensis M.), en el departamento de La Paz, Bolivia', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 10(2), pp. 7–14. doi:10.53287/akmo9760po36m.
@@ -1629,6 +1657,8 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Salm, A., Krishnan, S.R., Collu, M., Danton, O., Hamburger, M., Leonti, M., Almanza, G. and Gertsch, J. (2021) 'Phylobioactive hotspots in plant resources used to treat Chagas disease', *iScience*, 24(4), article 102310. doi:10.1016/j.isci.2021.102310.
 - Tejerina, J.C., Meriles, G., Stover, R.H., Ploetz, R.C. and Romanoff, S. (1997) 'First report of black Sigatoka in Bolivia', *Plant Disease*, 81(11), p. 1332. doi:10.1094/PDIS.1997.81.11.1332C.
 - Vilar, D.A. et al. (2014) 'Traditional uses, chemical constituents, and biological activities of Bixa orellana L.: a review', *The Scientific World Journal*, 2014, 857292. doi:10.1155/2014/857292.
+- Villacrés, E., Quelal, M.B., Jácome, X., Cueva, G. and Rosell, C.M. (2020) 'Effect of debittering and solid-state fermentation processes on the nutritional content of lupine (Lupinus mutabilis Sweet)', *International Journal of Food Science & Technology*, 55(6), pp. 2589–2598. doi:10.1111/ijfs.14512
 - Villarroel, T. and Plata, W. (2021) *Agricultura familiar campesina del trigo: situación actual y perspectivas en el Municipio de Totora, Cochabamba*. La Paz: Fundación TIERRA. Available at: <https://www.agrecolandes.org/wp-content/uploads/2022/01/Agricultura-familiar-campesina-del-trigo-peq.pdf>
 - Wang, S. and Zhu, F. (2019) 'Chemical composition and health effects of maca (Lepidium meyenii)', *Food Chemistry*, 288, pp. 422–443. doi:10.1016/j.foodchem.2019.02.071
+- Zhang, S.-Z., Yang, F., Shao, J.-L., Pu, H.-M., Ruan, Z.-Y., Yang, W.-L. and Li, H. (2020) 'The metabolic formation profiles of macamides accompanied by the conversion of glucosinolates in maca (Lepidium meyenii) during natural air drying', *International Journal of Food Science & Technology*, 55(6), pp. 2428–2440. doi:10.1111/ijfs.14493
 - Zuidema, P.A. and Boot, R.G.A. (2002) 'Demography of the Brazil nut tree (Bertholletia excelsa) in the Bolivian Amazon: impact of seed extraction on recruitment and population dynamics', *Journal of Tropical Ecology*, 18(1), pp. 1–31. doi:10.1017/S0266467402002018

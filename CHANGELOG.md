@@ -2,6 +2,17 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.48.0] – 2026-12-25
+
+### Changed
+
+- Academic sources checked for tarwi, maca and oca. Their five unchecked statements now rest on six articles that were read, in full or as an abstract, and claims that the articles do not support were removed. One unchecked statement remains, for camu-camu.
+
+### Added
+
+- A peer-reviewed Bolivian source each for oca (Castañeta et al., 2022), potato and peanut (Churqui Fuentes et al., 2014), with their places on the map. Apuvillque in Omasuyos is new.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#academic-sources-for-five-crops).
+
 ## [0.47.0] – 2026-12-25
 
 ### Changed
