@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, nineteen curation records and one scope decision:
+This document records two audits, twenty-four curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -24,8 +24,13 @@ This document records two audits, nineteen curation records and one scope decisi
 20. [Banana, plantain, lemon, peach and wheat](#curation-of-banana-plantain-lemon-peach-and-wheat) (24 December 2026), added in version 0.24.0.
 21. [Grapefruit, apple, pear, apricot and beetroot](#curation-of-grapefruit-apple-pear-apricot-and-beetroot) (24 December 2026), added in version 0.25.0.
 22. [Chia and sesame](#curation-of-chia-and-sesame) (24 December 2026), added in version 0.26.0.
+23. [Swiss chard and spinach](#curation-of-swiss-chard-and-spinach) (24 December 2026), added in version 0.27.0.
+24. [Bell pepper, melon, leek and anise](#curation-of-bell-pepper-melon-leek-and-anise) (24 December 2026), added in version 0.28.0.
+25. [Lime, pomelo and peppermint](#curation-of-lime-pomelo-and-peppermint) (24 December 2026), added in version 0.29.0.
+26. [Cabbage, broccoli and radish](#curation-of-cabbage-broccoli-and-radish) (24 December 2026), added in version 0.30.0.
+27. [Soybean, coconut, cauliflower and pomegranate](#curation-of-soybean-coconut-cauliflower-and-pomegranate) (24 December 2026), added in version 0.31.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all twenty-two.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all twenty-seven.
 
 ## Audit of the version 0.1 dataset
 
@@ -493,7 +498,7 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 2. **Fig-leaf gourd and giant granadilla reconsidered.** Both were rejected in 0.13.0 only because a native origin could not be shown (giant granadilla also for its missing fibre and zinc, which is no bar: such gaps are left empty in other records). The 0.14.0 scope decision admits crops of the valleys and Yungas that are not native. Moreno-Quiroga et al. (2023, abstract) call *C. ficifolia* native to Mesoamerica and grown from Mexico to South America. The place of domestication of *P. quadrangularis* is not established, and its taxonomy note says so.
 3. **Scope.** Four of the five crops rest on the 0.14.0 scope decision, not yet confirmed by the maintainer (backlog item 16); twenty-two of the 81 crops have now been added on that basis.
 4. **Importance.** The four were chosen as crops of the valleys and Yungas *[curator knowledge]*; no source on their cultivation in Bolivia could be opened (backlog item 14).
-5. **Cabbage left out.** White cabbage (B 31) would be the second Brassicaceae crop and fails the search test that expects maca alone (`tests/catalogue.test.mjs`); curation runs may not change tests. The same test blocks every other Brassicaceae crop (backlog item 20).
+5. **Cabbage left out.** White cabbage (B 31) would be the second Brassicaceae crop and fails the search test that expects maca alone (`tests/catalogue.test.mjs`); curation runs may not change tests. The same test blocks every other Brassicaceae crop (backlog item 20). *Resolved in version 0.30.0.*
 6. **Gaps.** The tables report no calcium, zinc, thiamine, riboflavin or niacin for sanky and no fibre or zinc for giant granadilla.
 7. **Energy check.** Against general factors with fibre counted at 0 kcal/g, the reported energies lie 10 % (watermelon) to 22 % (lettuce) lower. All five are reproduced within 1 kcal by the food-specific factors of the tables (fruit or vegetables) applied to available carbohydrate, or to total carbohydrate for giant granadilla, whose available carbohydrate is not reported.
 8. **Species and names.** The tables give common names only; the species were assigned by the curator *[curator knowledge]*.
@@ -608,7 +613,7 @@ Camu-camu and sacha inchi are crops of the western Amazon, prickly pear was dome
 | Apple | *Malus domestica* Borkh. (Rosaceae) | FDC ID 171688, 'Apples, raw, with skin' | Same source, p. 100: a main perennial crop of the valleys; also p. 105 | `File:Red Apple.jpg`, Abhijit Tembhekar, CC BY 2.0 |
 | Pear | *Pyrus communis* L. (Rosaceae) | FDC ID 169118, 'Pears, raw' | Same source, p. 105: a grower in Camargo | `File:Pears.jpg`, Keith Weller, USDA ARS, public domain |
 | Apricot | *Prunus armeniaca* L. (Rosaceae) | FDC ID 171697, 'Apricots, raw' | Same source, p. 105: the same grower, as *albarillos* | `File:Apricots.jpg`, Fir0002, CC BY-SA 3.0 |
-| Beetroot | *Beta vulgaris* L. (Amaranthaceae) | FDC ID 169145, 'Beets, raw' | Fundación AGRECOL Andes (2020): a main vegetable of family farms in Cercado, Cochabamba | `File:Beets-Bundle.jpg`, Evan-Amos, CC0 1.0 |
+| Beetroot | *Beta vulgaris* L. (Amaranthaceae) | FDC ID 169145, 'Beets, raw' | Fundación AGRECOL Andes (2020a): a main vegetable of family farms in Cercado, Cochabamba | `File:Beets-Bundle.jpg`, Evan-Amos, CC0 1.0 |
 
 ### Decisions
 
@@ -626,10 +631,25 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 
 | Document | Read | Use |
 |---|---|---|
-| [Diagnóstico de producción ecológica en Bolivia](https://www.agrecolandes.org/wp-content/uploads/2019/02/diagnostico-produccion-ecologica_final.pdf) (2018) | Whole text searched by crop name; passages on pp. 40, 92–93, 100–102, 105, 120–121, 129 and 131 read | Grapefruit, apple, pear and apricot. Also evidence for later use: p. 131 names *carambola*, *limones*, *naranja*, *papaya*, *guayaba* and *plátano* in the Yungas; p. 100 names potato, barley, wheat, maize, broad bean, pea, peach and grape in the valleys; p. 105 plum (*ciruelo*); p. 40 chia (Santa Cruz, Chuquisaca) and sesame (La Paz, Santa Cruz) |
+| [Diagnóstico de producción ecológica en Bolivia](https://www.agrecolandes.org/wp-content/uploads/2019/02/diagnostico-produccion-ecologica_final.pdf) (2018) | Whole text searched by crop name; passages on pp. 40, 92–93, 100–102, 105, 120–121 and 129–131 read | Grapefruit, apple, pear and apricot. Also evidence for later use: p. 131 names *carambola*, *limones*, *naranja*, *papaya*, *guayaba* and *plátano* in the Yungas; p. 129 names soybean, coconut, *maracuyá*, annatto, *pacay* and peanut in the Chapare; p. 130 rice, maize, cassava, *waluza*, tomato, *zapallo*, pineapple, cacao, papaya and watermelon in the Yungas; p. 100 names potato, barley, wheat, maize, broad bean, pea, peach and grape in the valleys; p. 105 plum (*ciruelo*); p. 40 chia (Santa Cruz, Chuquisaca) and sesame (La Paz, Santa Cruz) |
 | [Sistemas agroforestales y prácticas agroecológicas](https://www.agrecolandes.org/wp-content/uploads/2019/01/SISTEMAS-AGROFORESTALES-opt.pdf) (Boletín Temático 2, 2019) | Searched by crop name; p. 5 read | Not cited. A table of species recommended for the valleys of Vinto names apple, peach, chard, celery, parsley and others |
 | [Éxito en la implementación de parcelas agroforestales en Vinto](https://www.agrecolandes.org/exito-en-la-implementacion-de-parcelas-agroforestales-en-vinto-a-5-anos-de-iniciado-el-trabajo/) | Searched by crop name | Not cited. Names apple, peach and prickly pear in Vinto |
-| [Fortalecimiento de capacidades productivas, SPG Cercado](https://www.agrecolandes.org/fortalecimiento-de-capacidades-productivas-y-de-comercializacion-en-familias-de-agricultores-ecologicos-del-spg-cercado/) (2020) | Crop list read | Beetroot. Also names chard, celery, pea, onion, lettuce, rocoto (*locoto*), potato, radish and carrot |
+| [Fortalecimiento de capacidades productivas, SPG Cercado](https://www.agrecolandes.org/fortalecimiento-de-capacidades-productivas-y-de-comercializacion-en-familias-de-agricultores-ecologicos-del-spg-cercado/) (2020) | Crop list read | Beetroot; radish (from version 0.30.0). Also names chard, celery, pea, onion, lettuce, rocoto (*locoto*), potato and carrot |
+| [Puntos de venta de producción ecológica en la zona Sur](https://www.agrecolandes.org/se-estableceran-puntos-de-venta-de-produccion-ecologica-en-la-zona-sur-de-cochabamba/) (2019) | Read in full | Swiss chard and spinach. Also names lettuce, celery, cucumber, *quilquiña*, *zapallo*, tomato, green beans and *carote* |
+| [Productores y consumidores ecológicos: dos caminos por encontrarse](https://www.agrecolandes.org/productores-y-consumidores-ecologicos-dos-caminos-por-encontrarse/) (2018, from the magazine LEISA) | Passages on crops read | For later use: organic output identified in Cochabamba includes ginger, turmeric, anise, papaya, orange, peach, avocado, strawberry, *tumbo*, pea, broad bean, onion, tomato, lettuce, spinach and carrot |
+| [Entrega de equipamiento para visibilización de productos frescos](https://www.agrecolandes.org/entrega-de-equipamiento-para-visibilizacion-de-productos-frescos-sin-agroquimicos/) (2019) | Read in full | Bell pepper and melon; also tomato, onion, grape, mango and watermelon (0.28.0). For later use: crops sold by municipality. Pojo: tomato, rocoto, pea, *achojcha* (caigua), peach, apple; Tiraque: potato, broad bean, pea, onion; Comarapa: strawberry, peach, plum, cucumber, tomato; Totora: potato, wheat, maize; Vila Vila: sweet potato, lemon, papaya |
+| [Agricultura familiar campesina del trigo, Totora](https://www.agrecolandes.org/wp-content/uploads/2022/01/Agricultura-familiar-campesina-del-trigo-peq.pdf) (Fundación TIERRA, 2021) | Searched by crop name; pp. 7, 11 and 14 read | For later use: p. 14 says wheat, maize and potato predominate in the valleys of Totora, and names rice, maize, plantain or banana, cassava and citrus in its Yungas. The species *Triticum aestivum* appears only in the reference list |
+| [Taller de huertos urbanos](https://www.agrecolandes.org/taller-de-huertos-urbanos-usando-botellas-pet/) (2023) and [Consumidores de BOLSALUDABLE](https://www.agrecolandes.org/consumidores-de-bolsaludable-visitan-museo-del-maiz-y-degustan-productos/) (2022) | Read | Coriander: taught in a workshop and used in a sauce; not evidence of a crop. The second also names *tomate de árbol* and *capulí* or *uchuba* |
+| Recipe book, vegetable cards, school-garden and healthy-eating booklets, organic-broth leaflet, market study, *25 Años* (2026) and *Volver a la Madre Tierra* | Searched by crop name | Not cited. Eggplant appears only in a recipe and a list of purple vegetables |
+| [Feria Sabatina de BOLSALUDABLE](https://www.agrecolandes.org/feria-sabatina-de-bolsaludable-una-opcion-semanal-saludable-y-educativa/) (2023) | Read | Leek |
+| [Agroecología y arboricultura social](https://www.agrecolandes.org/agroecologia-y-arboricultura-social-para-hacer-frente-a-la-crisis-climatica/) (GreenMarked, 2022) | Read as far as the results section | Lime, avocado and cherimoya, all named by species. Also names *Citrus limon*, *C. aurantiifolia* and *C.* × *limonia* |
+| [Feria de San Juan Bautista, Pasorapa](https://www.agrecolandes.org/organizaciones-economicas-ecologicas-de-seibas-y-quinori-brillan-en-la-feria-de-san-juan-bautista-del-municipio-de-pasorapa/) (2025) | Product list read | Caigua (*achojcha*), sweet potato and ulluco (*papalisa*). For later use: lettuce, parsley, celery, chard, onion, orange, cherimoya, tomato, potato, maize, wheat and *lacayote* preserve |
+| [Helada afecta a la agricultura familiar periurbana](https://www.agrecolandes.org/helada-afecta-a-la-agricultura-familiar-periurbana-en-cochabamba/) (2020) | Passage on the crops read | Broccoli (from version 0.30.0). For later use: other crops damaged by frost in peri-urban Cochabamba include cherimoya, strawberry, guava, lemon, potato, pea, rocoto, lettuce, bell pepper and caigua |
+| [16 Feria Estacional](https://www.agrecolandes.org/la-16-feria-estacional-da-la-bienvenida-al-invierno-con-productos-ecologicos-acreditados/) (2025) | One passage read | For later use: *pacay*, lettuce, tomato, carrot and lemons sold by producers |
+| Site searches for *pitanga*, *pitahaya* and *airampo* | – | No results |
+| [5ta. Feria de la Agricultura Urbana y Periurbana](https://www.agrecolandes.org/se-realizo-con-exito-5ta-feria-de-la-agricultura-urbana-y-periurbana-en-cochabamba/) (2022) | Read in full | Cauliflower. For later use: lettuce, broccoli, onion, potato, beetroot and chard sold by producers; quinoa and cañihua from Oruro |
+| [Feria Elemental](https://www.agrecolandes.org/cochabamba-vibro-con-la-feria-elemental/) (2026) | Read in full | Pomegranate. For later use: apple and avocado sold by the same producer from Aiquile |
+| Site searches for *alcachofa* and *pepinillo* | – | No results |
 
 ## Curation of chia and sesame
 
@@ -650,6 +670,115 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 4. **Zeros and gaps.** Sesame vitamin A is a rounded zero (5 µg β-carotene) and carries a note; vitamin C is a reported zero with four data points. Chia has no vitamin A value in RAE and is left empty.
 5. **Few samples.** Chia water and ash rest on one data point each, and most of its minerals and vitamins on two or three.
 
+## Curation of Swiss chard and spinach
+
+**Date:** 24 December 2026
+**Scope:** two foods (30 values) added in version 0.27.0, and a Bolivian source added to five existing records.
+**Method:** as for version 0.25.0: the FoodData Central detail record, the search endpoint and a copy of SR28 agree for both foods, and the cherimoya control equals the existing record in all 15 components. Both proximate sums equal 100 g. The photographs were viewed before use, resized to 720 px and converted to WebP.
+
+| Crop | Species (as named by USDA) | Composition | Evidence for Bolivia | Photograph |
+|---|---|---|---|---|
+| Swiss chard | *Beta vulgaris* L. (Amaranthaceae) | FDC ID 169991, 'Chard, swiss, raw' | Fundación AGRECOL Andes (2019b): grown for market by a women producers' group in Cochabamba | `File:Acelgas.jpg`, Arturo3, CC BY-SA 4.0 |
+| Spinach | *Spinacia oleracea* L. (Amaranthaceae) | FDC ID 168462, 'Spinach, raw' | Same source | `File:Spinach leaves.jpg`, Nillerdk, CC BY 3.0 |
+
+### Decisions
+
+1. **Why USDA.** The Peruvian chard row (B 1) prints a doubtful iron value, and the tables hold two spinach rows (B 44, B 45) with no basis for choosing between them. The USDA records avoid both problems but describe foods sold in the United States.
+2. **Two records for one species.** Chard and beetroot are both *Beta vulgaris*. They are separate records because different parts are eaten and their composition differs greatly (vitamin A: 306 against 2 µg RAE).
+3. **Part eaten.** USDA does not say whether chard stalks are included. The record says so.
+4. **Scope.** Neither crop is native. 47 of the 108 crops now rest on the 0.14.0 scope decision; with prickly pear, 48 are introduced or of unresolved origin and 60 are native or traditionally harvested.
+5. **Yungas source for five crops.** Piepenstock and Céspedes S. (2018, p. 131) name *carambola*, *limones*, *naranja*, *papaya* and *guayaba* in cacao plots of the Yungas. Carambola therefore no longer rests on a lowland source alone. The source gives common names only; *limones* may include limes *[curator knowledge]*, so the lemon note quotes the word. *Plátano* was not used, because in Bolivia it may mean banana or plantain *[curator knowledge]*.
+6. **Native candidates.** None qualified. *Quilquiña* (*Porophyllum* sp.), named in the same 2019 source, has no record in either composition database. A search of the AGRECOL site for *ajipa* returned nothing.
+
+## Curation of bell pepper, melon, leek and anise
+
+**Date:** 24 December 2026
+**Scope:** four foods (60 values) added in version 0.28.0, and a Bolivian source added to five existing records.
+**Method:** for the three USDA foods, the FoodData Central detail record, the search endpoint and a copy of SR28 agree, and the cherimoya control equals the existing record in all 15 components. For melon, a text extraction and a position-based extraction of the Peruvian tables agree in all 22 columns, as they do for the control row (soursop, C 22). The photographs were viewed before use, resized to 720 px (bell pepper and leek also cropped) and converted to WebP.
+
+| Crop | Species | Composition | Evidence for Bolivia | Photograph |
+|---|---|---|---|---|
+| Bell pepper | *Capsicum annuum* L. (Solanaceae) | FDC ID 170427, 'Peppers, sweet, green, raw' | Fundación AGRECOL Andes (2019a): sold by producers from Comarapa, Saipina and Omereque | `File:Green Bell Pepper.jpg`, Gaurav Dhwaj Khadka, CC BY-SA 4.0 |
+| Melon | *Cucumis melo* L. (Cucurbitaceae) | Peruvian tables, C 45, 'Melón' | Same source: Omereque and Vila Vila | `File:Honeydew.jpg`, Roman K., public domain |
+| Leek | *Allium ampeloprasum* L. (Amaryllidaceae) | FDC ID 169246, 'Leeks, (bulb and lower leaf-portion), raw' | Fundación AGRECOL Andes (2023): offered by organic producers at a weekly fair in Cochabamba | `File:Leeks in a bundle.jpg`, Jeffery Martin, CC0 1.0 |
+| Anise | *Pimpinella anisum* L. (Apiaceae) | FDC ID 171316, 'Spices, anise seed' | Alem et al. (2018): 13 % of the organic spice output identified in Cochabamba | `File:Aniseed p1160018.jpg`, David Monniaux, CC BY-SA 3.0 |
+
+### Decisions
+
+1. **Bell pepper: which record.** The Peruvian red-pepper row (B 69) has a doubtful vitamin A value. USDA names the species for the green record but not for the red one (170108), so the green record was used. The Bolivian source does not state the colour.
+2. **Melon: which record.** The Peruvian row was preferred because it is regional and complete. The tables print no species, but *melón* denotes *Cucumis melo* *[curator knowledge]*. Vitamin A is 3 µg RE, against 169 µg RAE for orange-fleshed cantaloupe (FDC ID 169092), so a pale-fleshed melon was chosen for the photograph. That the row describes a pale-fleshed type is an inference, and the record words it as such.
+3. **Anise: imputed components.** USDA lists no analytical data points for fibre, vitamins A and C, thiamine, riboflavin and niacin in anise seed. The record says so. The Peruvian row (L 16) is itself marked as imputed.
+4. **Anise: rejected photograph.** `File:L'anis vert produit à Djirataoua,Maradi. 01.jpg` is labelled *Pimpinella anisum* but shows yellow umbels and thread-like leaves, as in dill or fennel; anise has white flowers *[curator knowledge]*.
+5. **Energy check.** Melon and anise are flagged. The Peruvian tables count no energy from fibre. For anise, USDA uses 2.9 kcal/g for total carbohydrate, which reproduces the reported value (337 kcal).
+6. **Evidence.** The 2019 fair list names the products that producers of seven municipalities offer; it does not say that every item is grown there. Comarapa and Saipina lie in the department of Santa Cruz *[curator knowledge]*. The study by Alem et al. covers the department of Cochabamba, which includes lowlands, and spices make up less than 1 % of the output it identified.
+7. **Scope.** None of the four is native. 51 of the 112 crops now rest on the 0.14.0 scope decision; with prickly pear, 52 are introduced or of unresolved origin and 60 are native or traditionally harvested.
+
+## Curation of lime, pomelo and peppermint
+
+**Date:** 24 December 2026
+**Scope:** three foods (45 values) added in version 0.29.0, and a Bolivian source added to five existing records.
+**Method:** as for version 0.25.0: the FoodData Central detail record, the search endpoint and a copy of SR28 agree for all three foods, and the cherimoya control equals the existing record in all 15 components. The photographs were viewed before use, resized to 720 px and converted to WebP.
+
+| Crop | Species (as named by USDA) | Composition | Evidence for Bolivia | Photograph |
+|---|---|---|---|---|
+| Lime | *Citrus* × *latifolia* (Yu.Tanaka) Tanaka (Rutaceae) | FDC ID 168155, 'Limes, raw' | GreenMarked (2022): trees given to farming communities around Cochabamba | `File:Starr-130504-4383-Citrus latifolia-Tahitian lime fruit-Hawea Pl Olinda-Maui (25092330352).jpg`, Forest and Kim Starr, CC BY 3.0 US |
+| Pomelo | *Citrus maxima* (Burm.) Merr. (Rutaceae) | FDC ID 167754, 'Pummelo, raw' | Quiroga et al. (2012): fruit eaten as a remedy in Huacareta, Chuquisaca | `File:Pomelo fruit.jpg`, Ivar Leidus, CC BY-SA 4.0 |
+| Peppermint | *Mentha* × *piperita* L. (Lamiaceae) | FDC ID 173474, 'Peppermint, fresh' | Quiroga et al. (2012): *hierba buena*, leaves used in infusions in Huacareta | `File:Mentha piperita - Pfefferminze.jpg`, Simon Eugster, CC BY-SA 3.0 |
+
+### Decisions
+
+1. **Species match.** All three Bolivian sources name the same species or hybrid as the USDA record. For peppermint this settles the earlier doubt over *hierbabuena*, whose Peruvian row (B 47) names no species.
+2. **Few analytical data.** USDA gives analytical data points only for water, zinc and vitamin C in lime, and none for protein, fat, ash, fibre, thiamine, riboflavin and niacin in pomelo. Both records say so.
+3. **Weight of the evidence.** The lime source reports trees planted, not harvests. The Huacareta study records medicinal plants; it says most introduced species were cultivated in home gardens or fields, although some, such as oregano, were bought.
+4. **Names.** In Spanish, *pomelo* may also mean grapefruit *[curator knowledge]*, so the Spanish card is headed *Pampelmusa*. The Huacareta study identifies its *pomelo* as *Citrus maxima*.
+5. **Cherimoya.** GreenMarked (2022) calls cherimoya native to the Bolivian Andes. That statement is not repeated, because a study of 1,765 accessions suggests a Mesoamerican origin (Larranaga et al., 2017; abstract only read). The record now carries a note. The crop is still counted as native or traditionally harvested; the maintainer may wish to reclassify it.
+6. **Energy check.** Only lime is flagged. USDA uses 2.48 kcal/g for the total carbohydrate of lime, as it does for lemon, which reproduces the reported value (30 kcal).
+7. **Scope.** None of the three is native. 54 of the 115 crops now rest on the 0.14.0 scope decision; with prickly pear, 55 are introduced or of unresolved origin and 60 are native or traditionally harvested.
+
+## Curation of cabbage, broccoli and radish
+
+**Date:** 24 December 2026
+**Scope:** three foods (45 values) added in version 0.30.0, and the search test that had blocked them.
+**Method:** as for version 0.25.0: the FoodData Central detail record, the search endpoint and a copy of SR28 agree for all three foods, and the cherimoya control equals the existing record in all 15 components. The photographs were viewed before use, resized to 720 px and converted to WebP.
+
+| Crop | Species | Composition | Evidence for Bolivia | Photograph |
+|---|---|---|---|---|
+| Cabbage | *Brassica oleracea* var. *capitata* L. (Brassicaceae); USDA writes 'Capitata Group' | FDC ID 169975, 'Cabbage, raw' | Fundación AGRECOL Andes (2019a): sold by producers from Comarapa at a fair in Cochabamba | `File:Cabbage.jpg`, Bill Tarpenning (USDA), public domain |
+| Broccoli | *Brassica oleracea* var. *italica* Plenck (Brassicaceae) | FDC ID 170379, 'Broccoli, raw' | Fundación AGRECOL Andes (2020b): among family-farm crops around Cochabamba damaged by frost | `File:Broccoli in a firm of West Bengal 01.jpg`, Pinakpani, CC BY-SA 4.0 |
+| Radish | *Raphanus sativus* L. (Brassicaceae) | FDC ID 169276, 'Radishes, raw' | Fundación AGRECOL Andes (2020a): a main vegetable of family farms in Cercado, Cochabamba | `File:Radish.jpg`, Felixphoto, public domain |
+
+### Decisions
+
+1. **Search test.** The maintainer agreed on 24 December 2026 to the rewriting of the test. It had required a search for 'brassicaceae' to return maca only, which was true of the data at the time but was not the behaviour to protect. It now requires the search to return every crop of that family, maca included, and nothing else. With the family removed from the searched text, the new test fails, as it should.
+2. **USDA rather than the Peruvian tables.** The tables have rows for cabbage (B 31) and broccoli (B 21), read by two methods that agree. They print 1.1 g and 1.3 g fat, against 0.10 g and 0.37 g in the USDA records, which rest on analytical data and name the plant. The Peruvian fat values appear too high *[curator knowledge]*. They may still describe local produce better. *Corrected in version 0.31.0:* this record first said that no Peruvian row for radish was found, but there is one (B 73, 'Rabanitos'; 95.1 g water, 0.8 g protein, 1.6 g fibre, 18.6 mg vitamin C). It is close to the USDA record, which is kept for the same definition of parts as the other two crops.
+3. **Species.** The Bolivian sources give only the common names *repollo*, *brócoli* and *rábano*, which are taken as unambiguous *[curator knowledge]*. The authorities of the two varieties are also *[curator knowledge]*.
+4. **Edible part.** Broccoli is a flower head, so `flower` was added to the values allowed for `edible_part`. No existing record changes.
+5. **Turnip not added.** See the candidates below.
+6. **Energy check.** Radish is flagged: USDA uses 3.84 kcal/g for its total carbohydrate, which reproduces the reported value (16 kcal). Cabbage and broccoli pass.
+7. **Scope.** None of the three is native. 57 of the 118 crops now rest on the 0.14.0 scope decision; with prickly pear, 58 are introduced or of unresolved origin and 60 are native or traditionally harvested.
+
+## Curation of soybean, coconut, cauliflower and pomegranate
+
+**Date:** 24 December 2026
+**Scope:** four foods (60 values) added in version 0.31.0, a Bolivian source added to five existing records, and one correction.
+**Method:** as for version 0.28.0: the FoodData Central detail record, the search endpoint and a copy of SR28 agree for the three USDA foods, and the cherimoya control equals the existing record in all 15 components. For soybean, two extractions of the Peruvian tables agree in all 22 columns, as they do for the control row (soursop, C 22). The photographs were viewed before use, resized to 720 px and converted to WebP.
+
+| Crop | Species | Composition | Evidence for Bolivia | Photograph |
+|---|---|---|---|---|
+| Soybean | *Glycine max* (L.) Merr. (Fabaceae) | Peruvian tables, T 36, 'Frejol soya' | Piepenstock and Céspedes S. (2018, p. 129): grown by farmers in the Chapare | `File:CSIRO ScienceImage 3272 Soybeans.jpg`, Amy Wilson, CSIRO, CC BY 3.0 |
+| Coconut | *Cocos nucifera* L. (Arecaceae) | FDC ID 170169, 'Nuts, coconut meat, raw' | The same page | `File:Coconut on white background.jpg`, Filo gèn', CC BY-SA 4.0 |
+| Cauliflower | *Brassica oleracea* var. *botrytis* L. (Brassicaceae); USDA writes 'Botrytis Group' | FDC ID 169986, 'Cauliflower, raw' | Fundación AGRECOL Andes (2022): offered by organic producers at an urban farming fair in Cochabamba | `File:Chou-fleur 02.jpg`, Coyau, CC BY-SA 3.0 |
+| Pomegranate | *Punica granatum* L. (Lythraceae) | FDC ID 169134, 'Pomegranates, raw' | Fundación AGRECOL Andes (2026): sold by a producer from Aiquile at a fair in Cochabamba | `File:Pomegranate fruit - whole and piece with arils.jpg`, Ivar Leidus, CC BY-SA 4.0 |
+
+### Decisions
+
+1. **Choice of table.** The Peruvian row is used for soybean: it is complete, and the USDA record names no species. USDA is used for coconut, because the Peruvian row (C 14) reports no fibre; for cauliflower, to match cabbage and broccoli (Peruvian row B 38); and for pomegranate, because the Peruvian row (C 19) does not state the part and prints 0.6 g fibre against 4.0 g for the whole arils.
+2. **Coconut reconsidered.** It was left out in 0.23.0 because the only Bolivian source was from the lowlands. The page now cited places it in the Chapare, which that report treats with the Yungas.
+3. **Species.** The Bolivian sources give common names only. *Soya*, *coco*, *coliflor* and *granada* are taken as unambiguous *[curator knowledge]*.
+4. **Existing records.** Cassava, pineapple, walusa and zapallo now cite p. 130 of the same report, on the farming system of the Yungas, and pea cites the crop list of Fundación AGRECOL Andes (2020a). The page names *zapallo* without a species. Passion fruit (*maracuyá*, p. 129) was not updated, because in Bolivia the name usually means the yellow form, whereas the record describes the purple one.
+5. **Energy check.** Soybean is flagged, because the Peruvian tables count no energy for fibre. The three USDA foods pass.
+6. **Scope.** None of the four is native. 61 of the 122 crops now rest on the 0.14.0 scope decision; with prickly pear, 62 are introduced or of unresolved origin and 60 are native or traditionally harvested. Introduced crops are now the majority.
+
 ## Curation backlog
 
 In priority order:
@@ -668,16 +797,16 @@ In priority order:
 11. ~~Add photographs for the five crops added in 0.4.0.~~ Done in 0.11.0 for these and the six crops added later without one (see the [curation record](#curation-of-photographs-for-eleven-crops)). Earlier note: Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment. Passion fruit, added in 0.8.0, and the five foods added in 0.9.0 also have no photographs.
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
 13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Fill asaí and achachairú from a documented source.
-14. **Sources for occurrence in Bolivia** of cassava, majo, peach palm, passion fruit, soursop, pineapple, caimito, huito, guava, cashew apple, huacatay, paico, mountain papaya, pea, grape, tomato, onion, garlic, carrot, mango, barley, taro, fig, quince, zapallo, walusa, strawberry, chickpea, fig-leaf gourd, giant granadilla, lettuce and watermelon, and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
+14. **Sources for occurrence in Bolivia** of majo, peach palm, passion fruit, soursop, caimito, huito, cashew apple, huacatay, paico, mountain papaya, garlic, carrot, barley, taro, fig, quince, strawberry, chickpea, fig-leaf gourd, giant granadilla and lettuce (the AGRECOL documents marked 'for later use' cover carrot, strawberry and lettuce; cassava, pineapple, pea, zapallo and walusa were sourced in 0.31.0), and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
 15. **Caimito niacin (C 8).** The page, rechecked in 0.15.0, prints 24.00 mg, which is implausible for a fresh fruit (see the 0.9.0 curation record, decision 4, and the [vitamin curation record](#curation-of-vitamin-a-thiamine-riboflavin-and-niacin), decision 3). Ask the Instituto Nacional de Salud whether it is a misprint.
 16. **Scope of introduced crops: closed.** On 24 December 2026 the maintainer confirmed that the scheduled runs keep adding non-native crops, as read in the [0.14.0 curation record](#curation-of-broad-bean-mandarin-sweet-orange-avocado-and-papaya), decision 1. The scheduled run's instructions already say so. The curation records above that call the decision unconfirmed were written before this date.
 17. **Paico vitamin A (B 65).** The tables print 3 µg RE, against 506 µg for paico leaves (B 115). Ask the Instituto Nacional de Salud whether it is a misprint.
 18. ~~Read zapallo and walusa from the FoodData Central detail endpoint.~~ Done in 0.24.0: zapallo is unchanged; two walusa values regained their fourth significant figure.
 19. **Loche photograph.** Replace the butternut photograph if a freely licensed photograph of loche becomes available.
-20. **Search test and Brassicaceae.** `tests/catalogue.test.mjs` expects a search for 'brassicaceae' to return maca only, which blocks cabbage, cauliflower, broccoli, radish and turnip. If the maintainer wants these crops, rewrite the test to check the behaviour, as was done for other tests in 0.12.0.
+20. ~~Rewrite the search test that blocked Brassicaceae crops.~~ Done in 0.30.0 with the maintainer's agreement (see the [curation record](#curation-of-cabbage-broccoli-and-radish), decision 1).
 21. **Bolivian sources from the Chácobo study.** The species list of Paniagua-Zambrana, Bussmann et al. (2017) also names cassava, majo, peach palm, asaí (*Euterpe precatoria*), caimito, huito, cashew apple, walusa, mango, onion, carrot and watermelon as food in Beni. Add context notes to these records after reading each entry; this closes part of item 14. The article is in the PubMed Central open-access collection (PMC5634836).
-22. **Evidence for the Yungas and valleys.** Decide whether carambola and tamarind stay, because their only Bolivian source is from the lowlands (Beni). Read the full text of Rüegg et al. (2025) to confirm rice, ginger and turmeric in Alto Beni.
-23. ~~Read the USDA records of banana, plantain, lemon, peach and wheat.~~ Done in 0.24.0. Swiss chard (NDB 11147) remains available as a candidate.
+22. **Evidence for the Yungas and valleys.** Tamarind stays, by the maintainer's decision of 24 December 2026, although its only Bolivian sources are from the lowlands; carambola gained a Yungas source in 0.27.0. Add the Totora source to wheat. Read the full text of Rüegg et al. (2025) to confirm rice, ginger and turmeric in Alto Beni.
+23. ~~Read the USDA records of banana, plantain, lemon, peach and wheat.~~ Done in 0.24.0. Swiss chard was added in 0.27.0.
 24. **Pear.** Find a second Bolivian source, because the only one lists it without a separating comma (see the [0.25.0 curation record](#curation-of-grapefruit-apple-pear-apricot-and-beetroot), decision 4). The producer guide at `www.guia.agrecolandes.org` was blocked in the curation environment.
 25. ~~Rewrite the oilseed search test, which blocked chia and sesame.~~ Done in 0.26.0 with the maintainer's approval.
 
@@ -745,43 +874,57 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Zapallo (*Cucurbita maxima*) | USDA SR Legacy, FDC ID 168475 | Added in version 0.19.0; the record could be read. |
 | Pitanga (*Eugenia uniflora*) | USDA SR Legacy, FDC ID 169129 | No source on its occurrence or use in Bolivia was found, as for umarí; one abstract (DOI 10.35537/10915/20800) names Brazil, Paraguay and north-western Argentina. The record also reports no fibre or zinc (version 0.19.0). |
 | Sanky, fig-leaf gourd, giant granadilla | Peruvian tables, C 140, B 40, C 88 | Added in version 0.20.0; the earlier reasons no longer apply. |
-| White cabbage, col blanca (*Brassica oleracea*) | Peruvian tables, B 31 | Fails the test that expects maca to be the only Brassicaceae crop; curation runs may not change tests (version 0.20.0). |
+| Turnip, nabo (*Brassica rapa*) | FDC ID 170465; Peruvian tables, B 60 | The only Bolivian source read (Fundación AGRECOL Andes, *Sistemas agroforestales*, 2019, p. 5) recommends *nabo* for the valleys of Vinto without naming the species, and the name is also used for white radish *[curator knowledge]* (version 0.30.0). |
 | Annatto, achiote; cocona | Peruvian tables, L 1, C 16 | Added in version 0.21.0; the earlier reasons no longer apply. |
 | Copoazú (*Theobroma grandiflorum*) | – | A Bolivian source now exists (eaten by the Chácobo; Paniagua-Zambrana, Bussmann et al., 2017), but still no composition record: the Peruvian tables have no copoazú row (version 0.21.0). |
 | Pitanga (*Eugenia uniflora*) | USDA SR Legacy, FDC ID 169129 | A web search excerpt of the GRIN taxonomy gives La Paz, Santa Cruz and Tarija as part of its native range, but the page could not be opened. Reconsider when `npgsweb.ars-grin.gov` or `genebank.ilri.org` is reachable (version 0.21.0). |
 | Macambo (*Theobroma bicolor*) | Peruvian tables, C 38 (pulp) | A web search excerpt of a 2026 article (DOI 10.3390/fermentation12010041) names Bolivia; its abstract does not, and the full text could not be opened (version 0.21.0). |
-| Anise, anís | Peruvian tables, L 16 | The row is marked as imputed from the INCAP tables (2012), so it is not a primary record (version 0.21.0). |
+| Anise, anís | Peruvian tables, L 16 | The row is marked as imputed from the INCAP tables (2012), so it is not a primary record (version 0.21.0). Added from USDA in version 0.28.0. |
 | Chard, acelga (*Beta vulgaris*) | Peruvian tables, B 1 | The row prints 14.40 mg iron for the leaves against 0.50 mg for the stalks (B 2), which appears too high *[curator knowledge]*; confirm before entry (version 0.21.0). |
-| Red bell pepper, pimiento rojo (*Capsicum annuum*) | Peruvian tables, B 69 | The row prints 200 µg vitamin A (RE) but 450 µg β-carotene, which gives only 75 µg at the 6:1 ratio that other rows follow; confirm before entry (version 0.22.0). |
-| Oregano, fennel, hierbabuena | Peruvian tables, B 62, B 110, B 47 | Several components are not reported, and hierbabuena prints 0.0 g fibre and a common name that covers more than one *Mentha* species; more complete rows were preferred (version 0.22.0). |
+| Red bell pepper, pimiento rojo (*Capsicum annuum*) | Peruvian tables, B 69 | The row prints 200 µg vitamin A (RE) but 450 µg β-carotene, which gives only 75 µg at the 6:1 ratio that other rows follow; confirm before entry (version 0.22.0). The USDA record for green pepper was added in version 0.28.0. |
+| Oregano, fennel, hierbabuena | Peruvian tables, B 62, B 110, B 47 | Several components are not reported, and hierbabuena prints 0.0 g fibre and a common name that covers more than one *Mentha* species; more complete rows were preferred (version 0.22.0). Peppermint was added from USDA in version 0.29.0. Oregano (FDC ID 171328) is complete, but the Bolivian sources show it bought or used, not grown; the USDA fennel record describes the bulb, whereas Huacareta uses the leaves (version 0.29.0). |
 | Janchoy, jetka, manchay, pirca, chijchipa, chullcos, llampun cjana, atago | Peruvian tables, B 49, B 50, B 56, B 70, B 103, B 104, B 113, B 126 | Local names whose species could not be assigned from the table name; some may be native greens (version 0.22.0). |
-| Coconut, coco (*Cocos nucifera*) | Peruvian tables, C 14 | Complete enough, but the only Bolivian source found is on the Chácobo of the lowlands; two searches found no evidence for the Yungas or valleys (version 0.23.0). |
+| Coconut, coco (*Cocos nucifera*) | Peruvian tables, C 14 | Complete enough, but the only Bolivian source found is on the Chácobo of the lowlands; two searches found no evidence for the Yungas or valleys (version 0.23.0). Added in version 0.31.0. |
 | Plantain, plátano bellaco (*Musa* AAB) | Peruvian tables, C 135 | The cultivar can now be assigned (AAB; Robles-Cueva et al., 2025, abstract, doi:10.57188/manglar.2025.042), but the row prints 0.00 mg vitamin C, whereas green plantain (C 78) prints 10.40 mg. The USDA record is the alternative; its API was rate-limited in this run (version 0.23.0). |
-| Lentil, coriander, melon, pomegranate | Peruvian tables, T 52, B 39, C 45, C 19 | Complete rows, but no source that could be opened shows them as crops of the Bolivian Yungas or valleys (version 0.23.0). |
+| Lentil, coriander, melon, pomegranate | Peruvian tables, T 52, B 39, C 45, C 19 | Complete rows, but no source that could be opened shows them as crops of the Bolivian Yungas or valleys (version 0.23.0). Melon was added in version 0.28.0, pomegranate in version 0.31.0. |
 | Spinach, espinaca (*Spinacia oleracea*) | Peruvian tables, B 44, B 45 | The one Bolivian source found is on a site that could not be reached; two rows (*blanca* and *negra*) also need a choice (version 0.23.0). |
 | Banana (*Musa acuminata*) | USDA SR Legacy, NDB 09040, 'Bananas, raw' | Reconsidered: USDA names the species, and Tejerina et al. (1997, abstract, doi:10.1094/PDIS.1997.81.11.1332C) report Cavendish bananas across the Chapare, Bolivia. Added in version 0.24.0. |
 | Plantain (*Musa* × *paradisiaca*) | USDA SR Legacy, NDB 09542 (green, raw) or 09277 (yellow, raw) | Reconsidered: USDA names the species, and the same abstract reports French and Horn plantain in the Chapare. Added in version 0.24.0. |
 | Lemon (*Citrus limon*) | USDA SR Legacy, NDB 09150, 'Lemons, raw, without peel' | USDA names the species, unlike the Peruvian row (C 34). Quiroga et al. (2012) record the fruit as eaten, for medicinal purposes, in Huacareta, Chuquisaca. Added in version 0.24.0. |
 | Peach, durazno (*Prunus persica*) | USDA SR Legacy, NDB 09236, 'Peaches, yellow, raw' | Reconsidered: avoids the shifted Peruvian row (C 7). Quiroga et al. (2012) list the leaves as medicinal in Huacareta. Added in version 0.24.0. |
 | Wheat (*Triticum aestivum*) | USDA SR Legacy, NDB 20071 to 20075 | Reconsidered: USDA names the species, and Cocarico et al. (2026) name it among the European introductions to Aymara farming in Bolivia. A wheat class must be chosen. Added in version 0.24.0. |
-| Swiss chard (*Beta vulgaris*) | USDA SR Legacy, NDB 11147, 'Chard, swiss, raw' | Reconsidered as a reserve: avoids the doubtful iron value of the Peruvian row (B 1); Cocarico et al. (2026) name it with wheat. Not yet entered (version 0.24.0). |
+| Swiss chard (*Beta vulgaris*) | USDA SR Legacy, NDB 11147, 'Chard, swiss, raw' | Reconsidered as a reserve: avoids the doubtful iron value of the Peruvian row (B 1); Cocarico et al. (2026) name it with wheat. Added in version 0.27.0. |
 | Grapefruit; beetroot | USDA SR Legacy, FDC ID 174673 and 169145 | Added in version 0.25.0; the USDA records avoid the doubts about the Peruvian rows (C 87, U 31). |
 | Chia (*Salvia hispanica*) | USDA SR Legacy, FDC ID 170554, 'Seeds, chia seeds, dried' | Record read and Bolivian source found (Piepenstock and Céspedes S., 2018, p. 40), but as an oilseed it fails the test that fixes that group to Brazil nut, cacao and sacha inchi; curation runs may not change tests (version 0.25.0). Added in version 0.26.0 after the maintainer approved a change to the test. |
 | Sesame (*Sesamum indicum*) | USDA SR Legacy, FDC ID 170150, 'Seeds, sesame seeds, whole, dried' | As for chia: Bolivian source found (same page), blocked by the oilseed test (version 0.25.0). Added in version 0.26.0. |
-| Eggplant, spinach, lentil | USDA SR Legacy, FDC ID 169228, 168462, 172420 (not opened) | None of the four AGRECOL documents read names them, and a web search restricted to that site found no page for them (version 0.25.0). |
+| Eggplant, spinach, lentil | USDA SR Legacy, FDC ID 169228, 168462, 172420 (not opened) | None of the four AGRECOL documents read names them, and a web search restricted to that site found no page for them (version 0.25.0). Spinach was added in version 0.27.0. |
 | Pitanga (*Eugenia uniflora*); macambo (*Theobroma bicolor*) | USDA SR Legacy, FDC ID 169129; Peruvian tables, C 38 | Searched again; still no source on use in Bolivia that could be opened (version 0.25.0). |
+| Eggplant, lentil, coriander | USDA SR Legacy, FDC ID 169228, 172420, 169997 | Records read twice and complete, but the AGRECOL site shows them only in recipes, school meals or a gardening workshop, not as crops grown in Bolivia (version 0.27.0). |
+| Quilquiña (*Porophyllum* sp.) | – | Native herb sold by producers in Cochabamba (Fundación AGRECOL Andes, 2019b), but no composition record: a search of USDA SR Legacy for the genus returned nothing, and the Peruvian tables have no such row (version 0.27.0). |
+| Raspberry (*Rubus* sp.) | USDA SR Legacy, FDC ID 167755 | Grown in Cochabamba agroforestry plots, but USDA names only 'Rubus spp.' (version 0.28.0). |
+| Plum, ciruelo (*Prunus* sp.) | USDA SR Legacy, FDC ID 169949 | Sold by producers from Comarapa, but USDA names only 'Prunus spp.' (version 0.28.0). |
+| Green beans, vaina (*Phaseolus vulgaris*) | – | Widely sold by producers of the Cochabamba valleys, but the same species as the existing common-bean record. Swiss chard was entered beside beetroot, so the maintainer may wish to decide a general rule for different parts of one species (version 0.28.0). |
 
 ## References
 
 - ABI (2017) 'Mandarina y la naranja, los principales cítricos que produce Bolivia', *Los Tiempos*, 28 July. Available at: <https://www.lostiempos.com/node/384966>
 - Akter, M.S., Oh, S., Eun, J.-B. and Ahmed, M. (2011) 'Nutritional compositions and health promoting phytochemicals of camu-camu (Myrciaria dubia) fruit: a review', *Food Research International*, 44(7), pp. 1728–1732. doi:10.1016/j.foodres.2011.03.045
+- Alem, M., Naranjo, H., Piepenstock, A., Castellón, R. and Cárdenas, A. (2018) *Productores y consumidores ecológicos: dos caminos por encontrarse*. Fundación AGRECOL Andes, reproduced from the magazine LEISA. Available at: <https://www.agrecolandes.org/productores-y-consumidores-ecologicos-dos-caminos-por-encontrarse/>
 - Carvajal-Larenas, F.E., Linnemann, A.R., Nout, M.J.R., Koziol, M. and van Boekel, M.A.J.S. (2016) 'Lupinus mutabilis: composition, uses, toxicology, and debittering', *Critical Reviews in Food Science and Nutrition*, 56(9), pp. 1454–1487. doi:10.1080/10408398.2013.772089
 - Chumacero de Schawe, C., Durka, W., Tscharntke, T., Hensen, I. and Kessler, M. (2013) 'Gene flow and genetic diversity in cultivated and wild cacao (Theobroma cacao) in Bolivia', *American Journal of Botany*, 100(11), pp. 2271–2279. doi:10.3732/ajb.1300025
 - Cocarico, S., Rivera, D., Beck, S., Rivera-Obón, D.J. and Obón, C. (2026) 'From tradition to nutrition: wild and cultivated Aymara food plants as sustainable resources in the Andean neotropics of Bolivia', *Frontiers in Nutrition*, 13, 1826362. doi:10.3389/fnut.2026.1826362.
 - Dini, A., Migliuolo, G., Rastrelli, L., Saturnino, P. and Schettino, O. (1994) 'Chemical composition of Lepidium meyenii', *Food Chemistry*, 49(4), pp. 347–349. doi:10.1016/0308-8146(94)90003-5
 - El-Mostafa, K., El Kharrassi, Y., Badreddine, A., Andreoletti, P., Vamecq, J., El Kebbaj, M., Latruffe, N., Lizard, G., Nasser, B. and Cherkaoui-Malki, M. (2014) 'Nopal cactus (Opuntia ficus-indica) as a source of bioactive compounds for nutrition, health and disease', *Molecules*, 19(9), pp. 14879–14901. doi:10.3390/molecules190914879
 - FAO/INFOODS (2012b) *FAO/INFOODS guidelines for food matching – Version 1.2*. Rome: FAO.
-- Fundación AGRECOL Andes (2020) *Fortalecimiento de capacidades productivas y de comercialización en familias de agricultores ecológicos del SPG Cercado*. Available at: <https://www.agrecolandes.org/fortalecimiento-de-capacidades-productivas-y-de-comercializacion-en-familias-de-agricultores-ecologicos-del-spg-cercado/>
+- Fundación AGRECOL Andes (2019a) *Entrega de equipamiento para visibilización de productos frescos sin agroquímicos*. Available at: <https://www.agrecolandes.org/entrega-de-equipamiento-para-visibilizacion-de-productos-frescos-sin-agroquimicos/>
+- Fundación AGRECOL Andes (2019b) *Se establecerán puntos de venta de producción ecológica en la zona Sur de Cochabamba*. Available at: <https://www.agrecolandes.org/se-estableceran-puntos-de-venta-de-produccion-ecologica-en-la-zona-sur-de-cochabamba/>
+- Fundación AGRECOL Andes (2020a) *Fortalecimiento de capacidades productivas y de comercialización en familias de agricultores ecológicos del SPG Cercado*. Available at: <https://www.agrecolandes.org/fortalecimiento-de-capacidades-productivas-y-de-comercializacion-en-familias-de-agricultores-ecologicos-del-spg-cercado/>
+- Fundación AGRECOL Andes (2020b) *Helada afecta a la agricultura familiar periurbana en Cochabamba*. Available at: <https://www.agrecolandes.org/helada-afecta-a-la-agricultura-familiar-periurbana-en-cochabamba/>
+- Fundación AGRECOL Andes (2022) *Se realizó con éxito 5ta. Feria de la Agricultura Urbana y Periurbana en Cochabamba*. Available at: <https://www.agrecolandes.org/se-realizo-con-exito-5ta-feria-de-la-agricultura-urbana-y-periurbana-en-cochabamba/>
+- Fundación AGRECOL Andes (2023) *Feria Sabatina de BOLSALUDABLE: Una opción semanal saludable y educativa*. Available at: <https://www.agrecolandes.org/feria-sabatina-de-bolsaludable-una-opcion-semanal-saludable-y-educativa/>
+- Fundación AGRECOL Andes (2025) *Organizaciones económicas ecológicas de Seibas y Quinori brillan en la Feria de San Juan Bautista del municipio de Pasorapa*. Available at: <https://www.agrecolandes.org/organizaciones-economicas-ecologicas-de-seibas-y-quinori-brillan-en-la-feria-de-san-juan-bautista-del-municipio-de-pasorapa/>
+- Fundación AGRECOL Andes (2026) *Cochabamba vibró con la Feria Elemental*. Available at: <https://www.agrecolandes.org/cochabamba-vibro-con-la-feria-elemental/>
+- GreenMarked (2022) *Agroecología y arboricultura social para hacer frente a la crisis climática*. Fundación AGRECOL Andes. Available at: <https://www.agrecolandes.org/agroecologia-y-arboricultura-social-para-hacer-frente-a-la-crisis-climatica/>
 - Gutiérrez, L.F., Rosada, L.M. and Jiménez, Á. (2011) 'Chemical composition of sacha inchi (Plukenetia volubilis L.) seeds and characteristics of their lipid fraction', *Grasas y Aceites*, 62(1), pp. 76–83. doi:10.3989/gya044510
 - Hancock, J.F., Finn, C.E., Luby, J.J., Dale, A., Callow, P.W. and Serçe, S. (2010) 'Reconstruction of the strawberry, Fragaria ×ananassa, using genotypes of F. virginiana and F. chiloensis', *HortScience*, 45(7), pp. 1006–1013. doi:10.21273/HORTSCI.45.7.1006.
 - He, H.-P., Cai, Y., Sun, M. and Corke, H. (2002) 'Extraction and purification of squalene from Amaranthus grain', *Journal of Agricultural and Food Chemistry*, 50(2), pp. 368–372. doi:10.1021/jf010918p
@@ -789,6 +932,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Jamali, S. and Nasimi, Z. (2014) 'First report of black-foot disease, caused by Cylindrocarpon destructans, on ornamental marigold (Tagetes minuta) in Iran', *Journal of Plant Protection Research*, 54(2), pp. 139–143. doi:10.2478/jppr-2014-0022
 - Kates, H.R., López Anido, F., Sánchez-de la Vega, G., Eguiarte, L.E., Soltis, P.S. and Soltis, D.E. (2021) 'Targeted sequencing suggests wild-crop gene flow is central to different genetic consequences of two independent pumpkin domestications', *Frontiers in Ecology and Evolution*, 9, article 618380. doi:10.3389/fevo.2021.618380
 - Kaunda, J.S. and Zhang, Y.-J. (2019) 'The genus Solanum: an ethnopharmacological, phytochemical and biological properties review', *Natural Products and Bioprospecting*, 9(2), pp. 77–137. doi:10.1007/s13659-019-0201-6.
+- Larranaga, N., Albertazzi, F.J., Fontecha, G., Palmieri, M., Rainer, H., van Zonneveld, M. and Hormaza, J.I. (2017) 'A Mesoamerican origin of cherimoya (*Annona cherimola* Mill.): Implications for the conservation of plant genetic resources', *Molecular Ecology*, 26(16), pp. 4116–4130. doi:10.1111/mec.14157.
 - López-Anido, F.S. (2021) 'Cultivar-groups in Cucurbita maxima Duchesne: diversity and possible domestication pathways', *Diversity*, 13(8), 354. doi:10.3390/d13080354.
 - Mamani Pucho, A. and Ticona Aliaga, J. (2019) 'Evaluación del comportamiento agronómico de la variedad "Red Lady" en la producción de papaya (Carica papaya L.), en la localidad de Bajo Inicua, del municipio de Palos Blancos', *Apthapi*, 5(1), pp. 1464–1473. doi:10.53287/uyqi6428kz89f *[DOI as printed; not checked in Crossref]*
 - Mendieta-Aguilar, G., Pacheco, L.F. and Roldán, A.I. (2015) 'Dispersión de semillas de Mauritia flexuosa (Arecaceae) por frugívoros terrestres en Laguna Azul, Beni, Bolivia', *Acta Amazonica*, 45(1), pp. 45–56. doi:10.1590/1809-4392201400283

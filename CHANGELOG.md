@@ -2,6 +2,50 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.31.0] – 2026-12-24
+
+### Added
+
+- Four introduced crops with 60 values, all verified and included under the scope decision of version 0.14.0: soybean (*Glycine max*, Peruvian tables T 36), coconut (*Cocos nucifera*, FDC ID 170169), cauliflower (*Brassica oleracea* var. *botrytis*, 169986) and pomegranate (*Punica granatum*, 169134). Each has a photograph, a Bolivian source and Spanish translations. See the [curation record](docs/data-audit.md#curation-of-soybean-coconut-cauliflower-and-pomegranate).
+- A Bolivian source on five existing records: cassava, pineapple, walusa, zapallo and pea.
+
+### Fixed
+
+- The audit said that the Peruvian tables have no row for radish. They have one (B 73, 'Rabanitos'). The radish values, from USDA, do not change.
+
+## [0.30.0] – 2026-12-24
+
+### Added
+
+- Three introduced crops of the cabbage family from USDA SR Legacy with 45 values, all verified and included under the scope decision of version 0.14.0: cabbage (*Brassica oleracea* var. *capitata*, FDC ID 169975), broccoli (*B. oleracea* var. *italica*, 170379) and radish (*Raphanus sativus*, 169276). Each has a photograph, a Bolivian source and Spanish translations. See the [curation record](docs/data-audit.md#curation-of-cabbage-broccoli-and-radish).
+- `flower` as a value of `edible_part` in the schema, needed for broccoli.
+
+### Changed
+
+- The search test for the family Brassicaceae, with the maintainer's agreement. It expected maca alone; it now expects every crop of the family and nothing else.
+
+## [0.29.0] – 2026-12-24
+
+### Added
+
+- Three introduced crops from USDA SR Legacy with 45 values, all verified and included under the scope decision of version 0.14.0: lime (*Citrus* × *latifolia*, FDC ID 168155), pomelo (*Citrus maxima*, 167754) and peppermint (*Mentha* × *piperita*, 173474). Each has a photograph, a Bolivian source naming the species, and Spanish translations. See the [curation record](docs/data-audit.md#curation-of-lime-pomelo-and-peppermint).
+- A Bolivian source on five existing records: caigua, sweet potato, ulluco, avocado and cherimoya.
+- A note on cherimoya: a genetic study suggests a Mesoamerican origin.
+
+## [0.28.0] – 2026-12-24
+
+### Added
+
+- Four introduced crops with 60 values, all verified and included under the scope decision of version 0.14.0: melon (*Cucumis melo*, Peruvian tables C 45), and from USDA SR Legacy bell pepper (*Capsicum annuum*, green, FDC ID 170427), leek (*Allium ampeloprasum*, 169246) and anise (*Pimpinella anisum*, seed, 171316). Each has a photograph, a Bolivian source and Spanish translations. See the [curation record](docs/data-audit.md#curation-of-bell-pepper-melon-leek-and-anise).
+- A Bolivian source on five existing records: tomato, onion, grape, mango and watermelon.
+
+## [0.27.0] – 2026-12-24
+
+### Added
+
+- Two leaf vegetables from USDA SR Legacy with 30 values, all verified against the FoodData Central records and included under the scope decision of version 0.14.0: Swiss chard (*Beta vulgaris*, FDC ID 169991) and spinach (*Spinacia oleracea*, 168462). Neither is native. Each has a photograph, a Bolivian source and Spanish translations. See the [curation record](docs/data-audit.md#curation-of-swiss-chard-and-spinach).
+- A source for cultivation in the Bolivian Yungas on five existing records: carambola, lemon, sweet orange, papaya and guava.
+
 ## [0.26.0] – 2026-12-24
 
 ### Added

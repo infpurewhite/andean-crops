@@ -33,7 +33,9 @@ describe("filterCrops", () => {
 
   it("searches scientific names, families and note text", () => {
     assert.deepEqual(ids(filterCrops(crops, { query: "lupinus" })), ["tarwi"]);
-    assert.deepEqual(ids(filterCrops(crops, { query: "brassicaceae" })), ["maca"]);
+    const brassicas = ids(crops.filter((crop) => crop.taxon.family === "Brassicaceae")).sort();
+    assert.ok(brassicas.includes("maca"));
+    assert.deepEqual(ids(filterCrops(crops, { query: "brassicaceae" })).sort(), brassicas, "the family name finds the whole family and nothing else");
     assert.deepEqual(ids(filterCrops(crops, { query: "glucosinolate" })).sort(), ["mashua", "maca"].sort());
   });
 
