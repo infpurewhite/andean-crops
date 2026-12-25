@@ -2,6 +2,15 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.45.0] – 2026-12-25
+
+### Added
+
+- One introduced crop with 15 values from USDA SR Legacy: rye. Official statistics show it grown in Potosí, Tarija and La Paz. The dataset covers 140 crops and 1,991 values.
+- Coffee and rye in the area statistics by department on the map (58 crops). The source of these statistics now belongs to the main dataset, so that crop cards can cite it too.
+- First notes, and a place in the Serranía del Iñao, for cauliflower, pea, fig and grape.
+- The map places 125 crops. See the [curation record](docs/data-audit.md#curation-of-rye-and-evidence-for-five-crops).
+
 ## [0.44.0] – 2026-12-25
 
 ### Added
