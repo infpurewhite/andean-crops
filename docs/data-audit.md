@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, thirty-six curation records and one scope decision:
+This document records two audits, thirty-seven curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -41,8 +41,9 @@ This document records two audits, thirty-six curation records and one scope deci
 37. [Lowland evidence for four crops and the asaí note](#lowland-evidence-for-four-crops-and-the-asaí-note) (25 December 2026), added in version 0.34.7.
 38. [Totora evidence for four crops](#totora-evidence-for-four-crops) (25 December 2026), added in version 0.34.8.
 39. [Removal of news pages and the map of Bolivia](#removal-of-news-pages-and-the-map-of-bolivia) (25 December 2026), added in version 0.35.0.
+40. [Peer-reviewed evidence for chard, spinach and watermelon](#peer-reviewed-evidence-for-chard-spinach-and-watermelon) (25 December 2026), added in version 0.35.1.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all thirty-nine.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all forty.
 
 ## Audit of the version 0.1 dataset
 
@@ -1039,6 +1040,24 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 6. **Positions.** Towns use GeoNames where it lists them. Tapacarí, Huacareta, Pilón Lajas, the Chácobo communities and the communities around Cochabamba are approximate, and the page says so.
 7. **Official statistics.** The table 'Superficie Año Agrícola por Departamento, 1984–2025' of the Instituto Nacional de Estadística was downloaded on 25 December 2026. Its 2024–2025 column (preliminary) was entered for 55 categories, matched to 56 crops. For every category, the nine departments add up to the national figure within 0.5 %. The category 'Pomelo/toronja' is shown for both pomelo and grapefruit, and the page says so. *Ají* and *lima* were not entered, because the species is unclear. The table lists no peanut in Oruro, which supports decision 5.
 
+## Peer-reviewed evidence for chard, spinach and watermelon
+
+**Date:** 25 December 2026
+**Scope:** a Bolivian source for three existing records in version 0.35.1, from peer-reviewed articles only, following the removal of news pages in version 0.35.0. No crop was added and no composition value changed.
+
+| Crop | Source | What it shows |
+|---|---|---|
+| Swiss chard | Cocarico et al. (2026), full text | *Beta vulgaris*, named among the European crops that have supplemented those of the Aymara communities of the Altiplano |
+| Spinach | Toro Mamani and Fernández Chávez (2023), abstract in Crossref | Two varieties of *Spinacia oleracea* grown in a greenhouse trial at Cota Cota |
+| Watermelon | Paniagua-Zambrana, Bussmann et al. (2017), species list | Fruit eaten by the Chácobo of Beni; listed as *Citrullus vulgaris*, a synonym of *C. lanatus* |
+
+### Decisions
+
+1. **Limits.** The evidence for chard and spinach does not come from the Yungas or the valleys. It shows that the crops are grown in Bolivia, not that they are important there.
+2. **Spinach not mapped.** A greenhouse trial at a university does not show where farmers grow the crop.
+3. **Bell pepper not sourced.** Viracocha-Mamani and Cadena-Miranda (2023, doi:10.53287/iymb3882sv61c) report a field trial at Huerta Grande, but the abstract does not name the country.
+4. **Leads not read.** Search summaries point to broccoli grown by smallholders in the highlands of La Paz (Tropentag 2018, abstract 473) and to a cultivated tree tomato collected near Unduavi, Sud Yungas (New York Botanical Garden specimen 499496). Both sites were blocked in the curation environment.
+
 ## Curation backlog
 
 In priority order:
@@ -1064,13 +1083,13 @@ In priority order:
 18. ~~Read zapallo and walusa from the FoodData Central detail endpoint.~~ Done in 0.24.0: zapallo is unchanged; two walusa values regained their fourth significant figure.
 19. **Loche photograph.** Replace the butternut photograph if a freely licensed photograph of loche becomes available.
 20. ~~Rewrite the search test that blocked Brassicaceae crops.~~ Done in 0.30.0 with the maintainer's agreement (see the [curation record](#curation-of-cabbage-broccoli-and-radish), decision 1).
-21. **Bolivian sources from the Chácobo study.** The species list of Paniagua-Zambrana, Bussmann et al. (2017) also names watermelon as food in Beni (cassava, walusa, mango and onion were done in 0.34.7, carrot in 0.34.8). Add a context note to this record after reading each entry; this closes part of item 14. The article is in the PubMed Central open-access collection (PMC5634836).
+21. ~~Bolivian sources from the Chácobo study.~~ Done in 0.35.1 with watermelon. The species list of Paniagua-Zambrana, Bussmann et al. (2017) also names watermelon as food in Beni (cassava, walusa, mango and onion were done in 0.34.7, carrot in 0.34.8). The article is in the PubMed Central open-access collection (PMC5634836).
 22. **Evidence for the Yungas and valleys.** Tamarind stays, by the maintainer's decision of 24 December 2026, although its only Bolivian sources are from the lowlands; carambola gained a Yungas source in 0.27.0. The Totora source was added to wheat in 0.34.6. Read the full text of Rüegg et al. (2025) to confirm ginger and turmeric in Alto Beni (rice gained a Yungas source, Totora, in 0.34.8).
 23. ~~Read the USDA records of banana, plantain, lemon, peach and wheat.~~ Done in 0.24.0. Swiss chard was added in 0.27.0.
 24. **Pear.** Find a second Bolivian source, because the only one lists it without a separating comma (see the [0.25.0 curation record](#curation-of-grapefruit-apple-pear-apricot-and-beetroot), decision 4). The producer guide at `www.guia.agrecolandes.org` was blocked in the curation environment.
 25. ~~Rewrite the oilseed search test, which blocked chia and sesame.~~ Done in 0.26.0 with the maintainer's approval.
 
-26. **Occurrence evidence after 0.35.0.** Find official statistics or peer-reviewed sources for the 15 crops without evidence in Bolivia (see the [0.35.0 curation record](#removal-of-news-pages-and-the-map-of-bolivia), decision 2).
+26. **Occurrence evidence after 0.35.0.** Find official statistics or peer-reviewed sources for the 13 crops still without evidence in Bolivia (Swiss chard and spinach were sourced in 0.35.1; see the [0.35.0 curation record](#removal-of-news-pages-and-the-map-of-bolivia), decision 2).
 
 ## Candidates not added
 
