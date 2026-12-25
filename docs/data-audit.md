@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, forty-three curation records and one scope decision:
+This document records two audits, forty-four curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -48,8 +48,9 @@ This document records two audits, forty-three curation records and one scope dec
 44. [Aubergine, lentil, coriander and census evidence](#aubergine-lentil-coriander-and-census-evidence) (25 December 2026), added in version 0.39.0.
 45. [Evidence for purple maize, taro, huacatay, pear and ginger](#evidence-for-purple-maize-taro-huacatay-pear-and-ginger) (25 December 2026), added in version 0.40.0.
 46. [Curation of turnip, spearmint, loquat, cumin and rosemary](#curation-of-turnip-spearmint-loquat-cumin-and-rosemary) (25 December 2026), added in version 0.41.0.
+47. [Curation of cumbaro chilli and artichoke](#curation-of-cumbaro-chilli-and-artichoke) (25 December 2026), added in version 0.42.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all forty-six.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all forty-seven.
 
 ## Audit of the version 0.1 dataset
 
@@ -1272,6 +1273,30 @@ Each record was read from the detail and the search endpoint; the cherimoya cont
 8. **Not added.** The same list names artichoke (one community; census, 1.2 ha), sunflower (lowland-crop decision open), white mulberry (USDA describes *Morus nigra*), plum (USDA names only 'Prunus spp.') and *ulupica* (no composition record).
 9. **Reading.** One new document was read in full, Churqui Fuentes et al. (2014); Beck et al. (2024) and the census were read again. No news page was used.
 
+## Curation of cumbaro chilli and artichoke
+
+**Date:** 25 December 2026
+**Scope:** two crops with 30 values, and a place for three existing records, in version 0.42.0 (backlog item 27).
+
+### Records
+
+| Crop | Record (USDA SR Legacy) | Evidence in Bolivia | Photograph |
+|---|---|---|---|
+| *Cumbaro* chilli (*Capsicum frutescens*) | FDC ID 170497, 'Peppers, hot chili, green, raw' | Churqui Fuentes et al. (2014), p. 192: three of six communities, as *cumbaro rojo*; Lino-Villalba et al. (2022), p. 82: a native food plant at Lomerío, as *aribibi* | `File:Cabai rawit merah.jpg`, Raflinoer32, CC BY-SA 4.0 |
+| Artichoke (*alcachofa*) | FDC ID 169205, 'Artichokes, (globe or french), raw' | Churqui Fuentes et al. (2014), p. 187: one community; census, 1.2 ha (p. 50) | `File:Artichoke J1.jpg`, Jamain, CC BY-SA 3.0 (cropped) |
+
+Aubergine (p. 193, one community), melon (p. 188, two) and pomegranate (p. 190, two) are now placed in the Serranía del Iñao from the same list.
+
+### Decisions
+
+1. **Native status.** Lino-Villalba et al. (2022) treat *C. frutescens* as native at Lomerío and list it as food, so it meets the native rule. Its place of domestication is not settled *[curator knowledge]*. 61 of the 138 crops are now native or traditionally harvested; 76 rest on the 0.14.0 scope decision, and with prickly pear 77 are introduced or of unresolved origin.
+2. **Food state.** USDA describes green pods, whereas the Bolivian source names a red form. The card says so. The Peruvian tables have no row that names the species; *ají charapita* (B 90) was not used, because its species is disputed.
+3. **Name.** Churqui Fuentes et al. (2014) use *aribibi* for *C. baccatum* var. *chacoense*, so the name is not specific.
+4. **Artichoke table.** The Peruvian row (B 15) is complete but names no species. It gives 14.0 g fibre and 77.8 g water, against 5.4 g and 84.94 g; the card states the difference in fibre. Artichoke is grown on very little land, so its inclusion is weak on importance.
+5. **Energy check.** *Cumbaro* chilli is flagged (40 kcal reported, 48 kcal calculated, 42 kcal without fibre). The control record (FDC ID 173953) is unchanged and both proximate sums are 100.00 g.
+6. **Not added.** Welsh onion (*Allium fistulosum*, three communities; FDC ID 170007): the record gives no analytical data points for any value. Kumquat (*quinoto*, two communities; FDC ID 168154): USDA names only 'Fortunella spp.'.
+7. **Reading.** Lino-Villalba et al. (2022) was opened for the first time; its summary, food section and species tables were read. Van Zonneveld et al. (2015, doi:10.1371/journal.pone.0134663), on *Capsicum* collections in Bolivia and Peru, could not be opened and is not cited as evidence. The position of Lomerío is approximate. No news page was used.
+
 ## Curation backlog
 
 In priority order:
@@ -1305,7 +1330,7 @@ In priority order:
 
 26. **Occurrence evidence after 0.35.0.** ~~Find sources for the crops that lost their only note.~~ Done in 0.35.1, 0.36.0 and 0.37.0. Seven more crops have no evidence of occurrence in Bolivia: sacha inchi, pepino dulce, giant granadilla, naranjilla, sanky, Andean blackberry and mountain papaya; purple maize, taro and huacatay were sourced in 0.40.0 (see the [0.35.0 curation record](#removal-of-news-pages-and-the-map-of-bolivia), decision 2). Results by department of the 2026 agricultural census would replace the country-only records.
 
-27. **Serranía del Iñao.** Churqui Fuentes et al. (2014) name the species of about 60 crops already in the dataset. Use the list to place aubergine, melon and pomegranate on the map, which now have only a country record, and consider artichoke.
+27. **Serranía del Iñao.** Churqui Fuentes et al. (2014) name the species of about 60 crops already in the dataset. ~~Place aubergine, melon and pomegranate, and consider artichoke.~~ Done in 0.42.0. The other crops on the list could also be placed there.
 
 ## Candidates not added
 
@@ -1410,7 +1435,9 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Aubergine (eggplant), lentil, coriander | USDA SR Legacy, FDC ID 169228 and 172420; Peruvian tables, B 39 | Added in version 0.39.0; the 2013 agricultural census shows all three grown in Bolivia. |
 | Jackfruit (*Artocarpus heterophyllus*) | USDA SR Legacy, FDC ID 174687, 'Jackfruit, raw' | The record is usable. The only non-lowland source found names it in a general description of agroforestry (see the 0.40.0 curation record). |
 | Turnip, spearmint, loquat, cumin, rosemary | USDA SR Legacy | Added in version 0.41.0; the earlier reasons no longer apply. |
-| Artichoke (*Cynara scolymus*) | USDA SR Legacy, FDC ID 169205 (not read in full) | Now shown in one community of Chuquisaca (Churqui Fuentes et al., 2014, p. 187); held for a later run (version 0.41.0). |
+| Artichoke (*Cynara scolymus*) | USDA SR Legacy, FDC ID 169205 (not read in full) | Now shown in one community of Chuquisaca (Churqui Fuentes et al., 2014, p. 187); held for a later run (version 0.41.0). Added in version 0.42.0. |
+| Welsh onion, cebolleta (*Allium fistulosum*) | USDA SR Legacy, FDC ID 170007 | Grown in three communities of Chuquisaca, but the record has no analytical data points for any value (version 0.42.0). |
+| Kumquat, quinoto (*Fortunella* sp.) | USDA SR Legacy, FDC ID 168154 | Grown in two communities of Chuquisaca, but USDA names only 'Fortunella spp.' (version 0.42.0). |
 
 ## References
 
@@ -1458,6 +1485,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Kates, H.R., López Anido, F., Sánchez-de la Vega, G., Eguiarte, L.E., Soltis, P.S. and Soltis, D.E. (2021) 'Targeted sequencing suggests wild-crop gene flow is central to different genetic consequences of two independent pumpkin domestications', *Frontiers in Ecology and Evolution*, 9, article 618380. doi:10.3389/fevo.2021.618380
 - Kaunda, J.S. and Zhang, Y.-J. (2019) 'The genus Solanum: an ethnopharmacological, phytochemical and biological properties review', *Natural Products and Bioprospecting*, 9(2), pp. 77–137. doi:10.1007/s13659-019-0201-6.
 - Larranaga, N., Albertazzi, F.J., Fontecha, G., Palmieri, M., Rainer, H., van Zonneveld, M. and Hormaza, J.I. (2017) 'A Mesoamerican origin of cherimoya (*Annona cherimola* Mill.): Implications for the conservation of plant genetic resources', *Molecular Ecology*, 26(16), pp. 4116–4130. doi:10.1111/mec.14157.
+- Lino-Villalba, O.A., Toledo, M., Martinez-Ugarteche, M.T., Arroyo-Herbas, L., Quiroga-Méndez, S., Montero, J.C., Klitgaard, B.B. and Villarroel, D. (2022) 'Plantas nativas con valor socioeconómico de la nación Monkoxɨ de Lomerío, Santa Cruz, Bolivia', *Ecología en Bolivia*, 57(2), pp. 57–82. Available at: https://www.scielo.org.bo/pdf/reb/v57n2/2075-5023-reb-57-02-57.pdf (Accessed: 25 December 2026).
 - López-Anido, F.S. (2021) 'Cultivar-groups in Cucurbita maxima Duchesne: diversity and possible domestication pathways', *Diversity*, 13(8), 354. doi:10.3390/d13080354.
 - Mamani Álvarez, L.L. and Bonifacio Flores, A. (2020) 'Efecto de abonos orgánicos en dos variedades de zucchini (Cucúrbita pepo) en la comunidad de Chañurani, municipio de Palca, La Paz', *Revista Apthapi*, 6(1), pp. 1784–1796. Available at: <https://apthapi.umsa.bo/index.php/ATP/article/view/48>
 - Mamani Pucho, A. and Ticona Aliaga, J. (2019) 'Evaluación del comportamiento agronómico de la variedad "Red Lady" en la producción de papaya (Carica papaya L.), en la localidad de Bajo Inicua, del municipio de Palos Blancos', *Apthapi*, 5(1), pp. 1464–1473. doi:10.53287/uyqi6428kz89f *[DOI as printed; not checked in Crossref]*

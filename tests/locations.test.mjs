@@ -50,7 +50,7 @@ describe("area statistics", () => {
       const shares = data.occurrences.filter((o) => o.crop === crop && o.area).map((o) => o.share);
       assert.ok(Math.abs(shares.reduce((a, b) => a + b, 0) - 1) < 1e-9, crop);
     }
-    assert.equal(mappedCrops(data).size, 116);
+    assert.equal(mappedCrops(data).size, 121);
   });
 
   it("sorts departments by area for one crop", () => {
@@ -87,7 +87,7 @@ describe("crop locations logic", () => {
   it("keeps crops recorded only nationally apart from the mapped ones", () => {
     const data = withStatistics(load());
     const national = nationalOnlyCrops(data);
-    assert.deepEqual([...national].sort(), ["aubergine", "camu-camu", "cape-gooseberry", "granadilla", "leek", "lentil", "lima-bean", "melon", "nuna", "pomegranate"]);
+    assert.deepEqual([...national].sort(), ["camu-camu", "cape-gooseberry", "granadilla", "leek", "lentil", "lima-bean", "nuna"]);
     assert.ok([...national].every((crop) => !mappedCrops(data).has(crop)));
     assert.ok(mappedCrops(data).has("broccoli"), "a national record does not hide a place");
     assert.equal(groupByLocation(data, "broccoli").at(-1).location.kind, "country");
