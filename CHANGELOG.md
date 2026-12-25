@@ -2,6 +2,74 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.34.7] – 2026-12-25
+
+### Changed
+
+- Cassava, walusa, mango and onion gained a second Bolivian source.
+- The asaí note was checked against the full text of its source and rewritten to say how the fruit is used. No crop was added and no value changed. See the [curation record](docs/data-audit.md#lowland-evidence-for-four-crops-and-the-asaí-note).
+
+## [0.34.6] – 2026-12-25
+
+### Added
+
+- A food-safety note on cushuro: it can carry liver fluke larvae, and sun-drying may not remove the risk.
+
+### Changed
+
+- Cushuro, paico and loche squash gained a Bolivian source, and wheat a second one. No crop was added and no value changed. See the [curation record](docs/data-audit.md#sources-for-cushuro-paico-loche-squash-and-wheat).
+
+## [0.34.5] – 2026-12-25
+
+### Changed
+
+- Purple maize, kiwicha, strawberry, mandarin and Andean elderberry gained a Bolivian source. No crop was added and no value changed. See the [curation record](docs/data-audit.md#sources-for-purple-maize-kiwicha-strawberry-mandarin-and-elderberry).
+
+## [0.34.4] – 2026-12-25
+
+### Changed
+
+- Yacón, achira, prickly pear, fig-leaf gourd (*lacayote*) and garlic gained a Bolivian source. No crop was added and no value changed. See the [curation record](docs/data-audit.md#sources-for-yacon-achira-prickly-pear-lacayote-and-garlic).
+
+## [0.34.3] – 2026-12-25
+
+### Changed
+
+- Mashua, arracacha, quinoa, chuño and ají amarillo gained a Bolivian source. No crop was added and no value changed. See the [curation record](docs/data-audit.md#altiplano-sources-for-five-native-crops).
+
+## [0.34.2] – 2026-12-25
+
+### Changed
+
+- Peanut, passion fruit, common bean, tree tomato and cape gooseberry gained a Bolivian source. No crop was added and no value changed. See the [curation record](docs/data-audit.md#sources-for-five-more-native-crops).
+
+## [0.34.1] – 2026-12-25
+
+### Changed
+
+- Potato, rocoto, maca, banana passionfruit and lúcuma gained a Bolivian source. No crop was added and no value changed. See the [curation record](docs/data-audit.md#sources-for-five-native-crops).
+
+## [0.34.0] – 2026-12-25
+
+### Added
+
+- Courgette (*Cucurbita pepo*) from USDA SR Legacy (FDC ID 169291), with 15 verified values, a photograph, a Bolivian source and Spanish translations. It is an introduced crop, included under the scope decision of version 0.14.0. See the [curation record](docs/data-audit.md#curation-of-courgette).
+- A Bolivian source on five native Amazonian foods: majo, peach palm, caimito, genipap and cashew apple.
+
+## [0.33.0] – 2026-12-25
+
+### Added
+
+- Oregano (*Origanum vulgare*, dried leaves) from USDA SR Legacy (FDC ID 171328), with 15 verified values, a photograph, two Bolivian sources and Spanish translations. It is an introduced crop, included under the scope decision of version 0.14.0. See the [curation record](docs/data-audit.md#curation-of-oregano).
+- A Bolivian source on five existing records: tarwi, oca, cañihua, broad bean and lettuce.
+
+## [0.32.0] – 2026-12-25
+
+### Added
+
+- Four introduced crops from USDA SR Legacy with 60 values, all verified and included under the scope decision of version 0.14.0: linseed (*Linum usitatissimum*, FDC ID 169414), kale (*Brassica oleracea* var. *sabellica*, 168421), rocket (*Eruca sativa*, 169387) and thyme (*Thymus vulgaris*, 173470). Each has a photograph, a Bolivian source and Spanish translations. See the [curation record](docs/data-audit.md#curation-of-linseed-kale-rocket-and-thyme).
+- A Bolivian source on five existing records: sweet granadilla, barley, fig, quince and carrot.
+
 ## [0.31.0] – 2026-12-24
 
 ### Added
