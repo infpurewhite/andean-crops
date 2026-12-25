@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.41.0] – 2026-12-25
+
+### Added
+
+- Five introduced crops with 75 values from USDA SR Legacy: turnip, spearmint, loquat, cumin and rosemary. Two Bolivian studies that name the species show them cultivated in the Serranía del Iñao (Chuquisaca) or Sud Yungas (La Paz). The dataset covers 136 crops and 1,934 values.
+- A Yungas source for turmeric.
+- The map places 116 crops. See the [curation record](docs/data-audit.md#curation-of-turnip-spearmint-loquat-cumin-and-rosemary).
+
 ## [0.40.0] – 2026-12-25
 
 ### Added
