@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.37.0] – 2026-12-25
+
+### Added
+
+- A Bolivian source for the eight crops that still had none after version 0.36.0: cape gooseberry, sweet granadilla, pomegranate, melon, courgette, leek, kale and rocket.
+- Cultivated area in the 2013 agricultural census for ten crops, including *achojcha*, banana passionfruit, bell pepper, broccoli, Swiss chard and spinach. Bell pepper, Swiss chard and spinach are now also shown by department.
+- The map page places 107 crops and lists five more that are recorded only for Bolivia as a whole. No crop was added and no composition value changed. See the [curation record](docs/data-audit.md#census-and-trial-evidence-for-fourteen-crops).
+
 ## [0.36.0] – 2026-12-25
 
 ### Added

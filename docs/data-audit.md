@@ -43,8 +43,9 @@ This document records two audits, thirty-eight curation records and one scope de
 39. [Removal of news pages and the map of Bolivia](#removal-of-news-pages-and-the-map-of-bolivia) (25 December 2026), added in version 0.35.0.
 40. [Peer-reviewed evidence for chard, spinach and watermelon](#peer-reviewed-evidence-for-chard-spinach-and-watermelon) (25 December 2026), added in version 0.35.1.
 41. [Achachairú values, Bolivian names and new evidence](#achachairú-values-bolivian-names-and-new-evidence) (25 December 2026), added in version 0.36.0.
+42. [Census and trial evidence for fourteen crops](#census-and-trial-evidence-for-fourteen-crops) (25 December 2026), added in version 0.37.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all forty-one.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all forty-two.
 
 ## Audit of the version 0.1 dataset
 
@@ -1096,6 +1097,46 @@ The names follow Bolivian sources: *locoto*, *cañahua*, *papalisa*, *racacha*, 
 
 *Carote* (*Cucurbita pepo*) in the same table was not used for courgette, because the authors describe it only as similar to zucchini.
 
+## Census and trial evidence for fourteen crops
+
+**Date:** 25 December 2026
+**Scope:** Bolivian sources for fourteen existing records in version 0.37.0, at the maintainer's request (backlog item 26). No crop was added and no composition value changed.
+
+### Evidence
+
+Areas are for the winter 2012 and summer 2012–2013 seasons (Instituto Nacional de Estadística, 2015, Table 41).
+
+| Crop | Area (ha) | Page | Place on the map |
+|---|---|---|---|
+| Bell pepper (*pimentón*) | 1,083.3 | 50 | Seven departments (p. 34) |
+| Swiss chard (*acelga*) | 555.0 | 50 | Seven departments (p. 34) |
+| *Achojcha* | 506.8 | 50 | Country only; Cochabamba from version 0.36.0 |
+| Broccoli (*brócoli*) | 160.9 | 50 | Country only; Altiplano from version 0.36.0 |
+| Banana passionfruit (*tumbo*) | 126.8 | 48 | Country only; Cochabamba from version 0.36.0 |
+| Spinach (*espinaca*) | 93.8 | 50 | Three departments (p. 44); Cota Cota |
+| Melon (*melón*) | 91.2 | 50 | Country only |
+| Pomegranate (*granada*) | 24.7 | 49 | Country only |
+| Leek (*puerro*) | 5.7 | 50 | Country only |
+| Sweet granadilla (*granadilla*) | 3.7 | 49 | Country only |
+
+| Crop | Source | What it shows |
+|---|---|---|
+| Sweet granadilla | Proyecto GCP/BOL/037/ITA (2009), p. 10 | Grows wild and is cultivated commercially |
+| Cape gooseberry (*uvilla*) | The same, p. 10 | Among the 'mostly wild' fruits with potential; not shown as a crop |
+| Courgette | Mamani Álvarez and Bonifacio Flores (2020) | Produced for the market; trial in Chañurani, Palca, La Paz |
+| Kale | Hilaquita Ticona (2017) | Greenhouse trial at Cota Cota; not part of the usual diet, according to the author |
+| Rocket | Blanco Villacorta (2019) | Trial under cover, in plastic bottles, at Patacamaya; little known, according to the author |
+
+### Decisions
+
+1. **Census by department.** The report breaks down only the main crops, and only for the winter 2012 season (Tables 23 and 38), which was small. The departments were therefore entered as presence, without shading. Departments shown as '0.0' were left out. A department that is missing may still grow the crop in summer.
+2. **Country only.** Records without a department use a new kind of location, `country`. Marking all nine departments would claim more than the source says.
+3. **Species.** The census gives common names only. *Tumbo* is read as banana passionfruit, as in the 2009 report, and *granadilla* as *Passiflora ligularis*. In the lowlands *tumbo* can also mean *P. quadrangularis*, so this area may include some of it *[curator knowledge]*. *Calabaza* (371.6 ha) was not used for courgette, because the species is unclear.
+4. **Strength.** For kale and rocket the sources show that the crop can be grown, not that it matters in Bolivia; both say the opposite about its use. This does not support the reason given for including them, their importance as crops (methodology, Section 1).
+5. **The 2009 report** was prepared by the national authorities; FAO states that it did not check the data. Its passage on fruits cites Sanjinés et al. (2006), which was not opened.
+6. **DOIs.** The DOIs printed for Mamani Álvarez and Bonifacio Flores (2020) and Hilaquita Ticona (2017) are not registered in Crossref, so the journal pages are cited. The kale article was printed again in *Apthapi* 4(1), pp. 935–946; the first version is cited.
+7. **Reading.** All five sources were opened in full text and the cited passages read. The census was read in the copy held by CEDLA. The positions of Chañurani and Cota Cota are approximate.
+
 ## Curation backlog
 
 In priority order:
@@ -1127,7 +1168,7 @@ In priority order:
 24. **Pear.** Find a second Bolivian source, because the only one lists it without a separating comma (see the [0.25.0 curation record](#curation-of-grapefruit-apple-pear-apricot-and-beetroot), decision 4). The producer guide at `www.guia.agrecolandes.org` was blocked in the curation environment.
 25. ~~Rewrite the oilseed search test, which blocked chia and sesame.~~ Done in 0.26.0 with the maintainer's approval.
 
-26. **Occurrence evidence after 0.35.0.** Find official statistics or peer-reviewed sources for the eight crops of that list still without evidence in Bolivia: cape gooseberry, sweet granadilla, pomegranate, melon, courgette, leek, kale and rocket (the others were sourced in 0.35.1 and 0.36.0). Thirteen more crops have neither a note nor a map location: purple maize, taro, lima bean, ñuña, sacha inchi, pepino dulce, giant granadilla, naranjilla, camu-camu, sanky, Andean blackberry, mountain papaya and huacatay (see the [0.35.0 curation record](#removal-of-news-pages-and-the-map-of-bolivia), decision 2).
+26. **Occurrence evidence after 0.35.0.** ~~Find sources for the crops that lost their only note.~~ Done in 0.35.1, 0.36.0 and 0.37.0. Thirteen more crops have neither a note nor a map location: purple maize, taro, lima bean, ñuña, sacha inchi, pepino dulce, giant granadilla, naranjilla, camu-camu, sanky, Andean blackberry, mountain papaya and huacatay (see the [0.35.0 curation record](#removal-of-news-pages-and-the-map-of-bolivia), decision 2). The 2013 agricultural census lists *nuña* (7.9 ha, p. 50). Results by department of the 2026 agricultural census would replace the country-only records.
 
 ## Candidates not added
 
@@ -1237,6 +1278,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Alem, M. (2022) *Construir un futuro compartido para todas las formas de vida*. Fundación AGRECOL Andes. Available at: <https://www.agrecolandes.org/construir-un-futuro-compartido-para-todas-las-formas-de-vida/>
 - Alem, M., Naranjo, H., Piepenstock, A., Castellón, R. and Cárdenas, A. (2018) *Productores y consumidores ecológicos: dos caminos por encontrarse*. Fundación AGRECOL Andes, reproduced from the magazine LEISA. Available at: <https://www.agrecolandes.org/productores-y-consumidores-ecologicos-dos-caminos-por-encontrarse/>
 - Angles, R., Buchon, P., Valero, M.A., Bargues, M.D. and Mas-Coma, S. (2022) 'One Health Action against Human Fascioliasis in the Bolivian Altiplano: Food, Water, Housing, Behavioural Traditions, Social Aspects, and Livestock Management Linked to Disease Transmission and Infection Sources', *International Journal of Environmental Research and Public Health*, 19(3), article 1120. doi:10.3390/ijerph19031120.
+- Blanco Villacorta, M.W. (2019) 'Determinación del efecto del humus de lombriz en el cultivo de rúcula (Eruca sativa Mill.) en la Estación Experimental Patacamaya', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 6(2), pp. 60–65. Available at: <https://riiarn.umsa.bo/index.php/RIIARn/article/view/128>
 - Carvajal-Larenas, F.E., Linnemann, A.R., Nout, M.J.R., Koziol, M. and van Boekel, M.A.J.S. (2016) 'Lupinus mutabilis: composition, uses, toxicology, and debittering', *Critical Reviews in Food Science and Nutrition*, 56(9), pp. 1454–1487. doi:10.1080/10408398.2013.772089
 - Chumacero de Schawe, C., Durka, W., Tscharntke, T., Hensen, I. and Kessler, M. (2013) 'Gene flow and genetic diversity in cultivated and wild cacao (Theobroma cacao) in Bolivia', *American Journal of Botany*, 100(11), pp. 2271–2279. doi:10.3732/ajb.1300025
 - Cocarico, S., Rivera, D., Beck, S., Rivera-Obón, D.J. and Obón, C. (2026) 'From tradition to nutrition: wild and cultivated Aymara food plants as sustainable resources in the Andean neotropics of Bolivia', *Frontiers in Nutrition*, 13, 1826362. doi:10.3389/fnut.2026.1826362.
@@ -1262,13 +1304,16 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Gutiérrez, L.F., Rosada, L.M. and Jiménez, Á. (2011) 'Chemical composition of sacha inchi (Plukenetia volubilis L.) seeds and characteristics of their lipid fraction', *Grasas y Aceites*, 62(1), pp. 76–83. doi:10.3989/gya044510
 - Hancock, J.F., Finn, C.E., Luby, J.J., Dale, A., Callow, P.W. and Serçe, S. (2010) 'Reconstruction of the strawberry, Fragaria ×ananassa, using genotypes of F. virginiana and F. chiloensis', *HortScience*, 45(7), pp. 1006–1013. doi:10.21273/HORTSCI.45.7.1006.
 - He, H.-P., Cai, Y., Sun, M. and Corke, H. (2002) 'Extraction and purification of squalene from Amaranthus grain', *Journal of Agricultural and Food Chemistry*, 50(2), pp. 368–372. doi:10.1021/jf010918p
+- Hilaquita Ticona, R. (2017) 'Evaluación de dos variedades de col rizada (Brassica oleracea var. sabellica) bajo niveles de abonamiento foliar orgánico aeróbico', *Revista Apthapi*, 3(3), pp. 667–678. Available at: <https://apthapi.umsa.bo/index.php/ATP/article/view/183>
 - Ikeda, M., Melo, A.M. de, Costa, B.P., Pazzini, I.A.E. and Ribani, R.H. (2022) 'Bibliometric review of achachairu (Garcinia humilis): a promising agent for health and future food applications', *Brazilian Journal of Food Technology*, 25, article e2022060. doi:10.1590/1981-6723.06022
+- Instituto Nacional de Estadística (2015) *Censo Agropecuario 2013: Bolivia*. La Paz: Instituto Nacional de Estadística. Available at: <https://cedla.org/wp-content/uploads/2016/06/cna_BOLIVIA_final.pdf>
 - Instituto Nacional de Estadística (2025) *Bolivia: superficie cultivada, por año agrícola, según cultivo, 1984–2025*. La Paz: Instituto Nacional de Estadística. Available at: <https://www.ine.gob.bo/index.php/estadisticas-economicas/agropecuaria/agricultura-cuadros-estadisticos/>
 - Jamali, S. and Nasimi, Z. (2014) 'First report of black-foot disease, caused by Cylindrocarpon destructans, on ornamental marigold (Tagetes minuta) in Iran', *Journal of Plant Protection Research*, 54(2), pp. 139–143. doi:10.2478/jppr-2014-0022
 - Kates, H.R., López Anido, F., Sánchez-de la Vega, G., Eguiarte, L.E., Soltis, P.S. and Soltis, D.E. (2021) 'Targeted sequencing suggests wild-crop gene flow is central to different genetic consequences of two independent pumpkin domestications', *Frontiers in Ecology and Evolution*, 9, article 618380. doi:10.3389/fevo.2021.618380
 - Kaunda, J.S. and Zhang, Y.-J. (2019) 'The genus Solanum: an ethnopharmacological, phytochemical and biological properties review', *Natural Products and Bioprospecting*, 9(2), pp. 77–137. doi:10.1007/s13659-019-0201-6.
 - Larranaga, N., Albertazzi, F.J., Fontecha, G., Palmieri, M., Rainer, H., van Zonneveld, M. and Hormaza, J.I. (2017) 'A Mesoamerican origin of cherimoya (*Annona cherimola* Mill.): Implications for the conservation of plant genetic resources', *Molecular Ecology*, 26(16), pp. 4116–4130. doi:10.1111/mec.14157.
 - López-Anido, F.S. (2021) 'Cultivar-groups in Cucurbita maxima Duchesne: diversity and possible domestication pathways', *Diversity*, 13(8), 354. doi:10.3390/d13080354.
+- Mamani Álvarez, L.L. and Bonifacio Flores, A. (2020) 'Efecto de abonos orgánicos en dos variedades de zucchini (Cucúrbita pepo) en la comunidad de Chañurani, municipio de Palca, La Paz', *Revista Apthapi*, 6(1), pp. 1784–1796. Available at: <https://apthapi.umsa.bo/index.php/ATP/article/view/48>
 - Mamani Pucho, A. and Ticona Aliaga, J. (2019) 'Evaluación del comportamiento agronómico de la variedad "Red Lady" en la producción de papaya (Carica papaya L.), en la localidad de Bajo Inicua, del municipio de Palos Blancos', *Apthapi*, 5(1), pp. 1464–1473. doi:10.53287/uyqi6428kz89f *[DOI as printed; not checked in Crossref]*
 - Mendieta-Aguilar, G., Pacheco, L.F. and Roldán, A.I. (2015) 'Dispersión de semillas de Mauritia flexuosa (Arecaceae) por frugívoros terrestres en Laguna Azul, Beni, Bolivia', *Acta Amazonica*, 45(1), pp. 45–56. doi:10.1590/1809-4392201400283
 - Ministerio de Salud y Deportes (2005) *Tabla boliviana de composición de alimentos*. La Paz: Ministerio de Salud y Deportes. *[Cited in other works; not seen.]*
@@ -1284,6 +1329,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Park, M.J., Cho, S.E., Wolcan, S. and Shin, H.D. (2012) 'First report of powdery mildew caused by Erysiphe betae on the invasive weed Dysphania ambrosioides in Korea', *Plant Disease*, 96(4), p. 592. doi:10.1094/pdis-11-11-1003
 - Pedreschi, R. and Cisneros-Zevallos, L. (2007) 'Phenolic profiles of Andean purple corn (Zea mays L.)', *Food Chemistry*, 100(3), pp. 956–963. doi:10.1016/j.foodchem.2005.11.004
 - Piepenstock, A. and Céspedes S., L. (2018) *Diagnóstico de producción ecológica en Bolivia e identificación de necesidades de capacitación*. Cochabamba: Fundación AGRECOL Andes. Available at: <https://www.agrecolandes.org/wp-content/uploads/2019/02/diagnostico-produccion-ecologica_final.pdf>
+- Proyecto GCP/BOL/037/ITA (2009) *Informe nacional sobre el estado de los recursos fitogenéticos para la agricultura y la alimentación: Bolivia*. Food and Agriculture Organization of the United Nations. Available at: <https://www.fao.org/4/i1500e/Bolivia.pdf>
 - Quiroga, R., Meneses, L. and Bussmann, R.W. (2012) 'Medicinal ethnobotany in Huacareta (Chuquisaca, Bolivia)', *Journal of Ethnobiology and Ethnomedicine*, 8, article 29. doi:10.1186/1746-4269-8-29.
 - Razifard, H., Ramos, A., Della Valle, A.L., Bodary, C., Goetz, E., Manser, E.J., Li, X., Zhang, L., Visa, S., Tieman, D., van der Knaap, E. and Caicedo, A.L. (2020) 'Genomic evidence for complex domestication history of the cultivated tomato in Latin America', *Molecular Biology and Evolution*, 37(4), pp. 1118–1132. doi:10.1093/molbev/msz297
 - Reyes García, M., Gómez-Sánchez Prieto, I. and Espinoza Barrientos, C. (2017) *Tablas peruanas de composición de alimentos*. 10th edn. Lima: Ministerio de Salud, Instituto Nacional de Salud.
