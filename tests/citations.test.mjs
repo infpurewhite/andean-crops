@@ -1,6 +1,7 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
 import {
+  cropSourceIds,
   formatReference,
   inTextCitation,
   joinNames,
@@ -112,5 +113,27 @@ describe("Spanish citation terms", () => {
     assert.doesNotMatch(book, /ed\.\./);
     const undated = { ...byId.get("nowak-2016"), year: null };
     assert.match(formatReference(undated, undefined, { terms, translate }), /\(s\. f\.\)/);
+  });
+});
+
+describe("cropSourceIds", () => {
+  it("lists every source of a record once", () => {
+    const crop = {
+      composition: { source: "tables", values: { energy: { value: 1 }, zinc: { value: 2, source: "analysis" } } },
+      notes: [{ refs: ["article", "tables"] }, { refs: ["article"] }, { refs: [] }],
+    };
+    assert.deepEqual(cropSourceIds(crop), ["tables", "analysis", "article"]);
+  });
+
+  it("accepts a record without composition data", () => {
+    assert.deepEqual(cropSourceIds({ composition: { source: null }, notes: [] }), []);
+  });
+
+  it("finds a known source for every crop in the dataset", () => {
+    for (const crop of loadDataset().crops) {
+      const ids = cropSourceIds(crop);
+      assert.ok(ids.length > 0, `${crop.id} cites no source`);
+      for (const id of ids) assert.ok(sources.has(id), `${crop.id} cites unknown source ${id}`);
+    }
   });
 });

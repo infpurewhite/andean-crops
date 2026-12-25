@@ -11,12 +11,12 @@ The project follows food-composition conventions (FAO/INFOODS component identifi
 - **Compares on a valid basis.** Values can be shown per 100 g of the food as described, per 100 g dry matter (where water is reported) or per 100 kcal (nutrient density). The page warns when per-100 g comparisons mix dry seeds, a dried hypocotyl and fresh tubers.
 - **Shows provenance for every value**: the source record, whether the source food matches the crop directly or is a proxy, and the verification level.
 - **Runs quality checks per crop**: energy recalculated from macronutrients, the sum of proximates, and logical bounds.
-- **Cites its evidence.** Statements on bioactive compounds and antinutrients carry Harvard citations linked to a reference list with DOIs. Statements not yet checked against the source are marked.
+- **Cites its evidence.** Statements on bioactive compounds and antinutrients carry Harvard citations. Each crop card has an expandable list of its sources, with DOIs where they exist. Statements not yet checked against the source are marked.
 - **Supports search, filters (crop group, region and source status), sorting, card and table views, and shareable URLs.** The region filter separates Andean crops from Amazonian foods. Search ignores diacritics, so "canihua" finds Cañihua.
 - **Maps the evidence of occurrence in Bolivia** on a separate page (`map.html`): 125 crops at the places, regions or departments that a cited source names, with the cultivated area by department (Instituto Nacional de Estadística, 2024–2025) for 58 of them.
 - **Works in English and Spanish, one language at a time.** The EN/ES switch (or `?lang=es` in the URL) gives a complete Spanish version: interface, crop names, notes, methods, flags, food descriptions and photo descriptions. Each version shows only its own language, apart from names that are cited as published (titles of works, authors, file names) and local crop names, which are labelled as such. The choice is remembered.
 
-## Data status (version 0.46.0)
+## Data status (version 0.47.0)
 
 The dataset covers 140 crops: 121 listed under the Andes and 19 under Amazonia. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
 
@@ -248,4 +248,4 @@ No licence has been chosen yet. Until one is added, default copyright applies an
 - Greenfield, H. and Southgate, D.A.T. (2003) *Food composition data: production, management and use*. 2nd edn. Rome: FAO. Available at: <https://www.fao.org/3/y4705e/y4705e.pdf>
 - U.S. Department of Agriculture, Agricultural Research Service (2018) *USDA National Nutrient Database for Standard Reference, Legacy Release*. Available at: <https://fdc.nal.usda.gov/>
 
-The complete reference list is generated on the page from `data/andean-crops.json`.
+The full references of each crop are generated in its card from `data/andean-crops.json`; those of the methods appear in the methods section.

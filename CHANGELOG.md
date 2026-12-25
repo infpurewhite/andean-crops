@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.47.0] – 2026-12-25
+
+### Changed
+
+- Each crop card now has its own expandable list, *Sources*, with the full references that the crop cites. The single reference list at the foot of the page is gone. A citation in the text opens the list and leads to its reference.
+- The methods section and the map panel have the same kind of list.
+- No data changed.
+
 ## [0.46.0] – 2026-12-25
 
 ### Added
