@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, twenty-five curation records and one scope decision:
+This document records two audits, twenty-six curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -30,8 +30,9 @@ This document records two audits, twenty-five curation records and one scope dec
 26. [Cabbage, broccoli and radish](#curation-of-cabbage-broccoli-and-radish) (24 December 2026), added in version 0.30.0.
 27. [Soybean, coconut, cauliflower and pomegranate](#curation-of-soybean-coconut-cauliflower-and-pomegranate) (24 December 2026), added in version 0.31.0.
 28. [Linseed, kale, rocket and thyme](#curation-of-linseed-kale-rocket-and-thyme) (25 December 2026), added in version 0.32.0.
+29. [Oregano](#curation-of-oregano) (25 December 2026), added in version 0.33.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all twenty-eight.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all twenty-nine.
 
 ## Audit of the version 0.1 dataset
 
@@ -655,6 +656,7 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 | ["Pequeña gran feria"](https://www.agrecolandes.org/pequena-gran-feria-impulsando-a-agricultores-acreditados-con-spg-y-a-pequenos-emprendedores/) (2022) | Product list read | Fig, quince and carrot. For later use: tomato, lettuce, beetroot, peach and apple |
 | [15a Feria Estacional](https://www.agrecolandes.org/la-15a-feria-estacional-dio-la-bienvenida-al-otono-con-productos-saludables-y-agroecologicos/) (2025); [5ta Feria Productiva de la Miel, Totora](https://www.agrecolandes.org/totora-vivio-su-5ta-feria-productiva-de-la-miel-gastronomica-y-cultural/) (2026) | One passage read | For later use: caigua, lettuce and celery (2025); tomato, apple, carrot, caigua, parsley and *zapallo* from the Ecotinkuy association of Totora (2026) |
 | Site searches for *cebollín*, *zapallito*, *almendra*, *romero*, *col rizada* and *rabanito* | – | Nothing further usable |
+| Site searches for *espárrago*, *centeno*, *arándano*, *níspero*, *nuez*, *hierba luisa*, *garbanzo* and *berro* | – | One page (13 November 2023) mentions a family farm that grew raspberry and planned blueberry; nothing on the others |
 
 ## Curation of chia and sesame
 
@@ -808,6 +810,26 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 7. **Energy check.** Only rocket is flagged: USDA uses specific factors for vegetables, which reproduce the reported value within 1 kcal.
 8. **Scope.** None of the four is native. 65 of the 126 crops now rest on the 0.14.0 scope decision; with prickly pear, 66 are introduced or of unresolved origin and 60 are native or traditionally harvested.
 
+## Curation of oregano
+
+**Date:** 25 December 2026
+**Scope:** one food (15 values) added in version 0.33.0, and a Bolivian source added to five existing records.
+**Method:** as for version 0.25.0: the FoodData Central detail record, the search endpoint and a copy of SR28 agree in all 15 components, and the cherimoya control equals the existing record. The proximate sum is 100.0 g and the energy check differs by 0.1 %. USDA reports energy and carbohydrate as calculated values, without analytical data points. The photograph was viewed before use, reduced to 720 px and converted to WebP.
+
+| Crop | Species | Composition | Evidence for Bolivia | Photograph |
+|---|---|---|---|---|
+| Oregano | *Origanum vulgare* L. (Lamiaceae) | FDC ID 171328, 'Spices, oregano, dried' | Piepenstock and Céspedes S. (2018, p. 40): 115 producers in Chuquisaca with 98.09 ha in transition to organic certification in 2014; p. 76 also names oregano producers supported by Fundación Valles. Quiroga et al. (2012) name the species in Huacareta, Chuquisaca | `File:Oregano-spice.jpg`, Henna, CC BY-SA 1.0 |
+
+### Decisions
+
+1. **Why now.** Oregano was held back in version 0.29.0 because the sources read then showed it bought or used, not grown. The table on p. 40 of the 2018 study, already opened but not checked for oregano, shows it cultivated. The table gives the common name only; the species is the one USDA names and the one recorded in Huacareta.
+2. **In transition, not certified.** The same table lists no certified organic oregano producers in 2014. The note on the card says 'in transition' for that reason.
+3. **Choice of table.** The Peruvian row for fresh oregano (B 62) lacks several components, and the dried row (B 129) is marked with an asterisk. The USDA record is complete and describes the dried herb.
+4. **Reading the values.** They are per 100 g of dried leaves, of which only a few grams are eaten, so they should not be compared with fresh vegetables. The card says it is a spice.
+5. **Existing records.** Tarwi, oca and broad bean cite the table of 15 interviewed wheat farmers in Villarroel and Plata (2021, p. 15), which names them for 1, 2 and 6 farms. Cañihua cites the 188 certified producers in Piepenstock and Céspedes S. (2018, p. 40). Lettuce cites Fundación AGRECOL Andes (2026b).
+6. **Not added.** Every species named in USDA SR Legacy and missing from the dataset was compared with the Bolivian sources opened so far. Besides oregano, only cumin and fennel matched. Cumin appears in an article that does not show it grown in Bolivia, and Huacareta uses the leaves of fennel, whereas USDA describes the bulb and the seed. Crossref searches for loquat, blueberry, pigeon pea, eggplant, chayote, coriander and jackfruit found no usable Bolivian study; those for lentil and artichoke failed.
+7. **Scope.** Oregano is not native. 66 of the 127 crops now rest on the 0.14.0 scope decision; with prickly pear, 67 are introduced or of unresolved origin and 60 are native or traditionally harvested.
+
 ## Curation backlog
 
 In priority order:
@@ -826,7 +848,7 @@ In priority order:
 11. ~~Add photographs for the five crops added in 0.4.0.~~ Done in 0.11.0 for these and the six crops added later without one (see the [curation record](#curation-of-photographs-for-eleven-crops)). Earlier note: Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment. Passion fruit, added in 0.8.0, and the five foods added in 0.9.0 also have no photographs.
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
 13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Fill asaí and achachairú from a documented source.
-14. **Sources for occurrence in Bolivia** of majo, peach palm, passion fruit, soursop, caimito, huito, cashew apple, huacatay, paico, mountain papaya, garlic, taro, strawberry, chickpea, fig-leaf gourd, giant granadilla and lettuce (the AGRECOL documents marked 'for later use' cover strawberry and lettuce; carrot, barley, fig and quince were sourced in 0.32.0; cassava, pineapple, pea, zapallo and walusa were sourced in 0.31.0), and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
+14. **Sources for occurrence in Bolivia** of majo, peach palm, passion fruit, soursop, caimito, huito, cashew apple, huacatay, paico, mountain papaya, garlic, taro, strawberry, chickpea, fig-leaf gourd and giant granadilla (the AGRECOL documents marked 'for later use' cover strawberry; lettuce was sourced in 0.33.0, and carrot, barley, fig and quince in 0.32.0; cassava, pineapple, pea, zapallo and walusa were sourced in 0.31.0), and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
 15. **Caimito niacin (C 8).** The page, rechecked in 0.15.0, prints 24.00 mg, which is implausible for a fresh fruit (see the 0.9.0 curation record, decision 4, and the [vitamin curation record](#curation-of-vitamin-a-thiamine-riboflavin-and-niacin), decision 3). Ask the Instituto Nacional de Salud whether it is a misprint.
 16. **Scope of introduced crops: closed.** On 24 December 2026 the maintainer confirmed that the scheduled runs keep adding non-native crops, as read in the [0.14.0 curation record](#curation-of-broad-bean-mandarin-sweet-orange-avocado-and-papaya), decision 1. The scheduled run's instructions already say so. The curation records above that call the decision unconfirmed were written before this date.
 17. **Paico vitamin A (B 65).** The tables print 3 µg RE, against 506 µg for paico leaves (B 115). Ask the Instituto Nacional de Salud whether it is a misprint.
@@ -911,7 +933,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Anise, anís | Peruvian tables, L 16 | The row is marked as imputed from the INCAP tables (2012), so it is not a primary record (version 0.21.0). Added from USDA in version 0.28.0. |
 | Chard, acelga (*Beta vulgaris*) | Peruvian tables, B 1 | The row prints 14.40 mg iron for the leaves against 0.50 mg for the stalks (B 2), which appears too high *[curator knowledge]*; confirm before entry (version 0.21.0). |
 | Red bell pepper, pimiento rojo (*Capsicum annuum*) | Peruvian tables, B 69 | The row prints 200 µg vitamin A (RE) but 450 µg β-carotene, which gives only 75 µg at the 6:1 ratio that other rows follow; confirm before entry (version 0.22.0). The USDA record for green pepper was added in version 0.28.0. |
-| Oregano, fennel, hierbabuena | Peruvian tables, B 62, B 110, B 47 | Several components are not reported, and hierbabuena prints 0.0 g fibre and a common name that covers more than one *Mentha* species; more complete rows were preferred (version 0.22.0). Peppermint was added from USDA in version 0.29.0. Oregano (FDC ID 171328) is complete, but the Bolivian sources show it bought or used, not grown; the USDA fennel record describes the bulb, whereas Huacareta uses the leaves (version 0.29.0). |
+| Fennel, hierbabuena; oregano until version 0.33.0 | Peruvian tables, B 110, B 47, B 62 | Several components are not reported, and hierbabuena prints 0.0 g fibre and a common name that covers more than one *Mentha* species; more complete rows were preferred (version 0.22.0). Peppermint was added from USDA in version 0.29.0. Oregano (FDC ID 171328) was held back in version 0.29.0 because the sources read showed it bought or used, not grown; it was added in version 0.33.0 on a further passage. The USDA fennel record describes the bulb, whereas Huacareta uses the leaves (version 0.29.0). |
 | Janchoy, jetka, manchay, pirca, chijchipa, chullcos, llampun cjana, atago | Peruvian tables, B 49, B 50, B 56, B 70, B 103, B 104, B 113, B 126 | Local names whose species could not be assigned from the table name; some may be native greens (version 0.22.0). |
 | Coconut, coco (*Cocos nucifera*) | Peruvian tables, C 14 | Complete enough, but the only Bolivian source found is on the Chácobo of the lowlands; two searches found no evidence for the Yungas or valleys (version 0.23.0). Added in version 0.31.0. |
 | Plantain, plátano bellaco (*Musa* AAB) | Peruvian tables, C 135 | The cultivar can now be assigned (AAB; Robles-Cueva et al., 2025, abstract, doi:10.57188/manglar.2025.042), but the row prints 0.00 mg vitamin C, whereas green plantain (C 78) prints 10.40 mg. The USDA record is the alternative; its API was rate-limited in this run (version 0.23.0). |
@@ -935,7 +957,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Green beans, vaina (*Phaseolus vulgaris*) | – | Widely sold by producers of the Cochabamba valleys, but the same species as the existing common-bean record. Swiss chard was entered beside beetroot, so the maintainer may wish to decide a general rule for different parts of one species (version 0.28.0). |
 | Spring onion, cebollín (*Allium* sp.) | USDA SR Legacy, FDC ID 170005 | USDA names two species, 'Allium cepa or Allium fistulosum' (version 0.32.0). |
 | Courgette, zapallito (*Cucurbita* sp.) | USDA SR Legacy, FDC ID 169291 | The Cochabamba fair articles do not name the species (version 0.32.0). |
-| Artichoke, asparagus, rye | USDA SR Legacy, FDC ID 169205, 168389, 168884 (not opened) | A site search found nothing for artichoke; asparagus and rye are not named in the AGRECOL documents opened, but the site was not searched for them (version 0.32.0). |
+| Artichoke, asparagus, rye | USDA SR Legacy, FDC ID 169205, 168389, 168884 (not opened) | Site searches found nothing for any of the three (versions 0.32.0 and 0.33.0). |
 
 ## References
 
