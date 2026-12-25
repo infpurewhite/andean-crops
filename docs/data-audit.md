@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, thirty-nine curation records and one scope decision:
+This document records two audits, forty curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -45,8 +45,9 @@ This document records two audits, thirty-nine curation records and one scope dec
 41. [Achachairú values, Bolivian names and new evidence](#achachairú-values-bolivian-names-and-new-evidence) (25 December 2026), added in version 0.36.0.
 42. [Census and trial evidence for fourteen crops](#census-and-trial-evidence-for-fourteen-crops) (25 December 2026), added in version 0.37.0.
 43. [Asaí values from the original study](#asaí-values-from-the-original-study) (25 December 2026), added in version 0.38.0.
+44. [Aubergine, lentil, coriander and census evidence](#aubergine-lentil-coriander-and-census-evidence) (25 December 2026), added in version 0.39.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all forty-three.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all forty-four.
 
 ## Audit of the version 0.1 dataset
 
@@ -1169,6 +1170,42 @@ Areas are for the winter 2012 and summer 2012–2013 seasons (Instituto Nacional
 5. **Food.** The juice was extracted with 40 % water added, and the card says so. The fruit was collected in Brazil; no Bolivian analysis was found.
 6. **Why the review was not used.** Rocha et al. print zinc in mg instead of µg and a mean fibre content (7.39 %) outside its own range (7.1–7.15 %), and they combine studies whose components do not belong together. Their averages also keep the *E. oleracea* site.
 
+## Aubergine, lentil, coriander and census evidence
+
+**Date:** 25 December 2026
+**Scope:** three introduced crops and a Bolivian source for five existing records, in version 0.39.0.
+
+### Evidence
+
+Areas are for the winter 2012 and summer 2012–2013 seasons (Instituto Nacional de Estadística, 2015, Table 41).
+
+| Crop | Census name | Area (ha) | Page |
+|---|---|---|---|
+| Aubergine | *Berenjena* | 32.3 | 50 |
+| Lentil | *Lenteja* | 5.3 | 50 |
+| Coriander | *Cilantro* | 37.0 | 50; Santa Cruz, irrigated in winter, 26.4 ha (p. 44) |
+| Camu-camu | *Camucamu* | 222.4 | 48 |
+| *Ñuña* | *Nuña* | 7.9 | 50 |
+| Lima bean | *Frijol lima* | 1.5 | 50 |
+| Soursop | *Guanábana* | 21.8 | 49 |
+| Chickpea | *Garbanzo* | 311.2 | 50 |
+
+### Records
+
+| Crop | Record used | Alternative and reason |
+|---|---|---|
+| Aubergine | USDA SR Legacy, FDC ID 169228 | Peruvian tables, B 18: prints 4.03 mg iron, against 0.23 mg in the USDA record; confirm before use |
+| Lentil | USDA SR Legacy, FDC ID 172420 | Peruvian tables, T 52 and T 54: two types, no species given; fibre 30.5 g against 10.7 g |
+| Coriander | Peruvian tables, B 39, leaves without stalks | USDA SR Legacy, FDC ID 169997: also complete; the Peruvian row was preferred, as for parsley. The two differ in calcium (259 and 67 mg) and iron (5.30 and 1.77 mg) |
+
+### Decisions
+
+1. **Importance.** The three crops rest on the 0.14.0 scope decision, which concerns important crops of the Yungas and valleys. The census shows that they are grown in Bolivia, but on small areas, and it does not place aubergine or lentil in a department. Coriander is placed in Santa Cruz, a mainly lowland department. The maintainer may wish to review them.
+2. **Scope.** 70 of the 131 crops now rest on the 0.14.0 scope decision; with prickly pear, 71 are introduced or of unresolved origin and 60 are native or traditionally harvested.
+3. **Not added from the census.** *Nabo* (195.3 ha) still names no species. *Mora* (82.8 ha) may mean *Rubus* or *Morus*, so it was not used for Andean blackberry. *Ajipa* (100.2 ha), *copoazú* (284.1 ha), *ulupica*, *quirquiña*, *ocoró*, *guapurú* and *motacú* still lack a composition record that names the species. Rye, asparagus, artichoke, macadamia, acerola and loquat (*níspero*) have an area for the country only; they can be reconsidered when a source places them in the Yungas or valleys.
+4. **Photographs.** `File:Solanum melongena 24 08 2012 (1).JPG` (Joydeep), `File:Green Lentils.JPG` (Adiel lo) and `File:A scene of Coriander leaves.JPG` (Thamizhpparithi Maari), all CC BY-SA 3.0, were viewed and show the species and part. The aubergine picture was cropped at the top and bottom.
+5. **Reading.** One document was read: the census, in the copy held by CEDLA. No news page was used.
+
 ## Curation backlog
 
 In priority order:
@@ -1187,7 +1224,7 @@ In priority order:
 11. ~~Add photographs for the five crops added in 0.4.0.~~ Done in 0.11.0 for these and the six crops added later without one (see the [curation record](#curation-of-photographs-for-eleven-crops)). Earlier note: Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment. Passion fruit, added in 0.8.0, and the five foods added in 0.9.0 also have no photographs.
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
 13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Achachairú and asaí, which neither table holds, were filled from published analyses in 0.36.0 and 0.38.0.
-14. **Sources for occurrence in Bolivia** of soursop, huacatay, mountain papaya, taro, chickpea and giant granadilla (paico was sourced in 0.34.6 as a cultivated remedy, not as a food; strawberry was sourced in 0.34.5, and garlic and fig-leaf gourd in 0.34.4; majo, peach palm, caimito, huito and cashew apple were sourced in 0.34.0, lettuce in 0.33.0, and carrot, barley, fig and quince in 0.32.0; cassava, pineapple, pea, zapallo and walusa were sourced in 0.31.0). The asaí note was checked against the full text of Paniagua-Zambrana, Bussmann and Macía (2017) in 0.34.7.
+14. **Sources for occurrence in Bolivia** of huacatay, mountain papaya, taro and giant granadilla (soursop and chickpea were sourced in 0.39.0; paico was sourced in 0.34.6 as a cultivated remedy, not as a food; strawberry was sourced in 0.34.5, and garlic and fig-leaf gourd in 0.34.4; majo, peach palm, caimito, huito and cashew apple were sourced in 0.34.0, lettuce in 0.33.0, and carrot, barley, fig and quince in 0.32.0; cassava, pineapple, pea, zapallo and walusa were sourced in 0.31.0). The asaí note was checked against the full text of Paniagua-Zambrana, Bussmann and Macía (2017) in 0.34.7.
 15. **Caimito niacin (C 8).** The page, rechecked in 0.15.0, prints 24.00 mg, which is implausible for a fresh fruit (see the 0.9.0 curation record, decision 4, and the [vitamin curation record](#curation-of-vitamin-a-thiamine-riboflavin-and-niacin), decision 3). Ask the Instituto Nacional de Salud whether it is a misprint.
 16. **Scope of introduced crops: closed.** On 24 December 2026 the maintainer confirmed that the scheduled runs keep adding non-native crops, as read in the [0.14.0 curation record](#curation-of-broad-bean-mandarin-sweet-orange-avocado-and-papaya), decision 1. The scheduled run's instructions already say so. The curation records above that call the decision unconfirmed were written before this date.
 17. **Paico vitamin A (B 65).** The tables print 3 µg RE, against 506 µg for paico leaves (B 115). Ask the Instituto Nacional de Salud whether it is a misprint.
@@ -1200,7 +1237,7 @@ In priority order:
 24. **Pear.** Find a second Bolivian source, because the only one lists it without a separating comma (see the [0.25.0 curation record](#curation-of-grapefruit-apple-pear-apricot-and-beetroot), decision 4). The producer guide at `www.guia.agrecolandes.org` was blocked in the curation environment.
 25. ~~Rewrite the oilseed search test, which blocked chia and sesame.~~ Done in 0.26.0 with the maintainer's approval.
 
-26. **Occurrence evidence after 0.35.0.** ~~Find sources for the crops that lost their only note.~~ Done in 0.35.1, 0.36.0 and 0.37.0. Thirteen more crops have neither a note nor a map location: purple maize, taro, lima bean, ñuña, sacha inchi, pepino dulce, giant granadilla, naranjilla, camu-camu, sanky, Andean blackberry, mountain papaya and huacatay (see the [0.35.0 curation record](#removal-of-news-pages-and-the-map-of-bolivia), decision 2). The 2013 agricultural census lists *nuña* (7.9 ha, p. 50). Results by department of the 2026 agricultural census would replace the country-only records.
+26. **Occurrence evidence after 0.35.0.** ~~Find sources for the crops that lost their only note.~~ Done in 0.35.1, 0.36.0 and 0.37.0. Ten more crops have no evidence of occurrence in Bolivia: purple maize, taro, sacha inchi, pepino dulce, giant granadilla, naranjilla, sanky, Andean blackberry, mountain papaya and huacatay (see the [0.35.0 curation record](#removal-of-news-pages-and-the-map-of-bolivia), decision 2). Results by department of the 2026 agricultural census would replace the country-only records.
 
 ## Candidates not added
 
@@ -1302,6 +1339,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Endive, escarola (*Cichorium endivia*) | Peruvian tables, B 42; USDA SR Legacy, NDB 11213 (neither read in full) | Named by a producer in Quillacollo, but another AGRECOL article (2019b) uses *escarola* for a variety of lettuce, so the species is unclear (version 0.34.0). |
 | Acelga china, espinaca china | – | Harvested or sold by producers in Cochabamba, but the names may denote several leafy *Brassica* or other species (version 0.34.0). |
 | Artichoke, asparagus, rye | USDA SR Legacy, FDC ID 169205, 168389, 168884 (not opened) | Site searches found nothing for any of the three (versions 0.32.0 and 0.33.0). |
+| Aubergine (eggplant), lentil, coriander | USDA SR Legacy, FDC ID 169228 and 172420; Peruvian tables, B 39 | Added in version 0.39.0; the 2013 agricultural census shows all three grown in Bolivia. |
 
 ## References
 
