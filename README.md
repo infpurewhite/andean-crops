@@ -15,7 +15,7 @@ The project follows food-composition conventions (FAO/INFOODS component identifi
 - **Supports search, filters (crop group, region and source status), sorting, card and table views, and shareable URLs.** The region filter separates Andean crops from Amazonian foods. Search ignores diacritics, so "canihua" finds Cañihua.
 - **Works in English and Spanish, one language at a time.** The EN/ES switch (or `?lang=es` in the URL) gives a complete Spanish version: interface, crop names, notes, methods, flags, food descriptions and photo descriptions. Each version shows only its own language, apart from names that are cited as published (titles of works, authors, file names) and local crop names, which are labelled as such. The choice is remembered.
 
-## Data status (version 0.34.0)
+## Data status (version 0.34.1)
 
 The dataset covers 128 crops: 109 listed under the Andes and 19 under Amazonia. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
 

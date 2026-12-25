@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, twenty-seven curation records and one scope decision:
+This document records two audits, twenty-eight curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -32,8 +32,9 @@ This document records two audits, twenty-seven curation records and one scope de
 28. [Linseed, kale, rocket and thyme](#curation-of-linseed-kale-rocket-and-thyme) (25 December 2026), added in version 0.32.0.
 29. [Oregano](#curation-of-oregano) (25 December 2026), added in version 0.33.0.
 30. [Courgette](#curation-of-courgette) (25 December 2026), added in version 0.34.0.
+31. [Sources for five native crops](#sources-for-five-native-crops) (25 December 2026), added in version 0.34.1.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all thirty.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all thirty-one.
 
 ## Audit of the version 0.1 dataset
 
@@ -661,6 +662,7 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 | [Consumidores de productos agroecológicos tienen dos ferias más a su alcance](https://www.agrecolandes.org/consumidores-de-productos-agroecologicos-tienen-dos-ferias-mas-a-su-alcance/) (2023) | Read in full | Courgette (*zucchini*). For later use: beetroot and carrot |
 | [Día de campo, OTB Villa Montenegro](https://www.agrecolandes.org/dia-de-campo-organizado-con-los-vecinos-de-la-otb-villa-montenegro/) (2025) | Passage on the harvest read | For later use: garlic (leaf), carrot, cucumber, tomato and caigua harvested on family plots in Tirani, Cochabamba |
 | Site searches for *nabo*, *hinojo*, *girasol*, *escarola*, *eneldo*, *mostaza*, *vainita*, *acelga* and *col china* | – | Only *escarola* and *acelga* led to the articles above; the rest gave nothing usable |
+| Site searches for *algarrobo*, *motacú*, *gualusa*, *palmito*, *mejorana*, *sorgo*, *ciruela*, *kiwi*, *chayote* and *frambuesa* | – | Only *frambuesa* gave a crop: raspberry grown on a family farm (13 November 2023) |
 
 ## Curation of chia and sesame
 
@@ -853,6 +855,25 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 5. **Native candidates checked.** The same list records *Pourouma cecropiifolia* (*uvilla*) for tools only, not as food. The stored review of *Theobroma* mucilage does not mention Bolivia, so macambo still has no source.
 6. **Scope.** Courgette is not native. 67 of the 128 crops now rest on the 0.14.0 scope decision; with prickly pear, 68 are introduced or of unresolved origin and 60 are native or traditionally harvested.
 
+## Sources for five native crops
+
+**Date:** 25 December 2026
+**Scope:** a Bolivian source added to five existing records in version 0.34.1. No crop was added and no composition value changed.
+
+| Crop | Source | What it shows |
+|---|---|---|
+| Potato | Villarroel and Plata (2021, p. 15) | One of the two largest crops of Totora, on about 2,563 ha |
+| Rocoto | Fundación AGRECOL Andes (2019a) | Sold as *locoto* by producers from Pojo |
+| Maca | Piepenstock and Céspedes S. (2018, p. 40) | Five certified organic producers in La Paz in 2014 |
+| Banana passionfruit | Fundación AGRECOL Andes (2026b) | *Tumbo* offered at a seasonal fair in Cochabamba |
+| Lúcuma | Paniagua-Zambrana, Bussmann et al. (2017) | *Pouteria lucuma* listed as an edible fruit of the Chácobo of Beni |
+
+### Decisions
+
+1. **Species.** Only the lúcuma source names the species. The others use the common name: *papa*, *locoto*, *maca* and *tumbo* are read as the species of the existing records *[curator knowledge]*.
+2. **No crop qualified.** Ten foods not searched before gave no lead (see the AGRECOL table above). Raspberry is grown on a family farm in Cochabamba, but USDA still names only 'Rubus spp.', and the Peruvian row (C 150) lacks calcium and phosphorus.
+3. **Spearmint.** *Hierbabuena* was offered at a 2025 fair in Cochabamba, and USDA has a record for *Mentha spicata*. Quiroga et al. (2012) assign *hierba buena* to *Mentha* × *piperita*, already in the dataset, so spearmint was not added.
+
 ## Curation backlog
 
 In priority order:
@@ -878,7 +899,7 @@ In priority order:
 18. ~~Read zapallo and walusa from the FoodData Central detail endpoint.~~ Done in 0.24.0: zapallo is unchanged; two walusa values regained their fourth significant figure.
 19. **Loche photograph.** Replace the butternut photograph if a freely licensed photograph of loche becomes available.
 20. ~~Rewrite the search test that blocked Brassicaceae crops.~~ Done in 0.30.0 with the maintainer's agreement (see the [curation record](#curation-of-cabbage-broccoli-and-radish), decision 1).
-21. **Bolivian sources from the Chácobo study.** The species list of Paniagua-Zambrana, Bussmann et al. (2017) also names cassava, *lúcuma* (*Pouteria lucuma*), asaí (*Euterpe precatoria*), walusa, mango, onion, carrot and watermelon as food in Beni. Add context notes to these records after reading each entry; this closes part of item 14. The article is in the PubMed Central open-access collection (PMC5634836).
+21. **Bolivian sources from the Chácobo study.** The species list of Paniagua-Zambrana, Bussmann et al. (2017) also names cassava, asaí (*Euterpe precatoria*), walusa, mango, onion, carrot and watermelon as food in Beni. Add context notes to these records after reading each entry; this closes part of item 14. The article is in the PubMed Central open-access collection (PMC5634836).
 22. **Evidence for the Yungas and valleys.** Tamarind stays, by the maintainer's decision of 24 December 2026, although its only Bolivian sources are from the lowlands; carambola gained a Yungas source in 0.27.0. Add the Totora source to wheat. Read the full text of Rüegg et al. (2025) to confirm rice, ginger and turmeric in Alto Beni.
 23. ~~Read the USDA records of banana, plantain, lemon, peach and wheat.~~ Done in 0.24.0. Swiss chard was added in 0.27.0.
 24. **Pear.** Find a second Bolivian source, because the only one lists it without a separating comma (see the [0.25.0 curation record](#curation-of-grapefruit-apple-pear-apricot-and-beetroot), decision 4). The producer guide at `www.guia.agrecolandes.org` was blocked in the curation environment.

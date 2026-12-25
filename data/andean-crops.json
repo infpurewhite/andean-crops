@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.34.0",
+    "version": "0.34.1",
     "date": "2026-12-24",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -2461,6 +2461,14 @@
             "wang-zhu-2019"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In 2014, five producers in La Paz, Bolivia, held organic certification for maca (source, p. 40).",
+          "refs": [
+            "agrecol-2018"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -3382,7 +3390,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "With wheat, one of the two largest crops of the municipality of Totora, Cochabamba, Bolivia, on about 2,563 ha (source, p. 15).",
+          "refs": [
+            "villarroel-2021"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/potato.webp",
@@ -6723,7 +6740,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/lucuma.webp",
@@ -7138,7 +7164,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Offered at a seasonal fair in Cochabamba, Bolivia, in 2026.",
+          "refs": [
+            "agrecol-2026-estacional"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/tumbo.webp",
@@ -12312,7 +12347,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Sold, under the name locoto, by producers from Pojo at a farmers' fair in Cochabamba, Bolivia.",
+          "refs": [
+            "agrecol-2019-feria"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/rocoto.webp",
