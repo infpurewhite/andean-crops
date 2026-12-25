@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, forty-nine curation records and one scope decision:
+This document records two audits, fifty curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -54,8 +54,9 @@ This document records two audits, forty-nine curation records and one scope deci
 50. [Curation of rye, and evidence for five crops](#curation-of-rye-and-evidence-for-five-crops) (25 December 2026), added in version 0.45.0.
 51. [Official figures for five crops](#official-figures-for-five-crops) (25 December 2026), added in version 0.46.0.
 52. [Academic sources for five crops](#academic-sources-for-five-crops) (25 December 2026), added in version 0.48.0.
+53. [Academic sources for camu-camu, maca and three valley crops](#academic-sources-for-camu-camu-maca-and-three-valley-crops) (25 December 2026), added in version 0.49.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifty-two.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifty-three.
 
 ## Audit of the version 0.1 dataset
 
@@ -1426,13 +1427,31 @@ Quince also gains the 2024–2025 area: 41.0 ha, of which 19.4 ha in Tarija and 
 5. **Oca in Omasuyos.** The tubers were grown for the study at Apuvillque, at about 4,000 m; the coordinates on the map are those of the article.
 6. **Camu-camu left for the next run.** The limit of five new documents was reached. A candidate is Arellano-Acuña et al. (2016, doi:10.17268/sci.agropecu.2016.04.08), whose abstract covers both the vitamin C content and the presence in Bolivia.
 
+## Academic sources for camu-camu, maca and three valley crops
+
+**Scope:** the last unchecked statement (camu-camu), one statement wrongly marked as checked (maca), and an article for common bean, avocado and papaya, in version 0.49.0. No crop was added and no nutrient value changed.
+
+| Article | Read | Used for |
+|---|---|---|
+| Arellano-Acuña et al. (2016) | Abstract (Crossref) | Camu-camu: vitamin C; native to the Amazon, Bolivia included |
+| Shin et al. (2010) | Full text (PubMed Central, PMC2928177) | Maca: clinical evidence |
+| Churqui Fuentes et al. (2014), already cited | Species list, pp. 188–190 | Papaya, p. 188 (six communities); common bean, p. 189 (five); avocado, p. 190 (two) |
+
+### Decisions
+
+1. **Maca, a wrong mark corrected.** The note on limited clinical evidence cited Wang and Zhu (2019) and was marked as checked, but that review has been blocked throughout and has no abstract in Crossref. It is replaced by Shin et al. (2010), who found four randomised trials and judged them too few and too small for firm conclusions. The review covers sexual function up to April 2010, so the note says no more than that.
+2. **Camu-camu, a claim not repeated.** The abstract says that camu-camu has the highest vitamin C content of any fruit. The note says only that it is very rich in it. The abstract names Bolivia among the countries of distribution, without a place, so the map does not change.
+3. **Common bean counted by grain types.** The five communities are those that grow at least one *poroto*; the green bean (*vainita*) is not counted.
+4. **Two reviews leave the dataset.** Akter et al. (2011) and Wang and Zhu (2019) are no longer cited there. Two tests used Wang and Zhu as their example of a reference with two authors; they now use Albihn and Savage (2001) and Zhang et al. (2020).
+5. **Crops without Bolivian evidence.** Six Crossref searches for Andean blackberry, naranjilla, mountain papaya, giant and sweet granadilla, lima bean, ñuña and pepino dulce found no usable article.
+
 ## Curation backlog
 
 In priority order:
 
 1. ~~Replace the six undocumented records and fill the 20 pending records from the Peruvian national tables.~~ Done in 0.6.0 from the 11th edition (2023), retrieved from the Instituto Nacional de Salud repository: 25 records with table codes; Andean elderberry, which the tables lack, uses a USDA proxy. See the methodology, Section 6.1, for the choices made (cañihua variety, cooked tarwi, purple-corn flour). The tables are published under CC BY-NC-ND 3.0 US; the values are cited with attribution for non-commercial research and teaching.
 2. ~~Verify the nine USDA-derived records against the primary FoodData Central records and add the values left out in 0.3.0.~~ Done in 0.4.0 through the FoodData Central API: all 66 values agreed (five were stored rounded), 30 values were added including zinc and vitamin C, and every value from these records is `verified`. Cape-gooseberry fibre is not reported by the primary record.
-3. **Check unchecked statements.** ~~Tarwi, maca and oca.~~ Done in 0.48.0 (see the [curation record](#academic-sources-for-five-crops)). Camu-camu (ascorbic acid, Akter et al., 2011) remains; for a source that can be read, see decision 6 of that record.
+3. ~~**Check unchecked statements.**~~ Done in 0.48.0 for tarwi, maca and oca, and in 0.49.0 for camu-camu.
 4. ~~**Complete the oca oxalate citation.**~~ Done in 0.48.0 with Albihn and Savage (2001). The article on sunlight and dehydration (doi:10.1007/s11130-025-01330-x) could not be read; it may show that oxalate falls in the sun.
 5. ~~Add the DOI for Nowak, Du and Charrondière (2016).~~ Done in 0.3.0 (doi:10.1016/j.foodchem.2015.02.111, checked in Crossref).
 6. ~~Run `npm run check:references`.~~ Done in 0.3.0: all 11 DOIs match Crossref.
@@ -1463,7 +1482,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.48.0, 38 crops cite none among their notes. Churqui Fuentes et al. (2014) can serve for common bean, chickpea, soybean, broad bean, pineapple, guava, passion fruit, avocado, papaya, orange, grapefruit, apple, apricot and broccoli.
+30. **Crops without a peer-reviewed article.** At version 0.49.0, 35 crops cite none among their notes. Churqui Fuentes et al. (2014) can serve for chickpea, soybean, broad bean, pineapple, guava, passion fruit, orange, grapefruit, apple, apricot and broccoli.
 
 ## Candidates not added
 
@@ -1584,6 +1603,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Alem, M. (2022) *Construir un futuro compartido para todas las formas de vida*. Fundación AGRECOL Andes. Available at: <https://www.agrecolandes.org/construir-un-futuro-compartido-para-todas-las-formas-de-vida/>
 - Alem, M., Naranjo, H., Piepenstock, A., Castellón, R. and Cárdenas, A. (2018) *Productores y consumidores ecológicos: dos caminos por encontrarse*. Fundación AGRECOL Andes, reproduced from the magazine LEISA. Available at: <https://www.agrecolandes.org/productores-y-consumidores-ecologicos-dos-caminos-por-encontrarse/>
 - Angles, R., Buchon, P., Valero, M.A., Bargues, M.D. and Mas-Coma, S. (2022) 'One Health Action against Human Fascioliasis in the Bolivian Altiplano: Food, Water, Housing, Behavioural Traditions, Social Aspects, and Livestock Management Linked to Disease Transmission and Infection Sources', *International Journal of Environmental Research and Public Health*, 19(3), article 1120. doi:10.3390/ijerph19031120.
+- Arellano-Acuña, E., Rojas-Zavaleta, I. and Paucar-Menacho, L.M. (2016) 'Camu-camu (Myrciaria dubia): fruta tropical de excelentes propiedades funcionales que ayudan a mejorar la calidad de vida', *Scientia Agropecuaria*, 7(4), pp. 433–443. doi:10.17268/sci.agropecu.2016.04.08
 - Beck, S.G., Fuentes, A.F., López, C.L., Cuba-Orozco, E. and Gallegos, S.C. (2024) 'Los bosques montanos húmedos de la serranía de Apa-Apa (Sud Yungas, La Paz, Bolivia): un centro de diversidad de plantas y fuente esencial de agua', *Ecología en Bolivia*, 59(2), pp. 85–151. Available at: https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1605-25282024000200085 (Accessed: 25 December 2026).
 - Blanco Villacorta, M.W. (2019) 'Determinación del efecto del humus de lombriz en el cultivo de rúcula (Eruca sativa Mill.) en la Estación Experimental Patacamaya', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 6(2), pp. 60–65. Available at: <https://riiarn.umsa.bo/index.php/RIIARn/article/view/128>
 - Carvajal-Larenas, F.E., Linnemann, A.R., Nout, M.J.R., Koziol, M. and van Boekel, M.A.J.S. (2016) 'Lupinus mutabilis: composition, uses, toxicology, and debittering', *Critical Reviews in Food Science and Nutrition*, 56(9), pp. 1454–1487. doi:10.1080/10408398.2013.772089
@@ -1655,6 +1675,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Rüegg, J., Saj, S., Schneidewind, U., Milz, J., Schneider, M. and Armengot, L. (2025) 'Competitive yields in organic and agroforestry cacao cropping systems: results from 15 years of a long-term systems comparison trial in Bolivia', *Agronomy for Sustainable Development*, 45, article 76. doi:10.1007/s13593-025-01073-8.
 - Saldaña, C.L., Estrada, R., Suca, E., Cruz, C., Vilcara, E. and Arbizu, C.I. (2024) 'Complete chloroplast genome of a Peruvian landrace of Cucurbita moschata, loche, and its comparative analysis with other relative species', *Research Square* [preprint]. doi:10.21203/rs.3.rs-5034257/v1.
 - Salm, A., Krishnan, S.R., Collu, M., Danton, O., Hamburger, M., Leonti, M., Almanza, G. and Gertsch, J. (2021) 'Phylobioactive hotspots in plant resources used to treat Chagas disease', *iScience*, 24(4), article 102310. doi:10.1016/j.isci.2021.102310.
+- Shin, B.-C., Lee, M.S., Yang, E.J., Lim, H.-S. and Ernst, E. (2010) 'Maca (L. meyenii) for improving sexual function: a systematic review', *BMC Complementary and Alternative Medicine*, 10(1), 44. doi:10.1186/1472-6882-10-44
 - Tejerina, J.C., Meriles, G., Stover, R.H., Ploetz, R.C. and Romanoff, S. (1997) 'First report of black Sigatoka in Bolivia', *Plant Disease*, 81(11), p. 1332. doi:10.1094/PDIS.1997.81.11.1332C.
 - Vilar, D.A. et al. (2014) 'Traditional uses, chemical constituents, and biological activities of Bixa orellana L.: a review', *The Scientific World Journal*, 2014, 857292. doi:10.1155/2014/857292.
 - Villacrés, E., Quelal, M.B., Jácome, X., Cueva, G. and Rosell, C.M. (2020) 'Effect of debittering and solid-state fermentation processes on the nutritional content of lupine (Lupinus mutabilis Sweet)', *International Journal of Food Science & Technology*, 55(6), pp. 2589–2598. doi:10.1111/ijfs.14512

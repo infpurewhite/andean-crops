@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.48.0",
+    "version": "0.49.0",
     "date": "2026-12-25",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -725,24 +725,37 @@
       "record_check": "crossref"
     },
     {
-      "id": "wang-zhu-2019",
+      "id": "shin-2010",
       "type": "article",
       "authors": [
         {
-          "family": "Wang",
-          "given": "S."
+          "family": "Shin",
+          "given": "B.-C."
         },
         {
-          "family": "Zhu",
-          "given": "F."
+          "family": "Lee",
+          "given": "M.S."
+        },
+        {
+          "family": "Yang",
+          "given": "E.J."
+        },
+        {
+          "family": "Lim",
+          "given": "H.-S."
+        },
+        {
+          "family": "Ernst",
+          "given": "E."
         }
       ],
-      "year": 2019,
-      "title": "Chemical composition and health effects of maca (Lepidium meyenii)",
-      "container": "Food Chemistry",
-      "volume": "288",
-      "pages": "422–443",
-      "doi": "10.1016/j.foodchem.2019.02.071",
+      "year": 2010,
+      "title": "Maca (L. meyenii) for improving sexual function: a systematic review",
+      "container": "BMC Complementary and Alternative Medicine",
+      "volume": "10",
+      "issue": "1",
+      "pages": "44",
+      "doi": "10.1186/1472-6882-10-44",
       "record_check": "crossref"
     },
     {
@@ -866,34 +879,30 @@
       "record_check": "crossref"
     },
     {
-      "id": "akter-2011",
+      "id": "arellano-acuna-2016",
       "type": "article",
       "authors": [
         {
-          "family": "Akter",
-          "given": "M.S."
+          "family": "Arellano-Acuña",
+          "given": "E."
         },
         {
-          "family": "Oh",
-          "given": "S."
+          "family": "Rojas-Zavaleta",
+          "given": "I."
         },
         {
-          "family": "Eun",
-          "given": "J.-B."
-        },
-        {
-          "family": "Ahmed",
-          "given": "M."
+          "family": "Paucar-Menacho",
+          "given": "L.M."
         }
       ],
-      "year": 2011,
-      "title": "Nutritional compositions and health promoting phytochemicals of camu-camu (Myrciaria dubia) fruit: a review",
-      "container": "Food Research International",
-      "volume": "44",
-      "issue": "7",
-      "pages": "1728–1732",
-      "record_check": "crossref",
-      "doi": "10.1016/j.foodres.2011.03.045"
+      "year": 2016,
+      "title": "Camu-camu (Myrciaria dubia): fruta tropical de excelentes propiedades funcionales que ayudan a mejorar la calidad de vida",
+      "container": "Scientia Agropecuaria",
+      "volume": "7",
+      "issue": "4",
+      "pages": "433–443",
+      "doi": "10.17268/sci.agropecu.2016.04.08",
+      "record_check": "crossref"
     },
     {
       "id": "el-mostafa-2014",
@@ -3014,9 +3023,9 @@
         },
         {
           "kind": "context",
-          "text": "Clinical evidence for the health effects attributed to maca is limited.",
+          "text": "Evidence that maca improves sexual function is limited: a systematic review found only four small trials.",
           "refs": [
-            "wang-zhu-2019"
+            "shin-2010"
           ],
           "checked": true
         },
@@ -5606,6 +5615,14 @@
           "text": "Grown in the Yungas of Bolivia (source, p. 130).",
           "refs": [
             "agrecol-2018"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in five of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 189).",
+          "refs": [
+            "churqui-2014"
           ],
           "checked": true
         }
@@ -8587,11 +8604,11 @@
       "notes": [
         {
           "kind": "bioactive",
-          "text": "The fruit is known for an exceptionally high ascorbic acid (vitamin C) content.",
+          "text": "The fruit is very rich in vitamin C (ascorbic acid). The species is native to the Amazon, including Bolivia.",
           "refs": [
-            "akter-2011"
+            "arellano-acuna-2016"
           ],
-          "checked": false
+          "checked": true
         },
         {
           "kind": "context",
@@ -11558,6 +11575,14 @@
             "agrecol-2022"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in two of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 190).",
+          "refs": [
+            "churqui-2014"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -11671,6 +11696,14 @@
           "text": "Grown in the cacao agroforestry plots of the Bolivian Yungas (source, p. 131).",
           "refs": [
             "agrecol-2018"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in all six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 188).",
+          "refs": [
+            "churqui-2014"
           ],
           "checked": true
         }

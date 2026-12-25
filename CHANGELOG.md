@@ -2,6 +2,18 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.49.0] – 2026-12-25
+
+### Changed
+
+- Camu-camu's vitamin C statement now cites an article whose abstract was read. No unchecked statement remains.
+- Maca's statement on clinical evidence was marked as checked although its source had never been opened. It now cites a systematic review read in full, and covers only sexual function, as the review does.
+
+### Added
+
+- A peer-reviewed Bolivian source for common bean, avocado and papaya (Churqui Fuentes et al., 2014), with their place in the Serranía del Iñao.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#academic-sources-for-camu-camu-maca-and-three-valley-crops).
+
 ## [0.48.0] – 2026-12-25
 
 ### Changed

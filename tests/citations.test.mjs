@@ -26,7 +26,7 @@ describe("joinNames", () => {
 describe("inTextCitation", () => {
   it("follows Harvard author–date conventions", () => {
     assert.equal(inTextCitation(sources.get("gonzales-2012")), "Gonzales, 2012");
-    assert.equal(inTextCitation(sources.get("wang-zhu-2019")), "Wang and Zhu, 2019");
+    assert.equal(inTextCitation(sources.get("albihn-savage-2001")), "Albihn and Savage, 2001");
     assert.equal(inTextCitation(sources.get("campos-2006")), "Campos et al., 2006");
     assert.equal(inTextCitation(sources.get("fao-2003-fnp77")), "FAO, 2003");
     const undated = { authors: [{ literal: "andean-crops repository" }], year: null };
@@ -76,10 +76,10 @@ describe("yearLabels", () => {
 
 describe("sortReferences", () => {
   it("orders by first author, then year", () => {
-    const sorted = sortReferences([sources.get("wang-zhu-2019"), sources.get("campos-2006"), sources.get("fao-2003-fnp77")]);
+    const sorted = sortReferences([sources.get("zhang-2020"), sources.get("campos-2006"), sources.get("fao-2003-fnp77")]);
     assert.deepEqual(
       sorted.map((source) => source.id),
-      ["campos-2006", "fao-2003-fnp77", "wang-zhu-2019"],
+      ["campos-2006", "fao-2003-fnp77", "zhang-2020"],
     );
   });
 });
@@ -99,7 +99,7 @@ describe("Spanish citation terms", () => {
   const translate = (text) => strings[text] ?? text;
 
   it("joins two authors with “y” and keeps “et al.”", () => {
-    assert.equal(inTextCitation(byId.get("wang-zhu-2019"), undefined, terms), "Wang y Zhu, 2019");
+    assert.equal(inTextCitation(byId.get("albihn-savage-2001"), undefined, terms), "Albihn y Savage, 2001");
     assert.equal(inTextCitation(byId.get("campos-2006"), undefined, terms), "Campos et al., 2006");
     assert.equal(joinNames(["A", "B", "C"], "y"), "A, B y C");
   });
