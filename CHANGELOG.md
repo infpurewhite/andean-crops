@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.34.7] – 2026-12-25
+
+### Changed
+
+- Cassava, walusa, mango and onion gained a second Bolivian source.
+- The asaí note was checked against the full text of its source and rewritten to say how the fruit is used. No crop was added and no value changed. See the [curation record](docs/data-audit.md#lowland-evidence-for-four-crops-and-the-asaí-note).
+
 ## [0.34.6] – 2026-12-25
 
 ### Added

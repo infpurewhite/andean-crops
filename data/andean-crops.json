@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.34.6",
+    "version": "0.34.7",
     "date": "2026-12-24",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -4262,6 +4262,14 @@
             "agrecol-2018"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the root and make chicha from it.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -4609,6 +4617,14 @@
           "text": "Grown by farmers in the Bolivian Yungas (source, p. 130).",
           "refs": [
             "agrecol-2018"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the root.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
         }
@@ -8166,11 +8182,11 @@
       "notes": [
         {
           "kind": "context",
-          "text": "Euterpe precatoria is used in Bolivia and Peru, where the socioeconomic context of its use has been studied alongside that of Euterpe oleracea.",
+          "text": "In the Amazonian communities of Bolivia and Peru covered by one study, the fruits of this palm are used mainly to make drinks.",
           "refs": [
             "paniagua-zambrana-2017"
           ],
-          "checked": false
+          "checked": true
         }
       ],
       "flags": [],
@@ -11057,6 +11073,14 @@
           "text": "Sold by producers from Omereque at a farmers' fair in Cochabamba, Bolivia.",
           "refs": [
             "agrecol-2019-feria"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
         }
@@ -13997,6 +14021,14 @@
           "text": "Sold by producers from Tiraque and Saipina at a farmers' fair in Cochabamba, Bolivia.",
           "refs": [
             "agrecol-2019-feria"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, also eat it.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
         }

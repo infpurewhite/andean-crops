@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, thirty-three curation records and one scope decision:
+This document records two audits, thirty-four curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -38,8 +38,9 @@ This document records two audits, thirty-three curation records and one scope de
 34. [Sources for yacon, achira, prickly pear, lacayote and garlic](#sources-for-yacon-achira-prickly-pear-lacayote-and-garlic) (25 December 2026), added in version 0.34.4.
 35. [Sources for purple maize, kiwicha, strawberry, mandarin and elderberry](#sources-for-purple-maize-kiwicha-strawberry-mandarin-and-elderberry) (25 December 2026), added in version 0.34.5.
 36. [Sources for cushuro, paico, loche squash and wheat](#sources-for-cushuro-paico-loche-squash-and-wheat) (25 December 2026), added in version 0.34.6.
+37. [Lowland evidence for four crops and the asaí note](#lowland-evidence-for-four-crops-and-the-asaí-note) (25 December 2026), added in version 0.34.7.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all thirty-six.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all thirty-seven.
 
 ## Audit of the version 0.1 dataset
 
@@ -986,6 +987,24 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 3. **Loche squash.** The loche type belongs to the northern coast of Peru. The source supports the species only, and the note says so.
 4. **Two leads not read.** A 2025 study of medicinal plants in Bolivia (*Horticulturae*) and a report on the weeds of Cochabamba (project R7325) were blocked by the network rules of the curation environment.
 
+## Lowland evidence for four crops and the asaí note
+
+**Date:** 25 December 2026
+**Scope:** a second Bolivian source for four records and a checked note for one, in version 0.34.7. No crop was added and no composition value changed.
+
+| Crop | Source | What it shows |
+|---|---|---|
+| Cassava | Paniagua-Zambrana, Bussmann et al. (2017), species list | *Manihot esculenta*: root eaten and made into *chicha* by the Chácobo of Beni |
+| Walusa | Same list | *Xanthosoma sagittifolium*: root eaten |
+| Mango | Same list | *Mangifera indica*: fruit eaten |
+| Onion | Same list | *Allium cepa*: eaten; the list gives the part as 'root' |
+| Asaí | Paniagua-Zambrana, Bussmann and Macía (2017), passages on food use | Fruit of *Euterpe precatoria* used to make drinks in the communities studied in Bolivia and Peru |
+
+### Decisions
+
+1. **Asaí.** The earlier note only said that the palm's use had been studied, and was marked as unchecked. The article's results on food use were read; the note now states the use and is marked as checked. The Chácobo also eat the palm heart, a different part, which is not mentioned in the record.
+2. **No new crop.** The Chácobo list names other native fruits, among them *Pouteria macrophylla*, *Garcinia madruno*, *Hancornia speciosa* and *Theobroma speciosum*. A search of the Peruvian tables found no row that could be assigned to them.
+
 ## Curation backlog
 
 In priority order:
@@ -1004,14 +1023,14 @@ In priority order:
 11. ~~Add photographs for the five crops added in 0.4.0.~~ Done in 0.11.0 for these and the six crops added later without one (see the [curation record](#curation-of-photographs-for-eleven-crops)). Earlier note: Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment. Passion fruit, added in 0.8.0, and the five foods added in 0.9.0 also have no photographs.
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
 13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Fill asaí and achachairú from a documented source.
-14. **Sources for occurrence in Bolivia** of soursop, huacatay, mountain papaya, taro, chickpea and giant granadilla (paico was sourced in 0.34.6 as a cultivated remedy, not as a food; strawberry was sourced in 0.34.5, and garlic and fig-leaf gourd in 0.34.4; majo, peach palm, caimito, huito and cashew apple were sourced in 0.34.0, lettuce in 0.33.0, and carrot, barley, fig and quince in 0.32.0; cassava, pineapple, pea, zapallo and walusa were sourced in 0.31.0), and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
+14. **Sources for occurrence in Bolivia** of soursop, huacatay, mountain papaya, taro, chickpea and giant granadilla (paico was sourced in 0.34.6 as a cultivated remedy, not as a food; strawberry was sourced in 0.34.5, and garlic and fig-leaf gourd in 0.34.4; majo, peach palm, caimito, huito and cashew apple were sourced in 0.34.0, lettuce in 0.33.0, and carrot, barley, fig and quince in 0.32.0; cassava, pineapple, pea, zapallo and walusa were sourced in 0.31.0). The asaí note was checked against the full text of Paniagua-Zambrana, Bussmann and Macía (2017) in 0.34.7.
 15. **Caimito niacin (C 8).** The page, rechecked in 0.15.0, prints 24.00 mg, which is implausible for a fresh fruit (see the 0.9.0 curation record, decision 4, and the [vitamin curation record](#curation-of-vitamin-a-thiamine-riboflavin-and-niacin), decision 3). Ask the Instituto Nacional de Salud whether it is a misprint.
 16. **Scope of introduced crops: closed.** On 24 December 2026 the maintainer confirmed that the scheduled runs keep adding non-native crops, as read in the [0.14.0 curation record](#curation-of-broad-bean-mandarin-sweet-orange-avocado-and-papaya), decision 1. The scheduled run's instructions already say so. The curation records above that call the decision unconfirmed were written before this date.
 17. **Paico vitamin A (B 65).** The tables print 3 µg RE, against 506 µg for paico leaves (B 115). Ask the Instituto Nacional de Salud whether it is a misprint.
 18. ~~Read zapallo and walusa from the FoodData Central detail endpoint.~~ Done in 0.24.0: zapallo is unchanged; two walusa values regained their fourth significant figure.
 19. **Loche photograph.** Replace the butternut photograph if a freely licensed photograph of loche becomes available.
 20. ~~Rewrite the search test that blocked Brassicaceae crops.~~ Done in 0.30.0 with the maintainer's agreement (see the [curation record](#curation-of-cabbage-broccoli-and-radish), decision 1).
-21. **Bolivian sources from the Chácobo study.** The species list of Paniagua-Zambrana, Bussmann et al. (2017) also names cassava, asaí (*Euterpe precatoria*), walusa, mango, onion, carrot and watermelon as food in Beni. Add context notes to these records after reading each entry; this closes part of item 14. The article is in the PubMed Central open-access collection (PMC5634836).
+21. **Bolivian sources from the Chácobo study.** The species list of Paniagua-Zambrana, Bussmann et al. (2017) also names carrot and watermelon as food in Beni (cassava, walusa, mango and onion were done in 0.34.7). Add context notes to these records after reading each entry; this closes part of item 14. The article is in the PubMed Central open-access collection (PMC5634836).
 22. **Evidence for the Yungas and valleys.** Tamarind stays, by the maintainer's decision of 24 December 2026, although its only Bolivian sources are from the lowlands; carambola gained a Yungas source in 0.27.0. The Totora source was added to wheat in 0.34.6. Read the full text of Rüegg et al. (2025) to confirm rice, ginger and turmeric in Alto Beni.
 23. ~~Read the USDA records of banana, plantain, lemon, peach and wheat.~~ Done in 0.24.0. Swiss chard was added in 0.27.0.
 24. **Pear.** Find a second Bolivian source, because the only one lists it without a separating comma (see the [0.25.0 curation record](#curation-of-grapefruit-apple-pear-apricot-and-beetroot), decision 4). The producer guide at `www.guia.agrecolandes.org` was blocked in the curation environment.
