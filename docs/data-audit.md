@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, forty-four curation records and one scope decision:
+This document records two audits, forty-five curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -49,8 +49,9 @@ This document records two audits, forty-four curation records and one scope deci
 45. [Evidence for purple maize, taro, huacatay, pear and ginger](#evidence-for-purple-maize-taro-huacatay-pear-and-ginger) (25 December 2026), added in version 0.40.0.
 46. [Curation of turnip, spearmint, loquat, cumin and rosemary](#curation-of-turnip-spearmint-loquat-cumin-and-rosemary) (25 December 2026), added in version 0.41.0.
 47. [Curation of cumbaro chilli and artichoke](#curation-of-cumbaro-chilli-and-artichoke) (25 December 2026), added in version 0.42.0.
+48. [Curation of coffee and evidence for five crops](#curation-of-coffee-and-evidence-for-five-crops) (25 December 2026), added in version 0.43.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all forty-seven.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all forty-eight.
 
 ## Audit of the version 0.1 dataset
 
@@ -1297,6 +1298,38 @@ Aubergine (p. 193, one community), melon (p. 188, two) and pomegranate (p. 190, 
 6. **Not added.** Welsh onion (*Allium fistulosum*, three communities; FDC ID 170007): the record gives no analytical data points for any value. Kumquat (*quinoto*, two communities; FDC ID 168154): USDA names only 'Fortunella spp.'.
 7. **Reading.** Lino-Villalba et al. (2022) was opened for the first time; its summary, food section and species tables were read. Van Zonneveld et al. (2015, doi:10.1371/journal.pone.0134663), on *Capsicum* collections in Bolivia and Peru, could not be opened and is not cited as evidence. The position of Lomerío is approximate. No news page was used.
 
+## Curation of coffee and evidence for five crops
+
+**Date:** 25 December 2026
+**Scope:** one crop with 12 values, and Bolivian evidence for five existing records, in version 0.43.0 (backlog item 27).
+
+### Coffee
+
+- **Record:** Peruvian tables, L 4, 'Café grano sin tostar': energy 203 kcal, water 6.3 g, protein 11.7 g, fat 10.8 g, total carbohydrate 68.2 g, ash 3.0 g, calcium 120 mg, iron 2.90 mg, vitamin A 3 µg RE, thiamine 0.22 mg, riboflavin 0.06 mg, niacin 1.30 mg. Fibre, zinc and vitamin C are not reported and stay empty. The proximate sum is 100.0 g.
+- **Evidence:** Beck et al. (2024), p. 101, name *Coffea arabica* as a crop of Sud Yungas that was once very common and is now less so. The census gives 22,685.9 ha, 21,670.7 ha of them in La Paz (p. 32).
+- **Photograph:** `File:Raw coffee beans.jpg` (unroasted *Coffea arabica* beans, Piura, Peru), Kızıldeniz, CC BY-SA 4.0, cropped.
+
+### Evidence added
+
+| Crop | Churqui Fuentes et al. (2014) | Census 2013 |
+|---|---|---|
+| *Locoto* (*Capsicum pubescens*) | p. 192, three of six communities | 1,514.3 ha (p. 49) |
+| Sweet potato (*Ipomoea batatas*) | p. 188, all six, counting its varieties together | 1,138.4 ha (p. 52) |
+| Garlic (*Allium sativum*) | p. 187, five | 438.3 ha (p. 50) |
+| Radish (*Raphanus sativus*) | p. 188, all six | 149.2 ha (p. 50) |
+| Lettuce (*Lactuca sativa*) | p. 187, all six | 3,099.9 ha (p. 49) |
+
+All five were already on the map by department, from the official statistics (Instituto Nacional de Estadística, 2025); sweet potato also had an Amazonian record. They gain a first note and a named place.
+
+### Decisions
+
+1. **Coffee species.** The row names no species, so the record is flagged as a proxy. *C. arabica* was assumed because Peruvian coffee studied in a peer-reviewed article is of this species (abstract only, doi:10.3390/resources14090136). That article does not show that no other species is grown in Peru.
+2. **Coffee as a food.** The values describe the raw bean, not the drink; the card says so. The Peruvian row for the drink (H 16) was not used, because it describes a preparation. A search of USDA SR Legacy returned no row for unroasted coffee beans.
+3. **Coffee energy.** The printed 203 kcal is less than half of the 417 kcal given by the general factors. The tables do not state the factors used, so the value is kept as printed, with a note.
+4. **Crop group.** Coffee is listed under vegetables and condiments, as no group fits a beverage crop.
+5. **Not added.** Asparagus (Peruvian tables, B 43; FDC ID 168389), rye (168884), purslane (169274), black pepper (170931) and walnut (170187): the records are usable, although purslane rests partly on values without analytical data points, but no source read shows them grown in the Yungas or valleys. The one text that names black pepper describes agroforestry in general.
+6. **Reading.** Four articles were opened for the first time and gave no usable evidence: agroforestry in Comarapa and in Alto Beni (*Acta Nova*, 4(2–3), 2009), an *Acta Nova* article on fungi (6(4), 2014) and Keleman Saxena et al. (2023, doi:10.3389/fsufs.2023.1000735). They were searched for candidate names, not read in full. The *Resources* abstract is the fifth document. No news page was used.
+
 ## Curation backlog
 
 In priority order:
@@ -1330,7 +1363,9 @@ In priority order:
 
 26. **Occurrence evidence after 0.35.0.** ~~Find sources for the crops that lost their only note.~~ Done in 0.35.1, 0.36.0 and 0.37.0. Seven more crops have no evidence of occurrence in Bolivia: sacha inchi, pepino dulce, giant granadilla, naranjilla, sanky, Andean blackberry and mountain papaya; purple maize, taro and huacatay were sourced in 0.40.0 (see the [0.35.0 curation record](#removal-of-news-pages-and-the-map-of-bolivia), decision 2). Results by department of the 2026 agricultural census would replace the country-only records.
 
-27. **Serranía del Iñao.** Churqui Fuentes et al. (2014) name the species of about 60 crops already in the dataset. ~~Place aubergine, melon and pomegranate, and consider artichoke.~~ Done in 0.42.0. The other crops on the list could also be placed there.
+27. **Serranía del Iñao.** Churqui Fuentes et al. (2014) name the species of about 60 crops already in the dataset. ~~Place aubergine, melon and pomegranate, and consider artichoke.~~ Done in 0.42.0; *locoto*, sweet potato, garlic, radish and lettuce were placed in 0.43.0. Beetroot, cabbage, cauliflower, quince, pea, grape and fig still have no note on their cards, although the map shows them.
+
+28. **Coffee by department.** The 2024–2025 area statistics on the map do not include coffee yet. Check whether the Instituto Nacional de Estadística tables have a row for it, and add it.
 
 ## Candidates not added
 
@@ -1438,6 +1473,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Artichoke (*Cynara scolymus*) | USDA SR Legacy, FDC ID 169205 (not read in full) | Now shown in one community of Chuquisaca (Churqui Fuentes et al., 2014, p. 187); held for a later run (version 0.41.0). Added in version 0.42.0. |
 | Welsh onion, cebolleta (*Allium fistulosum*) | USDA SR Legacy, FDC ID 170007 | Grown in three communities of Chuquisaca, but the record has no analytical data points for any value (version 0.42.0). |
 | Kumquat, quinoto (*Fortunella* sp.) | USDA SR Legacy, FDC ID 168154 | Grown in two communities of Chuquisaca, but USDA names only 'Fortunella spp.' (version 0.42.0). |
+| Asparagus, rye, purslane, black pepper, walnut | USDA SR Legacy, FDC ID 168389, 168884, 169274, 170931, 170187 | Records read, but no source read shows them grown in the Yungas or valleys (version 0.43.0). |
 
 ## References
 

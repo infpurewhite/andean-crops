@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.43.0] – 2026-12-25
+
+### Added
+
+- Coffee (*Coffea arabica*, introduced), with 12 values for the unroasted bean from the Peruvian tables. It is a proxy record, because the table does not name the species. The dataset covers 139 crops and 1,976 values.
+- Bolivian evidence, with a named place in Chuquisaca, for *locoto*, sweet potato, garlic, radish and lettuce. None of the five had a note, and apart from sweet potato in Amazonia the map knew them only by department.
+- The map places 122 crops. See the [curation record](docs/data-audit.md#curation-of-coffee-and-evidence-for-five-crops).
+
 ## [0.42.0] – 2026-12-25
 
 ### Added
