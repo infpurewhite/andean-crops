@@ -2,7 +2,7 @@ import { describe, it } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
-  MAP_SIZE, groupByLocation, mappedCrops, project, ringsToPath, shareClass, strongestEvidence,
+  MAP_SIZE, groupByLocation, mappedCrops, nationalOnlyCrops, project, ringsToPath, shareClass, strongestEvidence,
   validateLocations, withStatistics,
 } from "../assets/js/locations.js";
 import { loadDataset } from "./helpers.mjs";
@@ -50,7 +50,7 @@ describe("area statistics", () => {
       const shares = data.occurrences.filter((o) => o.crop === crop && o.area).map((o) => o.share);
       assert.ok(Math.abs(shares.reduce((a, b) => a + b, 0) - 1) < 1e-9, crop);
     }
-    assert.equal(mappedCrops(data).size, 103);
+    assert.equal(mappedCrops(data).size, 107);
   });
 
   it("sorts departments by area for one crop", () => {
@@ -82,6 +82,15 @@ describe("crop locations logic", () => {
   it("returns nothing for a crop without a location", () => {
     assert.deepEqual(groupByLocation(load(), "camu-camu"), []);
     assert.equal(mappedCrops(load()).has("camu-camu"), false);
+  });
+
+  it("keeps crops recorded only nationally apart from the mapped ones", () => {
+    const data = withStatistics(load());
+    const national = nationalOnlyCrops(data);
+    assert.deepEqual([...national].sort(), ["cape-gooseberry", "granadilla", "leek", "melon", "pomegranate"]);
+    assert.ok([...national].every((crop) => !mappedCrops(data).has(crop)));
+    assert.ok(mappedCrops(data).has("broccoli"), "a national record does not hide a place");
+    assert.equal(groupByLocation(data, "broccoli").at(-1).location.kind, "country");
   });
 
   it("prefers cultivation over use as the strongest evidence", () => {
