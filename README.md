@@ -13,9 +13,10 @@ The project follows food-composition conventions (FAO/INFOODS component identifi
 - **Runs quality checks per crop**: energy recalculated from macronutrients, the sum of proximates, and logical bounds.
 - **Cites its evidence.** Statements on bioactive compounds and antinutrients carry Harvard citations linked to a reference list with DOIs. Statements not yet checked against the source are marked.
 - **Supports search, filters (crop group, region and source status), sorting, card and table views, and shareable URLs.** The region filter separates Andean crops from Amazonian foods. Search ignores diacritics, so "canihua" finds Cañihua.
+- **Maps the evidence of occurrence in Bolivia** on a separate page (`map.html`): 96 crops at the places, regions or departments that a cited source names, with the cultivated area by department (Instituto Nacional de Estadística, 2024–2025) for 56 of them.
 - **Works in English and Spanish, one language at a time.** The EN/ES switch (or `?lang=es` in the URL) gives a complete Spanish version: interface, crop names, notes, methods, flags, food descriptions and photo descriptions. Each version shows only its own language, apart from names that are cited as published (titles of works, authors, file names) and local crop names, which are labelled as such. The choice is remembered.
 
-## Data status (version 0.34.8)
+## Data status (version 0.35.0)
 
 The dataset covers 128 crops: 109 listed under the Andes and 19 under Amazonia. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
 
@@ -103,7 +104,7 @@ Five introduced crops were added from USDA SR Legacy under the 0.14.0 scope deci
 
 ### Grapefruit, apple, pear, apricot and beetroot (version 0.25.0)
 
-Five introduced crops were added from USDA SR Legacy under the 0.14.0 scope decision, each with a photograph and a page of Fundación AGRECOL Andes that names it as grown in Bolivia. No native candidate qualified. Chia was left for version 0.26.0 ([data audit](docs/data-audit.md#curation-of-grapefruit-apple-pear-apricot-and-beetroot)).
+Five introduced crops were added from USDA SR Legacy under the 0.14.0 scope decision, each with a photograph and a page of Fundación AGRECOL Andes that names it as grown in Bolivia (the news pages were removed in version 0.35.0). No native candidate qualified. Chia was left for version 0.26.0 ([data audit](docs/data-audit.md#curation-of-grapefruit-apple-pear-apricot-and-beetroot)).
 
 ### Chia and sesame (version 0.26.0)
 
@@ -140,6 +141,10 @@ Oregano was added from USDA SR Legacy under the 0.14.0 scope decision, and tarwi
 ### Courgette (version 0.34.0)
 
 Courgette was added from USDA SR Legacy under the 0.14.0 scope decision, and majo, peach palm, caimito, genipap and cashew apple gained a Bolivian source ([data audit](docs/data-audit.md#curation-of-courgette)).
+
+### Map of Bolivia and removal of news pages (version 0.35.0)
+
+Fifteen news pages of Fundación AGRECOL Andes, cited only to show that a crop occurs in Bolivia, were removed with the 38 notes that relied on them. No composition value used them. A map page was added, drawn from the remaining sources and the official area statistics ([data audit](docs/data-audit.md#removal-of-news-pages-and-the-map-of-bolivia)).
 
 ## Quick start
 
@@ -185,7 +190,9 @@ GitHub Actions runs `lint`, `validate` and `test` on pushes to `main` and on pul
 
 ```text
 index.html                     Page markup (static; content rendered from the dataset)
+map.html                       Map of Bolivia, opened in a separate tab
 assets/css/styles.css          Styles (WCAG AA contrast, responsive, print)
+assets/css/map.css             Styles of the map page
 assets/js/
   nutrition.js                 Pure domain logic: bases, energy, quality checks
   catalogue.js                 Pure search, filter, sort and URL state
@@ -194,9 +201,12 @@ assets/js/
   i18n.js                      Interface text in English and Spanish; language choice
   app.js                       Browser controller and rendering
   main.js                      Entry point: loads the dataset
+  locations.js                 Pure logic of the map: grouping, projection, checks
+  map.js                       Entry point of the map page
 assets/img/crops/              Product photographs (WebP, Wikimedia Commons; see credits)
 data/
   andean-crops.json            Canonical dataset (metadata, components, sources, crops), curated in English
+  crop-locations.json          Department outlines, places, occurrence records and area statistics
   translations/es.json         Spanish translations of the dataset text shown on the page
   andean-crops.schema.json     JSON Schema (draft 2020-12)
   derived/andean-crops-long.csv  Generated long-format table (one row per crop × component)

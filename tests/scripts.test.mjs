@@ -86,9 +86,11 @@ describe("site copy", () => {
     for (const file of RUNTIME_FILES) assert.ok(existsSync(join(repoRoot, file)), `${file} is missing`);
 
     const listed = new Set(RUNTIME_FILES);
-    const html = readFileSync(join(repoRoot, "index.html"), "utf8");
-    for (const [, path] of html.matchAll(/(?:src|href)="((?:assets|data)\/[^"]+)"/g)) {
-      assert.ok(listed.has(path), `index.html references ${path}, which is not in RUNTIME_FILES`);
+    for (const page of RUNTIME_FILES.filter((f) => f.endsWith(".html"))) {
+      const html = readFileSync(join(repoRoot, page), "utf8");
+      for (const [, path] of html.matchAll(/(?:src|href)="((?:assets|data)\/[^"]+|[\w-]+\.html)"/g)) {
+        assert.ok(listed.has(path), `${page} references ${path}, which is not in RUNTIME_FILES`);
+      }
     }
     for (const crop of loadDataset().crops.filter((c) => c.image)) {
       assert.ok(

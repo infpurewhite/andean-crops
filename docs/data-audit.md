@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, thirty-five curation records and one scope decision:
+This document records two audits, thirty-six curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -40,8 +40,9 @@ This document records two audits, thirty-five curation records and one scope dec
 36. [Sources for cushuro, paico, loche squash and wheat](#sources-for-cushuro-paico-loche-squash-and-wheat) (25 December 2026), added in version 0.34.6.
 37. [Lowland evidence for four crops and the asaí note](#lowland-evidence-for-four-crops-and-the-asaí-note) (25 December 2026), added in version 0.34.7.
 38. [Totora evidence for four crops](#totora-evidence-for-four-crops) (25 December 2026), added in version 0.34.8.
+39. [Removal of news pages and the map of Bolivia](#removal-of-news-pages-and-the-map-of-bolivia) (25 December 2026), added in version 0.35.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all thirty-eight.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all thirty-nine.
 
 ## Audit of the version 0.1 dataset
 
@@ -1023,6 +1024,21 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 1. **Rice.** Its only earlier source was from the lowlands. This one places it in the Yungas, as the scope decision of version 0.14.0 requires.
 2. **Plantain and citrus left out.** The same page names *plátano* and *cítricos* in the Yungas, but the first can mean banana or plantain and the second names no species.
 
+## Removal of news pages and the map of Bolivia
+
+**Date:** 25 December 2026
+**Scope:** removal of 15 sources and 38 notes, and a new map page, in version 0.35.0. No crop was removed and no composition value changed.
+
+### Decisions
+
+1. **Removal.** At the maintainer's request, 15 news pages of Fundación AGRECOL Andes were removed (2019a, 2019b, 2020a, 2020b, 2022a–d, 2023a, 2023b, 2024, 2025a, 2025b, 2026a and 2026b). They were cited only in context notes on occurrence, never for a composition value. Earlier curation records in this document still name them, as a history of past decisions.
+2. **Effect.** Thirty records lost their only note; ulluco and carrot regained one from version 0.34.8. Fifteen of the thirty have a location on the map, all with an official cultivated area. The other 15 have no cited evidence of occurrence in Bolivia: cape gooseberry, tree tomato, sweet granadilla, banana passionfruit, pomegranate, melon, bell pepper, caigua, courgette, leek, Swiss chard, spinach, broccoli, kale and rocket. Most are introduced crops, whose inclusion rests on their importance in Bolivia (methodology, Section 1).
+3. **Retained.** Reports and articles were kept: Piepenstock and Céspedes S. (2018), Alem et al. (2018), Alem (2022), GreenMarked (2022), and Villarroel and Plata (2021).
+4. **Map sources.** Pages 40, 92, 96, 100, 102, 105, 111, 112, 120, 129–131, and 138 of Piepenstock and Céspedes S. (2018) were read for this version. Other locations come from the notes already checked. The site of the trial of Rüegg et al. (2025), Sara Ana in Alto Beni, was taken from a search summary, not from the full text.
+5. **Readings.** *Plátano* was not mapped, because it can mean banana or plantain; *chonta* and *lima* were not mapped, because the species is unclear. *Frejol* and *frijol* are read as common bean, *amaranto* as kiwicha and *toronja* as grapefruit; the source names no species. Page 105 prints 'higo pera' without a comma and is read as fig and pear. The table on p. 40 lists certified peanut producers in Oruro; this was left out, because peanut is not a highland crop and the entry may be an error.
+6. **Positions.** Towns use GeoNames where it lists them. Tapacarí, Huacareta, Pilón Lajas, the Chácobo communities and the communities around Cochabamba are approximate, and the page says so.
+7. **Official statistics.** The table 'Superficie Año Agrícola por Departamento, 1984–2025' of the Instituto Nacional de Estadística was downloaded on 25 December 2026. Its 2024–2025 column (preliminary) was entered for 55 categories, matched to 56 crops. For every category, the nine departments add up to the national figure within 0.5 %. The category 'Pomelo/toronja' is shown for both pomelo and grapefruit, and the page says so. *Ají* and *lima* were not entered, because the species is unclear. The table lists no peanut in Oruro, which supports decision 5.
+
 ## Curation backlog
 
 In priority order:
@@ -1053,6 +1069,8 @@ In priority order:
 23. ~~Read the USDA records of banana, plantain, lemon, peach and wheat.~~ Done in 0.24.0. Swiss chard was added in 0.27.0.
 24. **Pear.** Find a second Bolivian source, because the only one lists it without a separating comma (see the [0.25.0 curation record](#curation-of-grapefruit-apple-pear-apricot-and-beetroot), decision 4). The producer guide at `www.guia.agrecolandes.org` was blocked in the curation environment.
 25. ~~Rewrite the oilseed search test, which blocked chia and sesame.~~ Done in 0.26.0 with the maintainer's approval.
+
+26. **Occurrence evidence after 0.35.0.** Find official statistics or peer-reviewed sources for the 15 crops without evidence in Bolivia (see the [0.35.0 curation record](#removal-of-news-pages-and-the-map-of-bolivia), decision 2).
 
 ## Candidates not added
 
@@ -1188,6 +1206,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Hancock, J.F., Finn, C.E., Luby, J.J., Dale, A., Callow, P.W. and Serçe, S. (2010) 'Reconstruction of the strawberry, Fragaria ×ananassa, using genotypes of F. virginiana and F. chiloensis', *HortScience*, 45(7), pp. 1006–1013. doi:10.21273/HORTSCI.45.7.1006.
 - He, H.-P., Cai, Y., Sun, M. and Corke, H. (2002) 'Extraction and purification of squalene from Amaranthus grain', *Journal of Agricultural and Food Chemistry*, 50(2), pp. 368–372. doi:10.1021/jf010918p
 - Ikeda, M., Melo, A.M. de, Costa, B.P., Pazzini, I.A.E. and Ribani, R.H. (2022) 'Bibliometric review of achachairu (Garcinia humilis): a promising agent for health and future food applications', *Brazilian Journal of Food Technology*, 25, article e2022060. doi:10.1590/1981-6723.06022
+- Instituto Nacional de Estadística (2025) *Bolivia: superficie cultivada, por año agrícola, según cultivo, 1984–2025*. La Paz: Instituto Nacional de Estadística. Available at: <https://www.ine.gob.bo/index.php/estadisticas-economicas/agropecuaria/agricultura-cuadros-estadisticos/>
 - Jamali, S. and Nasimi, Z. (2014) 'First report of black-foot disease, caused by Cylindrocarpon destructans, on ornamental marigold (Tagetes minuta) in Iran', *Journal of Plant Protection Research*, 54(2), pp. 139–143. doi:10.2478/jppr-2014-0022
 - Kates, H.R., López Anido, F., Sánchez-de la Vega, G., Eguiarte, L.E., Soltis, P.S. and Soltis, D.E. (2021) 'Targeted sequencing suggests wild-crop gene flow is central to different genetic consequences of two independent pumpkin domestications', *Frontiers in Ecology and Evolution*, 9, article 618380. doi:10.3389/fevo.2021.618380
 - Kaunda, J.S. and Zhang, Y.-J. (2019) 'The genus Solanum: an ethnopharmacological, phytochemical and biological properties review', *Natural Products and Bioprospecting*, 9(2), pp. 77–137. doi:10.1007/s13659-019-0201-6.

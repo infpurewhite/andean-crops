@@ -1,10 +1,10 @@
 # Methodology
 
-This document specifies how the dataset is structured, how values are expressed and checked, and what the verification levels mean. It applies to dataset version 0.34.8.
+This document specifies how the dataset is structured, how values are expressed and checked, and what the verification levels mean. It applies to dataset version 0.35.0.
 
 ## 1. Scope and unit of observation
 
-The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.34.8 covers 128 crops in eight crop groups and two natural regions. 126 crops have composition values, 81 from the Peruvian national food composition tables and 45 from USDA SR Legacy (Section 6.1); two are pending (Section 6.4).
+The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.35.0 covers 128 crops in eight crop groups and two natural regions. 126 crops have composition values, 81 from the Peruvian national food composition tables and 45 from USDA SR Legacy (Section 6.1); two are pending (Section 6.4).
 
 The scope is crops of the Andes and, since version 0.7.0, Amazonian foods eaten in Bolivia. Each record states its natural region (`andes` or `amazonia`). Camu-camu and sacha inchi, added in version 0.4.0, are Amazonian crops and are listed under `amazonia`; prickly pear was domesticated in Mexico, and cushuro is a cyanobacterium collected from the wild (see the [data audit](data-audit.md#audit-of-the-pull-request-2-dataset)). The eight Amazonian foods added in version 0.7.0 are described in the [data audit](data-audit.md#curation-of-amazonian-foods-eaten-in-bolivia). Passion fruit, added in version 0.8.0 at the maintainer's request, is listed under `amazonia` as a lowland fruit; no source on its use in Bolivia is cited yet (see the [data audit](data-audit.md#curation-of-passion-fruit)). Version 0.9.0 added sweet potato, listed under `andes`, and soursop, pineapple, caimito and huito, listed under `amazonia` as lowland fruits; no source on the use of these four in Bolivia is cited yet (see the [data audit](data-audit.md#curation-of-sweet-potato-soursop-pineapple-caimito-and-huito)). Version 0.10.0 added guava and cashew apple, listed under `amazonia` as lowland fruits, also without a cited source on their use in Bolivia (see the [data audit](data-audit.md#curation-of-guava-and-cashew-apple)).
 
@@ -221,9 +221,13 @@ In version 0.3.0, before the API could be used, values were `corroborated` again
 
 ### 6.4 Pending composition
 
-A crop is listed with `composition.status: "pending"` when no documented source could be accessed. Two crops are pending in version 0.34.8: asaí (*Euterpe precatoria*) and achachairú (*Garcinia humilis*). A pending crop's card shows the crop, its food state and a photograph, but no values. Validation rejects pending records that carry values. No value is ever estimated, copied from a product label or taken from memory to fill a gap.
+A crop is listed with `composition.status: "pending"` when no documented source could be accessed. Two crops are pending in version 0.35.0: asaí (*Euterpe precatoria*) and achachairú (*Garcinia humilis*). A pending crop's card shows the crop, its food state and a photograph, but no values. Validation rejects pending records that carry values. No value is ever estimated, copied from a product label or taken from memory to fill a gap.
 
-### 6.5 Photographs
+### 6.5 Map of Bolivia
+
+`data/crop-locations.json` holds one record per crop, location and source, with the page where one is known. Each record states the kind of evidence: `grown` (the source describes cultivation or production), `wild` (wild or gathered) or `use` (eaten or used; the growing place is not stated). A location is a `place`, a `region` or a whole `department`, at the precision of the source. Regions are schematic ovals, because the sources give no boundaries. `statistics` holds the cultivated area by department for the 2024–2025 season (Instituto Nacional de Estadística, 2025; preliminary), rounded to 0.1 ha; departments are shaded by their share of the sum. The figures before 2013 were adjusted by the source and are not used. The occurrence records show presence, not area or yield, and absence from it is not evidence of absence. `npm run validate` checks every record against the dataset.
+
+### 6.6 Photographs
 
 Photographs come from Wikimedia Commons and are limited to CC0, public-domain, CC BY and CC BY-SA files. Each candidate was checked visually against the species and the edible product; for example, images labelled "lúcuma" that showed canistel (*Pouteria campechiana*) were rejected. Author and licence were read from the file's description page. Images are resized to 720 px wide and converted to WebP. From version 0.7.0 they are made from Wikimedia's standard 960 px thumbnails, because Wikimedia refuses repeated downloads of original files. Version 0.11.0 added photographs for the eleven crops that had none, so every crop now has one; two show a part or state other than the food described, and their alt text says so (sacha inchi: whole and opened capsules with seeds, for a roasted seed; cushuro: fresh colonies, for a dehydrated food), and the pineapple is still developing on the plant. The original licence applies to each image, and attribution is shown on the card and in the photo-credits list.
 

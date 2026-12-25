@@ -2,6 +2,16 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.35.0] – 2026-12-25
+
+### Added
+
+- A map of Bolivia (`map.html`), opened from the explorer in a new tab, in English and Spanish. It places 96 crops at the locations named by cited sources and shades departments by their share of the cultivated area in 2024–2025 for 56 crops (Instituto Nacional de Estadística, preliminary figures).
+
+### Removed
+
+- Fifteen news pages of Fundación AGRECOL Andes and the 38 notes that relied on them, because they carry no composition data. No crop was removed and no value changed. See the [curation record](docs/data-audit.md#removal-of-news-pages-and-the-map-of-bolivia).
+
 ## [0.34.8] – 2026-12-25
 
 ### Changed

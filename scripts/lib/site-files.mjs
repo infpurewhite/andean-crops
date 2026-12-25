@@ -11,15 +11,20 @@ import { resolve, sep } from "node:path";
 /** Runtime files, relative to the repository root. Tests check completeness. */
 export const RUNTIME_FILES = Object.freeze([
   "index.html",
+  "map.html",
+  "assets/css/map.css",
   "assets/css/styles.css",
   "assets/js/app.js",
   "assets/js/catalogue.js",
   "assets/js/citations.js",
   "assets/js/dom.js",
   "assets/js/i18n.js",
+  "assets/js/locations.js",
   "assets/js/main.js",
+  "assets/js/map.js",
   "assets/js/nutrition.js",
   "data/andean-crops.json",
+  "data/crop-locations.json",
   "data/derived/andean-crops-long.csv",
   "data/translations/es.json",
 ]);
