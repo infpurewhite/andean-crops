@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.39.0] – 2026-12-25
+
+### Added
+
+- Three introduced crops with 45 values: aubergine, lentil and coriander. Earlier runs held them back for lack of a source showing them grown in Bolivia; the 2013 agricultural census lists all three. The dataset covers 131 crops and 1,859 values.
+- Census evidence for five existing crops: camu-camu, *ñuña*, lima bean, soursop and chickpea.
+- The map places 108 crops and lists ten more that are recorded only for Bolivia as a whole. See the [curation record](docs/data-audit.md#aubergine-lentil-coriander-and-census-evidence).
+
 ## [0.38.0] – 2026-12-25
 
 ### Added
