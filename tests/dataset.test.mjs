@@ -107,7 +107,7 @@ describe("validator catches defects", () => {
 
   it("rejects notes marked as checked without a citation", () => {
     const dataset = loadDataset();
-    crop(dataset, "oca").notes[0].checked = true;
+    Object.assign(crop(dataset, "oca").notes[0], { refs: [], checked: true });
     assert.ok(errorsOf(dataset).some((error) => error.includes("marked as checked but cites no source")));
   });
 
