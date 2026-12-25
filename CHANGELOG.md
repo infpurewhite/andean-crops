@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.34.4] – 2026-12-25
+
+### Changed
+
+- Yacón, achira, prickly pear, fig-leaf gourd (*lacayote*) and garlic gained a Bolivian source. No crop was added and no value changed. See the [curation record](docs/data-audit.md#sources-for-yacon-achira-prickly-pear-lacayote-and-garlic).
+
 ## [0.34.3] – 2026-12-25
 
 ### Changed

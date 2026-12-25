@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.34.3",
+    "version": "0.34.4",
     "date": "2026-12-24",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -1673,6 +1673,37 @@
       "title": "Organizaciones económicas ecológicas de Seibas y Quinori brillan en la Feria de San Juan Bautista del municipio de Pasorapa",
       "publisher": "Fundación AGRECOL Andes",
       "url": "https://www.agrecolandes.org/organizaciones-economicas-ecologicas-de-seibas-y-quinori-brillan-en-la-feria-de-san-juan-bautista-del-municipio-de-pasorapa/",
+      "record_check": "indexed-record",
+      "language": "es"
+    },
+    {
+      "id": "agrecol-2025-tirani",
+      "type": "report",
+      "authors": [
+        {
+          "literal": "Fundación AGRECOL Andes"
+        }
+      ],
+      "year": 2025,
+      "title": "Día de campo organizado con los vecinos de la OTB Villa Montenegro",
+      "publisher": "Fundación AGRECOL Andes",
+      "url": "https://www.agrecolandes.org/dia-de-campo-organizado-con-los-vecinos-de-la-otb-villa-montenegro/",
+      "record_check": "indexed-record",
+      "language": "es"
+    },
+    {
+      "id": "alem-2022",
+      "type": "report",
+      "authors": [
+        {
+          "family": "Alem",
+          "given": "M."
+        }
+      ],
+      "year": 2022,
+      "title": "Construir un futuro compartido para todas las formas de vida",
+      "publisher": "Fundación AGRECOL Andes",
+      "url": "https://www.agrecolandes.org/construir-un-futuro-compartido-para-todas-las-formas-de-vida/",
       "record_check": "indexed-record",
       "language": "es"
     },
@@ -3634,7 +3665,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Listed among the crops of which Bolivia is a centre of origin or diversity; the article cites a secondary source.",
+          "refs": [
+            "alem-2022"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/yacon.webp",
@@ -3843,7 +3883,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Listed among the crops of which Bolivia is a centre of origin or diversity; the article cites a secondary source.",
+          "refs": [
+            "alem-2022"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/achira.webp",
@@ -9167,6 +9216,14 @@
             "el-mostafa-2014"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "A farmer in Tapacarí, Bolivia, names prickly pears among the crops of an agroforestry plot (source, p. 102).",
+          "refs": [
+            "agrecol-2018"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -13167,6 +13224,14 @@
             "moreno-quiroga-2023"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "A preserve made from it was offered at a fair in Pasorapa, Cochabamba, Bolivia, in 2025.",
+          "refs": [
+            "agrecol-2025"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -13867,7 +13932,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Garlic leaf was harvested on family plots in Tirani, Cochabamba, Bolivia, in 2025; the values here are for the cloves.",
+          "refs": [
+            "agrecol-2025-tirani"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/garlic.webp",
