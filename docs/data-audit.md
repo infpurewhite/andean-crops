@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, twenty-nine curation records and one scope decision:
+This document records two audits, thirty curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -34,8 +34,9 @@ This document records two audits, twenty-nine curation records and one scope dec
 30. [Courgette](#curation-of-courgette) (25 December 2026), added in version 0.34.0.
 31. [Sources for five native crops](#sources-for-five-native-crops) (25 December 2026), added in version 0.34.1.
 32. [Sources for five more native crops](#sources-for-five-more-native-crops) (25 December 2026), added in version 0.34.2.
+33. [Altiplano sources for five native crops](#altiplano-sources-for-five-native-crops) (25 December 2026), added in version 0.34.3.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all thirty-two.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all thirty-three.
 
 ## Audit of the version 0.1 dataset
 
@@ -666,6 +667,7 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 | Site searches for *algarrobo*, *motacú*, *gualusa*, *palmito*, *mejorana*, *sorgo*, *ciruela*, *kiwi*, *chayote* and *frambuesa* | – | Only *frambuesa* gave a crop: raspberry grown on a family farm (13 November 2023) |
 | [Consumidores de BOLSALUDABLE visitan museo del maíz](https://www.agrecolandes.org/consumidores-de-bolsaludable-visitan-museo-del-maiz-y-degustan-productos/) (2022) | Read in full | Tree tomato and cape gooseberry. For later use: celery, chard, spinach, *tumbo* and coriander served at a tasting |
 | Site searches for *acerola*, *macadamia*, *yaca*, *vainilla*, *pimienta* and *uchuva* | – | Nothing found |
+| Site searches for *verdolaga*, *morera*, *cereza*, *caqui*, *achicoria*, *ciboulette*, *jamaica* and *pecana* | – | Only *jamaica*: a 2021 article on the Feicobol fair names jam made with *flor de Jamaica* (roselle), without saying where the plant is grown, so it was not added |
 
 ## Curation of chia and sesame
 
@@ -895,6 +897,26 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 1. **Species.** Neither source names the species; the common names are read as the species of the existing records *[curator knowledge]*. *Uchuba* is read as *uchuva*, already listed as another name of cape gooseberry.
 2. **Pacay left out.** The same page names *pacay* in the Chapare, but the record is *Inga feuillei*, whereas the pacay of the lowlands is often *Inga edulis* (named *pacai* among the Chácobo by Paniagua-Zambrana, Bussmann et al., 2017).
 3. **Lowland crops held for a scope decision.** Piepenstock and Céspedes S. (2018) also name crops that are not in the dataset: *yaca* in the Amazon (p. 92), and acerola, moringa, sunflower, sorghum and macadamia in the Chiquitanía and Pantanal region (pp. 120–121). USDA SR Legacy names a single species for jackfruit (*Artocarpus heterophyllus*, NDB 09144), acerola (*Malpighia emarginata*, 09001), moringa leaves (*Moringa oleifera*, 11222) and sunflower seed (*Helianthus annuus*, 12036), but not for sorghum or macadamia. The 0.14.0 decision covers introduced crops of the Yungas and inter-Andean valleys only, so none was added. The maintainer may wish to extend it to the lowlands.
+
+## Altiplano sources for five native crops
+
+**Date:** 25 December 2026
+**Scope:** a Bolivian source added to five existing records in version 0.34.3. No crop was added and no composition value changed.
+**Source:** Cocarico et al. (2026), an open-access study of food plants in Aymara communities of La Paz Department. The introduction and the captions of Figures 5, 7 and 12 were read for these entries.
+
+| Crop | What the source shows |
+|---|---|
+| Mashua | *Tropaeolum tuberosum* (*isañu*), Figure 7: traditional tuber crops of the Bolivian Altiplano |
+| Arracacha | *Arracacia xanthorrhiza* (*racacha*), same figure |
+| Quinoa | Main ingredient of *k'ispiña* and *qarasiña*, Figure 12 |
+| Chuño | *Chuño negro* served with cheese, Figure 12; the record describes black chuño |
+| Ají amarillo | *Capsicum baccatum* (*wayk'a*) dried in the sun, Figure 5; the variety is not named, whereas the record is var. *pendulum* |
+
+### Decisions
+
+1. **Cushuro left out.** The study describes the use of *Nostoc commune* in Camacho and Los Andes provinces, but the record is *Nostoc sphaericum*. It also cites a warning about a neurotoxic amino acid in *N. commune* from the Peruvian highlands; that work was not read.
+2. **For later use.** The introduction lists *Amaranthus caudatus* among the native crops of the Aymara, but for the Altiplano as a whole, not for Bolivia alone. Quiroga et al. (2012) record the fruit of *Sambucus peruviana* as eaten for medicinal purposes and *Opuntia ficus-indica* as medicinal in Huacareta.
+3. **No new native crop.** The study names several foods that are not in the dataset: totora (*Schoenoplectus californicus*), *achakana* (*Neowerdermannia vorwerkii*), *amañuqi* (*Ombrophytum subterraneum*), *jawaq'ulla* (*Corryocactus melanotrichus*) and the bitter potato *Solanum ajanhuiri*. A name search of the Peruvian tables found a row for none of them.
 
 ## Curation backlog
 

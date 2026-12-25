@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.34.2",
+    "version": "0.34.3",
     "date": "2026-12-24",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -1971,6 +1971,14 @@
             "repo-carrasco-2003"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Aymara communities in La Paz, Bolivia, use quinoa as the main ingredient of k'ispiña and qarasiña, two traditional foods.",
+          "refs": [
+            "cocarico-2026"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -3170,6 +3178,14 @@
             "campos-2006"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Among the traditional tuber and root crops of Aymara communities on the Bolivian Altiplano.",
+          "refs": [
+            "cocarico-2026"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -3727,7 +3743,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Among the traditional tuber and root crops of Aymara communities on the Bolivian Altiplano.",
+          "refs": [
+            "cocarico-2026"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/arracacha.webp",
@@ -3911,7 +3936,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Black chuño served with cheese is a traditional dish of Aymara communities in the Bolivian highlands.",
+          "refs": [
+            "cocarico-2026"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/chuno.webp",
@@ -12310,7 +12344,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Aymara communities of the Bolivian Altiplano hang peppers of this species (wayk'a) in the sun to dry; the source does not name the variety.",
+          "refs": [
+            "cocarico-2026"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/aji-amarillo.webp",
