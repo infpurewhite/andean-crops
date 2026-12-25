@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.42.0] – 2026-12-25
+
+### Added
+
+- Two crops with 30 values from USDA SR Legacy: *cumbaro* chilli (*Capsicum frutescens*, native) and artichoke (introduced). The dataset covers 138 crops and 1,964 values.
+- A place in Bolivia for aubergine, melon and pomegranate, which had only a country record.
+- The map places 121 crops and lists seven more that are recorded only for Bolivia as a whole. See the [curation record](docs/data-audit.md#curation-of-cumbaro-chilli-and-artichoke).
+
 ## [0.41.0] – 2026-12-25
 
 ### Added
