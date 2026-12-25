@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.45.0",
+    "version": "0.46.0",
     "date": "2026-12-25",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -2761,6 +2761,14 @@
             "villarroel-2021"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown on 1,263.2 ha in Bolivia in 2012–2013, according to the agricultural census (p. 50).",
+          "refs": [
+            "ine-2015-censo"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -3744,6 +3752,14 @@
             "cocarico-2026"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown on 118.3 ha in Bolivia in 2012–2013, according to the agricultural census (p. 52).",
+          "refs": [
+            "ine-2015-censo"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -4213,6 +4229,14 @@
             "huaycho-2016"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown on 37.3 ha in Bolivia in 2012–2013, according to the agricultural census, which calls it aricoma (p. 52).",
+          "refs": [
+            "ine-2015-censo"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -4446,6 +4470,14 @@
           "text": "Planted together with maize, yacón and other roots in the valleys and Yungas of La Paz (source, p. 152).",
           "refs": [
             "huaycho-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown on 1.7 ha in Bolivia in 2012–2013, according to the agricultural census (p. 52).",
+          "refs": [
+            "ine-2015-censo"
           ],
           "checked": true
         }
@@ -12062,7 +12094,24 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Grown on 41.0 ha in Bolivia in 2024–2025, mostly in Tarija and Chuquisaca, according to preliminary official statistics.",
+          "refs": [
+            "ine-2025-superficie"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown on 22.9 ha in Bolivia in 2012–2013, according to the agricultural census (p. 49).",
+          "refs": [
+            "ine-2015-censo"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/quince.webp",

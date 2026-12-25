@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, forty-seven curation records and one scope decision:
+This document records two audits, forty-eight curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -52,8 +52,9 @@ This document records two audits, forty-seven curation records and one scope dec
 48. [Curation of coffee and evidence for five crops](#curation-of-coffee-and-evidence-for-five-crops) (25 December 2026), added in version 0.43.0.
 49. [Evidence for yacon, achira, arracacha, beetroot and cabbage](#evidence-for-yacon-achira-arracacha-beetroot-and-cabbage) (25 December 2026), added in version 0.44.0.
 50. [Curation of rye, and evidence for five crops](#curation-of-rye-and-evidence-for-five-crops) (25 December 2026), added in version 0.45.0.
+51. [Official figures for five crops](#official-figures-for-five-crops) (25 December 2026), added in version 0.46.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifty.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifty-one.
 
 ## Audit of the version 0.1 dataset
 
@@ -1378,6 +1379,29 @@ All five were already on the map by department, from the official statistics (In
 4. **Other categories in the table.** *Ciruelo* (plum), *guinda* and *lima* were not added. USDA names only 'Prunus spp.' for plum. *Guinda* may be *Prunus cerasus* (FDC ID 173954) or another cherry, and no source read settles it. *Lima* remains unclear, as in 0.35.0. Tea has no record for a food, and sunflower is a lowland crop awaiting a scope decision. Green beans (*vainitas*) and sweet corn (*maíz choclo*) would be second foods of species already present.
 5. **Reading.** No new article was opened. The statistics used are one workbook of the Instituto Nacional de Estadística, already cited; its summer and winter tables were read only for their lists of crops. No news page was used.
 
+## Official figures for five crops
+
+**Date:** 25 December 2026
+**Scope:** area grown in Bolivia for five existing records, in version 0.46.0. No crop was added and no nutrient value changed.
+
+| Crop | Name in the census | Census 2013 (Instituto Nacional de Estadística, 2015) |
+|---|---|---|
+| Quince | *Membrillo* | 22.9 ha, p. 49 |
+| Mashua | *Izaño* | 118.3 ha, p. 52 |
+| Yacón | *Aricoma* | 37.3 ha, p. 52 |
+| Achira | *Achira* | 1.7 ha, p. 52 |
+| Tarwi | *Tarwi* | 1,263.2 ha, p. 50 |
+
+Quince also gains the 2024–2025 area: 41.0 ha, of which 19.4 ha in Tarija and 10.3 ha in Chuquisaca (Instituto Nacional de Estadística, 2025).
+
+### Decisions
+
+1. **Names.** The census gives common names only. *Aricoma* is matched to yacón because Huaycho et al. (2016) use both names for *Smallanthus sonchifolius*.
+2. **Whole census list compared.** All crops in Table 41 of the census (pp. 47–52) were compared with the dataset, to find candidates. Those not covered lack a clear species, a composition record or evidence for the valleys and Yungas, or await the decision on lowland crops.
+3. **Watercress again not added.** A trial in *Cibum Scientia* (doi:10.53287/xroc6998eb87j) grew it in aquaponics at Viacha, on the Altiplano, according to a search summary; the site was blocked. The census gives 1.0 ha without a place. Neither shows it in the Yungas or valleys.
+4. **Lima bean not placed.** Freyre et al. (1996, doi:10.1007/BF02861451) collected cultivated *Phaseolus lunatus* on an expedition to Cochabamba, Chuquisaca and Tarija, according to a search summary of the abstract. The article was blocked and Crossref holds no abstract, so it was not read and is not cited in the dataset. It may also give a place for ñuña.
+5. **Searches.** Ten Crossref searches and several web searches found no usable evidence for the seven crops of backlog item 26, or places for camu-camu, sweet granadilla, cape gooseberry and ñuña. One Crossref search, for mountain papaya, failed. No new document was opened and no news page was used.
+
 ## Curation backlog
 
 In priority order:
@@ -1411,9 +1435,10 @@ In priority order:
 
 26. **Occurrence evidence after 0.35.0.** ~~Find sources for the crops that lost their only note.~~ Done in 0.35.1, 0.36.0 and 0.37.0. Seven more crops have no evidence of occurrence in Bolivia: sacha inchi, pepino dulce, giant granadilla, naranjilla, sanky, Andean blackberry and mountain papaya; purple maize, taro and huacatay were sourced in 0.40.0 (see the [0.35.0 curation record](#removal-of-news-pages-and-the-map-of-bolivia), decision 2). Results by department of the 2026 agricultural census would replace the country-only records.
 
-27. **Serranía del Iñao.** Churqui Fuentes et al. (2014) name the species of about 60 crops already in the dataset. ~~Place aubergine, melon and pomegranate, and consider artichoke.~~ Done in 0.42.0; *locoto*, sweet potato, garlic, radish and lettuce were placed in 0.43.0. Beetroot and cabbage were placed in 0.44.0. Cauliflower, pea, fig and grape were placed in 0.45.0. Quince is not in this article and still has no note on its card.
+27. **Serranía del Iñao.** Churqui Fuentes et al. (2014) name the species of about 60 crops already in the dataset. ~~Place aubergine, melon and pomegranate, and consider artichoke.~~ Done in 0.42.0; *locoto*, sweet potato, garlic, radish and lettuce were placed in 0.43.0. Beetroot and cabbage were placed in 0.44.0. Cauliflower, pea, fig and grape were placed in 0.45.0. Quince is not in this article; it gained a note from official statistics in 0.46.0.
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
+29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
 
 ## Candidates not added
 

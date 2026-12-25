@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.46.0] – 2026-12-25
+
+### Added
+
+- Official figures for the area grown in Bolivia of quince, *isaño* (mashua), yacón, achira and tarwi. It is the first note for quince.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#official-figures-for-five-crops).
+
 ## [0.45.0] – 2026-12-25
 
 ### Added
