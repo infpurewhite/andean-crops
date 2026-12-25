@@ -1,13 +1,14 @@
 #!/usr/bin/env node
 /**
- * Validate data/andean-crops.json and print a data-quality report.
+ * Validate data/andean-crops.json and data/crop-locations.json, and print a data-quality report.
  * Exits with status 1 if any error is found.
  *
  * Usage: npm run validate [-- --quiet]
  */
 
-import { DATASET_URL, SCHEMA_URL, readJson, validateDataset } from "./lib/dataset-validation.mjs";
+import { DATASET_URL, LOCATIONS_URL, SCHEMA_URL, readJson, validateDataset } from "./lib/dataset-validation.mjs";
 import { qualityChecks, verificationSummary } from "../assets/js/nutrition.js";
+import { validateLocations } from "../assets/js/locations.js";
 
 const quiet = process.argv.includes("--quiet");
 
@@ -27,8 +28,13 @@ function report(dataset) {
 }
 
 try {
-  const [dataset, schema] = await Promise.all([readJson(DATASET_URL), readJson(SCHEMA_URL)]);
+  const [dataset, schema, locations] = await Promise.all([
+    readJson(DATASET_URL),
+    readJson(SCHEMA_URL),
+    readJson(LOCATIONS_URL),
+  ]);
   const { errors, warnings } = validateDataset(dataset, schema);
+  errors.push(...validateLocations(locations, dataset));
 
   if (!quiet && errors.length === 0) report(dataset);
   if (!quiet) warnings.forEach((warning) => console.warn(`warning: ${warning}`));

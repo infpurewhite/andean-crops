@@ -14,6 +14,7 @@ import addFormats from "ajv-formats";
 import { qualityChecks } from "../../assets/js/nutrition.js";
 
 export const DATASET_URL = new URL("../../data/andean-crops.json", import.meta.url);
+export const LOCATIONS_URL = new URL("../../data/crop-locations.json", import.meta.url);
 export const SCHEMA_URL = new URL("../../data/andean-crops.schema.json", import.meta.url);
 const REPO_ROOT = new URL("../../", import.meta.url);
 

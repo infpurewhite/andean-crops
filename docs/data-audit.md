@@ -39,6 +39,7 @@ This document records two audits, thirty-four curation records and one scope dec
 35. [Sources for purple maize, kiwicha, strawberry, mandarin and elderberry](#sources-for-purple-maize-kiwicha-strawberry-mandarin-and-elderberry) (25 December 2026), added in version 0.34.5.
 36. [Sources for cushuro, paico, loche squash and wheat](#sources-for-cushuro-paico-loche-squash-and-wheat) (25 December 2026), added in version 0.34.6.
 37. [Lowland evidence for four crops and the asaí note](#lowland-evidence-for-four-crops-and-the-asaí-note) (25 December 2026), added in version 0.34.7.
+38. [Removal of news pages and the map of Bolivia](#removal-of-news-pages-and-the-map-of-bolivia) (25 December 2026), added in version 0.35.0.
 
 The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all thirty-seven.
 
@@ -1005,6 +1006,20 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 1. **Asaí.** The earlier note only said that the palm's use had been studied, and was marked as unchecked. The article's results on food use were read; the note now states the use and is marked as checked. The Chácobo also eat the palm heart, a different part, which is not mentioned in the record.
 2. **No new crop.** The Chácobo list names other native fruits, among them *Pouteria macrophylla*, *Garcinia madruno*, *Hancornia speciosa* and *Theobroma speciosum*. A search of the Peruvian tables found no row that could be assigned to them.
 
+## Removal of news pages and the map of Bolivia
+
+**Date:** 25 December 2026
+**Scope:** removal of 15 sources and 38 notes, and a new map page, in version 0.35.0. No crop was removed and no composition value changed.
+
+### Decisions
+
+1. **Removal.** At the maintainer's request, 15 news pages of Fundación AGRECOL Andes were removed (2019a, 2019b, 2020a, 2020b, 2022a–d, 2023a, 2023b, 2024, 2025a, 2025b, 2026a and 2026b). They were cited only in context notes on occurrence, never for a composition value. Earlier curation records in this document still name them, as a history of past decisions.
+2. **Effect.** Thirty records now have no note. Seven of them (ulluco, sweet potato, pea, grape, fig, watermelon and carrot) have a location on the map from Piepenstock and Céspedes S. (2018). The other 23 have no cited evidence of occurrence in Bolivia: beetroot, cape gooseberry, tree tomato, sweet granadilla, banana passionfruit, quince, pomegranate, melon, rocoto, bell pepper, caigua, courgette, garlic, leek, radish, lettuce, Swiss chard, spinach, cabbage, broccoli, cauliflower, kale and rocket. Most are introduced crops, whose inclusion rests on their importance in Bolivia (methodology, Section 1).
+3. **Retained.** Reports and articles were kept: Piepenstock and Céspedes S. (2018), Alem et al. (2018), Alem (2022), GreenMarked (2022), and Villarroel and Plata (2021).
+4. **Map sources.** Pages 40, 92, 96, 100, 102, 105, 111, 112, 120, 129–131, and 138 of Piepenstock and Céspedes S. (2018) were read for this version. Other locations come from the notes already checked. The site of the trial of Rüegg et al. (2025), Sara Ana in Alto Beni, was taken from a search summary, not from the full text.
+5. **Readings.** *Plátano* was not mapped, because it can mean banana or plantain; *chonta* and *lima* were not mapped, because the species is unclear. *Frejol* and *frijol* are read as common bean, *amaranto* as kiwicha and *toronja* as grapefruit; the source names no species. Page 105 prints 'higo pera' without a comma and is read as fig and pear. The table on p. 40 lists certified peanut producers in Oruro; this was left out, because peanut is not a highland crop and the entry may be an error.
+6. **Positions.** Towns use GeoNames where it lists them. Tapacarí, Huacareta, Pilón Lajas, the Chácobo communities and the communities around Cochabamba are approximate, and the page says so.
+
 ## Curation backlog
 
 In priority order:
@@ -1035,6 +1050,8 @@ In priority order:
 23. ~~Read the USDA records of banana, plantain, lemon, peach and wheat.~~ Done in 0.24.0. Swiss chard was added in 0.27.0.
 24. **Pear.** Find a second Bolivian source, because the only one lists it without a separating comma (see the [0.25.0 curation record](#curation-of-grapefruit-apple-pear-apricot-and-beetroot), decision 4). The producer guide at `www.guia.agrecolandes.org` was blocked in the curation environment.
 25. ~~Rewrite the oilseed search test, which blocked chia and sesame.~~ Done in 0.26.0 with the maintainer's approval.
+
+26. **Occurrence evidence after 0.35.0.** Find official statistics or peer-reviewed sources for the 23 crops without evidence in Bolivia (see the [0.35.0 curation record](#removal-of-news-pages-and-the-map-of-bolivia), decision 2). Production by department from the Instituto Nacional de Estadística would also let the map show quantities.
 
 ## Candidates not added
 
