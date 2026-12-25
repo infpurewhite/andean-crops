@@ -16,7 +16,7 @@ The project follows food-composition conventions (FAO/INFOODS component identifi
 - **Maps the evidence of occurrence in Bolivia** on a separate page (`map.html`): 107 crops at the places, regions or departments that a cited source names, with the cultivated area by department (Instituto Nacional de Estadística, 2024–2025) for 56 of them.
 - **Works in English and Spanish, one language at a time.** The EN/ES switch (or `?lang=es` in the URL) gives a complete Spanish version: interface, crop names, notes, methods, flags, food descriptions and photo descriptions. Each version shows only its own language, apart from names that are cited as published (titles of works, authors, file names) and local crop names, which are labelled as such. The choice is remembered.
 
-## Data status (version 0.37.0)
+## Data status (version 0.38.0)
 
 The dataset covers 128 crops: 109 listed under the Andes and 19 under Amazonia. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
 
@@ -25,9 +25,9 @@ The dataset covers 128 crops: 109 listed under the Andes and 19 under Amazonia. 
 | **Peruvian national food composition tables** (Instituto Nacional de Salud, 11th edn, 2023; each record cites its table code) | Cañihua, tarwi, maca, purple corn, mashua, oca, ulluco, yacón, arracacha, achira, chuño, sweet potato, ñuña, sacha inchi, lúcuma, tree tomato, pepino dulce, sweet granadilla, banana passionfruit, camu-camu, prickly pear, pacay, Andean blackberry (proxy), ají amarillo, rocoto, caigua, huacatay, paico, mountain papaya, loche squash, sanky, cushuro; crops of the Yungas and valleys introduced after 1492, domesticated outside the Andes or of unknown origin: broad bean, mandarin, sweet orange, avocado, papaya, pea, grape, tomato, onion, garlic, carrot, mango, barley, taro, fig, quince, strawberry, chickpea, fig-leaf gourd, giant granadilla, lettuce, watermelon, oats, cowpea, cucumber, carambola, tamarind, celery, parsley, basil, rice, ginger, turmeric, melon, soybean; Amazonian foods eaten in Bolivia: Brazil nut, cacao, cassava, aguaje, majo, peach palm, soursop, pineapple, caimito, huito, guava, cashew apple, cocona, annatto | 1127 |
 | **USDA SR Legacy** (checked against the primary FoodData Central records) | Quinoa, kiwicha (proxy), potato, lima bean, common bean, peanut, cape gooseberry (proxy), cherimoya, naranjilla, passion fruit, Andean elderberry (proxy), zapallo (hubbard squash), walusa; introduced crops (scope decision of version 0.14.0): banana, plantain, lemon, peach, wheat, grapefruit, apple, pear, apricot, beetroot, chia, sesame, Swiss chard, spinach, bell pepper, leek, anise, lime, pomelo, peppermint, cabbage, broccoli, radish, coconut, cauliflower, pomegranate, linseed, kale, rocket, thyme, oregano, courgette | 670 |
 | **Published analysis, quoted by a second article** (Pimentel, 2012, in Virgolin et al., 2017) | Achachairú | 7 |
-| **Pending** (no composition record could be accessed) | Asaí | – |
+| **Published analysis, original article read** (Yuyama et al., 2011) | Asaí (juice) | 10 |
 
-1797 of the 1804 values are `verified` against their primary source record; the seven for achachairú are `corroborated`.
+1807 of the 1814 values are `verified` against their primary source record; the seven for achachairú are `corroborated`.
 
 Since version 0.36.0 the site shows the names used in Bolivia for eight crops, such as *achojcha* for caigua and *locoto* for rocoto; this document keeps the names used when each crop was added.
 
@@ -39,7 +39,7 @@ Photographs come from Wikimedia Commons (CC0, public domain, CC BY or CC BY-SA).
 
 ### Amazonian foods eaten in Bolivia (version 0.7.0)
 
-Eight foods of the Amazon lowlands that are eaten in Bolivia were added, each with a photograph: Brazil nut (*castaña*, *almendra*), cacao, cassava (*yuca*), aguaje (*palma real*), majo, peach palm (*tembé*), asaí and achachairú. No Bolivian food composition table could be accessed, so the six records with values come from the Peruvian tables, which describe Peruvian samples of the same species; asaí and achachairú are pending. Where a source could be checked, a cited note documents the food's occurrence or use in Bolivia. The [data audit](docs/data-audit.md#curation-of-amazonian-foods-eaten-in-bolivia) records the evidence and the gaps. Every record now states its region (`andes` or `amazonia`); the explorer's title still names Andean crops.
+Eight foods of the Amazon lowlands that are eaten in Bolivia were added, each with a photograph: Brazil nut (*castaña*, *almendra*), cacao, cassava (*yuca*), aguaje (*palma real*), majo, peach palm (*tembé*), asaí and achachairú. No Bolivian food composition table could be accessed, so the six records with values come from the Peruvian tables, which describe Peruvian samples of the same species; asaí and achachairú were pending until published analyses were found (versions 0.38.0 and 0.36.0). Where a source could be checked, a cited note documents the food's occurrence or use in Bolivia. The [data audit](docs/data-audit.md#curation-of-amazonian-foods-eaten-in-bolivia) records the evidence and the gaps. Every record now states its region (`andes` or `amazonia`); the explorer's title still names Andean crops.
 
 ### Passion fruit (version 0.8.0)
 

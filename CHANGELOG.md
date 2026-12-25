@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.38.0] – 2026-12-25
+
+### Added
+
+- Composition values for asaí (ten values, all `verified`), from Yuyama et al. (2011). They describe the juice, extracted with 40 % water added, and are the mean of the ten *Euterpe precatoria* sites. The mean printed in the article was not used, because it includes a site with another species. All 128 crops now have values. See the [curation record](docs/data-audit.md#asaí-values-from-the-original-study).
+
 ## [0.37.0] – 2026-12-25
 
 ### Added
