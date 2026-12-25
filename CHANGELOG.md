@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.44.0] – 2026-12-25
+
+### Added
+
+- Bolivian evidence for yacón, achira, arracacha, beetroot and cabbage. Yacón and achira, both native, appear on the map for the first time; Mocomoco and Irupana are new places.
+- *Aricoma* as a Bolivian name for yacón; the search finds it.
+- No crop was added and no nutrient value changed. The map places 124 crops. See the [curation record](docs/data-audit.md#evidence-for-yacon-achira-arracacha-beetroot-and-cabbage).
+
 ## [0.43.0] – 2026-12-25
 
 ### Added

@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.43.0",
+    "version": "0.44.0",
     "date": "2026-12-25",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -2190,6 +2190,44 @@
       "pages": "57–82",
       "url": "https://www.scielo.org.bo/pdf/reb/v57n2/2075-5023-reb-57-02-57.pdf",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "huaycho-2016",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Huaycho",
+          "given": "H."
+        },
+        {
+          "family": "Aruquipa",
+          "given": "R."
+        },
+        {
+          "family": "Mercado",
+          "given": "G."
+        },
+        {
+          "family": "Trigo",
+          "given": "R."
+        },
+        {
+          "family": "Bosque",
+          "given": "H."
+        },
+        {
+          "family": "Condori",
+          "given": "J."
+        }
+      ],
+      "year": 2016,
+      "title": "Conocimientos tradicionales en yacón o aricoma (Smallanthus sonchifolius) en comunidades de Mocomoco, Coroico e Irupana de La Paz",
+      "container": "RIIARn",
+      "volume": "3",
+      "issue": "2",
+      "pages": "152–165",
+      "url": "https://www.scielo.org.bo/pdf/riiarn/v3n2/v3n2_a05.pdf",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -3942,7 +3980,8 @@
         "common": "Yacón",
         "es": "Yacón",
         "alternative": [
-          "yacon"
+          "yacon",
+          "aricoma"
         ]
       },
       "taxon": {
@@ -4023,6 +4062,14 @@
           "text": "Listed among the crops of which Bolivia is a centre of origin or diversity; the article cites a secondary source.",
           "refs": [
             "alem-2022"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown on a small scale, mainly for home use, in Mocomoco, Coroico and Irupana (La Paz), where it is also called aricoma and eaten raw as a fruit; its cultivation is declining (source, p. 152).",
+          "refs": [
+            "huaycho-2016"
           ],
           "checked": true
         }
@@ -4144,6 +4191,14 @@
             "cocarico-2026"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Among the crops sown at San Juan de la Miel, Coroico, in the Yungas of La Paz (source, p. 161).",
+          "refs": [
+            "huaycho-2016"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -4242,6 +4297,14 @@
           "text": "Listed among the crops of which Bolivia is a centre of origin or diversity; the article cites a secondary source.",
           "refs": [
             "alem-2022"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Planted together with maize, yacón and other roots in the valleys and Yungas of La Paz (source, p. 152).",
+          "refs": [
+            "huaycho-2016"
           ],
           "checked": true
         }
@@ -4974,7 +5037,24 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Grown in all six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 187).",
+          "refs": [
+            "churqui-2014"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown on 432.7 ha in Bolivia in 2012–2013, according to the agricultural census (p. 50).",
+          "refs": [
+            "ine-2015-censo"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/beetroot.webp",
@@ -16005,7 +16085,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Grown in five of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 187).",
+          "refs": [
+            "churqui-2014"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/cabbage.webp",

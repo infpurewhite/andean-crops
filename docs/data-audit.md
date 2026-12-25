@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, forty-five curation records and one scope decision:
+This document records two audits, forty-six curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -50,8 +50,9 @@ This document records two audits, forty-five curation records and one scope deci
 46. [Curation of turnip, spearmint, loquat, cumin and rosemary](#curation-of-turnip-spearmint-loquat-cumin-and-rosemary) (25 December 2026), added in version 0.41.0.
 47. [Curation of cumbaro chilli and artichoke](#curation-of-cumbaro-chilli-and-artichoke) (25 December 2026), added in version 0.42.0.
 48. [Curation of coffee and evidence for five crops](#curation-of-coffee-and-evidence-for-five-crops) (25 December 2026), added in version 0.43.0.
+49. [Evidence for yacon, achira, arracacha, beetroot and cabbage](#evidence-for-yacon-achira-arracacha-beetroot-and-cabbage) (25 December 2026), added in version 0.44.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all forty-eight.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all forty-nine.
 
 ## Audit of the version 0.1 dataset
 
@@ -1330,6 +1331,27 @@ All five were already on the map by department, from the official statistics (In
 5. **Not added.** Asparagus (Peruvian tables, B 43; FDC ID 168389), rye (168884), purslane (169274), black pepper (170931) and walnut (170187): the records are usable, although purslane rests partly on values without analytical data points, but no source read shows them grown in the Yungas or valleys. The one text that names black pepper describes agroforestry in general.
 6. **Reading.** Four articles were opened for the first time and gave no usable evidence: agroforestry in Comarapa and in Alto Beni (*Acta Nova*, 4(2–3), 2009), an *Acta Nova* article on fungi (6(4), 2014) and Keleman Saxena et al. (2023, doi:10.3389/fsufs.2023.1000735). They were searched for candidate names, not read in full. The *Resources* abstract is the fifth document. No news page was used.
 
+## Evidence for yacon, achira, arracacha, beetroot and cabbage
+
+**Date:** 25 December 2026
+**Scope:** Bolivian evidence for five existing records, in version 0.44.0. No crop was added and no nutrient value changed.
+
+| Crop | Source | What it shows |
+|---|---|---|
+| Yacón (*Smallanthus sonchifolius*) | Huaycho et al. (2016), p. 152 | Grown in Mocomoco, Coroico and Irupana (La Paz), mostly for home use; eaten raw as a fruit; cultivation declining |
+| Achira (*Canna indica*) | Huaycho et al. (2016), p. 152 | Planted with maize, yacón and other roots in the same area |
+| Arracacha (*Arracacia xanthorrhiza*) | Huaycho et al. (2016), p. 161 | Among the crops sown at San Juan de la Miel, Coroico |
+| Beetroot (*Beta vulgaris*) | Churqui Fuentes et al. (2014), p. 187; census, p. 50 | All six Iñao communities; 432.7 ha |
+| Cabbage (*Brassica oleracea* var. *capitata*) | Churqui Fuentes et al. (2014), p. 187 | Five of six Iñao communities |
+
+### Decisions
+
+1. **Places.** Mocomoco and Irupana are placed at the mean of the community coordinates in Tables 1 and 2 of Huaycho et al. (2016), leaving out Capani Rosaniuni, whose printed longitude lies well to the west of the other three Irupana communities. Achira is placed only at the level of the department, because the source names it for the area as a whole.
+2. **Achira species.** The article gives only the common name for achira; it is taken to be the crop of this record.
+3. **Census area for cabbage.** The census has a category *Coles*, which may cover several forms of *Brassica oleracea*, so its area is not cited.
+4. **No crop added.** Pigeon pea (*Cajanus cajan*; FDC ID 172436; Peruvian tables, T 29) was planted in coca plots of the Yungas, but in trials to cover and improve the soil (Jacobi et al., 2018); no source read shows it as a food there. Ten searches of article abstracts in Crossref, for olive, blueberry, walnut, asparagus, rye, moringa, home gardens and four fruits without evidence, found nothing usable. A scan of the texts already kept gave no other candidate.
+5. **Reading.** One document was opened for the first time (Huaycho et al., 2016); its abstract was read, and its body was searched for the crops named here. No news page was used.
+
 ## Curation backlog
 
 In priority order:
@@ -1363,7 +1385,7 @@ In priority order:
 
 26. **Occurrence evidence after 0.35.0.** ~~Find sources for the crops that lost their only note.~~ Done in 0.35.1, 0.36.0 and 0.37.0. Seven more crops have no evidence of occurrence in Bolivia: sacha inchi, pepino dulce, giant granadilla, naranjilla, sanky, Andean blackberry and mountain papaya; purple maize, taro and huacatay were sourced in 0.40.0 (see the [0.35.0 curation record](#removal-of-news-pages-and-the-map-of-bolivia), decision 2). Results by department of the 2026 agricultural census would replace the country-only records.
 
-27. **Serranía del Iñao.** Churqui Fuentes et al. (2014) name the species of about 60 crops already in the dataset. ~~Place aubergine, melon and pomegranate, and consider artichoke.~~ Done in 0.42.0; *locoto*, sweet potato, garlic, radish and lettuce were placed in 0.43.0. Beetroot, cabbage, cauliflower, quince, pea, grape and fig still have no note on their cards, although the map shows them.
+27. **Serranía del Iñao.** Churqui Fuentes et al. (2014) name the species of about 60 crops already in the dataset. ~~Place aubergine, melon and pomegranate, and consider artichoke.~~ Done in 0.42.0; *locoto*, sweet potato, garlic, radish and lettuce were placed in 0.43.0. Beetroot and cabbage were placed in 0.44.0. Cauliflower, quince, pea, grape and fig still have no note on their cards, although the map shows them.
 
 28. **Coffee by department.** The 2024–2025 area statistics on the map do not include coffee yet. Check whether the Instituto Nacional de Estadística tables have a row for it, and add it.
 
@@ -1474,6 +1496,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Welsh onion, cebolleta (*Allium fistulosum*) | USDA SR Legacy, FDC ID 170007 | Grown in three communities of Chuquisaca, but the record has no analytical data points for any value (version 0.42.0). |
 | Kumquat, quinoto (*Fortunella* sp.) | USDA SR Legacy, FDC ID 168154 | Grown in two communities of Chuquisaca, but USDA names only 'Fortunella spp.' (version 0.42.0). |
 | Asparagus, rye, purslane, black pepper, walnut | USDA SR Legacy, FDC ID 168389, 168884, 169274, 170931, 170187 | Records read, but no source read shows them grown in the Yungas or valleys (version 0.43.0). |
+| Pigeon pea (*Cajanus cajan*) | USDA SR Legacy, FDC ID 172436; Peruvian tables, T 29 (neither read in full) | Planted in Yungas coca plots to improve the soil; no source shows it as a food there (version 0.44.0). |
 
 ## References
 
@@ -1513,6 +1536,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Hancock, J.F., Finn, C.E., Luby, J.J., Dale, A., Callow, P.W. and Serçe, S. (2010) 'Reconstruction of the strawberry, Fragaria ×ananassa, using genotypes of F. virginiana and F. chiloensis', *HortScience*, 45(7), pp. 1006–1013. doi:10.21273/HORTSCI.45.7.1006.
 - He, H.-P., Cai, Y., Sun, M. and Corke, H. (2002) 'Extraction and purification of squalene from Amaranthus grain', *Journal of Agricultural and Food Chemistry*, 50(2), pp. 368–372. doi:10.1021/jf010918p
 - Hilaquita Ticona, R. (2017) 'Evaluación de dos variedades de col rizada (Brassica oleracea var. sabellica) bajo niveles de abonamiento foliar orgánico aeróbico', *Revista Apthapi*, 3(3), pp. 667–678. Available at: <https://apthapi.umsa.bo/index.php/ATP/article/view/183>
+- Huaycho, H., Aruquipa, R., Mercado, G., Trigo, R., Bosque, H. and Condori, J. (2016) 'Conocimientos tradicionales en yacón o aricoma (Smallanthus sonchifolius) en comunidades de Mocomoco, Coroico e Irupana de La Paz', *RIIARn*, 3(2), pp. 152–165. Available at: https://www.scielo.org.bo/pdf/riiarn/v3n2/v3n2_a05.pdf (Accessed: 25 December 2026).
 - Ikeda, M., Melo, A.M. de, Costa, B.P., Pazzini, I.A.E. and Ribani, R.H. (2022) 'Bibliometric review of achachairu (Garcinia humilis): a promising agent for health and future food applications', *Brazilian Journal of Food Technology*, 25, article e2022060. doi:10.1590/1981-6723.06022
 - Instituto Nacional de Estadística (2015) *Censo Agropecuario 2013: Bolivia*. La Paz: Instituto Nacional de Estadística. Available at: <https://cedla.org/wp-content/uploads/2016/06/cna_BOLIVIA_final.pdf>
 - Instituto Nacional de Estadística (2025) *Bolivia: superficie cultivada, por año agrícola, según cultivo, 1984–2025*. La Paz: Instituto Nacional de Estadística. Available at: <https://www.ine.gob.bo/index.php/estadisticas-economicas/agropecuaria/agricultura-cuadros-estadisticos/>

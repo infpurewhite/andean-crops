@@ -297,6 +297,8 @@
     {"id": "mecapaca", "kind": "place", "names": {"en": "Cahuayuma, Mecapaca (La Paz)", "es": "Cahuayuma, Mecapaca (La Paz)"}, "centre": [-68.04, -16.71], "position": "source"},
     {"id": "inao", "kind": "place", "names": {"en": "Serranía del Iñao (Chuquisaca)", "es": "Serranía del Iñao (Chuquisaca)"}, "centre": [-63.99, -19.37], "position": "approximate"},
     {"id": "lomerio", "kind": "place", "names": {"en": "Lomerío (Santa Cruz)", "es": "Lomerío (Santa Cruz)"}, "centre": [-61.85, -16.75], "position": "approximate"},
+    {"id": "mocomoco", "kind": "place", "names": {"en": "Mocomoco (La Paz)", "es": "Mocomoco (La Paz)"}, "centre": [-69.00, -15.52], "position": "source"},
+    {"id": "irupana", "kind": "place", "names": {"en": "Irupana (Yungas, La Paz)", "es": "Irupana (Yungas, La Paz)"}, "centre": [-67.39, -16.48], "position": "source"},
     {"id": "bolivia", "kind": "country", "names": {"en": "Bolivia (department not stated)", "es": "Bolivia (sin departamento indicado)"}}
   ],
   "occurrences": [
@@ -321,6 +323,13 @@
     { "crop": "pomegranate", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 49 },
     { "crop": "granadilla", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 49 },
     { "crop": "melon", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 50 },
+    { "crop": "yacon", "location": "mocomoco", "evidence": "grown", "source": "huaycho-2016", "page": 152 },
+    { "crop": "yacon", "location": "irupana", "evidence": "grown", "source": "huaycho-2016", "page": 152 },
+    { "crop": "yacon", "location": "yungas", "evidence": "grown", "source": "huaycho-2016", "page": 152 },
+    { "crop": "achira", "location": "la-paz", "evidence": "grown", "source": "huaycho-2016", "page": 152 },
+    { "crop": "arracacha", "location": "yungas", "evidence": "grown", "source": "huaycho-2016", "page": 161 },
+    { "crop": "beetroot", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
+    { "crop": "cabbage", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
     { "crop": "coffee", "location": "yungas", "evidence": "grown", "source": "beck-2024", "page": 101 },
     { "crop": "coffee", "location": "la-paz", "evidence": "grown", "source": "ine-2015-censo", "page": 32 },
     { "crop": "rocoto", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 192 },
