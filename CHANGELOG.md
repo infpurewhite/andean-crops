@@ -2,6 +2,18 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.40.0] – 2026-12-25
+
+### Added
+
+- A Bolivian source for three crops that had none: purple maize (inter-Andean valleys and Chaco), taro (Sud Yungas) and huacatay (Mecapaca, La Paz, as an edible weed). Seven crops still have none.
+- Census evidence for pear and ginger.
+- The map places 111 crops. No crop was added and no composition value changed. See the [curation record](docs/data-audit.md#evidence-for-purple-maize-taro-huacatay-pear-and-ginger).
+
+### Changed
+
+- The Spanish name of taro is now *papa japonesa*, the name recorded in the Yungas. *Pituca*, the Peruvian name, still finds it, and *kulli* now finds purple maize.
+
 ## [0.39.0] – 2026-12-25
 
 ### Added
