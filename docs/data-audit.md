@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, forty-two curation records and one scope decision:
+This document records two audits, forty-three curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -47,8 +47,9 @@ This document records two audits, forty-two curation records and one scope decis
 43. [Asaí values from the original study](#asaí-values-from-the-original-study) (25 December 2026), added in version 0.38.0.
 44. [Aubergine, lentil, coriander and census evidence](#aubergine-lentil-coriander-and-census-evidence) (25 December 2026), added in version 0.39.0.
 45. [Evidence for purple maize, taro, huacatay, pear and ginger](#evidence-for-purple-maize-taro-huacatay-pear-and-ginger) (25 December 2026), added in version 0.40.0.
+46. [Curation of turnip, spearmint, loquat, cumin and rosemary](#curation-of-turnip-spearmint-loquat-cumin-and-rosemary) (25 December 2026), added in version 0.41.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all forty-five.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all forty-six.
 
 ## Audit of the version 0.1 dataset
 
@@ -1232,6 +1233,45 @@ Areas are for the winter 2012 and summer 2012–2013 seasons (Instituto Nacional
 6. **Position.** Cahuayuma is placed at the coordinates in the article (16°42′46″ S, 68°02′16″ W; the article prints 'Latitud Oeste' for the longitude).
 7. **Reading.** Four documents were opened for the first time, all in full text; three are cited. The copies of the 2009 report and the census were read again. Searches for sacha inchi, naranjilla, sanky and giant granadilla found no usable Bolivian source. No news page was used.
 
+## Curation of turnip, spearmint, loquat, cumin and rosemary
+
+**Date:** 25 December 2026
+**Scope:** five introduced crops with 75 values, and a Yungas source for turmeric, in version 0.41.0.
+
+### Records
+
+| Crop | Record (USDA SR Legacy) | Evidence in Bolivia | Photograph |
+|---|---|---|---|
+| Turnip (*nabo*) | FDC ID 170465, 'Turnips, raw' | Churqui Fuentes et al. (2014), p. 188, as *Brassica rapa* var. *rapa*; census, 195.3 ha (p. 50) | `File:Turnip 2622027.jpg`, thebittenword.com, CC BY 2.0 |
+| Spearmint (*hierbabuena*) | FDC ID 173475, 'Spearmint, fresh' | Churqui Fuentes et al. (2014), p. 190: four of six communities | `File:FreshMint.jpg`, Jonathunder, CC BY-SA 3.0 |
+| Loquat (*níspero*) | FDC ID 169908, 'Loquats, raw' | Churqui Fuentes et al. (2014), p. 191, as *Mespilus japonica*; census, 102.5 ha (p. 48) | `File:Loquat - whole and cross section.jpg`, Ivar Leidus, CC BY-SA 4.0 |
+| Cumin (*comino*) | FDC ID 170923, 'Spices, cumin seed' | Churqui Fuentes et al. (2014), p. 187; census, 34.3 ha (p. 47) | `File:Cuminum seeds.jpg`, Retro Lenses, CC BY 4.0 |
+| Rosemary (*romero*) | FDC ID 173473, 'Rosemary, fresh' | Beck et al. (2024), p. 132: marked as cultivated, with a specimen | `File:Rosemary, Salvia rosmarinus.jpg`, Ultimateplantman, CC BY-SA 4.0 (cropped) |
+
+### Checks
+
+Each record was read from the detail and the search endpoint; the cherimoya control (FDC ID 173953) is unchanged. The proximate sums are 99.99–100.01 g. Cumin fails the general-factor energy check (375 kcal reported, 449 kcal calculated), probably because USDA uses food-specific factors *[curator knowledge]*; it is left for review as a warning.
+
+| Crop | Peruvian row | Why USDA was used |
+|---|---|---|
+| Turnip | B 60, 'Nabo' | Complete, but names no species; 10 kcal against 28 kcal |
+| Spearmint | B 47, 'Hierbabuena' | No species; prints 0.0 g fibre |
+| Loquat | None | – |
+| Cumin | L 7, 'Cominos' | The same values as USDA except iron (1.20 mg against 66.36 mg), so not an independent record. Both iron values are stated on the card |
+| Rosemary | B 118, 'Romero fresco' | The same values as USDA, rounded; marked with an asterisk |
+
+### Decisions
+
+1. **Source.** Churqui Fuentes et al. (2014) surveyed 60 families in six communities of the protected area and collected specimens. Turnip, loquat and cumin were each found in one community. The area reaches from 520 to 3,030 m, so not every community lies in an inter-Andean valley.
+2. **Importance.** As for the crops of version 0.39.0, cultivation is shown, not importance. The maintainer may wish to review them.
+3. **Census names.** The census gives *nabo* and *níspero* without a species. They are read here as in Churqui Fuentes et al. (2014).
+4. **Spearmint** was left out in version 0.29.0 because Quiroga et al. (2012) assign *hierba buena* to *Mentha* × *piperita*. The new source names *M. spicata*. The census area for *hierbabuena* (54.6 ha) was not used, because it may include both.
+5. **Loquat.** *Mespilus japonica* is a synonym of *Eriobotrya japonica* *[curator knowledge]*.
+6. **Rejected photograph.** `File:Cuminum cyminum.jpg` shows broad lower leaves, as in coriander.
+7. **Scope.** 75 of the 136 crops now rest on the 0.14.0 scope decision; with prickly pear, 76 are introduced or of unresolved origin and 60 are native or traditionally harvested.
+8. **Not added.** The same list names artichoke (one community; census, 1.2 ha), sunflower (lowland-crop decision open), white mulberry (USDA describes *Morus nigra*), plum (USDA names only 'Prunus spp.') and *ulupica* (no composition record).
+9. **Reading.** One new document was read in full, Churqui Fuentes et al. (2014); Beck et al. (2024) and the census were read again. No news page was used.
+
 ## Curation backlog
 
 In priority order:
@@ -1258,12 +1298,14 @@ In priority order:
 19. **Loche photograph.** Replace the butternut photograph if a freely licensed photograph of loche becomes available.
 20. ~~Rewrite the search test that blocked Brassicaceae crops.~~ Done in 0.30.0 with the maintainer's agreement (see the [curation record](#curation-of-cabbage-broccoli-and-radish), decision 1).
 21. ~~Bolivian sources from the Chácobo study.~~ Done in 0.35.1 with watermelon. The species list of Paniagua-Zambrana, Bussmann et al. (2017) also names watermelon as food in Beni (cassava, walusa, mango and onion were done in 0.34.7, carrot in 0.34.8). The article is in the PubMed Central open-access collection (PMC5634836).
-22. **Evidence for the Yungas and valleys.** Tamarind stays, by the maintainer's decision of 24 December 2026, although its only Bolivian sources are from the lowlands; carambola gained a Yungas source in 0.27.0. The Totora source was added to wheat in 0.34.6. Read the full text of Rüegg et al. (2025) to confirm ginger and turmeric in Alto Beni (rice gained a Yungas source, Totora, in 0.34.8).
+22. **Evidence for the Yungas and valleys.** Tamarind stays, by the maintainer's decision of 24 December 2026, although its only Bolivian sources are from the lowlands; carambola gained a Yungas source in 0.27.0. The Totora source was added to wheat in 0.34.6. Read the full text of Rüegg et al. (2025) to confirm ginger and turmeric in Alto Beni (turmeric gained a Yungas source, Beck et al., 2024, in 0.41.0; rice gained a Yungas source, Totora, in 0.34.8).
 23. ~~Read the USDA records of banana, plantain, lemon, peach and wheat.~~ Done in 0.24.0. Swiss chard was added in 0.27.0.
 24. ~~**Pear.** Find a second Bolivian source.~~ Done in 0.40.0 from the 2013 census. The first source lists it without a separating comma (see the [0.25.0 curation record](#curation-of-grapefruit-apple-pear-apricot-and-beetroot), decision 4). The producer guide at `www.guia.agrecolandes.org` was blocked in the curation environment.
 25. ~~Rewrite the oilseed search test, which blocked chia and sesame.~~ Done in 0.26.0 with the maintainer's approval.
 
 26. **Occurrence evidence after 0.35.0.** ~~Find sources for the crops that lost their only note.~~ Done in 0.35.1, 0.36.0 and 0.37.0. Seven more crops have no evidence of occurrence in Bolivia: sacha inchi, pepino dulce, giant granadilla, naranjilla, sanky, Andean blackberry and mountain papaya; purple maize, taro and huacatay were sourced in 0.40.0 (see the [0.35.0 curation record](#removal-of-news-pages-and-the-map-of-bolivia), decision 2). Results by department of the 2026 agricultural census would replace the country-only records.
+
+27. **Serranía del Iñao.** Churqui Fuentes et al. (2014) name the species of about 60 crops already in the dataset. Use the list to place aubergine, melon and pomegranate on the map, which now have only a country record, and consider artichoke.
 
 ## Candidates not added
 
@@ -1367,6 +1409,8 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Artichoke, asparagus, rye | USDA SR Legacy, FDC ID 169205, 168389, 168884 (not opened) | Site searches found nothing for any of the three (versions 0.32.0 and 0.33.0). |
 | Aubergine (eggplant), lentil, coriander | USDA SR Legacy, FDC ID 169228 and 172420; Peruvian tables, B 39 | Added in version 0.39.0; the 2013 agricultural census shows all three grown in Bolivia. |
 | Jackfruit (*Artocarpus heterophyllus*) | USDA SR Legacy, FDC ID 174687, 'Jackfruit, raw' | The record is usable. The only non-lowland source found names it in a general description of agroforestry (see the 0.40.0 curation record). |
+| Turnip, spearmint, loquat, cumin, rosemary | USDA SR Legacy | Added in version 0.41.0; the earlier reasons no longer apply. |
+| Artichoke (*Cynara scolymus*) | USDA SR Legacy, FDC ID 169205 (not read in full) | Now shown in one community of Chuquisaca (Churqui Fuentes et al., 2014, p. 187); held for a later run (version 0.41.0). |
 
 ## References
 
@@ -1380,6 +1424,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Carvajal-Larenas, F.E., Linnemann, A.R., Nout, M.J.R., Koziol, M. and van Boekel, M.A.J.S. (2016) 'Lupinus mutabilis: composition, uses, toxicology, and debittering', *Critical Reviews in Food Science and Nutrition*, 56(9), pp. 1454–1487. doi:10.1080/10408398.2013.772089
 - Choque Colque, V. (2026) 'Factores edafoclimáticos y fitoquímicos del maíz morado (Zea mays L.): revisión de su potencial productivo en Santa Cruz, Bolivia', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 13(1), pp. 100–116. doi:10.53287/vrfy2674xo35e.
 - Chumacero de Schawe, C., Durka, W., Tscharntke, T., Hensen, I. and Kessler, M. (2013) 'Gene flow and genetic diversity in cultivated and wild cacao (Theobroma cacao) in Bolivia', *American Journal of Botany*, 100(11), pp. 2271–2279. doi:10.3732/ajb.1300025
+- Churqui Fuentes, M., Lozano Ajata, R., Serrano, M. and Céspedes Llave, A.A. (2014) 'Evaluación de la agrobiodiversidad en los agroecosistemas del PN-ANMI Serranía del Iñao (Bolivia, Chuquisaca)', *Acta Nova*, 6(3), pp. 165–193. Available at: https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892014000100002 (Accessed: 25 December 2026).
 - Cocarico, S., Rivera, D., Beck, S., Rivera-Obón, D.J. and Obón, C. (2026) 'From tradition to nutrition: wild and cultivated Aymara food plants as sustainable resources in the Andean neotropics of Bolivia', *Frontiers in Nutrition*, 13, 1826362. doi:10.3389/fnut.2026.1826362.
 - Dini, A., Migliuolo, G., Rastrelli, L., Saturnino, P. and Schettino, O. (1994) 'Chemical composition of Lepidium meyenii', *Food Chemistry*, 49(4), pp. 347–349. doi:10.1016/0308-8146(94)90003-5
 - El-Mostafa, K., El Kharrassi, Y., Badreddine, A., Andreoletti, P., Vamecq, J., El Kebbaj, M., Latruffe, N., Lizard, G., Nasser, B. and Cherkaoui-Malki, M. (2014) 'Nopal cactus (Opuntia ficus-indica) as a source of bioactive compounds for nutrition, health and disease', *Molecules*, 19(9), pp. 14879–14901. doi:10.3390/molecules190914879
