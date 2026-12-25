@@ -2,6 +2,16 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.34.6] – 2026-12-25
+
+### Added
+
+- A food-safety note on cushuro: it can carry liver fluke larvae, and sun-drying may not remove the risk.
+
+### Changed
+
+- Cushuro, paico and loche squash gained a Bolivian source, and wheat a second one. No crop was added and no value changed. See the [curation record](docs/data-audit.md#sources-for-cushuro-paico-loche-squash-and-wheat).
+
 ## [0.34.5] – 2026-12-25
 
 ### Changed

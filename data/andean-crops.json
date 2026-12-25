@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.34.5",
+    "version": "0.34.6",
     "date": "2026-12-24",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -1457,6 +1457,86 @@
       "record_check": "crossref"
     },
     {
+      "id": "angles-2022",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Angles",
+          "given": "R."
+        },
+        {
+          "family": "Buchon",
+          "given": "P."
+        },
+        {
+          "family": "Valero",
+          "given": "M.A."
+        },
+        {
+          "family": "Bargues",
+          "given": "M.D."
+        },
+        {
+          "family": "Mas-Coma",
+          "given": "S."
+        }
+      ],
+      "year": 2022,
+      "title": "One Health Action against Human Fascioliasis in the Bolivian Altiplano: Food, Water, Housing, Behavioural Traditions, Social Aspects, and Livestock Management Linked to Disease Transmission and Infection Sources",
+      "container": "International Journal of Environmental Research and Public Health",
+      "volume": "19",
+      "issue": "3",
+      "pages": "1120",
+      "doi": "10.3390/ijerph19031120",
+      "record_check": "crossref"
+    },
+    {
+      "id": "salm-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Salm",
+          "given": "A."
+        },
+        {
+          "family": "Krishnan",
+          "given": "S.R."
+        },
+        {
+          "family": "Collu",
+          "given": "M."
+        },
+        {
+          "family": "Danton",
+          "given": "O."
+        },
+        {
+          "family": "Hamburger",
+          "given": "M."
+        },
+        {
+          "family": "Leonti",
+          "given": "M."
+        },
+        {
+          "family": "Almanza",
+          "given": "G."
+        },
+        {
+          "family": "Gertsch",
+          "given": "J."
+        }
+      ],
+      "year": 2021,
+      "title": "Phylobioactive hotspots in plant resources used to treat Chagas disease",
+      "container": "iScience",
+      "volume": "24",
+      "issue": "4",
+      "pages": "102310",
+      "doi": "10.1016/j.isci.2021.102310",
+      "record_check": "crossref"
+    },
+    {
       "id": "quiroga-2012",
       "type": "article",
       "authors": [
@@ -2905,6 +2985,14 @@
           "text": "One of the European introductions that complement the traditional crops of Aymara farming in Bolivia.",
           "refs": [
             "cocarico-2026"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown by farming families in the valleys and highlands of Totora, Cochabamba, Bolivia.",
+          "refs": [
+            "villarroel-2021"
           ],
           "checked": true
         }
@@ -13175,6 +13263,14 @@
             "saldana-2024"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The Chácobo of Beni, in the Bolivian lowlands, eat the fruit of this species; the source does not say that it is the loche type.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -13532,6 +13628,14 @@
           "text": "Dysphania ambrosioides is native to southern Mexico, Central America and South America, and is used as a herb, tea and food.",
           "refs": [
             "park-2012"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Cultivated in the Chiquitania, in the Bolivian lowlands, where the Chiquitano use its leaves and roots as a traditional remedy; the source does not describe it as a food.",
+          "refs": [
+            "salm-2021"
           ],
           "checked": true
         }
@@ -16566,6 +16670,22 @@
           "text": "Colonies from Aruntaya (Moquegua, Peru) were reported to contain, per 100 g, 28.2 g protein, 62.1 g carbohydrate, 0.7 g fat, 0.9 g fibre, 7.7 g ash, 377.8 mg calcium and 4.8 mg iron, with 0.2 g moisture, so the analysed material was essentially dry.",
           "refs": [
             "mendez-ancca-2023"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In the northern Bolivian Altiplano, where it is called llaytha, it is collected, sun-dried and eaten.",
+          "refs": [
+            "angles-2022"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Food safety: it can carry liver fluke (Fasciola hepatica) larvae from the water where it grows, and sun-drying may not remove the risk of infection.",
+          "refs": [
+            "angles-2022"
           ],
           "checked": true
         }
