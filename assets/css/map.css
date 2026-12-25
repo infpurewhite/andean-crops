@@ -75,7 +75,23 @@
 .map-shape--region.map-shape--grown,
 .map-shape--region.map-shape--wild,
 .map-shape--region.map-shape--use {
-  fill-opacity: 0.55;
+  fill-opacity: 0.22;
+}
+
+.map-shape--share-1 {
+  fill: #e3ece6;
+}
+
+.map-shape--share-2 {
+  fill: #b9d0c2;
+}
+
+.map-shape--share-3 {
+  fill: #84ab95;
+}
+
+.map-shape--share-4 {
+  fill: #4d7f66;
 }
 
 .map-label {
@@ -140,6 +156,26 @@
 
 .map-key--use {
   background: var(--c-terracotta);
+}
+
+.map-key--share-1 {
+  background: #e3ece6;
+}
+
+.map-key--share-2 {
+  background: #b9d0c2;
+}
+
+.map-key--share-3 {
+  background: #84ab95;
+}
+
+.map-key--share-4 {
+  background: #4d7f66;
+}
+
+.map-legend__title {
+  flex-basis: 100%;
 }
 
 .map-panel h2 {

@@ -58,8 +58,39 @@ export function ringsToPath(rings) {
     .join("");
 }
 
+/** Lower limits of the shading classes, as shares of the national area. */
+export const SHARE_CLASSES = Object.freeze([0, 0.05, 0.2, 0.5]);
+
 /**
- * Occurrences grouped by location, most precise location first.
+ * Shading class of a department's share of the national area.
+ *
+ * @param {number} share Share between 0 and 1.
+ * @returns {number} Class from 1 (smallest) to 4.
+ */
+export function shareClass(share) {
+  return SHARE_CLASSES.filter((limit) => share >= limit).length;
+}
+
+/**
+ * Add one "grown" occurrence per crop and department of the area statistics.
+ *
+ * @param {object} data Location data as stored.
+ * @returns {object} Copy whose occurrences include the statistics, each with
+ *   the area in hectares, the share of the national area and INE's crop name.
+ */
+export function withStatistics(data) {
+  const { source, crops } = data.statistics;
+  const added = crops.flatMap(({ crop, category, area_ha: areas }) => {
+    const total = Object.values(areas).reduce((sum, area) => sum + area, 0);
+    return Object.entries(areas).map(([location, area]) => ({
+      crop, location, evidence: "grown", source, category, area, share: area / total,
+    }));
+  });
+  return { ...data, occurrences: [...added, ...data.occurrences] };
+}
+
+/**
+ * Occurrences grouped by location, most precise location first; departments by area.
  *
  * @param {{locations: object[], occurrences: object[]}} data Location data.
  * @param {string|null} [cropId] Keep one crop only.
@@ -70,7 +101,9 @@ export function groupByLocation(data, cropId = null) {
   return data.locations
     .map((location) => ({ location, occurrences: kept.filter((o) => o.location === location.id) }))
     .filter((group) => group.occurrences.length > 0)
-    .sort((a, b) => LOCATION_KINDS.indexOf(a.location.kind) - LOCATION_KINDS.indexOf(b.location.kind));
+    .sort((a, b) =>
+      LOCATION_KINDS.indexOf(a.location.kind) - LOCATION_KINDS.indexOf(b.location.kind) ||
+      (cropId === null ? 0 : (b.occurrences[0].area ?? 0) - (a.occurrences[0].area ?? 0)));
 }
 
 /**
@@ -103,7 +136,7 @@ export function mappedCrops(data) {
 export function validateLocations(data, dataset) {
   const errors = [];
   const crops = new Set(dataset.crops.map((c) => c.id));
-  const sources = new Set(dataset.sources.map((s) => s.id));
+  const sources = new Set([...dataset.sources, ...data.sources].map((s) => s.id));
   const locations = new Set();
   const inside = ([lon, lat]) => lon >= BOUNDS[0] && lon <= BOUNDS[2] && lat >= BOUNDS[1] && lat <= BOUNDS[3];
   for (const location of data.locations) {
@@ -127,5 +160,15 @@ export function validateLocations(data, dataset) {
     if (seen.has(key)) errors.push(`${where}: duplicate`);
     seen.add(key);
   });
+  const departments = new Set(data.locations.filter((l) => l.kind === "department").map((l) => l.id));
+  if (!sources.has(data.statistics.source)) errors.push(`statistics: unknown source "${data.statistics.source}"`);
+  for (const { crop, area_ha: areas } of data.statistics.crops) {
+    const where = `statistics (${crop})`;
+    if (!crops.has(crop)) errors.push(`${where}: unknown crop`);
+    for (const [id, area] of Object.entries(areas)) {
+      if (!departments.has(id)) errors.push(`${where}: unknown department "${id}"`);
+      if (!(area > 0)) errors.push(`${where}: area in "${id}" must be positive`);
+    }
+  }
   return errors;
 }

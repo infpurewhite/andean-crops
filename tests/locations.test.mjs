@@ -2,7 +2,8 @@ import { describe, it } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
-  MAP_SIZE, groupByLocation, mappedCrops, project, ringsToPath, strongestEvidence, validateLocations,
+  MAP_SIZE, groupByLocation, mappedCrops, project, ringsToPath, shareClass, strongestEvidence,
+  validateLocations, withStatistics,
 } from "../assets/js/locations.js";
 import { loadDataset } from "./helpers.mjs";
 
@@ -39,6 +40,34 @@ describe("crop locations data", () => {
     const errors = validateLocations(data, loadDataset()).join("\n");
     assert.match(errors, /duplicate/);
     assert.match(errors, /outside the map/);
+  });
+});
+
+describe("area statistics", () => {
+  it("become occurrences whose shares add up to one per crop", () => {
+    const data = withStatistics(load());
+    for (const { crop } of data.statistics.crops) {
+      const shares = data.occurrences.filter((o) => o.crop === crop && o.area).map((o) => o.share);
+      assert.ok(Math.abs(shares.reduce((a, b) => a + b, 0) - 1) < 1e-9, crop);
+    }
+    assert.equal(mappedCrops(data).size, 96);
+  });
+
+  it("sorts departments by area for one crop", () => {
+    const first = groupByLocation(withStatistics(load()), "soybean").find((g) => g.location.kind === "department");
+    assert.equal(first.location.id, "santa-cruz");
+  });
+
+  it("assigns shading classes at their limits", () => {
+    assert.deepEqual([0.01, 0.05, 0.2, 0.5, 1].map(shareClass), [1, 2, 3, 4, 4]);
+  });
+
+  it("rejects an unknown department or an area that is not positive", () => {
+    const data = load();
+    data.statistics.crops[0].area_ha = { missing: 0 };
+    const errors = validateLocations(data, loadDataset()).join("\n");
+    assert.match(errors, /unknown department/);
+    assert.match(errors, /must be positive/);
   });
 });
 

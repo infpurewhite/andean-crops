@@ -6,7 +6,7 @@ All notable changes are documented here. The format follows [Keep a Changelog](h
 
 ### Added
 
-- A map of Bolivia (`map.html`), opened from the explorer in a new tab, in English and Spanish. It places 86 crops at the locations named by cited sources (`data/crop-locations.json`).
+- A map of Bolivia (`map.html`), opened from the explorer in a new tab, in English and Spanish. It places 96 crops at the locations named by cited sources and shades departments by their share of the cultivated area in 2024–2025 for 56 crops (Instituto Nacional de Estadística, preliminary figures).
 
 ### Removed
 

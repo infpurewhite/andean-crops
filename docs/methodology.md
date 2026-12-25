@@ -225,7 +225,7 @@ A crop is listed with `composition.status: "pending"` when no documented source 
 
 ### 6.5 Map of Bolivia
 
-`data/crop-locations.json` holds one record per crop, location and source, with the page where one is known. Each record states the kind of evidence: `grown` (the source describes cultivation or production), `wild` (wild or gathered) or `use` (eaten or used; the growing place is not stated). A location is a `place`, a `region` or a whole `department`, at the precision of the source. Regions are schematic ovals, because the sources give no boundaries. The map shows documented occurrence, not area or yield, and absence from it is not evidence of absence. `npm run validate` checks every record against the dataset.
+`data/crop-locations.json` holds one record per crop, location and source, with the page where one is known. Each record states the kind of evidence: `grown` (the source describes cultivation or production), `wild` (wild or gathered) or `use` (eaten or used; the growing place is not stated). A location is a `place`, a `region` or a whole `department`, at the precision of the source. Regions are schematic ovals, because the sources give no boundaries. `statistics` holds the cultivated area by department for the 2024–2025 season (Instituto Nacional de Estadística, 2025; preliminary), rounded to 0.1 ha; departments are shaded by their share of the sum. The figures before 2013 were adjusted by the source and are not used. The occurrence records show presence, not area or yield, and absence from it is not evidence of absence. `npm run validate` checks every record against the dataset.
 
 ### 6.6 Photographs
 

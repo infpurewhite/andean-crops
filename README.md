@@ -13,7 +13,7 @@ The project follows food-composition conventions (FAO/INFOODS component identifi
 - **Runs quality checks per crop**: energy recalculated from macronutrients, the sum of proximates, and logical bounds.
 - **Cites its evidence.** Statements on bioactive compounds and antinutrients carry Harvard citations linked to a reference list with DOIs. Statements not yet checked against the source are marked.
 - **Supports search, filters (crop group, region and source status), sorting, card and table views, and shareable URLs.** The region filter separates Andean crops from Amazonian foods. Search ignores diacritics, so "canihua" finds Cañihua.
-- **Maps the evidence of occurrence in Bolivia** on a separate page (`map.html`): 86 crops at the places, regions or departments that a cited source names. The map shows where a crop is recorded, not how much is grown.
+- **Maps the evidence of occurrence in Bolivia** on a separate page (`map.html`): 96 crops at the places, regions or departments that a cited source names, with the cultivated area by department (Instituto Nacional de Estadística, 2024–2025) for 56 of them.
 - **Works in English and Spanish, one language at a time.** The EN/ES switch (or `?lang=es` in the URL) gives a complete Spanish version: interface, crop names, notes, methods, flags, food descriptions and photo descriptions. Each version shows only its own language, apart from names that are cited as published (titles of works, authors, file names) and local crop names, which are labelled as such. The choice is remembered.
 
 ## Data status (version 0.35.0)
@@ -144,7 +144,7 @@ Courgette was added from USDA SR Legacy under the 0.14.0 scope decision, and maj
 
 ### Map of Bolivia and removal of news pages (version 0.35.0)
 
-Fifteen news pages of Fundación AGRECOL Andes, cited only to show that a crop occurs in Bolivia, were removed with the 38 notes that relied on them. No composition value used them. A map page was added, drawn from the remaining sources ([data audit](docs/data-audit.md#removal-of-news-pages-and-the-map-of-bolivia)).
+Fifteen news pages of Fundación AGRECOL Andes, cited only to show that a crop occurs in Bolivia, were removed with the 38 notes that relied on them. No composition value used them. A map page was added, drawn from the remaining sources and the official area statistics ([data audit](docs/data-audit.md#removal-of-news-pages-and-the-map-of-bolivia)).
 
 ## Quick start
 
@@ -206,7 +206,7 @@ assets/js/
 assets/img/crops/              Product photographs (WebP, Wikimedia Commons; see credits)
 data/
   andean-crops.json            Canonical dataset (metadata, components, sources, crops), curated in English
-  crop-locations.json          Department outlines, places and one record per crop, place and source
+  crop-locations.json          Department outlines, places, occurrence records and area statistics
   translations/es.json         Spanish translations of the dataset text shown on the page
   andean-crops.schema.json     JSON Schema (draft 2020-12)
   derived/andean-crops-long.csv  Generated long-format table (one row per crop × component)

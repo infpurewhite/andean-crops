@@ -7,9 +7,11 @@
 import { LANGUAGE_STORAGE_KEY } from "./app.js";
 import { inTextCitation, referenceSegments, sortReferences, yearLabels } from "./citations.js";
 import { h } from "./dom.js";
+import { formatNumber } from "./nutrition.js";
 import { createTranslator, isLanguage, localeFor, resolveLanguage } from "./i18n.js";
 import {
-  EVIDENCE, MAP_SIZE, groupByLocation, mappedCrops, project, projectRadius, ringsToPath, strongestEvidence,
+  EVIDENCE, MAP_SIZE, SHARE_CLASSES, groupByLocation, mappedCrops, project, projectRadius, ringsToPath, shareClass,
+  strongestEvidence, withStatistics,
 } from "./locations.js";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
@@ -38,15 +40,16 @@ function stored() {
 }
 
 class CropMap {
-  constructor(dataset, data, language) {
+  constructor(dataset, stored, language) {
+    const data = withStatistics(stored);
     this.data = data;
     this.crops = new Map(dataset.crops.map((crop) => [crop.id, crop]));
     this.locations = new Map(data.locations.map((location) => [location.id, location]));
     this.mapped = mappedCrops(data);
     const cited = new Set(data.occurrences.map((o) => o.source));
-    this.sources = new Map(dataset.sources.filter((s) => cited.has(s.id)).map((s) => [s.id, s]));
+    this.sources = new Map([...dataset.sources, ...data.sources].filter((s) => cited.has(s.id)).map((s) => [s.id, s]));
     // Label years from the whole dataset, so that "2017a" means the same on both pages.
-    this.allSources = dataset.sources;
+    this.allSources = [...dataset.sources, ...data.sources];
     const params = new URLSearchParams(window.location.search);
     this.crop = this.crops.has(params.get("crop")) ? params.get("crop") : null;
     this.location = null;
@@ -177,7 +180,9 @@ class CropMap {
       } else node = svg("circle", { cx, cy, r: 7 });
     }
     const classes = ["map-shape", `map-shape--${location.kind}`];
-    if (this.crop && occurrences) classes.push(`map-shape--${strongestEvidence(occurrences)}`);
+    const share = occurrences?.[0].share;
+    if (this.crop && share) classes.push(`map-shape--share-${shareClass(share)}`);
+    else if (this.crop && occurrences) classes.push(`map-shape--${strongestEvidence(occurrences)}`);
     if (location.id === this.location) classes.push("map-shape--selected");
     node.setAttribute("class", classes.join(" "));
     if (!occurrences) return node;
@@ -185,7 +190,7 @@ class CropMap {
     const count = new Set(occurrences.map((o) => o.crop)).size;
     const name = this.placeName(location);
     const label = this.crop
-      ? `${name}: ${this.t(`map.evidence.${strongestEvidence(occurrences)}`)}`
+      ? `${name}: ${this.evidenceText(occurrences.find((o) => o.evidence === strongestEvidence(occurrences)))}`
       : this.t(count === 1 ? "map.countOne" : "map.count", { place: name, count });
     const open = () => {
       this.select({ location: location.id });
@@ -204,12 +209,35 @@ class CropMap {
     return node;
   }
 
+  /** Kind of evidence, or the cultivated area where statistics give one. */
+  evidenceText({ evidence, area, share }) {
+    if (area === undefined) return this.t(`map.evidence.${evidence}`);
+    return this.t("map.area", {
+      area: formatNumber(area, area < 10 ? 1 : 0, this.locale),
+      share: share < 0.01 ? `<${formatNumber(1, 0, this.locale)}` : formatNumber(share * 100, 0, this.locale),
+    });
+  }
+
   renderLegend() {
     const item = (modifier, key) =>
       h("li", {}, h("span", { class: `map-key map-key--${modifier}`, "aria-hidden": "true" }), this.t(key));
     const kinds = [item("place", "map.key.place"), item("region", "map.key.region"), item("department", "map.key.department")];
     const evidence = this.crop ? EVIDENCE.map((kind) => item(kind, `map.evidence.${kind}`)) : [];
-    byId("map-legend").replaceChildren(...kinds, ...evidence);
+    const hasArea = this.crop && this.data.occurrences.some((o) => o.crop === this.crop && o.area);
+    const percent = (limit) => `${limit * 100} %`;
+    const shares = hasArea
+      ? SHARE_CLASSES.map((limit, i) => {
+          const next = SHARE_CLASSES[i + 1];
+          const range = next ? `${percent(limit)}–${percent(next)}` : `≥${percent(limit)}`;
+          return h("li", {}, h("span", { class: `map-key map-key--share-${i + 1}`, "aria-hidden": "true" }), range);
+        })
+      : [];
+    byId("map-legend").replaceChildren(
+      ...kinds,
+      ...evidence,
+      ...(hasArea ? [h("li", { class: "map-legend__title" }, this.t("map.shareTitle"))] : []),
+      ...shares,
+    );
   }
 
   renderPanel() {
@@ -230,14 +258,18 @@ class CropMap {
   cropPanel() {
     const groups = groupByLocation(this.data, this.crop);
     const heading = h("h2", {}, this.cropName(this.crop));
+    const category = this.data.occurrences.find((o) => o.crop === this.crop && o.category)?.category;
+    const combined = category?.includes("/")
+      ? h("p", { class: "map-muted" }, this.t("map.category", { category }))
+      : null;
     if (groups.length === 0) return [heading, h("p", {}, this.t("map.none")), this.resetButton()];
     const items = groups.map(({ location, occurrences }) =>
       h("li", {},
         this.placeButton(location),
         location.position === "approximate" ? h("span", { class: "map-muted" }, ` ${this.t("map.approximate")}`) : null,
-        h("ul", {}, occurrences.map((o) => h("li", {}, this.t(`map.evidence.${o.evidence}`), this.citation(o)))),
+        h("ul", {}, occurrences.map((o) => h("li", {}, this.evidenceText(o), this.citation(o)))),
       ));
-    return [heading, h("ul", { class: "map-list" }, items), this.resetButton()];
+    return [heading, combined, h("ul", { class: "map-list" }, items), this.resetButton()].filter(Boolean);
   }
 
   locationPanel() {
@@ -250,7 +282,7 @@ class CropMap {
       h("ul", { class: "map-list" }, ids.map((id) =>
         h("li", {}, this.cropButton(id),
           h("ul", {}, group.occurrences.filter((o) => o.crop === id)
-            .map((o) => h("li", {}, this.t(`map.evidence.${o.evidence}`), this.citation(o))))))),
+            .map((o) => h("li", {}, this.evidenceText(o), this.citation(o))))))),
       this.resetButton(),
     ];
   }
