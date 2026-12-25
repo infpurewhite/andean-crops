@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.35.1] – 2026-12-25
+
+### Changed
+
+- Swiss chard, spinach and watermelon regained a Bolivian source, this time from peer-reviewed articles. Swiss chard is now on the map, which places 97 crops. No crop was added and no value changed. See the [curation record](docs/data-audit.md#peer-reviewed-evidence-for-chard-spinach-and-watermelon).
+
 ## [0.35.0] – 2026-12-25
 
 ### Added
