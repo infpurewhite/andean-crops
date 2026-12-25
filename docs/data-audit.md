@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, thirty-eight curation records and one scope decision:
+This document records two audits, thirty-nine curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -44,8 +44,9 @@ This document records two audits, thirty-eight curation records and one scope de
 40. [Peer-reviewed evidence for chard, spinach and watermelon](#peer-reviewed-evidence-for-chard-spinach-and-watermelon) (25 December 2026), added in version 0.35.1.
 41. [Achachairú values, Bolivian names and new evidence](#achachairú-values-bolivian-names-and-new-evidence) (25 December 2026), added in version 0.36.0.
 42. [Census and trial evidence for fourteen crops](#census-and-trial-evidence-for-fourteen-crops) (25 December 2026), added in version 0.37.0.
+43. [Asaí values from the original study](#asaí-values-from-the-original-study) (25 December 2026), added in version 0.38.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all forty-two.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all forty-three.
 
 ## Audit of the version 0.1 dataset
 
@@ -1137,6 +1138,37 @@ Areas are for the winter 2012 and summer 2012–2013 seasons (Instituto Nacional
 6. **DOIs.** The DOIs printed for Mamani Álvarez and Bonifacio Flores (2020) and Hilaquita Ticona (2017) are not registered in Crossref, so the journal pages are cited. The kale article was printed again in *Apthapi* 4(1), pp. 935–946; the first version is cited.
 7. **Reading.** All five sources were opened in full text and the cited passages read. The census was read in the copy held by CEDLA. The positions of Chañurani and Cota Cota are approximate.
 
+## Asaí values from the original study
+
+**Date:** 25 December 2026
+**Scope:** composition values for the last pending crop, in version 0.38.0, at the maintainer's request.
+
+### Sources
+
+| Source | Read | Use |
+|---|---|---|
+| Yuyama et al. (2011), *Acta Amazonica* 41(4), 545–552, doi:10.1590/s0044-59672011000400011 | Full text, from the publisher (INPA) | Source of all values |
+| Rocha et al. (2025), *Plants* 14(15), 2439, doi:10.3390/plants14152439 | Full text | Led to the study; its averages were not used |
+
+### Decisions
+
+1. **Mean recalculated.** Table 3 gives 11 sites and their mean. The methods state that the fruit from Ilha das Onças (Pará) is *Euterpe oleracea*. That site was left out, and the mean of the other ten was calculated here.
+
+| Per 100 g of juice | Ten *E. precatoria* sites (used) | Range of the ten | Published mean, 11 sites |
+|---|---|---|---|
+| Energy (kcal) | 49 | 22–91 | 49 |
+| Water (g) | 87.76 | 82.4–94.1 | 87.9 |
+| Protein (g) | 0.82 | 0.59–1.03 | 0.82 |
+| Fat (g) | 4.79 | 1.83–9.74 | 4.80 |
+| Fibre (g) | 5.80 | 2.62–7.80 | 5.5 |
+| Ash (g) | 0.31 | 0.23–0.46 | 0.30 |
+
+2. **Minerals.** Table 4 has no row for Tabatinga, so calcium (27.1 mg), iron (0.79 mg) and zinc (283.8 µg, entered as 0.28 mg) are means of nine sites.
+3. **Carbohydrate.** 100 − 87.76 − 0.82 − 4.79 − 0.31 = 6.32 g, fibre included. The study's own components (0.69 g of carbohydrate and 5.80 g of fibre) add up to 6.49 g.
+4. **Checks.** At each site the components add up to between 99.7 and 100.4 g, and the energy equals the sum of protein, fat and carbohydrate without fibre (4, 9 and 4 kcal per g) to within 1 kcal. The study counts no energy from fibre, so the energy check flags the record for review, as it does for several Peruvian records.
+5. **Food.** The juice was extracted with 40 % water added, and the card says so. The fruit was collected in Brazil; no Bolivian analysis was found.
+6. **Why the review was not used.** Rocha et al. print zinc in mg instead of µg and a mean fibre content (7.39 %) outside its own range (7.1–7.15 %), and they combine studies whose components do not belong together. Their averages also keep the *E. oleracea* site.
+
 ## Curation backlog
 
 In priority order:
@@ -1154,7 +1186,7 @@ In priority order:
 10. ~~Enter cushuro and sacha inchi values from the full texts of the two studies.~~ Superseded in 0.6.0 by the Peruvian tables. **Check the cushuro iron value:** the tables give 83.6 mg/100 g for the dehydrated alga, Méndez-Ancca et al. (2023) 4.76 mg/100 g.
 11. ~~Add photographs for the five crops added in 0.4.0.~~ Done in 0.11.0 for these and the six crops added later without one (see the [curation record](#curation-of-photographs-for-eleven-crops)). Earlier note: Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment. Passion fruit, added in 0.8.0, and the five foods added in 0.9.0 also have no photographs.
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
-13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Fill asaí from a documented source (achachairú was filled in 0.36.0).
+13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Achachairú and asaí, which neither table holds, were filled from published analyses in 0.36.0 and 0.38.0.
 14. **Sources for occurrence in Bolivia** of soursop, huacatay, mountain papaya, taro, chickpea and giant granadilla (paico was sourced in 0.34.6 as a cultivated remedy, not as a food; strawberry was sourced in 0.34.5, and garlic and fig-leaf gourd in 0.34.4; majo, peach palm, caimito, huito and cashew apple were sourced in 0.34.0, lettuce in 0.33.0, and carrot, barley, fig and quince in 0.32.0; cassava, pineapple, pea, zapallo and walusa were sourced in 0.31.0). The asaí note was checked against the full text of Paniagua-Zambrana, Bussmann and Macía (2017) in 0.34.7.
 15. **Caimito niacin (C 8).** The page, rechecked in 0.15.0, prints 24.00 mg, which is implausible for a fresh fruit (see the 0.9.0 curation record, decision 4, and the [vitamin curation record](#curation-of-vitamin-a-thiamine-riboflavin-and-niacin), decision 3). Ask the Instituto Nacional de Salud whether it is a misprint.
 16. **Scope of introduced crops: closed.** On 24 December 2026 the maintainer confirmed that the scheduled runs keep adding non-native crops, as read in the [0.14.0 curation record](#curation-of-broad-bean-mandarin-sweet-orange-avocado-and-papaya), decision 1. The scheduled run's instructions already say so. The curation records above that call the decision unconfirmed were written before this date.
