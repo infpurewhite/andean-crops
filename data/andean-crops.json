@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.34.1",
+    "version": "0.34.2",
     "date": "2026-12-24",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -1703,6 +1703,21 @@
       "title": "Se realizó con éxito 5ta. Feria de la Agricultura Urbana y Periurbana en Cochabamba",
       "publisher": "Fundación AGRECOL Andes",
       "url": "https://www.agrecolandes.org/se-realizo-con-exito-5ta-feria-de-la-agricultura-urbana-y-periurbana-en-cochabamba/",
+      "record_check": "indexed-record",
+      "language": "es"
+    },
+    {
+      "id": "agrecol-2022-museo",
+      "type": "report",
+      "authors": [
+        {
+          "literal": "Fundación AGRECOL Andes"
+        }
+      ],
+      "year": 2022,
+      "title": "Consumidores de BOLSALUDABLE visitan museo del maíz y degustan productos",
+      "publisher": "Fundación AGRECOL Andes",
+      "url": "https://www.agrecolandes.org/consumidores-de-bolsaludable-visitan-museo-del-maiz-y-degustan-productos/",
       "record_check": "indexed-record",
       "language": "es"
     },
@@ -4715,7 +4730,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Grown in the Yungas of Bolivia (source, p. 130).",
+          "refs": [
+            "agrecol-2018"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/common-bean.webp",
@@ -4920,7 +4944,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Grown by farmers in the Chapare, Cochabamba, Bolivia (source, p. 129).",
+          "refs": [
+            "agrecol-2018"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/peanut.webp",
@@ -6405,7 +6438,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Served as a drink, under the names capulli and uchuba, at a tasting of organic produce in Cochabamba, Bolivia, in 2022.",
+          "refs": [
+            "agrecol-2022-museo"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [
         {
           "code": "proxy-match",
@@ -6849,7 +6891,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Red and yellow tree tomatoes were served as drinks at a tasting of organic produce in Cochabamba, Bolivia, in 2022.",
+          "refs": [
+            "agrecol-2022-museo"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/tree-tomato.webp",
@@ -8389,7 +8440,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Maracuyá is grown by farmers in the Chapare, Cochabamba, Bolivia; the source does not say which form (p. 129).",
+          "refs": [
+            "agrecol-2018"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/passion-fruit.webp",

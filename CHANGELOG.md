@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.34.2] – 2026-12-25
+
+### Changed
+
+- Peanut, passion fruit, common bean, tree tomato and cape gooseberry gained a Bolivian source. No crop was added and no value changed. See the [curation record](docs/data-audit.md#sources-for-five-more-native-crops).
+
 ## [0.34.1] – 2026-12-25
 
 ### Changed
