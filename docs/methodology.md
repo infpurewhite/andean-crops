@@ -1,10 +1,10 @@
 # Methodology
 
-This document specifies how the dataset is structured, how values are expressed and checked, and what the verification levels mean. It applies to dataset version 0.35.1.
+This document specifies how the dataset is structured, how values are expressed and checked, and what the verification levels mean. It applies to dataset version 0.36.0.
 
 ## 1. Scope and unit of observation
 
-The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.35.1 covers 128 crops in eight crop groups and two natural regions. 126 crops have composition values, 81 from the Peruvian national food composition tables and 45 from USDA SR Legacy (Section 6.1); two are pending (Section 6.4).
+The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.36.0 covers 128 crops in eight crop groups and two natural regions. 127 crops have composition values, 81 from the Peruvian national food composition tables, 45 from USDA SR Legacy and one from a published analysis (Section 6.1); one is pending (Section 6.4).
 
 The scope is crops of the Andes and, since version 0.7.0, Amazonian foods eaten in Bolivia. Each record states its natural region (`andes` or `amazonia`). Camu-camu and sacha inchi, added in version 0.4.0, are Amazonian crops and are listed under `amazonia`; prickly pear was domesticated in Mexico, and cushuro is a cyanobacterium collected from the wild (see the [data audit](data-audit.md#audit-of-the-pull-request-2-dataset)). The eight Amazonian foods added in version 0.7.0 are described in the [data audit](data-audit.md#curation-of-amazonian-foods-eaten-in-bolivia). Passion fruit, added in version 0.8.0 at the maintainer's request, is listed under `amazonia` as a lowland fruit; no source on its use in Bolivia is cited yet (see the [data audit](data-audit.md#curation-of-passion-fruit)). Version 0.9.0 added sweet potato, listed under `andes`, and soursop, pineapple, caimito and huito, listed under `amazonia` as lowland fruits; no source on the use of these four in Bolivia is cited yet (see the [data audit](data-audit.md#curation-of-sweet-potato-soursop-pineapple-caimito-and-huito)). Version 0.10.0 added guava and cashew apple, listed under `amazonia` as lowland fruits, also without a cited source on their use in Bolivia (see the [data audit](data-audit.md#curation-of-guava-and-cashew-apple)).
 
@@ -202,6 +202,8 @@ In version 0.33.0, oregano (FDC ID 171328) was entered in the same way on 25 Dec
 
 In version 0.34.0, courgette (FDC ID 169291) was entered in the same way on 25 December 2026. The detail record, the search endpoint and SR28 agree, the cherimoya control again equals the existing record, and the proximate sum is 100.01 g.
 
+In version 0.36.0, achachairú was entered from a published analysis, because neither the Peruvian tables nor USDA SR Legacy holds it. The values are those of Pimentel (2012), as quoted by Virgolin et al. (2017), and are `corroborated`. Total carbohydrate is not quoted; it was calculated by difference, which is this dataset's definition of the component. See the [data audit](data-audit.md#achachairú-values-bolivian-names-and-new-evidence).
+
 In version 0.4.0 the nine USDA-derived records were compared value by value with the primary records retrieved from the FoodData Central API on 28 November 2026, and all their values are `verified`. All 66 values that version 0.3.0 had `corroborated` against secondary copies agreed with the primary records; five had been stored rounded (common-bean protein and fat; cherimoya water, protein and total carbohydrate) and are now given at source precision. The same records supplied 30 further values: zinc and vitamin C, and the water, ash, fat, fibre, calcium and iron values that version 0.3.0 had left out because secondary copies disagreed or did not report them. Components missing from a primary record (vitamin C for quinoa; fibre and zinc for groundcherries) are left empty. Where the source records zero vitamin C without analytical data, or assumes zero, the value carries a note saying so.
 
 In version 0.3.0, before the API could be used, values were `corroborated` against secondary copies of the records found by web search (13 November 2026).
@@ -221,7 +223,7 @@ In version 0.3.0, before the API could be used, values were `corroborated` again
 
 ### 6.4 Pending composition
 
-A crop is listed with `composition.status: "pending"` when no documented source could be accessed. Two crops are pending in version 0.35.1: asaí (*Euterpe precatoria*) and achachairú (*Garcinia humilis*). A pending crop's card shows the crop, its food state and a photograph, but no values. Validation rejects pending records that carry values. No value is ever estimated, copied from a product label or taken from memory to fill a gap.
+A crop is listed with `composition.status: "pending"` when no documented source could be accessed. One crop is pending in version 0.36.0: asaí (*Euterpe precatoria*). A pending crop's card shows the crop, its food state and a photograph, but no values. Validation rejects pending records that carry values. No value is ever estimated, copied from a product label or taken from memory to fill a gap.
 
 ### 6.5 Map of Bolivia
 
