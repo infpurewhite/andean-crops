@@ -1895,6 +1895,14 @@
             "cocarico-2026"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in the highlands of Totora, Cochabamba, Bolivia (source, p. 14).",
+          "refs": [
+            "villarroel-2021"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -2872,6 +2880,14 @@
             "cocarico-2026"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in the highlands of Totora, Cochabamba, Bolivia (source, p. 14).",
+          "refs": [
+            "villarroel-2021"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -2982,6 +2998,14 @@
           "text": "The staple food of the Chácobo people of Beni, in the Bolivian Amazon, where it has moved cassava and maize to a secondary role.",
           "refs": [
             "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "One of the main crops of the Yungas of Totora, Cochabamba, Bolivia (source, p. 14).",
+          "refs": [
+            "villarroel-2021"
           ],
           "checked": true
         }
@@ -3452,7 +3476,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Grown in the highlands of Totora, Cochabamba, Bolivia (source, p. 14).",
+          "refs": [
+            "villarroel-2021"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/ulluco.webp",
@@ -13910,7 +13943,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the root.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/carrot.webp",

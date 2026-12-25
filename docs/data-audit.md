@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, thirty-four curation records and one scope decision:
+This document records two audits, thirty-six curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -39,9 +39,10 @@ This document records two audits, thirty-four curation records and one scope dec
 35. [Sources for purple maize, kiwicha, strawberry, mandarin and elderberry](#sources-for-purple-maize-kiwicha-strawberry-mandarin-and-elderberry) (25 December 2026), added in version 0.34.5.
 36. [Sources for cushuro, paico, loche squash and wheat](#sources-for-cushuro-paico-loche-squash-and-wheat) (25 December 2026), added in version 0.34.6.
 37. [Lowland evidence for four crops and the asaí note](#lowland-evidence-for-four-crops-and-the-asaí-note) (25 December 2026), added in version 0.34.7.
-38. [Removal of news pages and the map of Bolivia](#removal-of-news-pages-and-the-map-of-bolivia) (25 December 2026), added in version 0.35.0.
+38. [Totora evidence for four crops](#totora-evidence-for-four-crops) (25 December 2026), added in version 0.34.8.
+39. [Removal of news pages and the map of Bolivia](#removal-of-news-pages-and-the-map-of-bolivia) (25 December 2026), added in version 0.35.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all thirty-seven.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all thirty-nine.
 
 ## Audit of the version 0.1 dataset
 
@@ -681,6 +682,7 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 | [Lazos de bienestar con consumidores](https://www.agrecolandes.org/seguimos-fortaleciendo-nuestros-lazos-de-bienestar-con-consumidores-de-bolsaludable/) (2023); [1ra. Feria de productores agroforestales, Vinto](https://www.agrecolandes.org/1ra-feria-de-productores-agroforestales-generando-oportunidades-para-familias-de-agricultores-rurales/) (2022) | One passage of each read | Strawberry in Ucuchi and processed purple maize in Vinto; stronger sources used |
 | Site searches for *frutilla*, *mandarina*, *maíz morado*, *amaranto*, *pallar*, *guanábana*, *muña* and *naranjilla* | – | Strawberry, purple maize and amaranth in the articles listed in this table; *muña* without a species; nothing on the others |
 | Site searches for *quirquiña*, *paico*, *papaya de monte*, *feria de semillas*, *Chapare frutas* and *Yungas* | – | No new evidence for a crop |
+| Site searches for *culantro*, *ñame*, *porongo* and *poroto* | – | Nothing found |
 
 ## Curation of chia and sesame
 
@@ -1006,6 +1008,22 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 1. **Asaí.** The earlier note only said that the palm's use had been studied, and was marked as unchecked. The article's results on food use were read; the note now states the use and is marked as checked. The Chácobo also eat the palm heart, a different part, which is not mentioned in the record.
 2. **No new crop.** The Chácobo list names other native fruits, among them *Pouteria macrophylla*, *Garcinia madruno*, *Hancornia speciosa* and *Theobroma speciosum*. A search of the Peruvian tables found no row that could be assigned to them.
 
+## Totora evidence for four crops
+
+**Date:** 25 December 2026
+**Scope:** another Bolivian source for five existing records in version 0.34.8. No crop was added and no composition value changed.
+
+| Crop | Source | What it shows |
+|---|---|---|
+| Rice | Villarroel and Plata (2021, p. 14) | Among the main crops of the Yungas of Totora, Cochabamba |
+| Ulluco (*papalisa*), oats, quinoa | Same page | Grown in the highlands of Totora |
+| Carrot | Paniagua-Zambrana, Bussmann et al. (2017), species list | *Daucus carota*: root eaten by the Chácobo of Beni |
+
+### Decisions
+
+1. **Rice.** Its only earlier source was from the lowlands. This one places it in the Yungas, as the scope decision of version 0.14.0 requires.
+2. **Plantain and citrus left out.** The same page names *plátano* and *cítricos* in the Yungas, but the first can mean banana or plantain and the second names no species.
+
 ## Removal of news pages and the map of Bolivia
 
 **Date:** 25 December 2026
@@ -1014,7 +1032,7 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 ### Decisions
 
 1. **Removal.** At the maintainer's request, 15 news pages of Fundación AGRECOL Andes were removed (2019a, 2019b, 2020a, 2020b, 2022a–d, 2023a, 2023b, 2024, 2025a, 2025b, 2026a and 2026b). They were cited only in context notes on occurrence, never for a composition value. Earlier curation records in this document still name them, as a history of past decisions.
-2. **Effect.** Thirty records now have no note. Fifteen of them have a location on the map, all with an official cultivated area. The other 15 have no cited evidence of occurrence in Bolivia: cape gooseberry, tree tomato, sweet granadilla, banana passionfruit, pomegranate, melon, bell pepper, caigua, courgette, leek, Swiss chard, spinach, broccoli, kale and rocket. Most are introduced crops, whose inclusion rests on their importance in Bolivia (methodology, Section 1).
+2. **Effect.** Thirty records lost their only note; ulluco and carrot regained one from version 0.34.8. Fifteen of the thirty have a location on the map, all with an official cultivated area. The other 15 have no cited evidence of occurrence in Bolivia: cape gooseberry, tree tomato, sweet granadilla, banana passionfruit, pomegranate, melon, bell pepper, caigua, courgette, leek, Swiss chard, spinach, broccoli, kale and rocket. Most are introduced crops, whose inclusion rests on their importance in Bolivia (methodology, Section 1).
 3. **Retained.** Reports and articles were kept: Piepenstock and Céspedes S. (2018), Alem et al. (2018), Alem (2022), GreenMarked (2022), and Villarroel and Plata (2021).
 4. **Map sources.** Pages 40, 92, 96, 100, 102, 105, 111, 112, 120, 129–131, and 138 of Piepenstock and Céspedes S. (2018) were read for this version. Other locations come from the notes already checked. The site of the trial of Rüegg et al. (2025), Sara Ana in Alto Beni, was taken from a search summary, not from the full text.
 5. **Readings.** *Plátano* was not mapped, because it can mean banana or plantain; *chonta* and *lima* were not mapped, because the species is unclear. *Frejol* and *frijol* are read as common bean, *amaranto* as kiwicha and *toronja* as grapefruit; the source names no species. Page 105 prints 'higo pera' without a comma and is read as fig and pear. The table on p. 40 lists certified peanut producers in Oruro; this was left out, because peanut is not a highland crop and the entry may be an error.
@@ -1046,8 +1064,8 @@ In priority order:
 18. ~~Read zapallo and walusa from the FoodData Central detail endpoint.~~ Done in 0.24.0: zapallo is unchanged; two walusa values regained their fourth significant figure.
 19. **Loche photograph.** Replace the butternut photograph if a freely licensed photograph of loche becomes available.
 20. ~~Rewrite the search test that blocked Brassicaceae crops.~~ Done in 0.30.0 with the maintainer's agreement (see the [curation record](#curation-of-cabbage-broccoli-and-radish), decision 1).
-21. **Bolivian sources from the Chácobo study.** The species list of Paniagua-Zambrana, Bussmann et al. (2017) also names carrot and watermelon as food in Beni (cassava, walusa, mango and onion were done in 0.34.7). Add context notes to these records after reading each entry; this closes part of item 14. The article is in the PubMed Central open-access collection (PMC5634836).
-22. **Evidence for the Yungas and valleys.** Tamarind stays, by the maintainer's decision of 24 December 2026, although its only Bolivian sources are from the lowlands; carambola gained a Yungas source in 0.27.0. The Totora source was added to wheat in 0.34.6. Read the full text of Rüegg et al. (2025) to confirm rice, ginger and turmeric in Alto Beni.
+21. **Bolivian sources from the Chácobo study.** The species list of Paniagua-Zambrana, Bussmann et al. (2017) also names watermelon as food in Beni (cassava, walusa, mango and onion were done in 0.34.7, carrot in 0.34.8). Add a context note to this record after reading each entry; this closes part of item 14. The article is in the PubMed Central open-access collection (PMC5634836).
+22. **Evidence for the Yungas and valleys.** Tamarind stays, by the maintainer's decision of 24 December 2026, although its only Bolivian sources are from the lowlands; carambola gained a Yungas source in 0.27.0. The Totora source was added to wheat in 0.34.6. Read the full text of Rüegg et al. (2025) to confirm ginger and turmeric in Alto Beni (rice gained a Yungas source, Totora, in 0.34.8).
 23. ~~Read the USDA records of banana, plantain, lemon, peach and wheat.~~ Done in 0.24.0. Swiss chard was added in 0.27.0.
 24. **Pear.** Find a second Bolivian source, because the only one lists it without a separating comma (see the [0.25.0 curation record](#curation-of-grapefruit-apple-pear-apricot-and-beetroot), decision 4). The producer guide at `www.guia.agrecolandes.org` was blocked in the curation environment.
 25. ~~Rewrite the oilseed search test, which blocked chia and sesame.~~ Done in 0.26.0 with the maintainer's approval.

@@ -12,6 +12,16 @@ All notable changes are documented here. The format follows [Keep a Changelog](h
 
 - Fifteen news pages of Fundación AGRECOL Andes and the 38 notes that relied on them, because they carry no composition data. No crop was removed and no value changed. See the [curation record](docs/data-audit.md#removal-of-news-pages-and-the-map-of-bolivia).
 
+## [0.34.8] – 2026-12-25
+
+### Changed
+
+- Rice, ulluco, oats, quinoa and carrot gained another Bolivian source; the one for rice is from the Yungas. No crop was added and no value changed. See the [curation record](docs/data-audit.md#totora-evidence-for-four-crops).
+
+### Fixed
+
+- The release date shown in the page footer, which had stayed at 24 December 2026.
+
 ## [0.34.7] – 2026-12-25
 
 ### Changed
