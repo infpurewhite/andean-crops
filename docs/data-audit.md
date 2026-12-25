@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, twenty-four curation records and one scope decision:
+This document records two audits, twenty-five curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -29,8 +29,9 @@ This document records two audits, twenty-four curation records and one scope dec
 25. [Lime, pomelo and peppermint](#curation-of-lime-pomelo-and-peppermint) (24 December 2026), added in version 0.29.0.
 26. [Cabbage, broccoli and radish](#curation-of-cabbage-broccoli-and-radish) (24 December 2026), added in version 0.30.0.
 27. [Soybean, coconut, cauliflower and pomegranate](#curation-of-soybean-coconut-cauliflower-and-pomegranate) (24 December 2026), added in version 0.31.0.
+28. [Linseed, kale, rocket and thyme](#curation-of-linseed-kale-rocket-and-thyme) (25 December 2026), added in version 0.32.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all twenty-seven.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all twenty-eight.
 
 ## Audit of the version 0.1 dataset
 
@@ -638,7 +639,7 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 | [Puntos de venta de producción ecológica en la zona Sur](https://www.agrecolandes.org/se-estableceran-puntos-de-venta-de-produccion-ecologica-en-la-zona-sur-de-cochabamba/) (2019) | Read in full | Swiss chard and spinach. Also names lettuce, celery, cucumber, *quilquiña*, *zapallo*, tomato, green beans and *carote* |
 | [Productores y consumidores ecológicos: dos caminos por encontrarse](https://www.agrecolandes.org/productores-y-consumidores-ecologicos-dos-caminos-por-encontrarse/) (2018, from the magazine LEISA) | Passages on crops read | For later use: organic output identified in Cochabamba includes ginger, turmeric, anise, papaya, orange, peach, avocado, strawberry, *tumbo*, pea, broad bean, onion, tomato, lettuce, spinach and carrot |
 | [Entrega de equipamiento para visibilización de productos frescos](https://www.agrecolandes.org/entrega-de-equipamiento-para-visibilizacion-de-productos-frescos-sin-agroquimicos/) (2019) | Read in full | Bell pepper and melon; also tomato, onion, grape, mango and watermelon (0.28.0). For later use: crops sold by municipality. Pojo: tomato, rocoto, pea, *achojcha* (caigua), peach, apple; Tiraque: potato, broad bean, pea, onion; Comarapa: strawberry, peach, plum, cucumber, tomato; Totora: potato, wheat, maize; Vila Vila: sweet potato, lemon, papaya |
-| [Agricultura familiar campesina del trigo, Totora](https://www.agrecolandes.org/wp-content/uploads/2022/01/Agricultura-familiar-campesina-del-trigo-peq.pdf) (Fundación TIERRA, 2021) | Searched by crop name; pp. 7, 11 and 14 read | For later use: p. 14 says wheat, maize and potato predominate in the valleys of Totora, and names rice, maize, plantain or banana, cassava and citrus in its Yungas. The species *Triticum aestivum* appears only in the reference list |
+| [Agricultura familiar campesina del trigo, Totora](https://www.agrecolandes.org/wp-content/uploads/2022/01/Agricultura-familiar-campesina-del-trigo-peq.pdf) (Fundación TIERRA, 2021) | Searched by crop name; pp. 7, 11, 14 and 15 read | Linseed (p. 15) and barley (p. 14). For later use: p. 14 says wheat, maize and potato predominate in the valleys of Totora, and names rice, maize, plantain or banana, cassava and citrus in its Yungas. The species *Triticum aestivum* appears only in the reference list |
 | [Taller de huertos urbanos](https://www.agrecolandes.org/taller-de-huertos-urbanos-usando-botellas-pet/) (2023) and [Consumidores de BOLSALUDABLE](https://www.agrecolandes.org/consumidores-de-bolsaludable-visitan-museo-del-maiz-y-degustan-productos/) (2022) | Read | Coriander: taught in a workshop and used in a sauce; not evidence of a crop. The second also names *tomate de árbol* and *capulí* or *uchuba* |
 | Recipe book, vegetable cards, school-garden and healthy-eating booklets, organic-broth leaflet, market study, *25 Años* (2026) and *Volver a la Madre Tierra* | Searched by crop name | Not cited. Eggplant appears only in a recipe and a list of purple vegetables |
 | [Feria Sabatina de BOLSALUDABLE](https://www.agrecolandes.org/feria-sabatina-de-bolsaludable-una-opcion-semanal-saludable-y-educativa/) (2023) | Read | Leek |
@@ -650,6 +651,10 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 | [5ta. Feria de la Agricultura Urbana y Periurbana](https://www.agrecolandes.org/se-realizo-con-exito-5ta-feria-de-la-agricultura-urbana-y-periurbana-en-cochabamba/) (2022) | Read in full | Cauliflower. For later use: lettuce, broccoli, onion, potato, beetroot and chard sold by producers; quinoa and cañihua from Oruro |
 | [Feria Elemental](https://www.agrecolandes.org/cochabamba-vibro-con-la-feria-elemental/) (2026) | Read in full | Pomegranate. For later use: apple and avocado sold by the same producer from Aiquile |
 | Site searches for *alcachofa* and *pepinillo* | – | No results |
+| [Feria Estacional, 20th](https://www.agrecolandes.org/feria-estacional-promueve-el-consumo-de-temporada-y-la-solidaridad-entre-productores-y-consumidores/) (2026) | Read to the closing remarks | Kale, rocket, thyme and sweet granadilla. For later use: lettuce, lemon and *tumbo* |
+| ["Pequeña gran feria"](https://www.agrecolandes.org/pequena-gran-feria-impulsando-a-agricultores-acreditados-con-spg-y-a-pequenos-emprendedores/) (2022) | Product list read | Fig, quince and carrot. For later use: tomato, lettuce, beetroot, peach and apple |
+| [15a Feria Estacional](https://www.agrecolandes.org/la-15a-feria-estacional-dio-la-bienvenida-al-otono-con-productos-saludables-y-agroecologicos/) (2025); [5ta Feria Productiva de la Miel, Totora](https://www.agrecolandes.org/totora-vivio-su-5ta-feria-productiva-de-la-miel-gastronomica-y-cultural/) (2026) | One passage read | For later use: caigua, lettuce and celery (2025); tomato, apple, carrot, caigua, parsley and *zapallo* from the Ecotinkuy association of Totora (2026) |
+| Site searches for *cebollín*, *zapallito*, *almendra*, *romero*, *col rizada* and *rabanito* | – | Nothing further usable |
 
 ## Curation of chia and sesame
 
@@ -767,8 +772,8 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 |---|---|---|---|---|
 | Soybean | *Glycine max* (L.) Merr. (Fabaceae) | Peruvian tables, T 36, 'Frejol soya' | Piepenstock and Céspedes S. (2018, p. 129): grown by farmers in the Chapare | `File:CSIRO ScienceImage 3272 Soybeans.jpg`, Amy Wilson, CSIRO, CC BY 3.0 |
 | Coconut | *Cocos nucifera* L. (Arecaceae) | FDC ID 170169, 'Nuts, coconut meat, raw' | The same page | `File:Coconut on white background.jpg`, Filo gèn', CC BY-SA 4.0 |
-| Cauliflower | *Brassica oleracea* var. *botrytis* L. (Brassicaceae); USDA writes 'Botrytis Group' | FDC ID 169986, 'Cauliflower, raw' | Fundación AGRECOL Andes (2022): offered by organic producers at an urban farming fair in Cochabamba | `File:Chou-fleur 02.jpg`, Coyau, CC BY-SA 3.0 |
-| Pomegranate | *Punica granatum* L. (Lythraceae) | FDC ID 169134, 'Pomegranates, raw' | Fundación AGRECOL Andes (2026): sold by a producer from Aiquile at a fair in Cochabamba | `File:Pomegranate fruit - whole and piece with arils.jpg`, Ivar Leidus, CC BY-SA 4.0 |
+| Cauliflower | *Brassica oleracea* var. *botrytis* L. (Brassicaceae); USDA writes 'Botrytis Group' | FDC ID 169986, 'Cauliflower, raw' | Fundación AGRECOL Andes (2022b): offered by organic producers at an urban farming fair in Cochabamba | `File:Chou-fleur 02.jpg`, Coyau, CC BY-SA 3.0 |
+| Pomegranate | *Punica granatum* L. (Lythraceae) | FDC ID 169134, 'Pomegranates, raw' | Fundación AGRECOL Andes (2026a): sold by a producer from Aiquile at a fair in Cochabamba | `File:Pomegranate fruit - whole and piece with arils.jpg`, Ivar Leidus, CC BY-SA 4.0 |
 
 ### Decisions
 
@@ -778,6 +783,30 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 4. **Existing records.** Cassava, pineapple, walusa and zapallo now cite p. 130 of the same report, on the farming system of the Yungas, and pea cites the crop list of Fundación AGRECOL Andes (2020a). The page names *zapallo* without a species. Passion fruit (*maracuyá*, p. 129) was not updated, because in Bolivia the name usually means the yellow form, whereas the record describes the purple one.
 5. **Energy check.** Soybean is flagged, because the Peruvian tables count no energy for fibre. The three USDA foods pass.
 6. **Scope.** None of the four is native. 61 of the 122 crops now rest on the 0.14.0 scope decision; with prickly pear, 62 are introduced or of unresolved origin and 60 are native or traditionally harvested. Introduced crops are now the majority.
+
+## Curation of linseed, kale, rocket and thyme
+
+**Date:** 25 December 2026
+**Scope:** four foods (60 values) added in version 0.32.0, and a Bolivian source added to five existing records.
+**Method:** as for version 0.25.0: the FoodData Central detail record and the search endpoint agree for all four foods, and the cherimoya control equals the existing record in all 15 components. A copy of SR28 agrees for linseed, rocket and thyme but not for kale (decision 2). The photographs were viewed before use, reduced to at most 720 px and converted to WebP.
+
+| Crop | Species | Composition | Evidence for Bolivia | Photograph |
+|---|---|---|---|---|
+| Linseed | *Linum usitatissimum* L. (Linaceae) | FDC ID 169414, 'Seeds, flaxseed' | Villarroel and Plata (2021, p. 15): grown alongside wheat by a farming family in Totora, Cochabamba | `File:Brown Flax Seeds.jpg`, Sanjay Acharya, CC BY-SA 3.0 |
+| Kale | *Brassica oleracea* var. *sabellica* L. (Brassicaceae); USDA writes 'Acephala Group' | FDC ID 168421, 'Kale, raw' | Fundación AGRECOL Andes (2026b): offered at a seasonal fair in Cochabamba | `File:Kale-Bundle.jpg`, Evan-Amos, CC0 1.0 |
+| Rocket | *Eruca sativa* Mill. (Brassicaceae) | FDC ID 169387, 'Arugula, raw' | The same article | `File:Arugula.jpg`, Eric Bear Albrecht, public domain |
+| Thyme | *Thymus vulgaris* L. (Lamiaceae) | FDC ID 173470, 'Thyme, fresh' | The same article; Alem et al. (2018): 3.7 % of the organic spice output identified in Cochabamba | `File:Thyme-Bundle.jpg`, Evan-Amos, CC0 1.0 |
+
+### Decisions
+
+1. **Choice of table.** The Peruvian tables have no row for kale or rocket. Their linseed row (D 25) reports no zinc, and their thyme row (B 121) describes the dried herb and is marked with an asterisk, so USDA was used for all four.
+2. **Kale differs from SR28.** SR28 gives 49 kcal, 84.0 g water and 120 mg vitamin C; SR Legacy, the later release and the source used here, gives 35 kcal, 89.6 g and 93.4 mg. The detail record and the search endpoint agree on the SR Legacy values.
+3. **Names in the sources.** The 2026 article quotes a producer who names 'calé, rúcula, tomillo'. *Calé* is read as a spelling of kale, because other AGRECOL articles name *kale* in products from the same fairs. For thyme, Alem et al. (2018) give the genus only. *Rúcula* and *tomillo* are taken as *Eruca sativa* and *Thymus vulgaris*, and curly kale as the variety meant *[curator knowledge]*.
+4. **Linseed rests on one farm.** The table on p. 15 lists the other crops of the wheat growers interviewed; only one, in Uyacti Punta, names *linaza*.
+5. **Not added.** Spring onion (*cebollín*), because USDA names two species for its record, 'Allium cepa or Allium fistulosum'. Courgette (*zapallito*), because the fair articles do not name the species and *zapallito de tronco* is a form of *Cucurbita maxima* *[curator knowledge]*, already in the dataset. Artichoke, asparagus and rye, because no Bolivian source was found (the site was searched for artichoke only).
+6. **Existing records.** Sweet granadilla cites the same 2026 article; fig, quince and carrot cite Fundación AGRECOL Andes (2022a), which lists what was offered, not where it was grown; barley cites p. 14 of the Totora study.
+7. **Energy check.** Only rocket is flagged: USDA uses specific factors for vegetables, which reproduce the reported value within 1 kcal.
+8. **Scope.** None of the four is native. 65 of the 126 crops now rest on the 0.14.0 scope decision; with prickly pear, 66 are introduced or of unresolved origin and 60 are native or traditionally harvested.
 
 ## Curation backlog
 
@@ -797,7 +826,7 @@ In priority order:
 11. ~~Add photographs for the five crops added in 0.4.0.~~ Done in 0.11.0 for these and the six crops added later without one (see the [curation record](#curation-of-photographs-for-eleven-crops)). Earlier note: Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment. Passion fruit, added in 0.8.0, and the five foods added in 0.9.0 also have no photographs.
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
 13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Fill asaí and achachairú from a documented source.
-14. **Sources for occurrence in Bolivia** of majo, peach palm, passion fruit, soursop, caimito, huito, cashew apple, huacatay, paico, mountain papaya, garlic, carrot, barley, taro, fig, quince, strawberry, chickpea, fig-leaf gourd, giant granadilla and lettuce (the AGRECOL documents marked 'for later use' cover carrot, strawberry and lettuce; cassava, pineapple, pea, zapallo and walusa were sourced in 0.31.0), and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
+14. **Sources for occurrence in Bolivia** of majo, peach palm, passion fruit, soursop, caimito, huito, cashew apple, huacatay, paico, mountain papaya, garlic, taro, strawberry, chickpea, fig-leaf gourd, giant granadilla and lettuce (the AGRECOL documents marked 'for later use' cover strawberry and lettuce; carrot, barley, fig and quince were sourced in 0.32.0; cassava, pineapple, pea, zapallo and walusa were sourced in 0.31.0), and a check of the asaí note against the full text of Paniagua-Zambrana, Bussmann and Macía (2017).
 15. **Caimito niacin (C 8).** The page, rechecked in 0.15.0, prints 24.00 mg, which is implausible for a fresh fruit (see the 0.9.0 curation record, decision 4, and the [vitamin curation record](#curation-of-vitamin-a-thiamine-riboflavin-and-niacin), decision 3). Ask the Instituto Nacional de Salud whether it is a misprint.
 16. **Scope of introduced crops: closed.** On 24 December 2026 the maintainer confirmed that the scheduled runs keep adding non-native crops, as read in the [0.14.0 curation record](#curation-of-broad-bean-mandarin-sweet-orange-avocado-and-papaya), decision 1. The scheduled run's instructions already say so. The curation records above that call the decision unconfirmed were written before this date.
 17. **Paico vitamin A (B 65).** The tables print 3 µg RE, against 506 µg for paico leaves (B 115). Ask the Instituto Nacional de Salud whether it is a misprint.
@@ -904,6 +933,9 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Raspberry (*Rubus* sp.) | USDA SR Legacy, FDC ID 167755 | Grown in Cochabamba agroforestry plots, but USDA names only 'Rubus spp.' (version 0.28.0). |
 | Plum, ciruelo (*Prunus* sp.) | USDA SR Legacy, FDC ID 169949 | Sold by producers from Comarapa, but USDA names only 'Prunus spp.' (version 0.28.0). |
 | Green beans, vaina (*Phaseolus vulgaris*) | – | Widely sold by producers of the Cochabamba valleys, but the same species as the existing common-bean record. Swiss chard was entered beside beetroot, so the maintainer may wish to decide a general rule for different parts of one species (version 0.28.0). |
+| Spring onion, cebollín (*Allium* sp.) | USDA SR Legacy, FDC ID 170005 | USDA names two species, 'Allium cepa or Allium fistulosum' (version 0.32.0). |
+| Courgette, zapallito (*Cucurbita* sp.) | USDA SR Legacy, FDC ID 169291 | The Cochabamba fair articles do not name the species (version 0.32.0). |
+| Artichoke, asparagus, rye | USDA SR Legacy, FDC ID 169205, 168389, 168884 (not opened) | A site search found nothing for artichoke; asparagus and rye are not named in the AGRECOL documents opened, but the site was not searched for them (version 0.32.0). |
 
 ## References
 
@@ -920,10 +952,12 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Fundación AGRECOL Andes (2019b) *Se establecerán puntos de venta de producción ecológica en la zona Sur de Cochabamba*. Available at: <https://www.agrecolandes.org/se-estableceran-puntos-de-venta-de-produccion-ecologica-en-la-zona-sur-de-cochabamba/>
 - Fundación AGRECOL Andes (2020a) *Fortalecimiento de capacidades productivas y de comercialización en familias de agricultores ecológicos del SPG Cercado*. Available at: <https://www.agrecolandes.org/fortalecimiento-de-capacidades-productivas-y-de-comercializacion-en-familias-de-agricultores-ecologicos-del-spg-cercado/>
 - Fundación AGRECOL Andes (2020b) *Helada afecta a la agricultura familiar periurbana en Cochabamba*. Available at: <https://www.agrecolandes.org/helada-afecta-a-la-agricultura-familiar-periurbana-en-cochabamba/>
-- Fundación AGRECOL Andes (2022) *Se realizó con éxito 5ta. Feria de la Agricultura Urbana y Periurbana en Cochabamba*. Available at: <https://www.agrecolandes.org/se-realizo-con-exito-5ta-feria-de-la-agricultura-urbana-y-periurbana-en-cochabamba/>
+- Fundación AGRECOL Andes (2022a) *“Pequeña gran feria”: impulsando a agricultores acreditados con SPG y a pequeños emprendedores*. Available at: <https://www.agrecolandes.org/pequena-gran-feria-impulsando-a-agricultores-acreditados-con-spg-y-a-pequenos-emprendedores/>
+- Fundación AGRECOL Andes (2022b) *Se realizó con éxito 5ta. Feria de la Agricultura Urbana y Periurbana en Cochabamba*. Available at: <https://www.agrecolandes.org/se-realizo-con-exito-5ta-feria-de-la-agricultura-urbana-y-periurbana-en-cochabamba/>
 - Fundación AGRECOL Andes (2023) *Feria Sabatina de BOLSALUDABLE: Una opción semanal saludable y educativa*. Available at: <https://www.agrecolandes.org/feria-sabatina-de-bolsaludable-una-opcion-semanal-saludable-y-educativa/>
 - Fundación AGRECOL Andes (2025) *Organizaciones económicas ecológicas de Seibas y Quinori brillan en la Feria de San Juan Bautista del municipio de Pasorapa*. Available at: <https://www.agrecolandes.org/organizaciones-economicas-ecologicas-de-seibas-y-quinori-brillan-en-la-feria-de-san-juan-bautista-del-municipio-de-pasorapa/>
-- Fundación AGRECOL Andes (2026) *Cochabamba vibró con la Feria Elemental*. Available at: <https://www.agrecolandes.org/cochabamba-vibro-con-la-feria-elemental/>
+- Fundación AGRECOL Andes (2026a) *Cochabamba vibró con la Feria Elemental*. Available at: <https://www.agrecolandes.org/cochabamba-vibro-con-la-feria-elemental/>
+- Fundación AGRECOL Andes (2026b) *Feria Estacional promueve el consumo de temporada y la solidaridad entre productores y consumidores*. Available at: <https://www.agrecolandes.org/feria-estacional-promueve-el-consumo-de-temporada-y-la-solidaridad-entre-productores-y-consumidores/>
 - GreenMarked (2022) *Agroecología y arboricultura social para hacer frente a la crisis climática*. Fundación AGRECOL Andes. Available at: <https://www.agrecolandes.org/agroecologia-y-arboricultura-social-para-hacer-frente-a-la-crisis-climatica/>
 - Gutiérrez, L.F., Rosada, L.M. and Jiménez, Á. (2011) 'Chemical composition of sacha inchi (Plukenetia volubilis L.) seeds and characteristics of their lipid fraction', *Grasas y Aceites*, 62(1), pp. 76–83. doi:10.3989/gya044510
 - Hancock, J.F., Finn, C.E., Luby, J.J., Dale, A., Callow, P.W. and Serçe, S. (2010) 'Reconstruction of the strawberry, Fragaria ×ananassa, using genotypes of F. virginiana and F. chiloensis', *HortScience*, 45(7), pp. 1006–1013. doi:10.21273/HORTSCI.45.7.1006.
@@ -959,5 +993,6 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Saldaña, C.L., Estrada, R., Suca, E., Cruz, C., Vilcara, E. and Arbizu, C.I. (2024) 'Complete chloroplast genome of a Peruvian landrace of Cucurbita moschata, loche, and its comparative analysis with other relative species', *Research Square* [preprint]. doi:10.21203/rs.3.rs-5034257/v1.
 - Tejerina, J.C., Meriles, G., Stover, R.H., Ploetz, R.C. and Romanoff, S. (1997) 'First report of black Sigatoka in Bolivia', *Plant Disease*, 81(11), p. 1332. doi:10.1094/PDIS.1997.81.11.1332C.
 - Vilar, D.A. et al. (2014) 'Traditional uses, chemical constituents, and biological activities of Bixa orellana L.: a review', *The Scientific World Journal*, 2014, 857292. doi:10.1155/2014/857292.
+- Villarroel, T. and Plata, W. (2021) *Agricultura familiar campesina del trigo: situación actual y perspectivas en el Municipio de Totora, Cochabamba*. La Paz: Fundación TIERRA. Available at: <https://www.agrecolandes.org/wp-content/uploads/2022/01/Agricultura-familiar-campesina-del-trigo-peq.pdf>
 - Wang, S. and Zhu, F. (2019) 'Chemical composition and health effects of maca (Lepidium meyenii)', *Food Chemistry*, 288, pp. 422–443. doi:10.1016/j.foodchem.2019.02.071
 - Zuidema, P.A. and Boot, R.G.A. (2002) 'Demography of the Brazil nut tree (Bertholletia excelsa) in the Bolivian Amazon: impact of seed extraction on recruitment and population dynamics', *Journal of Tropical Ecology*, 18(1), pp. 1–31. doi:10.1017/S0266467402002018

@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.32.0] – 2026-12-25
+
+### Added
+
+- Four introduced crops from USDA SR Legacy with 60 values, all verified and included under the scope decision of version 0.14.0: linseed (*Linum usitatissimum*, FDC ID 169414), kale (*Brassica oleracea* var. *sabellica*, 168421), rocket (*Eruca sativa*, 169387) and thyme (*Thymus vulgaris*, 173470). Each has a photograph, a Bolivian source and Spanish translations. See the [curation record](docs/data-audit.md#curation-of-linseed-kale-rocket-and-thyme).
+- A Bolivian source on five existing records: sweet granadilla, barley, fig, quince and carrot.
+
 ## [0.31.0] – 2026-12-24
 
 ### Added
