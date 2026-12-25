@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.33.0",
+    "version": "0.34.0",
     "date": "2026-12-24",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -1643,6 +1643,21 @@
       "title": "Feria Sabatina de BOLSALUDABLE: Una opción semanal saludable y educativa",
       "publisher": "Fundación AGRECOL Andes",
       "url": "https://www.agrecolandes.org/feria-sabatina-de-bolsaludable-una-opcion-semanal-saludable-y-educativa/",
+      "record_check": "indexed-record",
+      "language": "es"
+    },
+    {
+      "id": "agrecol-2023-consumidores",
+      "type": "report",
+      "authors": [
+        {
+          "literal": "Fundación AGRECOL Andes"
+        }
+      ],
+      "year": 2023,
+      "title": "Consumidores de productos agroecológicos tienen dos ferias más a su alcance",
+      "publisher": "Fundación AGRECOL Andes",
+      "url": "https://www.agrecolandes.org/consumidores-de-productos-agroecologicos-tienen-dos-ferias-mas-a-su-alcance/",
       "record_check": "indexed-record",
       "language": "es"
     },
@@ -7660,7 +7675,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit and make drinks from it.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/majo.webp",
@@ -7778,6 +7802,14 @@
           "text": "A native Amazonian crop domesticated in antiquity, with an origin at the periphery of the Amazon basin, wide pre-Columbian dispersal and a clear phylogeographic population structure.",
           "refs": [
             "clement-2010"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
         }
@@ -8099,7 +8131,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/caimito.webp",
@@ -8197,7 +8238,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/huito.webp",
@@ -8862,7 +8912,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [],
       "image": {
         "file": "assets/img/crops/cashew-apple.webp",
@@ -12622,6 +12681,123 @@
           "licence": "CC BY 2.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Cucurbita_maxima_corte_de_camote_de_valor_comercial_-_pulpa_cavidad_seminal_semillas.jpg",
           "licence_url": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      }
+    },
+    {
+      "id": "courgette",
+      "names": {
+        "common": "Courgette",
+        "es": "Calabacín",
+        "alternative_en": [
+          "zucchini"
+        ],
+        "alternative": [
+          "zucchini"
+        ]
+      },
+      "taxon": {
+        "genus": "Cucurbita",
+        "species": "pepo",
+        "authority": "L.",
+        "family": "Cucurbitaceae",
+        "note": "Domesticated in Mesoamerica, not in the Andes; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "vegetable",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit with skin, raw",
+        "condition": "fresh"
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 169291 (SR Legacy NDB 11477), 'Squash, summer, zucchini, includes skin, raw'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 17,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 94.79,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 1.21,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.32,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 3.11,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 1,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.58,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 16,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.37,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 0.32,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 10,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.045,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.094,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.451,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 17.9,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Offered by a vegetable producer from Totorcagua, Quillacollo, at a fair in Cochabamba, Bolivia, in 2023.",
+          "refs": [
+            "agrecol-2023-consumidores"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/courgette.webp",
+        "alt": "Whole green courgette",
+        "width": 720,
+        "height": 540,
+        "credit": {
+          "title": "File:Zucchini-Whole.jpg",
+          "author": "Evan-Amos",
+          "licence": "Public domain",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Zucchini-Whole.jpg"
         }
       }
     },

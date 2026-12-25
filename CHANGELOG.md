@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.34.0] – 2026-12-25
+
+### Added
+
+- Courgette (*Cucurbita pepo*) from USDA SR Legacy (FDC ID 169291), with 15 verified values, a photograph, a Bolivian source and Spanish translations. It is an introduced crop, included under the scope decision of version 0.14.0. See the [curation record](docs/data-audit.md#curation-of-courgette).
+- A Bolivian source on five native Amazonian foods: majo, peach palm, caimito, genipap and cashew apple.
+
 ## [0.33.0] – 2026-12-25
 
 ### Added
