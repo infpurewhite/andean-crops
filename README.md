@@ -13,10 +13,10 @@ The project follows food-composition conventions (FAO/INFOODS component identifi
 - **Runs quality checks per crop**: energy recalculated from macronutrients, the sum of proximates, and logical bounds.
 - **Cites its evidence.** Statements on bioactive compounds and antinutrients carry Harvard citations linked to a reference list with DOIs. Statements not yet checked against the source are marked.
 - **Supports search, filters (crop group, region and source status), sorting, card and table views, and shareable URLs.** The region filter separates Andean crops from Amazonian foods. Search ignores diacritics, so "canihua" finds Cañihua.
-- **Maps the evidence of occurrence in Bolivia** on a separate page (`map.html`): 97 crops at the places, regions or departments that a cited source names, with the cultivated area by department (Instituto Nacional de Estadística, 2024–2025) for 56 of them.
+- **Maps the evidence of occurrence in Bolivia** on a separate page (`map.html`): 103 crops at the places, regions or departments that a cited source names, with the cultivated area by department (Instituto Nacional de Estadística, 2024–2025) for 56 of them.
 - **Works in English and Spanish, one language at a time.** The EN/ES switch (or `?lang=es` in the URL) gives a complete Spanish version: interface, crop names, notes, methods, flags, food descriptions and photo descriptions. Each version shows only its own language, apart from names that are cited as published (titles of works, authors, file names) and local crop names, which are labelled as such. The choice is remembered.
 
-## Data status (version 0.35.1)
+## Data status (version 0.36.0)
 
 The dataset covers 128 crops: 109 listed under the Andes and 19 under Amazonia. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
 
@@ -24,9 +24,12 @@ The dataset covers 128 crops: 109 listed under the Andes and 19 under Amazonia. 
 |---|---|---|
 | **Peruvian national food composition tables** (Instituto Nacional de Salud, 11th edn, 2023; each record cites its table code) | Cañihua, tarwi, maca, purple corn, mashua, oca, ulluco, yacón, arracacha, achira, chuño, sweet potato, ñuña, sacha inchi, lúcuma, tree tomato, pepino dulce, sweet granadilla, banana passionfruit, camu-camu, prickly pear, pacay, Andean blackberry (proxy), ají amarillo, rocoto, caigua, huacatay, paico, mountain papaya, loche squash, sanky, cushuro; crops of the Yungas and valleys introduced after 1492, domesticated outside the Andes or of unknown origin: broad bean, mandarin, sweet orange, avocado, papaya, pea, grape, tomato, onion, garlic, carrot, mango, barley, taro, fig, quince, strawberry, chickpea, fig-leaf gourd, giant granadilla, lettuce, watermelon, oats, cowpea, cucumber, carambola, tamarind, celery, parsley, basil, rice, ginger, turmeric, melon, soybean; Amazonian foods eaten in Bolivia: Brazil nut, cacao, cassava, aguaje, majo, peach palm, soursop, pineapple, caimito, huito, guava, cashew apple, cocona, annatto | 1127 |
 | **USDA SR Legacy** (checked against the primary FoodData Central records) | Quinoa, kiwicha (proxy), potato, lima bean, common bean, peanut, cape gooseberry (proxy), cherimoya, naranjilla, passion fruit, Andean elderberry (proxy), zapallo (hubbard squash), walusa; introduced crops (scope decision of version 0.14.0): banana, plantain, lemon, peach, wheat, grapefruit, apple, pear, apricot, beetroot, chia, sesame, Swiss chard, spinach, bell pepper, leek, anise, lime, pomelo, peppermint, cabbage, broccoli, radish, coconut, cauliflower, pomegranate, linseed, kale, rocket, thyme, oregano, courgette | 670 |
-| **Pending** (no composition record could be accessed) | Asaí, achachairú | – |
+| **Published analysis, quoted by a second article** (Pimentel, 2012, in Virgolin et al., 2017) | Achachairú | 7 |
+| **Pending** (no composition record could be accessed) | Asaí | – |
 
-All 1797 values are `verified` against their primary source record.
+1797 of the 1804 values are `verified` against their primary source record; the seven for achachairú are `corroborated`.
+
+Since version 0.36.0 the site shows the names used in Bolivia for eight crops, such as *achojcha* for caigua and *locoto* for rocoto; this document keeps the names used when each crop was added.
 
 Components a source does not report are left empty. The [methodology](docs/methodology.md) (Section 6.1) explains how each source was used, and the [data audit](docs/data-audit.md) lists the remaining curation backlog. The energy check flags several foods from the Peruvian tables for review because the tables count no energy from fibre; this is a difference in convention, not an error.
 

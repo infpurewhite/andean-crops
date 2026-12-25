@@ -2,6 +2,19 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.36.0] – 2026-12-25
+
+### Added
+
+- Composition values for achachairú (seven values), from a master's thesis (Pimentel, 2012) as quoted by Virgolin et al. (2017). They are marked `corroborated`, not `verified`, because the thesis could not be opened. 127 crops now have values.
+- A Bolivian source for *achojcha*, tree tomato, banana passionfruit, bell pepper, *pacay*, fig-leaf gourd and broccoli. The map places 103 crops.
+
+### Changed
+
+- Eight crops are now shown under the name used in Bolivia: *achojcha* (was caigua), *locoto* (rocoto), *isaño* (mashua), *cañahua* (cañihua), *papalisa* (ulluco), *racacha* (arracacha), *walusa* (yautia, in English) and *betarraga* (remolacha, in Spanish). The earlier names still work in the search, and the crop identifiers are unchanged.
+
+See the [curation record](docs/data-audit.md#achachairú-values-bolivian-names-and-new-evidence).
+
 ## [0.35.1] – 2026-12-25
 
 ### Changed

@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, thirty-seven curation records and one scope decision:
+This document records two audits, thirty-eight curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -42,8 +42,9 @@ This document records two audits, thirty-seven curation records and one scope de
 38. [Totora evidence for four crops](#totora-evidence-for-four-crops) (25 December 2026), added in version 0.34.8.
 39. [Removal of news pages and the map of Bolivia](#removal-of-news-pages-and-the-map-of-bolivia) (25 December 2026), added in version 0.35.0.
 40. [Peer-reviewed evidence for chard, spinach and watermelon](#peer-reviewed-evidence-for-chard-spinach-and-watermelon) (25 December 2026), added in version 0.35.1.
+41. [Achachairú values, Bolivian names and new evidence](#achachairú-values-bolivian-names-and-new-evidence) (25 December 2026), added in version 0.36.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all forty.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all forty-one.
 
 ## Audit of the version 0.1 dataset
 
@@ -1058,6 +1059,43 @@ Later runs skip these. Requests were at least 20 seconds apart, as `robots.txt` 
 3. **Bell pepper not sourced.** Viracocha-Mamani and Cadena-Miranda (2023, doi:10.53287/iymb3882sv61c) report a field trial at Huerta Grande, but the abstract does not name the country.
 4. **Leads not read.** Search summaries point to broccoli grown by smallholders in the highlands of La Paz (Tropentag 2018, abstract 473) and to a cultivated tree tomato collected near Unduavi, Sud Yungas (New York Botanical Garden specimen 499496). Both sites were blocked in the curation environment.
 
+## Achachairú values, Bolivian names and new evidence
+
+**Date:** 25 December 2026
+**Scope:** composition values for one pending crop, eight display names and a Bolivian source for seven crops, in version 0.36.0, at the maintainer's request.
+
+### Achachairú: studies compared
+
+Values per 100 g of fresh pulp. A dash means not reported or not seen.
+
+| Study | Fruit from | Water (g) | Protein (g) | Fat (g) | Ash (g) | Energy (kcal) | Vitamin C (mg) | Read |
+|---|---|---|---|---|---|---|---|---|
+| Pimentel (2012) | Moreno, Pernambuco | 78.95 | 0.48 | 0.21 | 0.24 | 78.69 | 0.90 | As quoted by Virgolin et al. (2017) |
+| Virgolin et al. (2017) | Cacoal, Rondônia | 87.30 | 3.23 | 0.02 | 0.32 | 47.47 | 5.60 | Full text |
+| Oliveira et al. (*Revista Brasileira de Tecnologia Agroindustrial*) | Araputanga, Mato Grosso | 83.80 | – | 9.30 | 0.40 | – | 9.37 | Full text |
+| Tomé et al. (2019) | – | 80.68 | – | – | – | – | – | Abstract |
+
+### Decisions
+
+1. **Source chosen.** Pimentel (2012). The protein of Virgolin et al. (3.23 g) is about seven times higher than Pimentel's. In the same table, bilimbi has 3.27 g of total sugars per 100 mL but only about 1.2 g of carbohydrate by difference, which suggests that its protein is too high. The 9.30 % fat of Oliveira et al. is not credible for a pulp with 84 % water and 16 °Brix, because the parts would exceed 100 %.
+2. **Level.** `corroborated`, as defined in the methodology (Section 6.1). The thesis is on a server port that the curation environment cannot reach. Oliveira et al. also quote its ash value (0.24 %).
+3. **Carbohydrate.** 100 − 78.95 − 0.48 − 0.21 − 0.24 = 20.12 g. The Atwater energy would then be 84 kcal, against 78.69 quoted; fibre, which was not quoted, may explain the difference.
+4. **Limits.** One analysis of fruit grown in Brazil, not in Bolivia. Replace it if a Bolivian analysis or the thesis itself becomes available; Tomé et al. (2019) report minerals, but only the abstract was read.
+
+### Names
+
+The names follow Bolivian sources: *locoto*, *cañahua*, *papalisa*, *racacha*, *walusa* and *betarraga* are categories of the Instituto Nacional de Estadística (some with another spelling: *papaliza*, *hualuza*); *isaño* is used by Cocarico et al. (2026) and *achojcha* by Keleman Saxena et al. (2023). *Aguaje*, *huito*, *aguaymanto* and *pituca* are Peruvian names that were kept, because no source read so far gives the Bolivian name clearly. Earlier records in this document keep the old names.
+
+### Occurrence
+
+| Crop | Source | What it shows |
+|---|---|---|
+| Achojcha, tree tomato, banana passionfruit, bell pepper, *pacay*, fig-leaf gourd | Keleman Saxena et al. (2023), Table 8, full text | Eaten by households surveyed in Cochabamba and Colomi, 2013–2014; it does not show where they were grown |
+| Tree tomato | New York Botanical Garden, specimen NY 724771 | Shrub 'evidently cultivated', Sud Yungas, 2001 |
+| Broccoli | Kuonen et al. (2018), conference abstract | Among the main open-field vegetables of the Altiplano of La Paz |
+
+*Carote* (*Cucurbita pepo*) in the same table was not used for courgette, because the authors describe it only as similar to zucchini.
+
 ## Curation backlog
 
 In priority order:
@@ -1075,7 +1113,7 @@ In priority order:
 10. ~~Enter cushuro and sacha inchi values from the full texts of the two studies.~~ Superseded in 0.6.0 by the Peruvian tables. **Check the cushuro iron value:** the tables give 83.6 mg/100 g for the dehydrated alga, Méndez-Ancca et al. (2023) 4.76 mg/100 g.
 11. ~~Add photographs for the five crops added in 0.4.0.~~ Done in 0.11.0 for these and the six crops added later without one (see the [curation record](#curation-of-photographs-for-eleven-crops)). Earlier note: Candidates on Wikimedia Commons, not yet checked visually: `File:Popping beans (Phaseolus vulgaris).jpg` (CC BY-SA 3.0), `File:Plukenetia volubilis MHNT.BOT.2008.1.41.jpg` (CC BY-SA 3.0), `File:Camu camu.jpg` (CC0) and `File:Cushuro en Huaraz.jpg` (CC BY-SA 4.0); prickly pear has not been searched. Image files could not be downloaded from the curation environment. Passion fruit, added in 0.8.0, and the five foods added in 0.9.0 also have no photographs.
 12. ~~Translate dataset text.~~ Done in 0.5.0 (`data/translations/es.json`). A review of the Spanish translations by a second translator is still pending.
-13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Fill asaí and achachairú from a documented source.
+13. **Bolivian composition data.** Obtain the *Tabla boliviana de composición de alimentos* (2005) and, where it has records, compare them with the Peruvian values for the Amazonian foods, or replace them. Fill asaí from a documented source (achachairú was filled in 0.36.0).
 14. **Sources for occurrence in Bolivia** of soursop, huacatay, mountain papaya, taro, chickpea and giant granadilla (paico was sourced in 0.34.6 as a cultivated remedy, not as a food; strawberry was sourced in 0.34.5, and garlic and fig-leaf gourd in 0.34.4; majo, peach palm, caimito, huito and cashew apple were sourced in 0.34.0, lettuce in 0.33.0, and carrot, barley, fig and quince in 0.32.0; cassava, pineapple, pea, zapallo and walusa were sourced in 0.31.0). The asaí note was checked against the full text of Paniagua-Zambrana, Bussmann and Macía (2017) in 0.34.7.
 15. **Caimito niacin (C 8).** The page, rechecked in 0.15.0, prints 24.00 mg, which is implausible for a fresh fruit (see the 0.9.0 curation record, decision 4, and the [vitamin curation record](#curation-of-vitamin-a-thiamine-riboflavin-and-niacin), decision 3). Ask the Instituto Nacional de Salud whether it is a misprint.
 16. **Scope of introduced crops: closed.** On 24 December 2026 the maintainer confirmed that the scheduled runs keep adding non-native crops, as read in the [0.14.0 curation record](#curation-of-broad-bean-mandarin-sweet-orange-avocado-and-papaya), decision 1. The scheduled run's instructions already say so. The curation records above that call the decision unconfirmed were written before this date.
@@ -1089,7 +1127,7 @@ In priority order:
 24. **Pear.** Find a second Bolivian source, because the only one lists it without a separating comma (see the [0.25.0 curation record](#curation-of-grapefruit-apple-pear-apricot-and-beetroot), decision 4). The producer guide at `www.guia.agrecolandes.org` was blocked in the curation environment.
 25. ~~Rewrite the oilseed search test, which blocked chia and sesame.~~ Done in 0.26.0 with the maintainer's approval.
 
-26. **Occurrence evidence after 0.35.0.** Find official statistics or peer-reviewed sources for the 13 crops still without evidence in Bolivia (Swiss chard and spinach were sourced in 0.35.1; see the [0.35.0 curation record](#removal-of-news-pages-and-the-map-of-bolivia), decision 2).
+26. **Occurrence evidence after 0.35.0.** Find official statistics or peer-reviewed sources for the eight crops of that list still without evidence in Bolivia: cape gooseberry, sweet granadilla, pomegranate, melon, courgette, leek, kale and rocket (the others were sourced in 0.35.1 and 0.36.0). Thirteen more crops have neither a note nor a map location: purple maize, taro, lima bean, ñuña, sacha inchi, pepino dulce, giant granadilla, naranjilla, camu-camu, sanky, Andean blackberry, mountain papaya and huacatay (see the [0.35.0 curation record](#removal-of-news-pages-and-the-map-of-bolivia), decision 2).
 
 ## Candidates not added
 
