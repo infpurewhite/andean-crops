@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.60.0] – 2026-12-26
+
+### Added
+
+- Peer-reviewed Bolivian field studies for wheat (Patacamaya), tarwi (Puerto Mayor Carabuco) and kiwicha (Alcalá, Chuquisaca), and the Serranía del Iñao survey for cherimoya.
+- The article already cited for Brazil nut now also supports its place on the map.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#bolivian-field-studies-for-wheat-tarwi-kiwicha-cherimoya-and-brazil-nut).
+
 ## [0.59.0] – 2026-12-26
 
 ### Added

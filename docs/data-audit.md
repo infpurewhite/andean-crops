@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, sixty-one curation records and one scope decision:
+This document records two audits, sixty-two curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -66,8 +66,9 @@ This document records two audits, sixty-one curation records and one scope decis
 62. [Andean blackberry and nine articles](#andean-blackberry-and-nine-articles) (26 December 2026), added in version 0.57.0.
 63. [An article for thyme, huacatay, celery, zapallo and tumbo](#an-article-for-thyme-huacatay-celery-zapallo-and-tumbo) (26 December 2026), added in version 0.58.0.
 64. [Bolivian articles for sacha inchi, strawberry, quinoa, prickly pear and tomato](#bolivian-articles-for-sacha-inchi-strawberry-quinoa-prickly-pear-and-tomato) (26 December 2026), added in version 0.59.0.
+65. [Bolivian field studies for wheat, tarwi, kiwicha, cherimoya and Brazil nut](#bolivian-field-studies-for-wheat-tarwi-kiwicha-cherimoya-and-brazil-nut) (26 December 2026), added in version 0.60.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all sixty-four.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all sixty-five.
 
 ## Audit of the version 0.1 dataset
 
@@ -1673,6 +1674,23 @@ Some crops cite an article, but not one that places them in Bolivia on the map. 
 2. **Mountain papaya.** One web search found no article that shows *Vasconcellea pubescens* in Bolivia.
 3. **Tests.** The expected number of mapped crops changes from 126 to 127. The test of a crop without a location used sacha inchi as its example; it now uses naranjilla, which has none.
 
+## Bolivian field studies for wheat, tarwi, kiwicha, cherimoya and Brazil nut
+
+**Scope:** peer-reviewed evidence from Bolivia for five crops of backlog item 33, in version 0.60.0. No crop was added and no nutrient value changed.
+
+| Article | Read | Use |
+|---|---|---|
+| Mamani Vargas and Blanco Villacorta (2024), *RIIARn* 11(2) | Abstract and study area | Wheat: thirteen lines and two check varieties at Patacamaya |
+| Chipana Mendoza et al. (2014), *RIIARn* 1(1) | Abstract, study area and section on consumption | Tarwi: survey of 105 farmers in 22 communities of Puerto Mayor Carabuco |
+| Mamani-Vargas et al. (2026), *RIIARn* 13(1) | Abstract, study area and plant material | Kiwicha: ten early lines at Salazar Pampa, Alcalá |
+| Churqui Fuentes et al. (2014), already cited | Species list | Cherimoya, p. 187 (Las Casas, Pedernal, Potreros, Zapallar) |
+| Zuidema and Boot (2002), already cited | Abstract | Brazil nut: two forest sites in northern Bolivia; now also on the map |
+
+### Decisions
+
+1. **Coordinates of Alcalá.** The article prints 35°33′ S, 78°57′ W, which is outside Bolivia. The record is therefore placed in the department of Chuquisaca, not at a point.
+2. **Coordinates of Carabuco.** The position is the centre of the range that the article gives for the municipality (15°34′58″–15°55′54″ S, 68°55′30″–69°09′05″ W).
+
 ## Curation backlog
 
 In priority order:
@@ -1710,10 +1728,10 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.59.0, 10 crops cite none among their notes: rye, lentil, sesame, cape gooseberry, pepino dulce, giant granadilla, naranjilla, quince, pear and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.60.0, 10 crops cite none among their notes: rye, lentil, sesame, cape gooseberry, pepino dulce, giant granadilla, naranjilla, quince, pear and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
-33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: wheat, tarwi, kiwicha, maca, lima bean, ñuña, linseed, Brazil nut, cherimoya, camu-camu, asaí, achachairú, cocona, sanky, mountain papaya and Andean blackberry. Cherimoya is in the species list of Churqui Fuentes et al. (2014, p. 187; four communities). Some of the others cite a Bolivian article without a place.
+33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: maca, lima bean, ñuña, linseed, camu-camu, asaí, achachairú, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0. Some of the others cite a Bolivian article without a place.
 
 ## Candidates not added
 
@@ -1845,6 +1863,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Campos, D., Aguilar-Galvez, A., García-Ríos, D., Chirinos, R., Limaymanta, E. and Pedreschi, R. (2019) 'Postharvest storage and cooking techniques affect the stability of glucosinolates and myrosinase activity of Andean mashua tubers (Tropaeolum tuberosum)', *International Journal of Food Science & Technology*, 54(7), pp. 2387–2395. doi:10.1111/ijfs.14150
 - Carvajal-Larenas, F.E., Linnemann, A.R., Nout, M.J.R., Koziol, M. and van Boekel, M.A.J.S. (2016) 'Lupinus mutabilis: composition, uses, toxicology, and debittering', *Critical Reviews in Food Science and Nutrition*, 56(9), pp. 1454–1487. doi:10.1080/10408398.2013.772089
 - Castañeta, G., Castañeta, R. and Peñarrieta, J.M. (2022) 'Cambios fisicoquímicos por exposición a la radiación solar en tubérculos de Oxalis tuberosa, “oca” cultivados en Bolivia', *Revista Boliviana de Química*, 39(2), pp. 18–29. doi:10.34098/2078-3949.39.2.3
+- Chipana Mendoza, G.J., Trigo Riveros, R.J., Bosque Sánchez, H., Jacobsen, S.-E., Mercado Ramos, G., Rodríguez Calle, J.P., Callisaya Estrada, I., Contreras Fernández, E. and Condori Mamani, J. (2014) 'El tarwi (Lupinus mutabilis) y su importancia social y económica en las familias del Altiplano Norte de Bolivia', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 1(1), pp. 49–57. Available at: https://riiarn.umsa.bo/index.php/RIIARn/article/view/33 (Accessed: 26 December 2026).
 - Choque Choque, Y. and Arragan Tancara, F.B. (2022) 'Programación de riego deficitario controlado y volumen de agua consumido por tres ecotipos de papalisa (Ullucus tuberosus Caldas.)', *Revista Apthapi*, 8(2), pp. 2381–2392. doi:10.53287/aevy8046fp84j
 - Choque Colque, V. (2026) 'Factores edafoclimáticos y fitoquímicos del maíz morado (Zea mays L.): revisión de su potencial productivo en Santa Cruz, Bolivia', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 13(1), pp. 100–116. doi:10.53287/vrfy2674xo35e.
 - Chumacero de Schawe, C., Durka, W., Tscharntke, T., Hensen, I. and Kessler, M. (2013) 'Gene flow and genetic diversity in cultivated and wild cacao (Theobroma cacao) in Bolivia', *American Journal of Botany*, 100(11), pp. 2271–2279. doi:10.3732/ajb.1300025
@@ -1895,6 +1914,8 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Mamani Álvarez, L.L. and Bonifacio Flores, A. (2020) 'Efecto de abonos orgánicos en dos variedades de zucchini (Cucúrbita pepo) en la comunidad de Chañurani, municipio de Palca, La Paz', *Revista Apthapi*, 6(1), pp. 1784–1796. Available at: <https://apthapi.umsa.bo/index.php/ATP/article/view/48>
 - Mamani Pucho, A. and Ticona Aliaga, J. (2019) 'Evaluación del comportamiento agronómico de la variedad "Red Lady" en la producción de papaya (Carica papaya L.), en la localidad de Bajo Inicua, del municipio de Palos Blancos', *Apthapi*, 5(1), pp. 1464–1473. doi:10.53287/uyqi6428kz89f *[DOI as printed; not checked in Crossref]*
 - Mamani-Sánchez, B. and Murillo-García, R.A. (2020) 'Micropropagación de dos variedades de frutilla (Fragaria ananassa Duch.) en diferentes medios de cultivo', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 7(1), pp. 69–78. Available at: https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2409-16182020000100010 (Accessed: 26 December 2026).
+- Mamani Vargas, R.G. and Blanco Villacorta, M.W. (2024) 'Aptitud productiva de trece líneas élites de trigo harinero (Triticum aestivum L.) en la Estación Experimental Patacamaya', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 11(2), pp. 7–17. doi:10.53287/vanj1681kg60p.
+- Mamani-Vargas, R.G., Yana-Ali, E. and Mayán-Cabezas, C.H. (2026) 'Evaluación agronómica y selección de genotipos precoces de amaranto (Amaranthus caudatus L.) en el municipio de Alcalá, Chuquisaca-Bolivia', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 13(1), pp. 48–59. doi:10.53287/ywqa1913rw57f.
 - Manzaneda Delgado, F. (2015) 'Evaluación de la producción de dos variedades de Chia (Salvia hispánica L.), en dos densidades de siembra', *Revista Apthapi*, 1(1), pp. 13–18. Available at: <https://apthapi.umsa.bo/index.php/ATP/article/view/125>
 - Manzaneda Delgado, F. (2016) 'El Sacha Inchi (Plukenetia volubilis) y los aceites funcionales Omega', *Revista Apthapi*, 2(1), pp. 96–100. Available at: https://apthapi.umsa.bo/index.php/ATP/article/view/145 (Accessed: 26 December 2026).
 - Mendieta-Aguilar, G., Pacheco, L.F. and Roldán, A.I. (2015) 'Dispersión de semillas de Mauritia flexuosa (Arecaceae) por frugívoros terrestres en Laguna Azul, Beni, Bolivia', *Acta Amazonica*, 45(1), pp. 45–56. doi:10.1590/1809-4392201400283

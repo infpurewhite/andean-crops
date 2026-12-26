@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.59.0",
+    "version": "0.60.0",
     "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -2943,6 +2943,104 @@
       "pages": "69–78",
       "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2409-16182020000100010",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "mamani-vargas-2024",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Mamani Vargas",
+          "given": "R.G."
+        },
+        {
+          "family": "Blanco Villacorta",
+          "given": "M.W."
+        }
+      ],
+      "year": 2024,
+      "title": "Aptitud productiva de trece líneas élites de trigo harinero (Triticum aestivum L.) en la Estación Experimental Patacamaya",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "11",
+      "issue": "2",
+      "pages": "7–17",
+      "doi": "10.53287/vanj1681kg60p",
+      "record_check": "crossref"
+    },
+    {
+      "id": "chipana-mendoza-2014",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Chipana Mendoza",
+          "given": "G.J."
+        },
+        {
+          "family": "Trigo Riveros",
+          "given": "R.J."
+        },
+        {
+          "family": "Bosque Sánchez",
+          "given": "H."
+        },
+        {
+          "family": "Jacobsen",
+          "given": "S.-E."
+        },
+        {
+          "family": "Mercado Ramos",
+          "given": "G."
+        },
+        {
+          "family": "Rodríguez Calle",
+          "given": "J.P."
+        },
+        {
+          "family": "Callisaya Estrada",
+          "given": "I."
+        },
+        {
+          "family": "Contreras Fernández",
+          "given": "E."
+        },
+        {
+          "family": "Condori Mamani",
+          "given": "J."
+        }
+      ],
+      "year": 2014,
+      "title": "El tarwi (Lupinus mutabilis) y su importancia social y económica en las familias del Altiplano Norte de Bolivia",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "1",
+      "issue": "1",
+      "pages": "49–57",
+      "url": "https://riiarn.umsa.bo/index.php/RIIARn/article/view/33",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "mamani-vargas-2026",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Mamani-Vargas",
+          "given": "R.G."
+        },
+        {
+          "family": "Yana-Ali",
+          "given": "E."
+        },
+        {
+          "family": "Mayán-Cabezas",
+          "given": "C.H."
+        }
+      ],
+      "year": 2026,
+      "title": "Evaluación agronómica y selección de genotipos precoces de amaranto (Amaranthus caudatus L.) en el municipio de Alcalá, Chuquisaca-Bolivia",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "13",
+      "issue": "1",
+      "pages": "48–59",
+      "doi": "10.53287/ywqa1913rw57f",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -3210,6 +3308,14 @@
           "text": "In three Ethiopian varieties of this species, the seeds contained 328 to 487 mg of squalene per 100 g of dry matter.",
           "refs": [
             "amare-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Ten early lines were compared in a field trial at Alcalá, in the valleys of Chuquisaca, Bolivia, in 2023–2024 (source, pp. 48–49).",
+          "refs": [
+            "mamani-vargas-2026"
           ],
           "checked": true
         }
@@ -3491,6 +3597,14 @@
           "text": "Grown on 1,263.2 ha in Bolivia in 2012–2013, according to the agricultural census (p. 50).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Sown by 25 % of the farmers surveyed in Puerto Mayor Carabuco, in the northern Altiplano of La Paz, Bolivia, in 2010–2012; little of it is eaten there (source, p. 49).",
+          "refs": [
+            "chipana-mendoza-2014"
           ],
           "checked": true
         }
@@ -4110,6 +4224,14 @@
           "text": "Grown by farming families in the valleys and highlands of Totora, Cochabamba, Bolivia.",
           "refs": [
             "villarroel-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Fifteen bread wheats were compared at the Patacamaya experimental station, in the Altiplano of La Paz, Bolivia, in 2022–2023 (source, p. 7).",
+          "refs": [
+            "mamani-vargas-2024"
           ],
           "checked": true
         }
@@ -8310,6 +8432,14 @@
           "text": "A genetic study of 1,765 accessions suggests that the crop arose in Mesoamerica, contrary to earlier reports; pre-Columbian cultures used it as food.",
           "refs": [
             "larranaga-2017"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in four of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 187).",
+          "refs": [
+            "churqui-2014"
           ],
           "checked": true
         }
