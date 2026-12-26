@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.62.0",
+    "version": "0.63.0",
     "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -3166,6 +3166,50 @@
       "issue": "1",
       "pages": "3–24",
       "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2072-92942018000100002",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "blanco-villacorta-2024",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Blanco Villacorta",
+          "given": "M.W."
+        },
+        {
+          "family": "Ticona Nina",
+          "given": "E.C."
+        }
+      ],
+      "year": 2024,
+      "title": "Producción agroecológica de cuatro especies de hortalizas de fruto en la Estación Experimental Patacamaya",
+      "container": "Revista Apthapi",
+      "volume": "10",
+      "issue": "1",
+      "pages": "2661–2674",
+      "doi": "10.53287/yrdc5620jq80o",
+      "record_check": "crossref"
+    },
+    {
+      "id": "chipana-machaca-2017",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Chipana Machaca",
+          "given": "G."
+        },
+        {
+          "family": "Calle M.",
+          "given": "B.H."
+        }
+      ],
+      "year": 2017,
+      "title": "Comportamiento agronómico de ocho variedades de soya (Glycine max) en relación a tres densidades de siembra, en Alto Beni-La Paz",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "4",
+      "issue": "2",
+      "pages": "37–47",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2409-16182017000200006",
       "record_check": "indexed-record"
     }
   ],
@@ -7510,6 +7554,14 @@
           "text": "Grown in four of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 189).",
           "refs": [
             "churqui-2014"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Eight varieties were compared in a trial at Sapecho, Alto Beni, La Paz, Bolivia (source, p. 37).",
+          "refs": [
+            "chipana-machaca-2017"
           ],
           "checked": true
         }
@@ -15577,6 +15629,14 @@
             "mamani-alvarez-2020"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Harvested in a trial under cover at the Patacamaya experimental station, in the Altiplano of La Paz, Bolivia (source, p. 2661).",
+          "refs": [
+            "blanco-villacorta-2024"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -16447,6 +16507,14 @@
           "text": "Grown in one of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 193).",
           "refs": [
             "churqui-2014"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Harvested in a trial under cover at the Patacamaya experimental station, in the Altiplano of La Paz, Bolivia (source, p. 2661).",
+          "refs": [
+            "blanco-villacorta-2024"
           ],
           "checked": true
         }
@@ -18525,6 +18593,14 @@
           "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit.",
           "refs": [
             "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Harvested in a trial under cover at the Patacamaya experimental station, in the Altiplano of La Paz, Bolivia (source, p. 2661).",
+          "refs": [
+            "blanco-villacorta-2024"
           ],
           "checked": true
         }

@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.63.0] – 2026-12-26
+
+### Added
+
+- Field trials from Bolivia for soybean (Sapecho, Alto Beni) and for cucumber, aubergine and courgette (under cover at Patacamaya).
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#field-trials-for-soybean-cucumber-aubergine-and-courgette).
+
 ## [0.62.0] – 2026-12-26
 
 ### Added
