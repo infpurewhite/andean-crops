@@ -2,6 +2,17 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.56.0] – 2026-12-26
+
+### Added
+
+- A peer-reviewed Bolivian source for sweet granadilla (Beck et al., 2024), with a place on the map.
+
+### Changed
+
+- The rocket note said that the crop is little known in Bolivia. The article says this of its nutritional value, and the note now does too.
+- The other statements that cite six Bolivian articles were compared again. None needed a correction. No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#sweet-granadilla-and-six-bolivian-articles).
+
 ## [0.55.1] – 2026-12-26
 
 ### Changed

@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, fifty-seven curation records and one scope decision:
+This document records two audits, fifty-eight curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -62,8 +62,9 @@ This document records two audits, fifty-seven curation records and one scope dec
 58. [Articles for ñuña, lime, broccoli, linseed and coriander](#articles-for-ñuña-lime-broccoli-linseed-and-coriander) (26 December 2026), added in version 0.54.0.
 59. [Articles for lima bean, soursop and common bean](#articles-for-lima-bean-soursop-and-common-bean) (26 December 2026), added in version 0.55.0.
 60. [Second recheck of article citations](#second-recheck-of-article-citations) (26 December 2026), added in version 0.55.1.
+61. [Sweet granadilla and six Bolivian articles](#sweet-granadilla-and-six-bolivian-articles) (26 December 2026), added in version 0.56.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all sixty.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all sixty-one.
 
 ## Audit of the version 0.1 dataset
 
@@ -1596,6 +1597,25 @@ The other four are in the species list of Churqui Fuentes et al. (2014), pp. 187
 2. **Asaí fat range explained.** The abstract of Yuyama et al. gives 4.24–9.74 % fat, while the note says 1.8 to 9.7 g. The lower figure is from the article's Table 3, read in full in version 0.38.0.
 3. **Sanky authors kept.** Crossref lists Susana Gómez twice for Rojas et al. (2018). This was treated as a duplicate, and the reference names Gómez once.
 
+## Sweet granadilla and six Bolivian articles
+
+**Scope:** a recheck of six cited articles, and a new source for sweet granadilla, in version 0.56.0. No crop was added and no nutrient value changed.
+
+| Article | Read | Result |
+|---|---|---|
+| Beck et al. (2024) | Full text, searched for the crops concerned; printed pages checked in the PDF | Taro, coffee, rosemary and turmeric confirmed. Also lists sweet granadilla |
+| Lino-Villalba et al. (2022) | Full text, searched for the crop | *Capsicum frutescens*, *aribibi*, confirmed on p. 82 |
+| Huaycho et al. (2016) | Full text, searched for the crops | Yacón, arracacha and achira confirmed |
+| Mamani Álvarez and Bonifacio Flores (2020) | Abstract | Courgette confirmed |
+| Hilaquita Ticona (2017) | Abstract | Kale confirmed |
+| Blanco Villacorta (2019) | Abstract | Rocket corrected (decision 2) |
+
+### Decisions
+
+1. **Sweet granadilla.** Beck et al. list *Passiflora ligularis* with a specimen (AF 24610) on p. 140, under the code for areas altered by people and without the code for cultivated plants. The map therefore records it as wild. On p. 104 they call several *Passiflora* species, under the name *granadilla*, common fruits, without naming *P. ligularis*. The note keeps the two statements apart. Earlier runs had missed this entry.
+2. **Rocket.** The note said that rocket is little known. The abstract says that people eat few vegetable species because the nutritional composition and benefits of some, such as rocket, are not known. The note was corrected.
+3. **Searches.** Crossref searches for giant granadilla, naranjilla, rye, sesame, leek, thyme and lentil, and web searches for cape gooseberry, pepino dulce and naranjilla, found no usable article. The Crossref search for Andean blackberry failed.
+
 ## Curation backlog
 
 In priority order:
@@ -1633,7 +1653,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.55.0, 13 crops cite none among their notes: rye, lentil, sesame, cape gooseberry, pepino dulce, granadilla, giant granadilla, naranjilla, Andean blackberry, quince, pear, leek and thyme.
+30. **Crops without a peer-reviewed article.** At version 0.56.0, 12 crops cite none among their notes: rye, lentil, sesame, cape gooseberry, pepino dulce, giant granadilla, naranjilla, Andean blackberry, quince, pear, leek and thyme.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 
 ## Candidates not added

@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.55.1",
+    "version": "0.56.0",
     "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -8778,6 +8778,14 @@
           "text": "Grown on 3.7 ha in Bolivia in 2012–2013, according to the agricultural census (p. 49).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Recorded in areas altered by people in the Apa-Apa mountains of Sud Yungas, La Paz, where several species called granadilla are common fruits (source, pp. 104, 140).",
+          "refs": [
+            "beck-2024"
           ],
           "checked": true
         }
@@ -17943,7 +17951,7 @@
       "notes": [
         {
           "kind": "context",
-          "text": "Grown in a trial under cover at the Patacamaya experimental station, in the Altiplano of La Paz, Bolivia; the source says that rocket is little known there.",
+          "text": "Grown in a trial under cover at the Patacamaya experimental station, in the Altiplano of La Paz, Bolivia; the source says that its nutritional value is not well known in the country.",
           "refs": [
             "blanco-villacorta-2019"
           ],
