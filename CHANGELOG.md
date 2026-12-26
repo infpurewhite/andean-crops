@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.59.0] – 2026-12-26
+
+### Added
+
+- A first Bolivian source for sacha inchi (Manzaneda Delgado, 2016), which is now on the map (127 crops), and a peer-reviewed one for strawberry (Mamani-Sánchez and Murillo-García, 2020), until now shown there only from official statistics.
+- Peer-reviewed evidence from the Serranía del Iñao for quinoa, prickly pear and tomato (Churqui Fuentes et al., 2014).
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#bolivian-articles-for-sacha-inchi-strawberry-quinoa-prickly-pear-and-tomato).
+
 ## [0.58.0] – 2026-12-26
 
 ### Added

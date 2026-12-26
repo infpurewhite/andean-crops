@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, sixty curation records and one scope decision:
+This document records two audits, sixty-one curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -65,8 +65,9 @@ This document records two audits, sixty curation records and one scope decision:
 61. [Sweet granadilla and six Bolivian articles](#sweet-granadilla-and-six-bolivian-articles) (26 December 2026), added in version 0.56.0.
 62. [Andean blackberry and nine articles](#andean-blackberry-and-nine-articles) (26 December 2026), added in version 0.57.0.
 63. [An article for thyme, huacatay, celery, zapallo and tumbo](#an-article-for-thyme-huacatay-celery-zapallo-and-tumbo) (26 December 2026), added in version 0.58.0.
+64. [Bolivian articles for sacha inchi, strawberry, quinoa, prickly pear and tomato](#bolivian-articles-for-sacha-inchi-strawberry-quinoa-prickly-pear-and-tomato) (26 December 2026), added in version 0.59.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all sixty-three.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all sixty-four.
 
 ## Audit of the version 0.1 dataset
 
@@ -1652,6 +1653,26 @@ The other four are in the species list of Churqui Fuentes et al. (2014), pp. 187
 5. **Leads that failed.** The weed survey of Espejo Quispe and Pozo Velázquez (2023) names *Physalis peruviana*, but from a study in Colombia. Jacobi et al. (2018) name sesame in a general account of plant succession, not as a crop grown in the Yungas. Neither is used.
 6. **Not used.** The same tables list caigua, courgette and other crops that already cite an article, and *Prunus domestica*; plum stays out because its USDA record names no species.
 
+## Bolivian articles for sacha inchi, strawberry, quinoa, prickly pear and tomato
+
+**Scope:** peer-reviewed evidence from Bolivia for five crops, in version 0.59.0. No crop was added and no nutrient value changed.
+
+Some crops cite an article, but not one that places them in Bolivia on the map. This run lists them for the first time (backlog item 33) and starts with sacha inchi, which had no Bolivian source at all, and strawberry, which had only the official area statistics.
+
+| Article | Read | Use |
+|---|---|---|
+| Manzaneda Delgado (2016), *Apthapi* 2(1) | Abstract, introduction and methods, pp. 96–97 | Sacha inchi: native to the Bolivian Amazon, not widely grown; trial at Sapecho |
+| Mamani-Sánchez and Murillo-García (2020), *RIIARn* 7(1) | Abstract, introduction and methods | Strawberry: varieties grown in the department of La Paz, p. 70, citing a thesis of 2000 |
+| Churqui Fuentes et al. (2014), already cited | Species list | Quinoa, p. 187 (Las Casas, Pedernal); *Opuntia ficus-indica*, p. 188 (four communities); tomato, p. 193 (all six) |
+| Sucojayo Choque et al. (2021), *Apthapi* 7(2), pp. 2119–2133 | Abstract | Not used: strawberry in the inter-Andean zones of Bolivia, but named as *Fragaria* sp. |
+| Pillco-Tancara and Quezada-Portugal (2017), *Journal of the Selva Andina Research Society* 8(1), pp. 69–82 | Abstract | Not used: laboratory propagation of strawberry |
+
+### Decisions
+
+1. **DOI of the sacha inchi article.** The article prints doi:10.53287/wrpd1062dn78b, which Crossref does not hold, so the reference links to the journal page.
+2. **Mountain papaya.** One web search found no article that shows *Vasconcellea pubescens* in Bolivia.
+3. **Tests.** The expected number of mapped crops changes from 126 to 127. The test of a crop without a location used sacha inchi as its example; it now uses naranjilla, which has none.
+
 ## Curation backlog
 
 In priority order:
@@ -1689,9 +1710,10 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.58.0, 10 crops cite none among their notes: rye, lentil, sesame, cape gooseberry, pepino dulce, giant granadilla, naranjilla, quince, pear and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.59.0, 10 crops cite none among their notes: rye, lentil, sesame, cape gooseberry, pepino dulce, giant granadilla, naranjilla, quince, pear and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
+33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: wheat, tarwi, kiwicha, maca, lima bean, ñuña, linseed, Brazil nut, cherimoya, camu-camu, asaí, achachairú, cocona, sanky, mountain papaya and Andean blackberry. Cherimoya is in the species list of Churqui Fuentes et al. (2014, p. 187; four communities). Some of the others cite a Bolivian article without a place.
 
 ## Candidates not added
 
@@ -1872,7 +1894,9 @@ Foods checked during curation and not added, with the reason. Later curation run
 - López-Anido, F.S. (2021) 'Cultivar-groups in Cucurbita maxima Duchesne: diversity and possible domestication pathways', *Diversity*, 13(8), 354. doi:10.3390/d13080354.
 - Mamani Álvarez, L.L. and Bonifacio Flores, A. (2020) 'Efecto de abonos orgánicos en dos variedades de zucchini (Cucúrbita pepo) en la comunidad de Chañurani, municipio de Palca, La Paz', *Revista Apthapi*, 6(1), pp. 1784–1796. Available at: <https://apthapi.umsa.bo/index.php/ATP/article/view/48>
 - Mamani Pucho, A. and Ticona Aliaga, J. (2019) 'Evaluación del comportamiento agronómico de la variedad "Red Lady" en la producción de papaya (Carica papaya L.), en la localidad de Bajo Inicua, del municipio de Palos Blancos', *Apthapi*, 5(1), pp. 1464–1473. doi:10.53287/uyqi6428kz89f *[DOI as printed; not checked in Crossref]*
+- Mamani-Sánchez, B. and Murillo-García, R.A. (2020) 'Micropropagación de dos variedades de frutilla (Fragaria ananassa Duch.) en diferentes medios de cultivo', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 7(1), pp. 69–78. Available at: https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2409-16182020000100010 (Accessed: 26 December 2026).
 - Manzaneda Delgado, F. (2015) 'Evaluación de la producción de dos variedades de Chia (Salvia hispánica L.), en dos densidades de siembra', *Revista Apthapi*, 1(1), pp. 13–18. Available at: <https://apthapi.umsa.bo/index.php/ATP/article/view/125>
+- Manzaneda Delgado, F. (2016) 'El Sacha Inchi (Plukenetia volubilis) y los aceites funcionales Omega', *Revista Apthapi*, 2(1), pp. 96–100. Available at: https://apthapi.umsa.bo/index.php/ATP/article/view/145 (Accessed: 26 December 2026).
 - Mendieta-Aguilar, G., Pacheco, L.F. and Roldán, A.I. (2015) 'Dispersión de semillas de Mauritia flexuosa (Arecaceae) por frugívoros terrestres en Laguna Azul, Beni, Bolivia', *Acta Amazonica*, 45(1), pp. 45–56. doi:10.1590/1809-4392201400283
 - Ministerio de Salud y Deportes (2005) *Tabla boliviana de composición de alimentos*. La Paz: Ministerio de Salud y Deportes. *[Cited in other works; not seen.]*
 - Méndez-Ancca, S., Pepe-Victoriano, R., Gonzales, H.H.S., Zambrano-Cabanillas, A.W., Marín-Machuca, O., Rojas, J.C.Z., Maquera, M.M., Huanca, R.F., Aguilera, J.G., Zuffo, A.M. and Ratke, R.F. (2023) 'Physicochemical evaluation of cushuro (Nostoc sphaericum Vaucher ex Bornet & Flahault) in the region of Moquegua for food purposes', *Foods*, 12(10), article 1939. doi:10.3390/foods12101939

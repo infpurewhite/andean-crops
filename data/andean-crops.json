@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.58.0",
+    "version": "0.59.0",
     "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -2903,6 +2903,46 @@
       "pages": "194–215",
       "doi": "10.53287/hepf3778en19j",
       "record_check": "crossref"
+    },
+    {
+      "id": "manzaneda-2016",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Manzaneda Delgado",
+          "given": "F."
+        }
+      ],
+      "year": 2016,
+      "title": "El Sacha Inchi (Plukenetia volubilis) y los aceites funcionales Omega",
+      "container": "Revista Apthapi",
+      "volume": "2",
+      "issue": "1",
+      "pages": "96–100",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/145",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "mamani-sanchez-2020",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Mamani-Sánchez",
+          "given": "B."
+        },
+        {
+          "family": "Murillo-García",
+          "given": "R.A."
+        }
+      ],
+      "year": 2020,
+      "title": "Micropropagación de dos variedades de frutilla (Fragaria ananassa Duch.) en diferentes medios de cultivo",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "7",
+      "issue": "1",
+      "pages": "69–78",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2409-16182020000100010",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -3030,6 +3070,14 @@
           "text": "Grown in the highlands of Totora, Cochabamba, Bolivia (source, p. 14).",
           "refs": [
             "villarroel-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in two of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 187).",
+          "refs": [
+            "churqui-2014"
           ],
           "checked": true
         }
@@ -7302,6 +7350,14 @@
             "gutierrez-2011"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Native to the Bolivian Amazon but not widely grown in the country; two ecotypes were grown in a trial at Sapecho, Alto Beni, La Paz (source, p. 97).",
+          "refs": [
+            "manzaneda-2016"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -11008,6 +11064,14 @@
             "agrecol-2018"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in four of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 188).",
+          "refs": [
+            "churqui-2014"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -13881,6 +13945,14 @@
             "hancock-2010"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Many varieties are grown in the department of La Paz, Bolivia; Oso Grande and Sweet Charlie are reported to yield most (source, p. 70).",
+          "refs": [
+            "mamani-sanchez-2020"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -15945,6 +16017,14 @@
           "text": "Many traits typical of cultivated tomatoes arose in partially domesticated South American forms (var. cerasiforme), which later spread northwards.",
           "refs": [
             "razifard-2020"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in all six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 193).",
+          "refs": [
+            "churqui-2014"
           ],
           "checked": true
         }

@@ -50,7 +50,7 @@ describe("area statistics", () => {
       const shares = data.occurrences.filter((o) => o.crop === crop && o.area).map((o) => o.share);
       assert.ok(Math.abs(shares.reduce((a, b) => a + b, 0) - 1) < 1e-9, crop);
     }
-    assert.equal(mappedCrops(data).size, 126);
+    assert.equal(mappedCrops(data).size, 127);
   });
 
   it("sorts departments by area for one crop", () => {
@@ -80,7 +80,7 @@ describe("crop locations logic", () => {
   });
 
   it("returns nothing for a crop without a location", () => {
-    assert.deepEqual(groupByLocation(load(), "sacha-inchi"), []);
+    assert.deepEqual(groupByLocation(load(), "naranjilla"), []);
     assert.equal(mappedCrops(load()).has("camu-camu"), false);
   });
 
