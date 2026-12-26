@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, sixty-seven curation records and one scope decision:
+This document records two audits, sixty-eight curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -72,8 +72,9 @@ This document records two audits, sixty-seven curation records and one scope dec
 68. [Field trials for soybean, cucumber, aubergine and courgette](#field-trials-for-soybean-cucumber-aubergine-and-courgette) (26 December 2026), added in version 0.63.0.
 69. [Pigeon pea and Java plum](#pigeon-pea-and-java-plum) (26 December 2026), added in version 0.64.0.
 70. [Valley fruits and Amazonian palms](#valley-fruits-and-amazonian-palms) (26 December 2026), added in version 0.65.0.
+71. [Sesame, rice and wheat](#sesame-rice-and-wheat) (26 December 2026), added in version 0.66.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventy.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventy-one.
 
 ## Audit of the version 0.1 dataset
 
@@ -1788,6 +1789,25 @@ Some crops cite an article, but not one that places them in Bolivia on the map. 
 4. **Soursop.** The article by Benquique Claure (2018) was opened again. It supports the existing note.
 5. **Searches without result.** Searches for camu-camu and achachairú in Pando and Beni, and for lima bean, sesame and cape gooseberry among the Tsimane', Guaraní, Mosetén and Yuracaré, found no usable article.
 
+## Sesame, rice and wheat
+
+**Scope:** peer-reviewed sources for three crops, added in version 0.66.0. No nutrient value changes. Four articles were opened in full text.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Miranda-Flores et al. (2025), *Revista Boliviana de Química* 42(2), 133–144 | Sesame | *Sesamum indicum*: white seed from markets in Cochabamba, black seed 'from the city of Chuquisaca' (p. 135) |
+| Cordero Flores and Manzaneda Delgado (2021), *RIIARn* 8(1), 3–16 | Rice | Six varieties in two seasons at Santa Rosita, San Buenaventura (p. 4) |
+| Ticona Quispe et al. (2022), *RIIARn* 9(3), 7–15 | Wheat | Local types grown in the valleys of Charazani, mostly for household use (p. 8) |
+| Huayllas Alfaro et al. (2020), *Apthapi* 6(1), 1744–1756 | None | Sprouts of five quinoa varieties at Cota Cota; read and not used, because quinoa has several articles |
+
+### Decisions
+
+1. **Sesame.** The article shows sesame on sale in Cochabamba, so the map records use there, not cultivation. Chuquisaca is given only as the origin of a sample handled by a distributor and is not mapped. The DOI printed in the article (10.53287/kxwh6996bb57e) has no record in Crossref, so the reference links to SciELO.
+2. **Linseed and chia.** The same article analyses both, but its samples came from a distributor in Warnes, Santa Cruz, with no place of origin. No note was added.
+3. **Composition data not used.** The oilseed and wheat articles report proximate values. Values in the dataset still come only from the two composition databases.
+4. **Coordinates.** The rice article prints 57°45' W, 38°20' S, which is in Argentina. San Buenaventura is mapped at an approximate position. Charazani is placed at the centre of the range that its article gives for the municipality.
+5. **Searches without result.** Lentil, leek, giant granadilla, naranjilla, cocona and lima bean: no article showing the crop in Bolivia was found.
+
 ## Curation backlog
 
 In priority order:
@@ -1825,7 +1845,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.65.0, 7 crops cite none among their notes: lentil, sesame, cape gooseberry, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.66.0, 6 crops cite none among their notes: lentil, cape gooseberry, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, achachairú, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, and maca and asaí in 0.61.0. Some of the others cite a Bolivian article without a place.

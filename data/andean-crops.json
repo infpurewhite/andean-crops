@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.65.0",
+    "version": "0.66.0",
     "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -3305,6 +3305,84 @@
       "pages": "1835492",
       "doi": "10.3389/fnut.2026.1835492",
       "record_check": "crossref"
+    },
+    {
+      "id": "miranda-flores-2025",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Miranda-Flores",
+          "given": "D."
+        },
+        {
+          "family": "Castañeta",
+          "given": "G."
+        },
+        {
+          "family": "Loayza",
+          "given": "E."
+        },
+        {
+          "family": "Peñarrieta",
+          "given": "J.M."
+        }
+      ],
+      "year": 2025,
+      "title": "Assessment of functional and nutritional characteristics in Bolivians oilseed varieties",
+      "container": "Revista Boliviana de Química",
+      "volume": "42",
+      "issue": "2",
+      "pages": "133–144",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S0250-54602025000200133",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "cordero-flores-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Cordero Flores",
+          "given": "P."
+        },
+        {
+          "family": "Manzaneda Delgado",
+          "given": "F."
+        }
+      ],
+      "year": 2021,
+      "title": "Evaluación agronómica de seis variedades de arroz (Oryza sativa L.) sembradas en dos épocas bajo riego, en el municipio de San Buenaventura, Bolivia",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "8",
+      "issue": "1",
+      "pages": "3–16",
+      "doi": "10.53287/xivu8492oe20n",
+      "record_check": "crossref"
+    },
+    {
+      "id": "ticona-quispe-2022",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Ticona Quispe",
+          "given": "H."
+        },
+        {
+          "family": "Céspedes Paredes",
+          "given": "R."
+        },
+        {
+          "family": "Chipana Mendoza",
+          "given": "G.J."
+        }
+      ],
+      "year": 2022,
+      "title": "Calidad nutritiva de seis ecotipos de trigo (Triticum aestivum L.) en el municipio Charazani, valle interandino del departamento de La Paz",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "9",
+      "issue": "3",
+      "pages": "7–15",
+      "doi": "10.53287/ohlr9191yo77y",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -4514,6 +4592,14 @@
             "mamani-vargas-2024"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Farmers in the inter-Andean valleys of Charazani, La Paz, Bolivia, grow local types of wheat, mostly for their own food (source, p. 8).",
+          "refs": [
+            "ticona-quispe-2022"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -4758,6 +4844,14 @@
           "text": "One of the main crops of the Yungas of Totora, Cochabamba, Bolivia (source, p. 14).",
           "refs": [
             "villarroel-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Six varieties were compared under irrigation in San Buenaventura, in the Amazonian north of La Paz, Bolivia; the best dry-season yield was about 5 t/ha (source, abstract).",
+          "refs": [
+            "cordero-flores-2021"
           ],
           "checked": true
         }
@@ -8132,6 +8226,14 @@
           "text": "Certified organic sesame was produced in La Paz and Santa Cruz, Bolivia, in 2014 (source, p. 40).",
           "refs": [
             "agrecol-2018"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "White sesame bought in markets of Cochabamba and black sesame said to come from Chuquisaca were analysed in a study of Bolivian oilseeds (source, p. 135).",
+          "refs": [
+            "miranda-flores-2025"
           ],
           "checked": true
         }

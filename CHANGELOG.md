@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.66.0] – 2026-12-26
+
+### Added
+
+- Sesame: its first journal article, a 2025 study of Bolivian oilseeds. Six crops now cite none.
+- Rice and wheat: articles from San Buenaventura and Charazani, La Paz, both now on the map. See the [curation record](docs/data-audit.md#sesame-rice-and-wheat).
+
 ## [0.65.0] – 2026-12-26
 
 ### Added
