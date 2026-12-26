@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, sixty-two curation records and one scope decision:
+This document records two audits, sixty-three curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -67,8 +67,9 @@ This document records two audits, sixty-two curation records and one scope decis
 63. [An article for thyme, huacatay, celery, zapallo and tumbo](#an-article-for-thyme-huacatay-celery-zapallo-and-tumbo) (26 December 2026), added in version 0.58.0.
 64. [Bolivian articles for sacha inchi, strawberry, quinoa, prickly pear and tomato](#bolivian-articles-for-sacha-inchi-strawberry-quinoa-prickly-pear-and-tomato) (26 December 2026), added in version 0.59.0.
 65. [Bolivian field studies for wheat, tarwi, kiwicha, cherimoya and Brazil nut](#bolivian-field-studies-for-wheat-tarwi-kiwicha-cherimoya-and-brazil-nut) (26 December 2026), added in version 0.60.0.
+66. [Bolivian articles for maca and asaí](#bolivian-articles-for-maca-and-asaí) (26 December 2026), added in version 0.61.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all sixty-five.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all sixty-six.
 
 ## Audit of the version 0.1 dataset
 
@@ -1691,6 +1692,24 @@ Some crops cite an article, but not one that places them in Bolivia on the map. 
 1. **Coordinates of Alcalá.** The article prints 35°33′ S, 78°57′ W, which is outside Bolivia. The record is therefore placed in the department of Chuquisaca, not at a point.
 2. **Coordinates of Carabuco.** The position is the centre of the range that the article gives for the municipality (15°34′58″–15°55′54″ S, 68°55′30″–69°09′05″ W).
 
+## Bolivian articles for maca and asaí
+
+**Scope:** peer-reviewed evidence from Bolivia for crops of backlog item 33, in version 0.61.0. No crop was added and no nutrient value changed.
+
+| Article | Read | Use |
+|---|---|---|
+| Valdivia Zambrana and Almanza (2013), *Revista Boliviana de Química* 30(1) | Full text | Maca: plantations expanding in four departments, p. 74 |
+| Velarde V. and Moraes R. (2008), *Ecología en Bolivia* 43(2) | Abstract, introduction and methods | Asaí: *Euterpe precatoria* in two forest sites, 35 and 40 km east of Riberalta |
+| Chávez Cury, Abela Gisbert and Rendón Porcel (2016), *Revista Boliviana de Química* 33(5), pp. 158–163 | Abstract, introduction and sampling | Not used for achachairú: see decision 1 |
+| Pardo-Molina et al. (2020), *Ecología en Bolivia* 55(2), pp. 111–126 | Text searched for the crops of item 33 | Not used: none is named |
+| Hablützel and Huanto (2020), *Ecología en Bolivia* 55(1), pp. 46–61 | Title | Not used: a checklist of fishes |
+
+### Decisions
+
+1. **Achachairú.** The article of 2016 analyses fruit from orchards at Ixiamas, La Paz, known there as achachairú, but names the species *Garcinia gardneriana*. This dataset holds *G. humilis*. The article also says that several species carry the common name. Neither its place nor its values are used.
+2. **Maca minerals.** The article also reports minerals of two Bolivian ecotypes. They are not used, because values come only from the two food composition tables.
+3. **Searches without a result.** One web search each found no usable article from Bolivia for camu-camu, for cocona, naranjilla and cape gooseberry, or for lima bean, linseed and sesame.
+
 ## Curation backlog
 
 In priority order:
@@ -1728,10 +1747,10 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.60.0, 10 crops cite none among their notes: rye, lentil, sesame, cape gooseberry, pepino dulce, giant granadilla, naranjilla, quince, pear and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.61.0, 10 crops cite none among their notes: rye, lentil, sesame, cape gooseberry, pepino dulce, giant granadilla, naranjilla, quince, pear and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
-33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: maca, lima bean, ñuña, linseed, camu-camu, asaí, achachairú, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0. Some of the others cite a Bolivian article without a place.
+33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, achachairú, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, and maca and asaí in 0.61.0. Some of the others cite a Bolivian article without a place.
 
 ## Candidates not added
 
@@ -1949,6 +1968,8 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Tejerina, J.C., Meriles, G., Stover, R.H., Ploetz, R.C. and Romanoff, S. (1997) 'First report of black Sigatoka in Bolivia', *Plant Disease*, 81(11), p. 1332. doi:10.1094/PDIS.1997.81.11.1332C.
 - Terán Céspedes, R. (2022) 'Fuentes de energía, modelos de uso y su influencia en los costos de producción de papa y cebada, Pucarani', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 9(2), pp. 52–62. doi:10.53287/qtei2439sq61o
 - Ticona Quispe, C. and Zanga Pérez, R. (2025) 'Caracterización morfológica de especies de portainjertos y variedades para copa en cítricos (Citrus spp.), Estación Experimental Sapecho', *Revista Apthapi*, 11(1), pp. 2781–2788. doi:10.53287/ttjq5564gx12w
+- Valdivia Zambrana, H.B. and Almanza, G. (2013) 'Evaluación del contenido de minerales de Lepidium meyenii, maca natural boliviana', *Revista Boliviana de Química*, 30(1), pp. 74–79. Available at: https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S0250-54602013000100010 (Accessed: 26 December 2026).
+- Velarde V., M.J. and Moraes R., M. (2008) 'Densidad de individuos adultos y producción de frutos del asaí (Euterpe precatoria, Arecaceae) en Riberalta, Bolivia', *Ecología en Bolivia*, 43(2), pp. 99–110. Available at: https://www.scielo.org.bo/pdf/reb/v43n2/v43n2a3.pdf (Accessed: 26 December 2026).
 - Vilar, D.A. et al. (2014) 'Traditional uses, chemical constituents, and biological activities of Bixa orellana L.: a review', *The Scientific World Journal*, 2014, 857292. doi:10.1155/2014/857292.
 - Villacrés, E., Quelal, M.B., Jácome, X., Cueva, G. and Rosell, C.M. (2020) 'Effect of debittering and solid-state fermentation processes on the nutritional content of lupine (Lupinus mutabilis Sweet)', *International Journal of Food Science & Technology*, 55(6), pp. 2589–2598. doi:10.1111/ijfs.14512
 - Villarroel, T. and Plata, W. (2021) *Agricultura familiar campesina del trigo: situación actual y perspectivas en el Municipio de Totora, Cochabamba*. La Paz: Fundación TIERRA. Available at: <https://www.agrecolandes.org/wp-content/uploads/2022/01/Agricultura-familiar-campesina-del-trigo-peq.pdf>

@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.60.0",
+    "version": "0.61.0",
     "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -3041,6 +3041,50 @@
       "pages": "48–59",
       "doi": "10.53287/ywqa1913rw57f",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "valdivia-zambrana-2013",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Valdivia Zambrana",
+          "given": "H.B."
+        },
+        {
+          "family": "Almanza",
+          "given": "G."
+        }
+      ],
+      "year": 2013,
+      "title": "Evaluación del contenido de minerales de Lepidium meyenii, maca natural boliviana",
+      "container": "Revista Boliviana de Química",
+      "volume": "30",
+      "issue": "1",
+      "pages": "74–79",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S0250-54602013000100010",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "velarde-2008",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Velarde V.",
+          "given": "M.J."
+        },
+        {
+          "family": "Moraes R.",
+          "given": "M."
+        }
+      ],
+      "year": 2008,
+      "title": "Densidad de individuos adultos y producción de frutos del asaí (Euterpe precatoria, Arecaceae) en Riberalta, Bolivia",
+      "container": "Ecología en Bolivia",
+      "volume": "43",
+      "issue": "2",
+      "pages": "99–110",
+      "url": "https://www.scielo.org.bo/pdf/reb/v43n2/v43n2a3.pdf",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -3735,6 +3779,14 @@
           "text": "In 2014, five producers in La Paz, Bolivia, held organic certification for maca (source, p. 40).",
           "refs": [
             "agrecol-2018"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Had almost disappeared as a crop in Bolivia; plantations were reported in 2013 to be expanding in La Paz, Potosí, Oruro and Cochabamba (source, p. 74).",
+          "refs": [
+            "valdivia-zambrana-2013"
           ],
           "checked": true
         }
@@ -9941,6 +9993,14 @@
           "text": "Juice from ten sites in the Brazilian Amazon varied widely: from 1.8 to 9.7 g of fat per 100 g.",
           "refs": [
             "yuyama-2011"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Wild palms at Riberalta, Beni, Bolivia, were denser and bore more fruit in seasonally flooded forest than on dry ground (source, p. 99).",
+          "refs": [
+            "velarde-2008"
           ],
           "checked": true
         }

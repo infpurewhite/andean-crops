@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.61.0] – 2026-12-26
+
+### Added
+
+- Peer-reviewed Bolivian articles for maca (plantations in La Paz, Potosí, Oruro and Cochabamba) and asaí (wild palms at Riberalta, Beni), both also on the map.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#bolivian-articles-for-maca-and-asaí).
+
 ## [0.60.0] – 2026-12-26
 
 ### Added
