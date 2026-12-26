@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.55.0",
+    "version": "0.55.1",
     "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -3638,7 +3638,7 @@
         },
         {
           "kind": "context",
-          "text": "In Bolivia the purple maize type called kulli is grown mainly in the inter-Andean valleys and the Chaco; yields are low and local varieties are little studied, according to a review.",
+          "text": "In Bolivia the purple maize type called kulli is grown mainly in the inter-Andean valleys and the Chaco; yields are low and local varieties are little studied, according to a review (source, p. 117).",
           "refs": [
             "choque-colque-2026"
           ],

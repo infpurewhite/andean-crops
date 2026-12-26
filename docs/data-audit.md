@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, fifty-six curation records and one scope decision:
+This document records two audits, fifty-seven curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -61,8 +61,9 @@ This document records two audits, fifty-six curation records and one scope decis
 57. [Articles for chia, anise, coconut, apple and apricot](#articles-for-chia-anise-coconut-apple-and-apricot) (26 December 2026), added in version 0.53.0.
 58. [Articles for ñuña, lime, broccoli, linseed and coriander](#articles-for-ñuña-lime-broccoli-linseed-and-coriander) (26 December 2026), added in version 0.54.0.
 59. [Articles for lima bean, soursop and common bean](#articles-for-lima-bean-soursop-and-common-bean) (26 December 2026), added in version 0.55.0.
+60. [Second recheck of article citations](#second-recheck-of-article-citations) (26 December 2026), added in version 0.55.1.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifty-nine.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all sixty.
 
 ## Audit of the version 0.1 dataset
 
@@ -1579,6 +1580,22 @@ The other four are in the species list of Churqui Fuentes et al. (2014), pp. 187
 2. **Not used for rye, sesame, quince and pear.** Cortez Torrez (2019, *Apthapi*, 5(3), pp. 1757–1782, doi:10.53287/wxor2522ij84b) names all four, but only in a footnote that repeats the list of crops of the national statistics office. These crops already cite that office or a report, so the article would add no evidence.
 3. **Other articles opened without result.** Callisaya Mamani (2015, *Apthapi*, 1(1), pp. 94–104) lists pear and leek by their sensitivity to air pollution, not as crops of Bolivia. Web and Crossref searches for granadilla and giant granadilla found no usable article.
 
+## Second recheck of article citations
+
+**Scope:** twenty-three articles cited in earlier versions, checked again in version 0.55.1. Title, authors, year, volume, issue, pages and DOI were compared with Crossref, where it gives them, and each statement with the abstract or the full text. No crop was added and no nutrient value changed.
+
+| Read in this run | Articles | Result |
+|---|---|---|
+| Full text or its relevant part | Choque Colque (2026); Kaunda and Zhang (2019); Paniagua-Zambrana et al. (2017), *Euterpe*; Salm et al. (2021); Vilar et al. (2014) | Statements confirmed |
+| Abstract | Clement et al. (2010); El-Mostafa et al. (2014); Ikeda et al. (2022); Jamali and Nasimi (2014); López-Anido (2021); Méndez-Ancca et al. (2023); Mendieta-Aguilar et al. (2015); Olsen and Schaal (1999); Razifard et al. (2020); Rifqi and Chasani (2024); Rojas et al. (2018); Rüegg et al. (2025); Tejerina et al. (1997); Toro Mamani and Fernández Chávez (2023) | Statements confirmed |
+| Bibliographic record only | Angles et al. (2022); Espejo Quispe and Pozo Velázquez (2023); Virgolin et al. (2017); Yuyama et al. (2011) | The record matches. The abstracts do not give the details cited, which come from the full texts read in earlier versions |
+
+### Decisions
+
+1. **Purple corn confirmed in full.** The 0.50.0 recheck read only the abstract of Choque Colque, which does not name the Chaco. The article does, on the page printed as 117. Its footers give the range 100–116 but number the pages from 116 to 132; the reference keeps the range that the journal prints.
+2. **Asaí fat range explained.** The abstract of Yuyama et al. gives 4.24–9.74 % fat, while the note says 1.8 to 9.7 g. The lower figure is from the article's Table 3, read in full in version 0.38.0.
+3. **Sanky authors kept.** Crossref lists Susana Gómez twice for Rojas et al. (2018). This was treated as a duplicate, and the reference names Gómez once.
+
 ## Curation backlog
 
 In priority order:
@@ -1617,7 +1634,7 @@ In priority order:
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
 30. **Crops without a peer-reviewed article.** At version 0.55.0, 13 crops cite none among their notes: rye, lentil, sesame, cape gooseberry, pepino dulce, granadilla, giant granadilla, naranjilla, Andean blackberry, quince, pear, leek and thyme.
-31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open, and Tejerina et al. (1997). The articles cited later have not been rechecked yet.
+31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 
 ## Candidates not added
 

@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.55.1] – 2026-12-26
+
+### Changed
+
+- Twenty-three more cited articles were looked up again and compared with their statements. None needed a correction. The purple corn note now gives its page.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#second-recheck-of-article-citations).
+
 ## [0.55.0] – 2026-12-26
 
 ### Added
