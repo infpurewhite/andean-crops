@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.62.0] – 2026-12-26
+
+### Added
+
+- A first journal article for rye (Sacaca, Potosí), quince (Loma Larga, Vallegrande) and pear (valleys of Tarija). Seven crops still cite no article.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#first-articles-for-rye-quince-and-pear).
+
 ## [0.61.0] – 2026-12-26
 
 ### Added

@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.61.0",
+    "version": "0.62.0",
     "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -3085,6 +3085,88 @@
       "pages": "99–110",
       "url": "https://www.scielo.org.bo/pdf/reb/v43n2/v43n2a3.pdf",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "aguilar-2009",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Aguilar",
+          "given": "L.C."
+        },
+        {
+          "family": "Piepenstock",
+          "given": "A."
+        },
+        {
+          "family": "Burgoa",
+          "given": "W."
+        }
+      ],
+      "year": 2009,
+      "title": "Especies nativas kewiña (Polylepis sp.) y kiswara (Buddleja sp.) en barreras vivas: una alternativa para reducir la degradación de suelos y mejorar las condiciones de vida en la zona altoandina de Bolivia",
+      "container": "Acta Nova",
+      "volume": "4",
+      "issue": "2–3",
+      "pages": "425–438",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892009000100021",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "hurtado-ulloa-2010",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Hurtado Ulloa",
+          "given": "R."
+        },
+        {
+          "family": "Moraes R.",
+          "given": "M."
+        }
+      ],
+      "year": 2010,
+      "title": "Comparación del uso de plantas por dos comunidades campesinas del bosque tucumano-boliviano de Vallegrande (Santa Cruz, Bolivia)",
+      "container": "Ecología en Bolivia",
+      "volume": "45",
+      "issue": "1",
+      "pages": "20–54",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1605-25282010000100003",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "conde-blanco-2018",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Conde-Blanco",
+          "given": "E.A."
+        },
+        {
+          "family": "Loza-Murguia",
+          "given": "M.G."
+        },
+        {
+          "family": "Asturizaga-Aruquipa",
+          "given": "L.B."
+        },
+        {
+          "family": "Ugarte-Anaya",
+          "given": "D."
+        },
+        {
+          "family": "Jiménez-Espinoza",
+          "given": "R."
+        }
+      ],
+      "year": 2018,
+      "title": "Modelo de fluctuación poblacional de moscas de la fruta Ceratitis capitata (Wiedemann 1824) y Anastrepha spp (Díptera: Tephritidae) en dos rutas en el municipio de Caranavi, Bolivia",
+      "container": "Journal of the Selva Andina Research Society",
+      "volume": "9",
+      "issue": "1",
+      "pages": "3–24",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2072-92942018000100002",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -4151,6 +4233,14 @@
           "text": "Grown on 389.0 ha in Bolivia in 2012–2013, according to the agricultural census (p. 47).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Named with potato as a staple energy food of Sacaca, in the north of Potosí, Bolivia, where farming depends on rain (source, p. 427).",
+          "refs": [
+            "aguilar-2009"
           ],
           "checked": true
         }
@@ -13287,6 +13377,14 @@
             "ine-2015-censo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Among the cultivated plants with the highest use value in Loma Larga, Vallegrande, Santa Cruz, Bolivia (source, pp. 26 and 50).",
+          "refs": [
+            "hurtado-ulloa-2010"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -13780,6 +13878,14 @@
           "text": "Grown on 354.7 ha in Bolivia in 2012–2013, according to the agricultural census (p. 48).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Fruit flies damaged peaches and pears in the valleys of Tarija, Bolivia, in 1942 (source, p. 4).",
+          "refs": [
+            "conde-blanco-2018"
           ],
           "checked": true
         }
