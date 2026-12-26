@@ -2,12 +2,25 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.50.0] – 2026-12-26
+
+### Added
+
+- One article whose abstract was read for each of five crops: quinoa, kiwicha, cañihua, purple corn and mashua. Some of the older articles behind them cannot be opened.
+- New notes: squalene in kiwicha seed, fatty acids and flavonoids in Bolivian cañihua cultivars, and the main glucosinolate of mashua and its stability in cooking.
+
+### Changed
+
+- Purple corn: the note on health effects now says only what the abstract of the review says.
+- The methodology states how the oldest statements were checked.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#recheck-of-the-oldest-article-citations).
+
 ## [0.49.0] – 2026-12-25
 
 ### Changed
 
 - Camu-camu's vitamin C statement now cites an article whose abstract was read. No unchecked statement remains.
-- Maca's statement on clinical evidence was marked as checked although its source had never been opened. It now cites a systematic review read in full, and covers only sexual function, as the review does.
+- Maca's statement on clinical evidence cited a review that can no longer be opened. It now cites a systematic review read in full, and covers only sexual function, as the review does.
 
 ### Added
 

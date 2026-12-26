@@ -2,8 +2,8 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.49.0",
-    "date": "2026-12-25",
+    "version": "0.50.0",
+    "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
     "verification_levels": {
@@ -2381,6 +2381,204 @@
       "pages": "152–165",
       "url": "https://www.scielo.org.bo/pdf/riiarn/v3n2/v3n2_a05.pdf",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "el-hazzam-2020",
+      "type": "article",
+      "authors": [
+        {
+          "family": "El Hazzam",
+          "given": "K."
+        },
+        {
+          "family": "Hafsa",
+          "given": "J."
+        },
+        {
+          "family": "Sobeh",
+          "given": "M."
+        },
+        {
+          "family": "Mhada",
+          "given": "M."
+        },
+        {
+          "family": "Taourirte",
+          "given": "M."
+        },
+        {
+          "family": "El Kacimi",
+          "given": "K."
+        },
+        {
+          "family": "Yasri",
+          "given": "A."
+        }
+      ],
+      "year": 2020,
+      "title": "An insight into saponins from quinoa (Chenopodium quinoa Willd): a review",
+      "container": "Molecules",
+      "volume": "25",
+      "issue": "5",
+      "pages": "1059",
+      "doi": "10.3390/molecules25051059",
+      "record_check": "crossref"
+    },
+    {
+      "id": "amare-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Amare",
+          "given": "E."
+        },
+        {
+          "family": "Grigoletto",
+          "given": "L."
+        },
+        {
+          "family": "Corich",
+          "given": "V."
+        },
+        {
+          "family": "Giacomini",
+          "given": "A."
+        },
+        {
+          "family": "Lante",
+          "given": "A."
+        }
+      ],
+      "year": 2021,
+      "title": "Fatty acid profile, lipid quality and squalene content of teff (Eragrostis teff (Zucc.) Trotter) and amaranth (Amaranthus caudatus L.) varieties from Ethiopia",
+      "container": "Applied Sciences",
+      "volume": "11",
+      "issue": "8",
+      "pages": "3590",
+      "doi": "10.3390/app11083590",
+      "record_check": "crossref"
+    },
+    {
+      "id": "limachi-2023",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Limachi",
+          "given": "J."
+        },
+        {
+          "family": "Huanca",
+          "given": "S."
+        },
+        {
+          "family": "Castañeta",
+          "given": "G."
+        },
+        {
+          "family": "Miranda-Flores",
+          "given": "D."
+        },
+        {
+          "family": "Palma",
+          "given": "V."
+        },
+        {
+          "family": "Yañiquez",
+          "given": "J."
+        },
+        {
+          "family": "Tejeda",
+          "given": "L."
+        },
+        {
+          "family": "Mollinedo",
+          "given": "P."
+        },
+        {
+          "family": "Dimov",
+          "given": "K."
+        },
+        {
+          "family": "Popova",
+          "given": "T."
+        },
+        {
+          "family": "Peñarrieta",
+          "given": "M."
+        }
+      ],
+      "year": 2023,
+      "title": "Antioxidant potential and fatty acid profile of different canihua (Chenopodium pallidicaule) cultivars, raised in Bolivian Altiplano",
+      "container": "Food Science and Applied Biotechnology",
+      "volume": "6",
+      "issue": "2",
+      "pages": "383",
+      "doi": "10.30721/fsab2023.v6.i2.284",
+      "record_check": "crossref"
+    },
+    {
+      "id": "campos-2019",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Campos",
+          "given": "D."
+        },
+        {
+          "family": "Aguilar-Galvez",
+          "given": "A."
+        },
+        {
+          "family": "García-Ríos",
+          "given": "D."
+        },
+        {
+          "family": "Chirinos",
+          "given": "R."
+        },
+        {
+          "family": "Limaymanta",
+          "given": "E."
+        },
+        {
+          "family": "Pedreschi",
+          "given": "R."
+        }
+      ],
+      "year": 2019,
+      "title": "Postharvest storage and cooking techniques affect the stability of glucosinolates and myrosinase activity of Andean mashua tubers (Tropaeolum tuberosum)",
+      "container": "International Journal of Food Science & Technology",
+      "volume": "54",
+      "issue": "7",
+      "pages": "2387–2395",
+      "doi": "10.1111/ijfs.14150",
+      "record_check": "crossref"
+    },
+    {
+      "id": "chuntakaruk-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Chuntakaruk",
+          "given": "H."
+        },
+        {
+          "family": "Kongtawelert",
+          "given": "P."
+        },
+        {
+          "family": "Pothacharoen",
+          "given": "P."
+        }
+      ],
+      "year": 2021,
+      "title": "Chondroprotective effects of purple corn anthocyanins on advanced glycation end products induction through suppression of NF-κB and MAPK signaling",
+      "container": "Scientific Reports",
+      "volume": "11",
+      "issue": "1",
+      "pages": "1895",
+      "doi": "10.1038/s41598-021-81384-4",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -2482,7 +2680,8 @@
           "kind": "antinutrient",
           "text": "Bitter saponins are concentrated in the outer seed layers; grain is usually dehulled or polished and washed before use, and low-saponin ('sweet') cultivars are being developed.",
           "refs": [
-            "nowak-2016"
+            "nowak-2016",
+            "el-hazzam-2020"
           ],
           "checked": true
         },
@@ -2633,6 +2832,14 @@
             "he-2002"
           ],
           "checked": true
+        },
+        {
+          "kind": "bioactive",
+          "text": "In three Ethiopian varieties of this species, the seeds contained 328 to 487 mg of squalene per 100 g of dry matter.",
+          "refs": [
+            "amare-2021"
+          ],
+          "checked": true
         }
       ],
       "flags": [
@@ -2752,6 +2959,14 @@
           "text": "Seed oil with linoleic acid as the main fatty acid and a high tocopherol content (reported jointly for quinoa and cañahua).",
           "refs": [
             "repo-carrasco-2003"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In 28 cultivars from the Bolivian Altiplano, linoleic and oleic acid were among the main fatty acids; those with light brown grains had the most phenols and flavonoids.",
+          "refs": [
+            "limachi-2023"
           ],
           "checked": true
         },
@@ -3130,13 +3345,14 @@
           "kind": "bioactive",
           "text": "Anthocyanins (cyanidin-3-glucoside, pelargonidin-3-glucoside and peonidin-3-glucoside, with acylated forms), together with p-coumaric and ferulic acids and quercetin derivatives.",
           "refs": [
-            "pedreschi-2007"
+            "pedreschi-2007",
+            "chuntakaruk-2021"
           ],
           "checked": true
         },
         {
           "kind": "context",
-          "text": "Reported health effects of purple-corn phenolics come mainly from cell and animal studies; evidence from human studies is limited.",
+          "text": "A review of the health effects of purple-corn phenolics finds promising evidence from cell and animal studies and calls for more research on their value for human health.",
           "refs": [
             "lao-2017"
           ],
@@ -3873,6 +4089,14 @@
           "text": "Three aromatic glucosinolates identified; total contents ranged from 0.27 to 50.74 µmol/g dried tuber and were highest in feral plants.",
           "refs": [
             "ortega-2006"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "bioactive",
+          "text": "In ten cultivars, 96–99 % of the glucosinolates were glucoaubrietin. Boiling, baking and microwaving did not change the content.",
+          "refs": [
+            "campos-2019"
           ],
           "checked": true
         },

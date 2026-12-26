@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, fifty curation records and one scope decision:
+This document records two audits, fifty-one curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -55,8 +55,9 @@ This document records two audits, fifty curation records and one scope decision:
 51. [Official figures for five crops](#official-figures-for-five-crops) (25 December 2026), added in version 0.46.0.
 52. [Academic sources for five crops](#academic-sources-for-five-crops) (25 December 2026), added in version 0.48.0.
 53. [Academic sources for camu-camu, maca and three valley crops](#academic-sources-for-camu-camu-maca-and-three-valley-crops) (25 December 2026), added in version 0.49.0.
+54. [Recheck of the oldest article citations](#recheck-of-the-oldest-article-citations) (26 December 2026), added in version 0.50.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifty-three.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifty-four.
 
 ## Audit of the version 0.1 dataset
 
@@ -1429,7 +1430,7 @@ Quince also gains the 2024–2025 area: 41.0 ha, of which 19.4 ha in Tarija and 
 
 ## Academic sources for camu-camu, maca and three valley crops
 
-**Scope:** the last unchecked statement (camu-camu), one statement wrongly marked as checked (maca), and an article for common bean, avocado and papaya, in version 0.49.0. No crop was added and no nutrient value changed.
+**Scope:** the last unchecked statement (camu-camu), one statement whose source cannot be opened (maca), and an article for common bean, avocado and papaya, in version 0.49.0. No crop was added and no nutrient value changed.
 
 | Article | Read | Used for |
 |---|---|---|
@@ -1439,11 +1440,38 @@ Quince also gains the 2024–2025 area: 41.0 ha, of which 19.4 ha in Tarija and 
 
 ### Decisions
 
-1. **Maca, a wrong mark corrected.** The note on limited clinical evidence cited Wang and Zhu (2019) and was marked as checked, but that review has been blocked throughout and has no abstract in Crossref. It is replaced by Shin et al. (2010), who found four randomised trials and judged them too few and too small for firm conclusions. The review covers sexual function up to April 2010, so the note says no more than that.
+1. **Maca, source replaced.** The note on limited clinical evidence cited Wang and Zhu (2019). It was marked as checked in version 0.2.0, whose audit compared statements with sources reached by web search. The review cannot be opened now and has no abstract in Crossref, so the mark could not be confirmed. It is replaced by Shin et al. (2010), who found four randomised trials and judged them too few and too small for firm conclusions. The review covers sexual function up to April 2010, so the note says no more than that.
 2. **Camu-camu, a claim not repeated.** The abstract says that camu-camu has the highest vitamin C content of any fruit. The note says only that it is very rich in it. The abstract names Bolivia among the countries of distribution, without a place, so the map does not change.
 3. **Common bean counted by grain types.** The five communities are those that grow at least one *poroto*; the green bean (*vainita*) is not counted.
 4. **Two reviews leave the dataset.** Akter et al. (2011) and Wang and Zhu (2019) are no longer cited there. Two tests used Wang and Zhu as their example of a reference with two authors; they now use Albihn and Savage (2001) and Zhang et al. (2020).
 5. **Crops without Bolivian evidence.** Six Crossref searches for Andean blackberry, naranjilla, mountain papaya, giant and sweet granadilla, lima bean, ñuña and pepino dulce found no usable article.
+
+## Recheck of the oldest article citations
+
+**Scope:** seventeen articles cited since the first versions were looked up again in Crossref, in version 0.50.0, and the five crops that relied on articles without a readable abstract gained one that was read. No crop was added and no nutrient value changed.
+
+| Result | Articles |
+|---|---|
+| Abstract read; statement confirmed | Campos et al. (2006); Chumacero de Schawe et al. (2013); Gutiérrez et al. (2011); Hancock et al. (2010); Larranaga et al. (2017); Montagnac et al. (2009); Park et al. (2012); Zuidema and Boot (2002) |
+| Abstract read; confirmed in part | Choque Colque (2026): the abstract names the inter-Andean valleys and limited yields, not the Chaco, which the note takes from p. 117 of the article |
+| Abstract read; statement corrected | Lao et al. (2017) |
+| No abstract in Crossref; article blocked | He et al. (2002); Nowak et al. (2016); Ortega et al. (2006); Pedreschi and Cisneros-Zevallos (2007); Repo-Carrasco et al. (2003); Repo-Carrasco-Valencia et al. (2010) |
+| Record not returned | Tejerina et al. (1997) |
+
+| New article (abstract read in Crossref) | Used for |
+|---|---|
+| El Hazzam et al. (2020) | Quinoa: bitter saponins, washing as the usual method, low-saponin varieties |
+| Amare et al. (2021) | Kiwicha: squalene in the seed |
+| Limachi et al. (2023) | Cañihua: fatty acids, phenols and flavonoids of 28 cultivars from the Bolivian Altiplano |
+| Campos et al. (2019) | Mashua: glucoaubrietin; effect of cooking |
+| Chuntakaruk et al. (2021) | Purple corn: its three main anthocyanins |
+
+### Decisions
+
+1. **Six articles that cannot be reopened stay cited.** Their statements were marked as checked in versions 0.2.0 and 0.3.0, whose audit compared statements with sources reached by web search. Nothing found in this run contradicts them, so they stay, but they could not be confirmed again. They are the first to read if the publishers' sites become reachable.
+2. **What the new articles do not support.** El Hazzam et al. do not say in the abstract that saponins lie in the outer layers; Chuntakaruk et al. do not cover the acylated forms, the phenolic acids or quercetin. Those parts still rest on the older article alone.
+3. **Purple corn corrected.** The note said that evidence from human studies is limited. The abstract of Lao et al. calls the evidence from cell and animal studies promising and asks for more attention to human health, so the note now says that.
+4. **Squalene: one figure not used.** Verma (2022, doi:10.1002/bab.2319) reports up to 7.66 % squalene in raw seeds of *Amaranthus caudatus*. That is more than ten times the figures of Amare et al., and close to the whole fat content they found (8.3–9.2 %). It was not used.
 
 ## Curation backlog
 
@@ -1483,6 +1511,7 @@ In priority order:
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
 30. **Crops without a peer-reviewed article.** At version 0.49.0, 35 crops cite none among their notes. Churqui Fuentes et al. (2014) can serve for chickpea, soybean, broad bean, pineapple, guava, passion fruit, orange, grapefruit, apple, apricot and broccoli.
+31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open, and Tejerina et al. (1997). The articles cited later have not been rechecked yet.
 
 ## Candidates not added
 
@@ -1602,18 +1631,22 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Albihn, P.B.E. and Savage, G.P. (2001) 'The effect of cooking on the location and concentration of oxalate in three cultivars of New Zealand-grown oca (Oxalis tuberosa Mol)', *Journal of the Science of Food and Agriculture*, 81(10), pp. 1027–1033. doi:10.1002/jsfa.890
 - Alem, M. (2022) *Construir un futuro compartido para todas las formas de vida*. Fundación AGRECOL Andes. Available at: <https://www.agrecolandes.org/construir-un-futuro-compartido-para-todas-las-formas-de-vida/>
 - Alem, M., Naranjo, H., Piepenstock, A., Castellón, R. and Cárdenas, A. (2018) *Productores y consumidores ecológicos: dos caminos por encontrarse*. Fundación AGRECOL Andes, reproduced from the magazine LEISA. Available at: <https://www.agrecolandes.org/productores-y-consumidores-ecologicos-dos-caminos-por-encontrarse/>
+- Amare, E., Grigoletto, L., Corich, V., Giacomini, A. and Lante, A. (2021) 'Fatty acid profile, lipid quality and squalene content of teff (Eragrostis teff (Zucc.) Trotter) and amaranth (Amaranthus caudatus L.) varieties from Ethiopia', *Applied Sciences*, 11(8), 3590. doi:10.3390/app11083590
 - Angles, R., Buchon, P., Valero, M.A., Bargues, M.D. and Mas-Coma, S. (2022) 'One Health Action against Human Fascioliasis in the Bolivian Altiplano: Food, Water, Housing, Behavioural Traditions, Social Aspects, and Livestock Management Linked to Disease Transmission and Infection Sources', *International Journal of Environmental Research and Public Health*, 19(3), article 1120. doi:10.3390/ijerph19031120.
 - Arellano-Acuña, E., Rojas-Zavaleta, I. and Paucar-Menacho, L.M. (2016) 'Camu-camu (Myrciaria dubia): fruta tropical de excelentes propiedades funcionales que ayudan a mejorar la calidad de vida', *Scientia Agropecuaria*, 7(4), pp. 433–443. doi:10.17268/sci.agropecu.2016.04.08
 - Beck, S.G., Fuentes, A.F., López, C.L., Cuba-Orozco, E. and Gallegos, S.C. (2024) 'Los bosques montanos húmedos de la serranía de Apa-Apa (Sud Yungas, La Paz, Bolivia): un centro de diversidad de plantas y fuente esencial de agua', *Ecología en Bolivia*, 59(2), pp. 85–151. Available at: https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1605-25282024000200085 (Accessed: 25 December 2026).
 - Blanco Villacorta, M.W. (2019) 'Determinación del efecto del humus de lombriz en el cultivo de rúcula (Eruca sativa Mill.) en la Estación Experimental Patacamaya', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 6(2), pp. 60–65. Available at: <https://riiarn.umsa.bo/index.php/RIIARn/article/view/128>
+- Campos, D., Aguilar-Galvez, A., García-Ríos, D., Chirinos, R., Limaymanta, E. and Pedreschi, R. (2019) 'Postharvest storage and cooking techniques affect the stability of glucosinolates and myrosinase activity of Andean mashua tubers (Tropaeolum tuberosum)', *International Journal of Food Science & Technology*, 54(7), pp. 2387–2395. doi:10.1111/ijfs.14150
 - Carvajal-Larenas, F.E., Linnemann, A.R., Nout, M.J.R., Koziol, M. and van Boekel, M.A.J.S. (2016) 'Lupinus mutabilis: composition, uses, toxicology, and debittering', *Critical Reviews in Food Science and Nutrition*, 56(9), pp. 1454–1487. doi:10.1080/10408398.2013.772089
 - Castañeta, G., Castañeta, R. and Peñarrieta, J.M. (2022) 'Cambios fisicoquímicos por exposición a la radiación solar en tubérculos de Oxalis tuberosa, “oca” cultivados en Bolivia', *Revista Boliviana de Química*, 39(2), pp. 18–29. doi:10.34098/2078-3949.39.2.3
 - Choque Colque, V. (2026) 'Factores edafoclimáticos y fitoquímicos del maíz morado (Zea mays L.): revisión de su potencial productivo en Santa Cruz, Bolivia', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 13(1), pp. 100–116. doi:10.53287/vrfy2674xo35e.
 - Chumacero de Schawe, C., Durka, W., Tscharntke, T., Hensen, I. and Kessler, M. (2013) 'Gene flow and genetic diversity in cultivated and wild cacao (Theobroma cacao) in Bolivia', *American Journal of Botany*, 100(11), pp. 2271–2279. doi:10.3732/ajb.1300025
+- Chuntakaruk, H., Kongtawelert, P. and Pothacharoen, P. (2021) 'Chondroprotective effects of purple corn anthocyanins on advanced glycation end products induction through suppression of NF-κB and MAPK signaling', *Scientific Reports*, 11(1), 1895. doi:10.1038/s41598-021-81384-4
 - Churqui Fuentes, M., Lozano Ajata, R., Serrano, M. and Céspedes Llave, A.A. (2014) 'Evaluación de la agrobiodiversidad en los agroecosistemas del PN-ANMI Serranía del Iñao (Bolivia, Chuquisaca)', *Acta Nova*, 6(3), pp. 165–193. Available at: https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892014000100002 (Accessed: 25 December 2026).
 - Cocarico, S., Rivera, D., Beck, S., Rivera-Obón, D.J. and Obón, C. (2026) 'From tradition to nutrition: wild and cultivated Aymara food plants as sustainable resources in the Andean neotropics of Bolivia', *Frontiers in Nutrition*, 13, 1826362. doi:10.3389/fnut.2026.1826362.
 - Cortés-Avendaño, P., Tarvainen, M., Suomela, J.-P., Glorio-Paulet, P., Yang, B. and Repo-Carrasco-Valencia, R. (2020) 'Profile and content of residual alkaloids in ten ecotypes of Lupinus mutabilis Sweet after aqueous debittering process', *Plant Foods for Human Nutrition*, 75(2), pp. 184–191. doi:10.1007/s11130-020-00799-y
 - Dini, A., Migliuolo, G., Rastrelli, L., Saturnino, P. and Schettino, O. (1994) 'Chemical composition of Lepidium meyenii', *Food Chemistry*, 49(4), pp. 347–349. doi:10.1016/0308-8146(94)90003-5
+- El Hazzam, K., Hafsa, J., Sobeh, M., Mhada, M., Taourirte, M., El Kacimi, K. and Yasri, A. (2020) 'An insight into saponins from quinoa (Chenopodium quinoa Willd): a review', *Molecules*, 25(5), 1059. doi:10.3390/molecules25051059
 - El-Mostafa, K., El Kharrassi, Y., Badreddine, A., Andreoletti, P., Vamecq, J., El Kebbaj, M., Latruffe, N., Lizard, G., Nasser, B. and Cherkaoui-Malki, M. (2014) 'Nopal cactus (Opuntia ficus-indica) as a source of bioactive compounds for nutrition, health and disease', *Molecules*, 19(9), pp. 14879–14901. doi:10.3390/molecules190914879
 - Espejo Quispe, F. and Pozo Velázquez, E. (2023) 'Identificación de malezas asociadas al cultivo de la sábila (Aloe vera barbadensis M.), en el departamento de La Paz, Bolivia', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 10(2), pp. 7–14. doi:10.53287/akmo9760po36m.
 - FAO/INFOODS (2012b) *FAO/INFOODS guidelines for food matching – Version 1.2*. Rome: FAO.
@@ -1646,6 +1679,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Kates, H.R., López Anido, F., Sánchez-de la Vega, G., Eguiarte, L.E., Soltis, P.S. and Soltis, D.E. (2021) 'Targeted sequencing suggests wild-crop gene flow is central to different genetic consequences of two independent pumpkin domestications', *Frontiers in Ecology and Evolution*, 9, article 618380. doi:10.3389/fevo.2021.618380
 - Kaunda, J.S. and Zhang, Y.-J. (2019) 'The genus Solanum: an ethnopharmacological, phytochemical and biological properties review', *Natural Products and Bioprospecting*, 9(2), pp. 77–137. doi:10.1007/s13659-019-0201-6.
 - Larranaga, N., Albertazzi, F.J., Fontecha, G., Palmieri, M., Rainer, H., van Zonneveld, M. and Hormaza, J.I. (2017) 'A Mesoamerican origin of cherimoya (*Annona cherimola* Mill.): Implications for the conservation of plant genetic resources', *Molecular Ecology*, 26(16), pp. 4116–4130. doi:10.1111/mec.14157.
+- Limachi, J., Huanca, S., Castañeta, G., Miranda-Flores, D., Palma, V., Yañiquez, J., Tejeda, L., Mollinedo, P., Dimov, K., Popova, T. and Peñarrieta, M. (2023) 'Antioxidant potential and fatty acid profile of different canihua (Chenopodium pallidicaule) cultivars, raised in Bolivian Altiplano', *Food Science and Applied Biotechnology*, 6(2), 383. doi:10.30721/fsab2023.v6.i2.284
 - Lino-Villalba, O.A., Toledo, M., Martinez-Ugarteche, M.T., Arroyo-Herbas, L., Quiroga-Méndez, S., Montero, J.C., Klitgaard, B.B. and Villarroel, D. (2022) 'Plantas nativas con valor socioeconómico de la nación Monkoxɨ de Lomerío, Santa Cruz, Bolivia', *Ecología en Bolivia*, 57(2), pp. 57–82. Available at: https://www.scielo.org.bo/pdf/reb/v57n2/2075-5023-reb-57-02-57.pdf (Accessed: 25 December 2026).
 - López-Anido, F.S. (2021) 'Cultivar-groups in Cucurbita maxima Duchesne: diversity and possible domestication pathways', *Diversity*, 13(8), 354. doi:10.3390/d13080354.
 - Mamani Álvarez, L.L. and Bonifacio Flores, A. (2020) 'Efecto de abonos orgánicos en dos variedades de zucchini (Cucúrbita pepo) en la comunidad de Chañurani, municipio de Palca, La Paz', *Revista Apthapi*, 6(1), pp. 1784–1796. Available at: <https://apthapi.umsa.bo/index.php/ATP/article/view/48>
