@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.54.0",
+    "version": "0.55.0",
     "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -2778,6 +2778,84 @@
       "issue": "2",
       "pages": "21–28",
       "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2310-02652019000200003",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "blair-2012",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Blair",
+          "given": "M.W."
+        },
+        {
+          "family": "Dávila",
+          "given": "A.M."
+        },
+        {
+          "family": "Reyes",
+          "given": "X."
+        },
+        {
+          "family": "Ávila",
+          "given": "T."
+        }
+      ],
+      "year": 2012,
+      "title": "Genetic diversity of Bolivian accessions of Phaseolus species evaluated with fluorescent microsatellite markers",
+      "container": "Crop Science",
+      "volume": "52",
+      "issue": "6",
+      "pages": "2619–2627",
+      "doi": "10.2135/cropsci2012.01.0034",
+      "record_check": "crossref"
+    },
+    {
+      "id": "avila-2012",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Avila",
+          "given": "T."
+        },
+        {
+          "family": "Blair",
+          "given": "M.W."
+        },
+        {
+          "family": "Reyes",
+          "given": "X."
+        },
+        {
+          "family": "Bertin",
+          "given": "P."
+        }
+      ],
+      "year": 2012,
+      "title": "Genetic diversity of bean (Phaseolus) landraces and wild relatives from the primary centre of origin of the Southern Andes",
+      "container": "Plant Genetic Resources",
+      "volume": "10",
+      "issue": "1",
+      "pages": "83–92",
+      "doi": "10.1017/S1479262112000020",
+      "record_check": "crossref"
+    },
+    {
+      "id": "benquique-claure-2018",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Benquique Claure",
+          "given": "C.M."
+        }
+      ],
+      "year": 2018,
+      "title": "Las plantas de la amazonia, una puerta a la gestión empresarial",
+      "container": "Investigación & Negocios",
+      "volume": "11",
+      "issue": "18",
+      "pages": "123–129",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2521-27372018000200012",
       "record_check": "indexed-record"
     }
   ],
@@ -5939,6 +6017,14 @@
             "ine-2015-censo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "A genetic study of Phaseolus species native to Bolivia included 22 lima beans (abstract).",
+          "refs": [
+            "blair-2012"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -6063,6 +6149,14 @@
           "text": "Grown in five of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 189).",
           "refs": [
             "churqui-2014"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The inter-Andean valleys of southern Bolivia are a probable place of domestication of the Andean common bean (abstract).",
+          "refs": [
+            "avila-2012"
           ],
           "checked": true
         }
@@ -8229,6 +8323,14 @@
           "text": "Grown on 21.8 ha in Bolivia in 2012–2013, according to the agricultural census (p. 49).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In Cobija, Pando, where it is called sinini, its leaf was the most used medicinal plant in a survey of 190 people; the source does not cover the fruit as food.",
+          "refs": [
+            "benquique-claure-2018"
           ],
           "checked": true
         }

@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, fifty-five curation records and one scope decision:
+This document records two audits, fifty-six curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -60,8 +60,9 @@ This document records two audits, fifty-five curation records and one scope deci
 56. [Articles for barley, broad bean, orange, chickpea and grapefruit](#articles-for-barley-broad-bean-orange-chickpea-and-grapefruit) (26 December 2026), added in version 0.52.0.
 57. [Articles for chia, anise, coconut, apple and apricot](#articles-for-chia-anise-coconut-apple-and-apricot) (26 December 2026), added in version 0.53.0.
 58. [Articles for ñuña, lime, broccoli, linseed and coriander](#articles-for-ñuña-lime-broccoli-linseed-and-coriander) (26 December 2026), added in version 0.54.0.
+59. [Articles for lima bean, soursop and common bean](#articles-for-lima-bean-soursop-and-common-bean) (26 December 2026), added in version 0.55.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifty-eight.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifty-nine.
 
 ## Audit of the version 0.1 dataset
 
@@ -1560,6 +1561,24 @@ The other four are in the species list of Churqui Fuentes et al. (2014), pp. 187
 5. **Lead for soursop.** Benquique Claure (2018, *Investigación & Negocios*, 11(18), pp. 123–129) surveyed 190 people in Cobija, Pando, who named the leaf of *sinini* (soursop) as the plant they use most. It is about the leaf, not the fruit, and is left for a later run.
 6. **Opened without result.** The study of the *chifleras* of La Paz and El Alto (SciELO Bolivia, S1605-25282015000200002) names none of the remaining crops in its text; its annexes were not read.
 
+## Articles for lima bean, soursop and common bean
+
+**Scope:** a peer-reviewed Bolivian source for two crops that cited only the census, one more for common bean, and a recheck of two open-access articles, in version 0.55.0. No crop was added and no nutrient value changed.
+
+| Article | Read | Used for |
+|---|---|---|
+| Blair et al. (2012) | Abstract (Crossref) | Lima bean: 22 of the 174 accessions studied |
+| Avila et al. (2012) | Abstract (Crossref) | Common bean: southern Bolivia as a probable place of domestication |
+| Benquique Claure (2018) | Full text (SciELO Bolivia) | Soursop: leaf used as medicine in Cobija, Pando |
+
+**Recheck.** The eight statements that cite Cocarico et al. (2026) and the one that cites Moreno-Quiroga et al. (2023) were compared with the full text on the publisher's site. They match.
+
+### Decisions
+
+1. **Soursop: use of the leaf.** The article shows that the tree is known and used in Pando under a local name. It does not describe the fruit as food, and the note says so. Its claims about health effects were not used.
+2. **Not used for rye, sesame, quince and pear.** Cortez Torrez (2019, *Apthapi*, 5(3), pp. 1757–1782, doi:10.53287/wxor2522ij84b) names all four, but only in a footnote that repeats the list of crops of the national statistics office. These crops already cite that office or a report, so the article would add no evidence.
+3. **Other articles opened without result.** Callisaya Mamani (2015, *Apthapi*, 1(1), pp. 94–104) lists pear and leek by their sensitivity to air pollution, not as crops of Bolivia. Web and Crossref searches for granadilla and giant granadilla found no usable article.
+
 ## Curation backlog
 
 In priority order:
@@ -1597,7 +1616,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.54.0, 15 crops cite none among their notes.
+30. **Crops without a peer-reviewed article.** At version 0.55.0, 13 crops cite none among their notes: rye, lentil, sesame, cape gooseberry, pepino dulce, granadilla, giant granadilla, naranjilla, Andean blackberry, quince, pear, leek and thyme.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open, and Tejerina et al. (1997). The articles cited later have not been rechecked yet.
 
 ## Candidates not added
@@ -1721,7 +1740,10 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Amare, E., Grigoletto, L., Corich, V., Giacomini, A. and Lante, A. (2021) 'Fatty acid profile, lipid quality and squalene content of teff (Eragrostis teff (Zucc.) Trotter) and amaranth (Amaranthus caudatus L.) varieties from Ethiopia', *Applied Sciences*, 11(8), 3590. doi:10.3390/app11083590
 - Angles, R., Buchon, P., Valero, M.A., Bargues, M.D. and Mas-Coma, S. (2022) 'One Health Action against Human Fascioliasis in the Bolivian Altiplano: Food, Water, Housing, Behavioural Traditions, Social Aspects, and Livestock Management Linked to Disease Transmission and Infection Sources', *International Journal of Environmental Research and Public Health*, 19(3), article 1120. doi:10.3390/ijerph19031120.
 - Arellano-Acuña, E., Rojas-Zavaleta, I. and Paucar-Menacho, L.M. (2016) 'Camu-camu (Myrciaria dubia): fruta tropical de excelentes propiedades funcionales que ayudan a mejorar la calidad de vida', *Scientia Agropecuaria*, 7(4), pp. 433–443. doi:10.17268/sci.agropecu.2016.04.08
+- Avila, T., Blair, M.W., Reyes, X. and Bertin, P. (2012) 'Genetic diversity of bean (Phaseolus) landraces and wild relatives from the primary centre of origin of the Southern Andes', *Plant Genetic Resources*, 10(1), pp. 83–92. doi:10.1017/S1479262112000020
 - Beck, S.G., Fuentes, A.F., López, C.L., Cuba-Orozco, E. and Gallegos, S.C. (2024) 'Los bosques montanos húmedos de la serranía de Apa-Apa (Sud Yungas, La Paz, Bolivia): un centro de diversidad de plantas y fuente esencial de agua', *Ecología en Bolivia*, 59(2), pp. 85–151. Available at: https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1605-25282024000200085 (Accessed: 25 December 2026).
+- Benquique Claure, C.M. (2018) 'Las plantas de la amazonia, una puerta a la gestión empresarial', *Investigación & Negocios*, 11(18), pp. 123–129. Available at: <https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2521-27372018000200012>
+- Blair, M.W., Dávila, A.M., Reyes, X. and Ávila, T. (2012) 'Genetic diversity of Bolivian accessions of Phaseolus species evaluated with fluorescent microsatellite markers', *Crop Science*, 52(6), pp. 2619–2627. doi:10.2135/cropsci2012.01.0034
 - Blanco Villacorta, M.W. (2019) 'Determinación del efecto del humus de lombriz en el cultivo de rúcula (Eruca sativa Mill.) en la Estación Experimental Patacamaya', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 6(2), pp. 60–65. Available at: <https://riiarn.umsa.bo/index.php/RIIARn/article/view/128>
 - Campos, D., Aguilar-Galvez, A., García-Ríos, D., Chirinos, R., Limaymanta, E. and Pedreschi, R. (2019) 'Postharvest storage and cooking techniques affect the stability of glucosinolates and myrosinase activity of Andean mashua tubers (Tropaeolum tuberosum)', *International Journal of Food Science & Technology*, 54(7), pp. 2387–2395. doi:10.1111/ijfs.14150
 - Carvajal-Larenas, F.E., Linnemann, A.R., Nout, M.J.R., Koziol, M. and van Boekel, M.A.J.S. (2016) 'Lupinus mutabilis: composition, uses, toxicology, and debittering', *Critical Reviews in Food Science and Nutrition*, 56(9), pp. 1454–1487. doi:10.1080/10408398.2013.772089
