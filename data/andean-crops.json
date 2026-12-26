@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.66.0",
+    "version": "0.67.0",
     "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -3383,6 +3383,106 @@
       "pages": "7–15",
       "doi": "10.53287/ohlr9191yo77y",
       "record_check": "crossref"
+    },
+    {
+      "id": "lopez-2003",
+      "type": "article",
+      "authors": [
+        {
+          "family": "López",
+          "given": "R.P."
+        }
+      ],
+      "year": 2003,
+      "title": "Diversidad florística y endemismo de los valles secos bolivianos",
+      "container": "Ecología en Bolivia",
+      "volume": "38",
+      "issue": "1",
+      "pages": "27–60",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1605-25282003000100004",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "quispe-choque-2024",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Quispe Choque",
+          "given": "G."
+        },
+        {
+          "family": "Gutiérrez Limachi",
+          "given": "I."
+        },
+        {
+          "family": "Santivañez Aguilar",
+          "given": "A."
+        },
+        {
+          "family": "Huanca Alanoca",
+          "given": "N."
+        }
+      ],
+      "year": 2024,
+      "title": "Estabilidad fenotípica y tolerancia a la floración prematura en cultivares de cebolla de fotoperiodo intermedio en la región Altiplánica de Bolivia",
+      "container": "Journal of the Selva Andina Research Society",
+      "volume": "15",
+      "issue": "2",
+      "pages": "100–112",
+      "doi": "10.36610/j.jsars.2024.150200100",
+      "record_check": "crossref"
+    },
+    {
+      "id": "teran-cespedes-2023",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Terán Céspedes",
+          "given": "R."
+        },
+        {
+          "family": "Claure Herrera",
+          "given": "A.A."
+        },
+        {
+          "family": "Alba Maydana",
+          "given": "R."
+        }
+      ],
+      "year": 2023,
+      "title": "La producción de avena (Avena sativa) en grano: un integrador agroecológico en los sistemas de producción familiar",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "10",
+      "issue": "2",
+      "pages": "41–51",
+      "doi": "10.53287/dfte6896cy60d",
+      "record_check": "crossref"
+    },
+    {
+      "id": "barrientos-llanos-2015",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Barrientos Llanos",
+          "given": "H."
+        },
+        {
+          "family": "del Castillo Gutiérrez",
+          "given": "C.R."
+        },
+        {
+          "family": "García Cárdenas",
+          "given": "M."
+        }
+      ],
+      "year": 2015,
+      "title": "Análisis de crecimiento funcional, acumulación de biomasa y translocación de materia seca de ocho hortalizas cultivadas en invernadero",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "2",
+      "issue": "1",
+      "pages": "76–86",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2409-16182015000100010",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -4724,6 +4824,14 @@
           "text": "Grown in the highlands of Totora, Cochabamba, Bolivia (source, p. 14).",
           "refs": [
             "villarroel-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Five types of oats for grain were tested in the valleys of Mocomoco, La Paz, Bolivia (source, p. 42).",
+          "refs": [
+            "teran-cespedes-2023"
           ],
           "checked": true
         }
@@ -8824,6 +8932,14 @@
           "text": "Named among the little-known, mostly wild fruits of Bolivia with potential as a crop (p. 10).",
           "refs": [
             "bolivia-2009-rfaa"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Listed among the plants of the dry inter-Andean valleys of Bolivia, between 1,500 and 3,200 m (source, p. 58).",
+          "refs": [
+            "lopez-2003"
           ],
           "checked": true
         }
@@ -17124,6 +17240,14 @@
             "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Four onion cultivars were compared at five sites in La Paz, Oruro and Cochabamba, Bolivia, in 2017–2018; the two best yielded about 35 t/ha (source, p. 102 and abstract).",
+          "refs": [
+            "quispe-choque-2024"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -17478,6 +17602,14 @@
           "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the root.",
           "refs": [
             "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Carrots were grown in a greenhouse at Pampahasi, La Paz city, Bolivia, at 3,838 m, in 2014 (source, p. 77).",
+          "refs": [
+            "barrientos-llanos-2015"
           ],
           "checked": true
         }
@@ -17851,6 +17983,14 @@
           "text": "Grown on 3,099.9 ha in Bolivia in 2012–2013, according to the agricultural census (p. 49).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Lettuce was grown in a greenhouse at Pampahasi, La Paz city, Bolivia, at 3,838 m, in 2014 (source, p. 77).",
+          "refs": [
+            "barrientos-llanos-2015"
           ],
           "checked": true
         }

@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.67.0] – 2026-12-26
+
+### Added
+
+- Cape gooseberry: its first journal article, a plant list of the dry valleys of Bolivia, and its first place on the map. Five crops now cite no article, and 130 crops are mapped.
+- Onion, oats, carrot and lettuce: Bolivian field and greenhouse studies. See the [curation record](docs/data-audit.md#cape-gooseberry-and-four-field-crops).
+
 ## [0.66.0] – 2026-12-26
 
 ### Added

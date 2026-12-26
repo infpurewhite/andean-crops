@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, sixty-eight curation records and one scope decision:
+This document records two audits, sixty-nine curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -73,8 +73,9 @@ This document records two audits, sixty-eight curation records and one scope dec
 69. [Pigeon pea and Java plum](#pigeon-pea-and-java-plum) (26 December 2026), added in version 0.64.0.
 70. [Valley fruits and Amazonian palms](#valley-fruits-and-amazonian-palms) (26 December 2026), added in version 0.65.0.
 71. [Sesame, rice and wheat](#sesame-rice-and-wheat) (26 December 2026), added in version 0.66.0.
+72. [Cape gooseberry and four field crops](#cape-gooseberry-and-four-field-crops) (26 December 2026), added in version 0.67.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventy-one.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventy-two.
 
 ## Audit of the version 0.1 dataset
 
@@ -1808,6 +1809,26 @@ Some crops cite an article, but not one that places them in Bolivia on the map. 
 4. **Coordinates.** The rice article prints 57°45' W, 38°20' S, which is in Argentina. San Buenaventura is mapped at an approximate position. Charazani is placed at the centre of the range that its article gives for the municipality.
 5. **Searches without result.** Lentil, leek, giant granadilla, naranjilla, cocona and lima bean: no article showing the crop in Bolivia was found.
 
+## Cape gooseberry and four field crops
+
+**Scope:** peer-reviewed sources for five crops, added in version 0.67.0. No nutrient value changes. Five articles were opened in full text.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| López (2003), *Ecología en Bolivia* 38(1), 27–60 | Cape gooseberry | *Physalis peruviana* in the species list of the dry valleys, 1,500–3,200 m (p. 58) |
+| Quispe Choque et al. (2024), *Journal of the Selva Andina Research Society* 15(2), 100–112 | Onion | *Allium cepa*: four cultivars at five sites (p. 102) |
+| Terán Céspedes et al. (2023), *RIIARn* 10(2), 41–51 | Oats | *Avena sativa*: five types for grain at Huayanca, Mocomoco (p. 42) |
+| Barrientos Llanos et al. (2015), *RIIARn* 2(1), 76–86 | Carrot, lettuce | Greenhouse crops at Pampahasi, La Paz (p. 77) |
+| Huerta Maciel et al. (2024), *ALFA* 8(23), 316–330 | None | A peanut trial in Concepción, Paraguay; rejected |
+
+### Decisions
+
+1. **Cape gooseberry.** The 2003 list was opened for version 0.64.0, but only for sanky and mountain papaya, so this entry was missed. It rests on herbarium records, literature and the author's observations, and does not say whether the plant is wild or cultivated or whether the fruit is eaten. The note says only that it occurs there. The map records it as wild, in line with the country report already cited (p. 10).
+2. **The same list for other crops.** It was searched for pepino dulce, giant granadilla, naranjilla, cocona, lentil, lima bean and mountain papaya. None is named.
+3. **Carrot and lettuce.** The article uses common names and cultivar names only. It also covers chard, beetroot, onion, spinach, cucumber and tomato, which are left for a later run.
+4. **Onion on the map.** Kallutaca, Conchiri and Toralapa are mapped. Cullahuani and Curahuara de Carangas are left out.
+5. **Test.** The expected number of mapped crops changes from 129 to 130, and cape gooseberry leaves the expected list of crops recorded only for the country.
+
 ## Curation backlog
 
 In priority order:
@@ -1845,7 +1866,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.66.0, 6 crops cite none among their notes: lentil, cape gooseberry, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.67.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, achachairú, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, and maca and asaí in 0.61.0. Some of the others cite a Bolivian article without a place.
