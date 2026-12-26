@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, sixty-six curation records and one scope decision:
+This document records two audits, sixty-seven curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -71,8 +71,9 @@ This document records two audits, sixty-six curation records and one scope decis
 67. [First articles for rye, quince and pear](#first-articles-for-rye-quince-and-pear) (26 December 2026), added in version 0.62.0.
 68. [Field trials for soybean, cucumber, aubergine and courgette](#field-trials-for-soybean-cucumber-aubergine-and-courgette) (26 December 2026), added in version 0.63.0.
 69. [Pigeon pea and Java plum](#pigeon-pea-and-java-plum) (26 December 2026), added in version 0.64.0.
+70. [Valley fruits and Amazonian palms](#valley-fruits-and-amazonian-palms) (26 December 2026), added in version 0.65.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all sixty-nine.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventy.
 
 ## Audit of the version 0.1 dataset
 
@@ -1769,6 +1770,24 @@ Some crops cite an article, but not one that places them in Bolivia on the map. 
 6. **Leads read for mountain papaya.** Lemus-Mondaca et al. (2024, *Antioxidants* 13(12), 1521) name Bolivia for the genus *Vasconcellea*, not for *V. pubescens*. An article on species of central Chile (doi:10.3389/fpls.2020.01002) and one on the dry valleys of Bolivia (*Ecología en Bolivia*, S1605-25282003000100004) were searched and do not place it in Bolivia. The latter names the genus *Corryocactus*, not sanky.
 7. **Test.** The expected number of mapped crops changes from 127 to 129.
 
+## Valley fruits and Amazonian palms
+
+**Scope:** peer-reviewed sources for six crops, added in version 0.65.0. No nutrient value changes. All three articles were opened in full text.
+
+| Source | Crops | What it shows |
+|---|---|---|
+| Mendoza García (2020), *RIIARn* 7(2), 73–79 | Apple, peach | Ten-year-old trees at La Tamborada, Cochabamba (17°27'02"S, 66°08'03"W; 2,596 m; p. 75), with the species named |
+| Rosales et al. (2026), *Frontiers in Nutrition* 13, 1835492 | Asaí, majo | Fruit of *Euterpe precatoria* and *Oenocarpus bataua* harvested for pulp; seeds from two communities in Pando |
+| Flores Quispe (2017), *Temas Sociales* 41, 259–278 | Fig, pacay | Produce reportedly grown for the owner of the Azambo estate, Luribay, in 1952 (p. 274) |
+
+### Decisions
+
+1. **Asaí and majo on the map.** The article gives coordinates for Villa Florida (12.1986°S, 68.6351°W) that lie in the west of Pando, although it places the community in Federico Román, a province in the north-east. Both palms are therefore mapped to the department. The article analyses seeds, so none of its composition data are used.
+2. **Luribay.** The article is a history that quotes a land-reform file and uses common names only. The notes give the year, because it does not show present cultivation. The crops are mapped to the department of La Paz. Its undated list of fruits (p. 263) was not used. It also names *ajipa*, which stays out of the dataset: the Peruvian row (U 2) and the USDA record (FDC ID 170073, '*Pachyrhizus* spp.') do not name the species.
+3. **Plum not added.** The Cochabamba study includes four plum varieties, but names no species, and the USDA record covers *Prunus* spp.
+4. **Soursop.** The article by Benquique Claure (2018) was opened again. It supports the existing note.
+5. **Searches without result.** Searches for camu-camu and achachairú in Pando and Beni, and for lima bean, sesame and cape gooseberry among the Tsimane', Guaraní, Mosetén and Yuracaré, found no usable article.
+
 ## Curation backlog
 
 In priority order:
@@ -1806,7 +1825,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.64.0, 7 crops cite none among their notes: lentil, sesame, cape gooseberry, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.65.0, 7 crops cite none among their notes: lentil, sesame, cape gooseberry, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, achachairú, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, and maca and asaí in 0.61.0. Some of the others cite a Bolivian article without a place.

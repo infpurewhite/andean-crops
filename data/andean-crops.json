@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.64.0",
+    "version": "0.65.0",
     "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -3237,6 +3237,74 @@
       "pages": "604–630",
       "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892018000200008",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "mendoza-garcia-2020",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Mendoza García",
+          "given": "E."
+        }
+      ],
+      "year": 2020,
+      "title": "Efecto de la acumulación de horas frío en el porcentaje de floración de cultivares de ciruelo, manzano y duraznero en zonas de valle alto",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "7",
+      "issue": "2",
+      "pages": "73–79",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2409-16182020000200010",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "flores-quispe-2017",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Flores Quispe",
+          "given": "G."
+        }
+      ],
+      "year": 2017,
+      "title": "Luribay: Tierra de presidentes",
+      "container": "Temas Sociales",
+      "volume": "41",
+      "pages": "259–278",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S0040-29152017000200011",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "rosales-2026",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Rosales",
+          "given": "C."
+        },
+        {
+          "family": "Mejía",
+          "given": "C."
+        },
+        {
+          "family": "Luján",
+          "given": "M."
+        },
+        {
+          "family": "Zabalaga",
+          "given": "R."
+        },
+        {
+          "family": "Larrea-Alcázar",
+          "given": "D.M."
+        }
+      ],
+      "year": 2026,
+      "title": "Physicochemical characterization and valorization potential of açaí berry (Euterpe precatoria) and bataua (Oenocarpus bataua) seeds: lignocellulosic biomass and antioxidants from Bolivian Amazon agroindustrial residues",
+      "container": "Frontiers in Nutrition",
+      "volume": "13",
+      "pages": "1835492",
+      "doi": "10.3389/fnut.2026.1835492",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -10052,6 +10120,14 @@
             "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Its fruit is harvested in the Bolivian Amazon to make pulp, and is a source of income for communities in Pando.",
+          "refs": [
+            "rosales-2026"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -10299,6 +10375,14 @@
           "text": "Wild palms at Riberalta, Beni, Bolivia, were denser and bore more fruit in seasonally flooded forest than on dry ground (source, p. 99).",
           "refs": [
             "velarde-2008"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Its fruit is harvested in the Bolivian Amazon to make pulp; a wildlife reserve in Pando reported over 150 tonnes of pulp processed in 2024.",
+          "refs": [
+            "rosales-2026"
           ],
           "checked": true
         }
@@ -11764,6 +11848,14 @@
           "text": "Named among the foods eaten by households surveyed in Cochabamba and Colomi, Bolivia, in 2013–2014.",
           "refs": [
             "keleman-saxena-2023"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Pacay was reportedly among the crops grown on an estate at Luribay, La Paz, Bolivia, in 1952 (source, p. 274).",
+          "refs": [
+            "flores-quispe-2017"
           ],
           "checked": true
         }
@@ -13462,6 +13554,14 @@
             "ine-2015-censo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Figs were reportedly among the crops grown on an estate at Luribay, La Paz, Bolivia, in 1952 (source, p. 274).",
+          "refs": [
+            "flores-quispe-2017"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -13965,6 +14065,14 @@
             "churqui-2014"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Ten-year-old Princesa, Gala, Fuji and Sayaca trees were used in a flowering study at La Tamborada, Cochabamba, Bolivia, at 2,596 m (source, p. 75).",
+          "refs": [
+            "mendoza-garcia-2020"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -14208,6 +14316,14 @@
           "text": "Recorded among the medicinal plants used in San Pablo de Huacareta, in the valleys of Chuquisaca, Bolivia.",
           "refs": [
             "quiroga-2012"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Ten-year-old trees of the variety Gumucio Reyes were used in a flowering study at La Tamborada, Cochabamba, Bolivia, at 2,596 m (source, p. 75).",
+          "refs": [
+            "mendoza-garcia-2020"
           ],
           "checked": true
         }

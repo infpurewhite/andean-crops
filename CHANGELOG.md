@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.65.0] – 2026-12-26
+
+### Added
+
+- Apple and peach: a flowering study of trees at La Tamborada, Cochabamba, which is now on the map. Peach previously had an article only for medicinal use.
+- Asaí and majo: harvest of the fruit for pulp in Pando.
+- Fig and pacay: reported crops of an estate at Luribay, La Paz, in 1952. See the [curation record](docs/data-audit.md#valley-fruits-and-amazonian-palms).
+
 ## [0.64.0] – 2026-12-26
 
 ### Added
