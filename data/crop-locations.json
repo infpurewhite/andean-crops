@@ -307,6 +307,7 @@
     {"id": "carabuco", "kind": "place", "names": {"en": "Puerto Mayor Carabuco (La Paz)", "es": "Puerto Mayor Carabuco (La Paz)"}, "centre": [-69.04, -15.76], "position": "source"},
     {"id": "riberalta", "kind": "place", "names": {"en": "Riberalta (Beni)", "es": "Riberalta (Beni)"}, "centre": [-66.07, -11.0], "position": "approximate"},
     {"id": "loma-larga", "kind": "place", "names": {"en": "Loma Larga, Vallegrande (Santa Cruz)", "es": "Loma Larga, Vallegrande (Santa Cruz)"}, "centre": [-63.88, -18.75], "position": "source"},
+    {"id": "masicuri", "kind": "place", "names": {"en": "Masicurí, Vallegrande (Santa Cruz)", "es": "Masicurí, Vallegrande (Santa Cruz)"}, "centre": [-63.77, -18.82], "position": "source"},
     {"id": "bolivia", "kind": "country", "names": {"en": "Bolivia (department not stated)", "es": "Bolivia (sin departamento indicado)"}}
   ],
   "occurrences": [
@@ -388,6 +389,9 @@
     { "crop": "aubergine", "location": "patacamaya", "evidence": "grown", "source": "blanco-villacorta-2024", "page": 2661 },
     { "crop": "courgette", "location": "patacamaya", "evidence": "grown", "source": "blanco-villacorta-2024", "page": 2661 },
     { "crop": "soybean", "location": "alto-beni", "evidence": "grown", "source": "chipana-machaca-2017", "page": 37 },
+    { "crop": "pigeon-pea", "location": "masicuri", "evidence": "grown", "source": "hurtado-ulloa-2010", "page": 44 },
+    { "crop": "pigeon-pea", "location": "yungas", "evidence": "grown", "source": "jacobi-2018", "page": 622 },
+    { "crop": "java-plum", "location": "masicuri", "evidence": "grown", "source": "hurtado-ulloa-2010", "page": 47 },
     { "crop": "melon", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 50 },
     { "crop": "cauliflower", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
     { "crop": "pea", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 189 },

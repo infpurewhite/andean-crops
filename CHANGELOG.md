@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.64.0] – 2026-12-26
+
+### Added
+
+- Pigeon pea (*Cajanus cajan*) and Java plum (*Syzygium cumini*), two introduced crops, with values from USDA SR Legacy, a photograph and a peer-reviewed source from Bolivia. The dataset now covers 142 crops, 129 of them on the map.
+- White mulberry, sorghum and lemongrass were checked and not added. See the [curation record](docs/data-audit.md#pigeon-pea-and-java-plum).
+
 ## [0.63.0] – 2026-12-26
 
 ### Added

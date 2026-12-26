@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, sixty-five curation records and one scope decision:
+This document records two audits, sixty-six curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -70,8 +70,9 @@ This document records two audits, sixty-five curation records and one scope deci
 66. [Bolivian articles for maca and asaí](#bolivian-articles-for-maca-and-asaí) (26 December 2026), added in version 0.61.0.
 67. [First articles for rye, quince and pear](#first-articles-for-rye-quince-and-pear) (26 December 2026), added in version 0.62.0.
 68. [Field trials for soybean, cucumber, aubergine and courgette](#field-trials-for-soybean-cucumber-aubergine-and-courgette) (26 December 2026), added in version 0.63.0.
+69. [Pigeon pea and Java plum](#pigeon-pea-and-java-plum) (26 December 2026), added in version 0.64.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all sixty-eight.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all sixty-nine.
 
 ## Audit of the version 0.1 dataset
 
@@ -1747,6 +1748,27 @@ Some crops cite an article, but not one that places them in Bolivia on the map. 
 2. **Leek.** An *Apthapi* article of 2015 lists *Allium porrum* in a general table of plants sensitive to air pollution. That is not evidence of the crop in Bolivia.
 3. **Where to look next.** Five web searches limited to the allowed hosts found nothing for lentil, sesame, cape gooseberry, pepino dulce, giant granadilla, naranjilla and leek. Repeating them is unlikely to help; herbarium lists or theses may.
 
+## Pigeon pea and Java plum
+
+**Scope:** two introduced crops, added in version 0.64.0 under the 0.14.0 scope decision. The cultivated plants in the species list of Hurtado Ulloa and Moraes R. (2010), read for version 0.62.0, were compared with the dataset.
+
+| Crop | Record | Evidence in Bolivia |
+|---|---|---|
+| Pigeon pea (*Cajanus cajan*) | USDA SR Legacy, FDC ID 172436 | Masicurí, Vallegrande (p. 44, edible, cultivated, frequency 'almost never'); Yungas of La Paz (Jacobi, Lohse and Milz, 2018, p. 622, soil cover) |
+| Java plum (*Syzygium cumini*) | USDA SR Legacy, FDC ID 168150 | Masicurí, Vallegrande (p. 26, use value 2.00; p. 47, edible, cultivated) |
+
+**Checks.** Each record was read twice from the FoodData Central API with the same result. The proximates add up to 100.01 and 100.00 g. The control record, turnip (FDC ID 170465), matched the values in the dataset.
+
+### Decisions
+
+1. **Pigeon pea.** It was rejected in version 0.44.0 because no source showed it as a food in Bolivia; the Vallegrande list now does. The evidence is thin, because the list says that it is almost never used, and the note says so. The Peruvian tables have a row (T 29, 'Frejol palo'), but it reports no fibre or zinc, so the more complete USDA record was used. The energy and macronutrients of the two rows are similar (345 and 343 kcal; 18.4 and 21.7 g protein).
+2. **Java plum.** The Peruvian tables have no row under this name. USDA gives no fibre or zinc, and both are left empty.
+3. **Setting.** Masicurí lies on a valley floor at 700–850 m, on the lower edge of what the scope calls valleys. If the maintainer decides against lowland crops (backlog), both records should be reviewed.
+4. **Photographs.** Both were viewed. The pigeon peas shown are freshly shelled, while the values describe dry seeds; the description of the photograph says so.
+5. **Not added.** White mulberry (*Morus alba*; USDA describes *M. nigra*), sorghum (USDA names only 'Sorghum spp.') and lemongrass (*Cymbopogon citratus*; USDA gives the scientific name *Collinsonia canadensis*). Citron is listed only as a medicine, and sunflower only as an ornamental.
+6. **Leads read for mountain papaya.** Lemus-Mondaca et al. (2024, *Antioxidants* 13(12), 1521) name Bolivia for the genus *Vasconcellea*, not for *V. pubescens*. An article on species of central Chile (doi:10.3389/fpls.2020.01002) and one on the dry valleys of Bolivia (*Ecología en Bolivia*, S1605-25282003000100004) were searched and do not place it in Bolivia. The latter names the genus *Corryocactus*, not sanky.
+7. **Test.** The expected number of mapped crops changes from 127 to 129.
+
 ## Curation backlog
 
 In priority order:
@@ -1784,7 +1806,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.63.0, 7 crops cite none among their notes: lentil, sesame, cape gooseberry, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.64.0, 7 crops cite none among their notes: lentil, sesame, cape gooseberry, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, achachairú, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, and maca and asaí in 0.61.0. Some of the others cite a Bolivian article without a place.
@@ -1897,6 +1919,8 @@ Foods checked during curation and not added, with the reason. Later curation run
 | Kumquat, quinoto (*Fortunella* sp.) | USDA SR Legacy, FDC ID 168154 | Grown in two communities of Chuquisaca, but USDA names only 'Fortunella spp.' (version 0.42.0). |
 | Asparagus, rye, purslane, black pepper, walnut | USDA SR Legacy, FDC ID 168389, 168884, 169274, 170931, 170187 | Records read, but no source read shows them grown in the Yungas or valleys (version 0.43.0). |
 | Pigeon pea (*Cajanus cajan*) | USDA SR Legacy, FDC ID 172436; Peruvian tables, T 29 (neither read in full) | Planted in Yungas coca plots to improve the soil; no source shows it as a food there (version 0.44.0). |
+| Pigeon pea (*Cajanus cajan*) | USDA SR Legacy, FDC ID 172436 | Added in version 0.64.0; the earlier reason no longer applies. |
+| White mulberry (*Morus alba*); sorghum (*Sorghum bicolor*); lemongrass (*Cymbopogon citratus*) | USDA SR Legacy, NDB 09190, 20067 and 11972 | Grown in Bolivia (Hurtado Ulloa and Moraes R., 2010), but the USDA records name *Morus nigra*, 'Sorghum spp.' and *Collinsonia canadensis* (version 0.64.0). |
 | Rye (*Secale cereale*) | USDA SR Legacy, FDC ID 168884 | Rejected in 0.32.0 and 0.43.0; added in version 0.45.0 from official statistics. |
 | Sour cherry, guinda (*Prunus* sp.) | USDA SR Legacy, FDC ID 173954 (*Prunus cerasus*) | In the official statistics, but no source gives the species of the Bolivian *guinda* (version 0.45.0). |
 

@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.63.0",
+    "version": "0.64.0",
     "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -3210,6 +3210,32 @@
       "issue": "2",
       "pages": "37–47",
       "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2409-16182017000200006",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "jacobi-2018",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Jacobi",
+          "given": "J."
+        },
+        {
+          "family": "Lohse",
+          "given": "L."
+        },
+        {
+          "family": "Milz",
+          "given": "J."
+        }
+      ],
+      "year": 2018,
+      "title": "El cultivo de la hoja de coca en sistemas agroforestales dinámicos en los Yungas de La Paz",
+      "container": "Acta Nova",
+      "volume": "8",
+      "issue": "4",
+      "pages": "604–630",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892018000200008",
       "record_check": "indexed-record"
     }
   ],
@@ -7578,6 +7604,136 @@
           "licence": "CC BY 3.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3272_Soybeans.jpg",
           "licence_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      }
+    },
+    {
+      "id": "pigeon-pea",
+      "names": {
+        "common": "Pigeon pea",
+        "es": "Frijol de árbol",
+        "alternative_en": [
+          "red gram"
+        ],
+        "alternative": [
+          "alverjita",
+          "frejol de palo",
+          "gandul"
+        ]
+      },
+      "taxon": {
+        "genus": "Cajanus",
+        "species": "cajan",
+        "authority": "(L.) Millsp.",
+        "family": "Fabaceae",
+        "note": "An Asian crop introduced to South America after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "grain_legume",
+      "region": "andes",
+      "edible_part": "seed",
+      "food": {
+        "description": "Seed, dry, raw",
+        "condition": "dry",
+        "note": "The source gives no analytical data points for fibre and vitamin C."
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 172436 (SR Legacy NDB 16101), 'Pigeon peas (red gram), mature seeds, raw'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 343,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 10.59,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 21.7,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 1.49,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 62.78,
+            "verification": "verified"
+          },
+          "fibre": {
+            "value": 15,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 3.45,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 130,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 5.23,
+            "verification": "verified"
+          },
+          "zinc": {
+            "value": 2.76,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 1,
+            "verification": "verified"
+          },
+          "thiamine": {
+            "value": 0.643,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.187,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 2.965,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Recorded as zero by the source without analytical data points."
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Listed as an edible cultivated plant in Masicurí, Vallegrande, Santa Cruz, Bolivia, but almost never used (source, p. 44).",
+          "refs": [
+            "hurtado-ulloa-2010"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Tested in the Yungas of La Paz, Bolivia, as a plant that covers and improves the soil of agroforestry plots with coca (source, p. 622).",
+          "refs": [
+            "jacobi-2018"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/pigeon-pea.webp",
+        "alt": "Freshly shelled green and cream pigeon peas in a metal bowl",
+        "width": 720,
+        "height": 521,
+        "credit": {
+          "title": "File:Pigeon peas.jpg",
+          "author": "C.L. Ramjohn",
+          "licence": "CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pigeon_peas.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       }
     },
@@ -14675,6 +14831,119 @@
           "licence": "CC BY-SA 3.0",
           "source_url": "https://commons.wikimedia.org/wiki/File:Carambola_cut.jpg",
           "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      }
+    },
+    {
+      "id": "java-plum",
+      "names": {
+        "common": "Java plum",
+        "es": "Jambolán",
+        "alternative_en": [
+          "jambolan",
+          "jamun"
+        ],
+        "alternative": [
+          "aceituna"
+        ]
+      },
+      "taxon": {
+        "genus": "Syzygium",
+        "species": "cumini",
+        "authority": "(L.) Skeels",
+        "family": "Myrtaceae",
+        "note": "An Asian crop introduced to South America after 1492; included at the maintainer's request as an important crop of the Bolivian Yungas and inter-Andean valleys (scope decision of version 0.14.0)."
+      },
+      "crop_group": "fruit",
+      "region": "andes",
+      "edible_part": "fruit",
+      "food": {
+        "description": "Fruit, raw",
+        "condition": "fresh",
+        "note": "The source gives no values for fibre and zinc. In Masicurí the fruit is called aceituna, which is also the name of the olive."
+      },
+      "composition": {
+        "source": "usda-sr-legacy-2018",
+        "source_record": "FDC ID 168150 (SR Legacy NDB 09145), 'Java-plum, (jambolan), raw'",
+        "match": "direct",
+        "values": {
+          "energy": {
+            "value": 60,
+            "verification": "verified"
+          },
+          "water": {
+            "value": 83.13,
+            "verification": "verified"
+          },
+          "protein": {
+            "value": 0.72,
+            "verification": "verified"
+          },
+          "fat": {
+            "value": 0.23,
+            "verification": "verified"
+          },
+          "carbohydrate_total": {
+            "value": 15.56,
+            "verification": "verified"
+          },
+          "ash": {
+            "value": 0.36,
+            "verification": "verified"
+          },
+          "calcium": {
+            "value": 19,
+            "verification": "verified"
+          },
+          "iron": {
+            "value": 0.19,
+            "verification": "verified"
+          },
+          "vitamin_a_rae": {
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
+          },
+          "thiamine": {
+            "value": 0.006,
+            "verification": "verified"
+          },
+          "riboflavin": {
+            "value": 0.012,
+            "verification": "verified"
+          },
+          "niacin": {
+            "value": 0.26,
+            "verification": "verified"
+          },
+          "vitamin_c": {
+            "value": 14.3,
+            "verification": "verified"
+          }
+        }
+      },
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Among the ten cultivated plants with the highest use value in Masicurí, Vallegrande, Santa Cruz, Bolivia, where the fruit is eaten (source, pp. 26 and 47).",
+          "refs": [
+            "hurtado-ulloa-2010"
+          ],
+          "checked": true
+        }
+      ],
+      "flags": [],
+      "image": {
+        "file": "assets/img/crops/java-plum.webp",
+        "alt": "Heap of ripe, dark purple Java plums with green leaves",
+        "width": 720,
+        "height": 540,
+        "credit": {
+          "title": "File:Ripe jamun fruits.jpg",
+          "author": "Rajesh dangi at English Wikipedia",
+          "licence": "CC BY 2.5",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ripe_jamun_fruits.jpg",
+          "licence_url": "https://creativecommons.org/licenses/by/2.5/"
         }
       }
     },
