@@ -2,6 +2,16 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.57.0] – 2026-12-26
+
+### Added
+
+- A first note and source for Andean blackberry (Espinel Ortiz et al., 2024). The article knows of no collection of this species from Bolivia, and the card now says so.
+
+### Changed
+
+- The statements that cite nine more articles were compared again, including all 37 that cite Churqui Fuentes et al. (2014). None needed a correction. No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#andean-blackberry-and-nine-articles).
+
 ## [0.56.0] – 2026-12-26
 
 ### Added

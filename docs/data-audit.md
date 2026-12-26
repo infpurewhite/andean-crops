@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, fifty-eight curation records and one scope decision:
+This document records two audits, fifty-nine curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -63,8 +63,9 @@ This document records two audits, fifty-eight curation records and one scope dec
 59. [Articles for lima bean, soursop and common bean](#articles-for-lima-bean-soursop-and-common-bean) (26 December 2026), added in version 0.55.0.
 60. [Second recheck of article citations](#second-recheck-of-article-citations) (26 December 2026), added in version 0.55.1.
 61. [Sweet granadilla and six Bolivian articles](#sweet-granadilla-and-six-bolivian-articles) (26 December 2026), added in version 0.56.0.
+62. [Andean blackberry and nine articles](#andean-blackberry-and-nine-articles) (26 December 2026), added in version 0.57.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all sixty-one.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all sixty-two.
 
 ## Audit of the version 0.1 dataset
 
@@ -1616,6 +1617,22 @@ The other four are in the species list of Churqui Fuentes et al. (2014), pp. 187
 2. **Rocket.** The note said that rocket is little known. The abstract says that people eat few vegetable species because the nutritional composition and benefits of some, such as rocket, are not known. The note was corrected.
 3. **Searches.** Crossref searches for giant granadilla, naranjilla, rye, sesame, leek, thyme and lentil, and web searches for cape gooseberry, pepino dulce and naranjilla, found no usable article. The Crossref search for Andean blackberry failed.
 
+## Andean blackberry and nine articles
+
+**Scope:** a recheck of nine cited articles that had not been compared again since they were added, and a first source for Andean blackberry, in version 0.57.0. No crop was added and no nutrient value changed.
+
+| Article | Read in this run | Result |
+|---|---|---|
+| Churqui Fuentes et al. (2014) | Species list in the PDF, pp. 187–193 | All 37 statements confirmed: species, number of communities and page |
+| Albihn and Savage (2001); Arellano-Acuña et al. (2016); Castañeta et al. (2022); Shin et al. (2010); Villacrés et al. (2020); Zhang et al. (2020) | Abstract | Statements confirmed. The abstract of Castañeta et al. names La Paz, not Omasuyos, which comes from the full text read in version 0.48.0 |
+| Cortés-Avendaño et al. (2020); Gonzales (2012) | Abstract | Confirmed in part. The percentages, washing time and share of each compound come from the full texts read in version 0.48.0 |
+| Espinel Ortiz et al. (2024), new | Full text (PubMed Central, PMC11484635), searched for *R. glaucus* | Used for Andean blackberry |
+
+### Decisions
+
+1. **Andean blackberry has no known collection from Bolivia.** Espinel Ortiz et al. re-identified the one specimen cited for *Rubus glaucus* (Rusby 471) as *R. ruizii*, know of no other, and place the southern limit of the species in the Andes of Ecuador. This does not exclude recent planting. The crop stays, because the methodology prefers but does not require evidence from Bolivia for Andean crops; whether to keep it is a question for the maintainer (backlog item 32).
+2. **Quince and pear.** One web search for both found no usable article on Bolivia.
+
 ## Curation backlog
 
 In priority order:
@@ -1653,8 +1670,9 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.56.0, 12 crops cite none among their notes: rye, lentil, sesame, cape gooseberry, pepino dulce, giant granadilla, naranjilla, Andean blackberry, quince, pear, leek and thyme.
+30. **Crops without a peer-reviewed article.** At version 0.57.0, 11 crops cite none among their notes: rye, lentil, sesame, cape gooseberry, pepino dulce, giant granadilla, naranjilla, quince, pear, leek and thyme. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
+32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 
 ## Candidates not added
 
@@ -1797,6 +1815,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - El Hazzam, K., Hafsa, J., Sobeh, M., Mhada, M., Taourirte, M., El Kacimi, K. and Yasri, A. (2020) 'An insight into saponins from quinoa (Chenopodium quinoa Willd): a review', *Molecules*, 25(5), 1059. doi:10.3390/molecules25051059
 - El-Mostafa, K., El Kharrassi, Y., Badreddine, A., Andreoletti, P., Vamecq, J., El Kebbaj, M., Latruffe, N., Lizard, G., Nasser, B. and Cherkaoui-Malki, M. (2014) 'Nopal cactus (Opuntia ficus-indica) as a source of bioactive compounds for nutrition, health and disease', *Molecules*, 19(9), pp. 14879–14901. doi:10.3390/molecules190914879
 - Espejo Quispe, F. and Pozo Velázquez, E. (2023) 'Identificación de malezas asociadas al cultivo de la sábila (Aloe vera barbadensis M.), en el departamento de La Paz, Bolivia', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 10(2), pp. 7–14. doi:10.53287/akmo9760po36m.
+- Espinel Ortiz, D.A., Romoleroux, K., Böhnert, T. and Weigend, M. (2024) 'Annotated checklist of Rubus L. (Rosaceae) from South America', *PhytoKeys*, 247, pp. 75–110. doi:10.3897/phytokeys.247.127527.
 - FAO/INFOODS (2012b) *FAO/INFOODS guidelines for food matching – Version 1.2*. Rome: FAO.
 - Fundación AGRECOL Andes (2019a) *Entrega de equipamiento para visibilización de productos frescos sin agroquímicos*. Available at: <https://www.agrecolandes.org/entrega-de-equipamiento-para-visibilizacion-de-productos-frescos-sin-agroquimicos/>
 - Fundación AGRECOL Andes (2019b) *Se establecerán puntos de venta de producción ecológica en la zona Sur de Cochabamba*. Available at: <https://www.agrecolandes.org/se-estableceran-puntos-de-venta-de-produccion-ecologica-en-la-zona-sur-de-cochabamba/>

@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.56.0",
+    "version": "0.57.0",
     "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -2857,6 +2857,35 @@
       "pages": "123–129",
       "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2521-27372018000200012",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "espinel-ortiz-2024",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Espinel Ortiz",
+          "given": "D.A."
+        },
+        {
+          "family": "Romoleroux",
+          "given": "K."
+        },
+        {
+          "family": "Böhnert",
+          "given": "T."
+        },
+        {
+          "family": "Weigend",
+          "given": "M."
+        }
+      ],
+      "year": 2024,
+      "title": "Annotated checklist of Rubus L. (Rosaceae) from South America",
+      "container": "PhytoKeys",
+      "volume": "247",
+      "pages": "75–110",
+      "doi": "10.3897/phytokeys.247.127527",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -11267,7 +11296,16 @@
           }
         }
       },
-      "notes": [],
+      "notes": [
+        {
+          "kind": "context",
+          "text": "Ranges from Mexico to the Andes of Ecuador. A checklist of the South American species knows of no collection from Bolivia: the one cited earlier proved to be another species, Rubus ruizii.",
+          "refs": [
+            "espinel-ortiz-2024"
+          ],
+          "checked": true
+        }
+      ],
       "flags": [
         {
           "code": "proxy-match",
