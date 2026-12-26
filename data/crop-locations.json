@@ -303,6 +303,7 @@
     {"id": "choquenaira", "kind": "place", "names": {"en": "Choquenaira, Viacha (La Paz)", "es": "Choquenaira, Viacha (La Paz)"}, "centre": [-68.28, -16.70], "position": "approximate"},
     {"id": "pucarani", "kind": "place", "names": {"en": "Pucarani (La Paz)", "es": "Pucarani (La Paz)"}, "centre": [-68.48, -16.40], "position": "approximate"},
     {"id": "toralapa", "kind": "place", "names": {"en": "Toralapa (Cochabamba)", "es": "Toralapa (Cochabamba)"}, "centre": [-65.67, -17.52], "position": "approximate"},
+    {"id": "hampaturi", "kind": "place", "names": {"en": "Hampaturi (La Paz)", "es": "Hampaturi (La Paz)"}, "centre": [-68.03, -16.46], "position": "approximate"},
     {"id": "bolivia", "kind": "country", "names": {"en": "Bolivia (department not stated)", "es": "Bolivia (sin departamento indicado)"}}
   ],
   "occurrences": [
@@ -356,6 +357,11 @@
     { "crop": "coriander", "location": "cochabamba", "evidence": "use", "source": "keleman-saxena-2023" },
     { "crop": "soursop", "location": "pando", "evidence": "use", "source": "benquique-claure-2018" },
     { "crop": "granadilla", "location": "yungas", "evidence": "wild", "source": "beck-2024", "page": 140 },
+    { "crop": "thyme", "location": "hampaturi", "evidence": "grown", "source": "becerra-cardona-2021", "page": 208 },
+    { "crop": "huacatay", "location": "hampaturi", "evidence": "grown", "source": "becerra-cardona-2021", "page": 208 },
+    { "crop": "celery", "location": "hampaturi", "evidence": "grown", "source": "becerra-cardona-2021", "page": 208 },
+    { "crop": "zapallo", "location": "hampaturi", "evidence": "grown", "source": "becerra-cardona-2021", "page": 208 },
+    { "crop": "tumbo", "location": "la-paz", "evidence": "grown", "source": "becerra-cardona-2021", "page": 209 },
     { "crop": "melon", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 50 },
     { "crop": "cauliflower", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
     { "crop": "pea", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 189 },

@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.58.0] – 2026-12-26
+
+### Added
+
+- A peer-reviewed Bolivian source (Becerra Cardona, 2021) that lists thyme, huacatay, celery, zapallo and tumbo as cultivated near the city of La Paz, with places on the map. It names thyme by genus only.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#an-article-for-thyme-huacatay-celery-zapallo-and-tumbo).
+
 ## [0.57.0] – 2026-12-26
 
 ### Added

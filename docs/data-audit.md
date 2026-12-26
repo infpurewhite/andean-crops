@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, fifty-nine curation records and one scope decision:
+This document records two audits, sixty curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -64,8 +64,9 @@ This document records two audits, fifty-nine curation records and one scope deci
 60. [Second recheck of article citations](#second-recheck-of-article-citations) (26 December 2026), added in version 0.55.1.
 61. [Sweet granadilla and six Bolivian articles](#sweet-granadilla-and-six-bolivian-articles) (26 December 2026), added in version 0.56.0.
 62. [Andean blackberry and nine articles](#andean-blackberry-and-nine-articles) (26 December 2026), added in version 0.57.0.
+63. [An article for thyme, huacatay, celery, zapallo and tumbo](#an-article-for-thyme-huacatay-celery-zapallo-and-tumbo) (26 December 2026), added in version 0.58.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all sixty-two.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all sixty-three.
 
 ## Audit of the version 0.1 dataset
 
@@ -1633,6 +1634,24 @@ The other four are in the species list of Churqui Fuentes et al. (2014), pp. 187
 1. **Andean blackberry has no known collection from Bolivia.** Espinel Ortiz et al. re-identified the one specimen cited for *Rubus glaucus* (Rusby 471) as *R. ruizii*, know of no other, and place the southern limit of the species in the Andes of Ecuador. This does not exclude recent planting. The crop stays, because the methodology prefers but does not require evidence from Bolivia for Andean crops; whether to keep it is a question for the maintainer (backlog item 32).
 2. **Quince and pear.** One web search for both found no usable article on Bolivia.
 
+## An article for thyme, huacatay, celery, zapallo and tumbo
+
+**Scope:** one new article for five existing crops, in version 0.58.0. No crop was added and no nutrient value changed.
+
+| Article | Read | Use |
+|---|---|---|
+| Becerra Cardona (2021), *Temas Sociales* 49 | Section on land use and Tables 1 and 2, pp. 207–209 | Thyme, huacatay, celery and zapallo at Hampaturi, p. 208; tumbo at Retamani, p. 209 |
+| Ruiz Díaz Lovera et al. (2024), *Alfa* 8(24), pp. 788–799 | Abstract and affiliations | Not used: sesame, but from Paraguay |
+
+### Decisions
+
+1. **What the tables show.** Both have a column of cultivated species. They rest on the author's observations during visits in 2020 and 2021 and, for Hampaturi, on an earlier book by the author and others. The article is sociological and cites no specimens, so its species names carry less weight than those of a botanical survey.
+2. **Thyme by genus.** The table gives *Thymus* without a species, as the report already cited does. The note says so.
+3. **What the article adds.** Huacatay was recorded in Bolivia only as a weed that people eat, celery only as a medicinal plant, and zapallo only in a report. The table lists all three as cultivated.
+4. **Map.** The article gives no coordinates. Hampaturi is placed by the curator north-east of the city, as an approximate position. Tumbo is placed in the department of La Paz, because the position of Retamani was not found.
+5. **Leads that failed.** The weed survey of Espejo Quispe and Pozo Velázquez (2023) names *Physalis peruviana*, but from a study in Colombia. Jacobi et al. (2018) name sesame in a general account of plant succession, not as a crop grown in the Yungas. Neither is used.
+6. **Not used.** The same tables list caigua, courgette and other crops that already cite an article, and *Prunus domestica*; plum stays out because its USDA record names no species.
+
 ## Curation backlog
 
 In priority order:
@@ -1670,7 +1689,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.57.0, 11 crops cite none among their notes: rye, lentil, sesame, cape gooseberry, pepino dulce, giant granadilla, naranjilla, quince, pear, leek and thyme. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.58.0, 10 crops cite none among their notes: rye, lentil, sesame, cape gooseberry, pepino dulce, giant granadilla, naranjilla, quince, pear and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 
@@ -1796,6 +1815,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Angles, R., Buchon, P., Valero, M.A., Bargues, M.D. and Mas-Coma, S. (2022) 'One Health Action against Human Fascioliasis in the Bolivian Altiplano: Food, Water, Housing, Behavioural Traditions, Social Aspects, and Livestock Management Linked to Disease Transmission and Infection Sources', *International Journal of Environmental Research and Public Health*, 19(3), article 1120. doi:10.3390/ijerph19031120.
 - Arellano-Acuña, E., Rojas-Zavaleta, I. and Paucar-Menacho, L.M. (2016) 'Camu-camu (Myrciaria dubia): fruta tropical de excelentes propiedades funcionales que ayudan a mejorar la calidad de vida', *Scientia Agropecuaria*, 7(4), pp. 433–443. doi:10.17268/sci.agropecu.2016.04.08
 - Avila, T., Blair, M.W., Reyes, X. and Bertin, P. (2012) 'Genetic diversity of bean (Phaseolus) landraces and wild relatives from the primary centre of origin of the Southern Andes', *Plant Genetic Resources*, 10(1), pp. 83–92. doi:10.1017/S1479262112000020
+- Becerra Cardona, C.A. (2021) 'Transformaciones urbano-rurales: Hampaturi y Retamani', *Temas Sociales*, 49, pp. 194–215. doi:10.53287/hepf3778en19j.
 - Beck, S.G., Fuentes, A.F., López, C.L., Cuba-Orozco, E. and Gallegos, S.C. (2024) 'Los bosques montanos húmedos de la serranía de Apa-Apa (Sud Yungas, La Paz, Bolivia): un centro de diversidad de plantas y fuente esencial de agua', *Ecología en Bolivia*, 59(2), pp. 85–151. Available at: https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1605-25282024000200085 (Accessed: 25 December 2026).
 - Benquique Claure, C.M. (2018) 'Las plantas de la amazonia, una puerta a la gestión empresarial', *Investigación & Negocios*, 11(18), pp. 123–129. Available at: <https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2521-27372018000200012>
 - Blair, M.W., Dávila, A.M., Reyes, X. and Ávila, T. (2012) 'Genetic diversity of Bolivian accessions of Phaseolus species evaluated with fluorescent microsatellite markers', *Crop Science*, 52(6), pp. 2619–2627. doi:10.2135/cropsci2012.01.0034

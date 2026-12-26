@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.57.0",
+    "version": "0.58.0",
     "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -2885,6 +2885,23 @@
       "volume": "247",
       "pages": "75–110",
       "doi": "10.3897/phytokeys.247.127527",
+      "record_check": "crossref"
+    },
+    {
+      "id": "becerra-cardona-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Becerra Cardona",
+          "given": "C.A."
+        }
+      ],
+      "year": 2021,
+      "title": "Transformaciones urbano-rurales: Hampaturi y Retamani",
+      "container": "Temas Sociales",
+      "volume": "49",
+      "pages": "194–215",
+      "doi": "10.53287/hepf3778en19j",
       "record_check": "crossref"
     }
   ],
@@ -8935,6 +8952,14 @@
           "text": "Grown on 126.8 ha in Bolivia in 2012–2013, according to the agricultural census (p. 48).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Listed among the cultivated species of Retamani, a farming community in the municipality of Mecapaca, La Paz (source, p. 209).",
+          "refs": [
+            "becerra-cardona-2021"
           ],
           "checked": true
         }
@@ -15058,6 +15083,14 @@
             "agrecol-2018"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Listed among the cultivated species of Hampaturi, a rural area next to the city of La Paz (source, p. 208).",
+          "refs": [
+            "becerra-cardona-2021"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -15542,6 +15575,14 @@
           "text": "Grows as a weed in aloe fields at Cahuayuma, Mecapaca (La Paz), where people eat it (source, pp. 10, 12).",
           "refs": [
             "espejo-quispe-2023"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Listed among the cultivated species of Hampaturi, a rural area next to the city of La Paz (source, p. 208).",
+          "refs": [
+            "becerra-cardona-2021"
           ],
           "checked": true
         }
@@ -18224,6 +18265,14 @@
             "quiroga-2012"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Listed among the cultivated species of Hampaturi, a rural area next to the city of La Paz (source, p. 208).",
+          "refs": [
+            "becerra-cardona-2021"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -18692,6 +18741,14 @@
           "text": "Made up 3.7 % of the organic spice output identified by a study in Cochabamba, Bolivia; the source names the genus only.",
           "refs": [
             "alem-2018"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Listed among the cultivated species of Hampaturi, a rural area next to the city of La Paz (source, p. 208); the source names the genus only.",
+          "refs": [
+            "becerra-cardona-2021"
           ],
           "checked": true
         }
