@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.53.0",
+    "version": "0.54.0",
     "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -2692,6 +2692,92 @@
       "issue": "1",
       "pages": "13–18",
       "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/125",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "pearson-2012",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Pearson",
+          "given": "C.H."
+        },
+        {
+          "family": "Ogg",
+          "given": "J.B."
+        },
+        {
+          "family": "Brick",
+          "given": "M.A."
+        },
+        {
+          "family": "Berrada",
+          "given": "A."
+        }
+      ],
+      "year": 2012,
+      "title": "Popping and yield characteristics of nuña bean lines developed for temperate climates",
+      "container": "Agronomy Journal",
+      "volume": "104",
+      "issue": "6",
+      "pages": "1574–1578",
+      "doi": "10.2134/agronj2012.0144",
+      "record_check": "crossref"
+    },
+    {
+      "id": "pietrysiak-2020",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Pietrysiak",
+          "given": "E."
+        },
+        {
+          "family": "Zhu",
+          "given": "Y."
+        },
+        {
+          "family": "Gu",
+          "given": "B.-J."
+        },
+        {
+          "family": "Ganjyal",
+          "given": "G.M."
+        }
+      ],
+      "year": 2020,
+      "title": "Whole nuña bean (Phaseolus vulgaris L.) flour showed higher direct expansion during extrusion processing at relatively lower temperatures",
+      "container": "Journal of Food Science",
+      "volume": "85",
+      "issue": "7",
+      "pages": "2134–2142",
+      "doi": "10.1111/1750-3841.15180",
+      "record_check": "crossref"
+    },
+    {
+      "id": "gutierrez-duran-2019",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Gutierrez Durán",
+          "given": "M.P."
+        },
+        {
+          "family": "Mamani Mayta",
+          "given": "D.D."
+        },
+        {
+          "family": "Gonzales Dávalos",
+          "given": "E."
+        }
+      ],
+      "year": 2019,
+      "title": "Evaluación de los extractos de Amaranthus caudatus (Amaranto), Lupinus mutabilis (Tarwi) y Linum usitatissimum (Linaza), sobre la hiperglicemia inducida por aloxano en ratones",
+      "container": "Revista CON-CIENCIA",
+      "volume": "7",
+      "issue": "2",
+      "pages": "21–28",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2310-02652019000200003",
       "record_check": "indexed-record"
     }
   ],
@@ -6086,6 +6172,15 @@
             "ine-2015-censo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Indigenous to the Andes of Ecuador, Peru and Bolivia, where it is an important food crop eaten mainly as a snack; the seed expands quickly when heated (abstracts).",
+          "refs": [
+            "pearson-2012",
+            "pietrysiak-2020"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -7419,6 +7514,14 @@
           "text": "Grown alongside wheat by a farming family in Totora, Cochabamba, Bolivia (source, p. 15).",
           "refs": [
             "villarroel-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Whole linseed from Aiquile, Cochabamba, obtained in La Paz, was used in a laboratory study of Bolivian medicinal plants.",
+          "refs": [
+            "gutierrez-duran-2019"
           ],
           "checked": true
         }
@@ -11667,6 +11770,14 @@
           "text": "Trees of this species were given to farming communities around Cochabamba, Bolivia, to plant.",
           "refs": [
             "agrecol-2022"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown under the name limón grande in all six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 192).",
+          "refs": [
+            "churqui-2014"
           ],
           "checked": true
         }
@@ -17113,6 +17224,14 @@
             "ine-2015-censo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in one of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 187).",
+          "refs": [
+            "churqui-2014"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -18187,6 +18306,14 @@
           "text": "Grown on 37.0 ha in Bolivia in 2012–2013, according to the agricultural census (p. 50). In Santa Cruz it is grown under irrigation in winter (p. 44).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Named, as cilantro, among the herbs in the diet of households surveyed in Cochabamba and Colomi, Bolivia, in 2013–2014.",
+          "refs": [
+            "keleman-saxena-2023"
           ],
           "checked": true
         }

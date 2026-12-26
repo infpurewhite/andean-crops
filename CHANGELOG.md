@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.54.0] – 2026-12-26
+
+### Added
+
+- A peer-reviewed source for ñuña (Pearson et al., 2012; Pietrysiak et al., 2020), linseed (Gutierrez Durán et al., 2019), lime and broccoli (Churqui Fuentes et al., 2014) and coriander (Keleman Saxena et al., 2023).
+- The statements that cite Keleman Saxena et al. (2023) were compared again with the full text. None needed a correction.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#articles-for-ñuña-lime-broccoli-linseed-and-coriander).
+
 ## [0.53.0] – 2026-12-26
 
 ### Added
