@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.52.0",
+    "version": "0.53.0",
     "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -2674,6 +2674,24 @@
       "issue": "1",
       "pages": "2781–2788",
       "doi": "10.53287/ttjq5564gx12w",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "manzaneda-2015",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Manzaneda Delgado",
+          "given": "F."
+        }
+      ],
+      "year": 2015,
+      "title": "Evaluación de la producción de dos variedades de Chia (Salvia hispánica L.), en dos densidades de siembra",
+      "container": "Revista Apthapi",
+      "volume": "1",
+      "issue": "1",
+      "pages": "13–18",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/125",
       "record_check": "indexed-record"
     }
   ],
@@ -7160,6 +7178,14 @@
             "agrecol-2018"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Two varieties, black and white, were grown in a field trial at Sapecho, Alto Beni, Bolivia; the seed yield was 718 to 745 kg/ha (source, pp. 13–14).",
+          "refs": [
+            "manzaneda-2015"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -7739,6 +7765,14 @@
           "text": "Grown by farmers in the Chapare, Bolivia (source, p. 129).",
           "refs": [
             "agrecol-2018"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
         }
@@ -13079,6 +13113,14 @@
             "agrecol-2018"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in two of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 191).",
+          "refs": [
+            "churqui-2014"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -13429,6 +13471,14 @@
           "text": "Grown under the name albarillo in Camargo, in the southern valleys of Bolivia (source, p. 105).",
           "refs": [
             "agrecol-2018"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown under the name damasco in one of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 191).",
+          "refs": [
+            "churqui-2014"
           ],
           "checked": true
         }
@@ -18726,6 +18776,14 @@
           "text": "Made up 13 % of the organic spice output identified by a study in Cochabamba, Bolivia.",
           "refs": [
             "alem-2018"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Recorded among the medicinal plants used in San Pablo de Huacareta, in the valleys of Chuquisaca, Bolivia.",
+          "refs": [
+            "quiroga-2012"
           ],
           "checked": true
         }

@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.53.0] – 2026-12-26
+
+### Added
+
+- A peer-reviewed Bolivian source for chia (Manzaneda Delgado, 2015), anise (Quiroga et al., 2012), coconut (Paniagua-Zambrana et al., 2017), and apple and apricot (Churqui Fuentes et al., 2014), with their places on the map.
+- Every statement that cites Quiroga et al. (2012) or the Chácobo study of Paniagua-Zambrana et al. (2017) was compared again with the full text. None needed a correction.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#articles-for-chia-anise-coconut-apple-and-apricot).
+
 ## [0.52.0] – 2026-12-26
 
 ### Added

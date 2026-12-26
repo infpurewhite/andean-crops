@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, fifty-three curation records and one scope decision:
+This document records two audits, fifty-four curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -58,8 +58,9 @@ This document records two audits, fifty-three curation records and one scope dec
 54. [Recheck of the oldest article citations](#recheck-of-the-oldest-article-citations) (26 December 2026), added in version 0.50.0.
 55. [An article for papalisa, guava, soybean, pineapple and passion fruit](#an-article-for-papalisa-guava-soybean-pineapple-and-passion-fruit) (26 December 2026), added in version 0.51.0.
 56. [Articles for barley, broad bean, orange, chickpea and grapefruit](#articles-for-barley-broad-bean-orange-chickpea-and-grapefruit) (26 December 2026), added in version 0.52.0.
+57. [Articles for chia, anise, coconut, apple and apricot](#articles-for-chia-anise-coconut-apple-and-apricot) (26 December 2026), added in version 0.53.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifty-six.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifty-seven.
 
 ## Audit of the version 0.1 dataset
 
@@ -1515,6 +1516,26 @@ The other four are in the species list of Churqui Fuentes et al. (2014), pp. 187
 3. **Map positions.** Pucarani and Toralapa are approximate positions set by the curator; the texts read give no coordinates that were used.
 4. **Opened and not cited.** Vigabriel Navarro et al. (2024, doi:10.53287/iguo9951ru99j) estimate barley biomass by drone at Tiahuanaco, La Paz. Terán Céspedes shows more directly that farmers grow it.
 
+## Articles for chia, anise, coconut, apple and apricot
+
+**Scope:** a peer-reviewed Bolivian source for five crops that cited only a report, and a recheck of two open-access articles, in version 0.53.0. No crop was added and no nutrient value changed.
+
+| Article | Read | Used for |
+|---|---|---|
+| Manzaneda Delgado (2015) | Abstract, introduction and methods, pp. 13–14 | Chia: field trial at the Sapecho station, Alto Beni |
+| Quiroga et al. (2012), already cited | Full text (PubMed Central, PMC3484016) | Anise: seed used in infusion (specimen RQ205) |
+| Paniagua-Zambrana et al. (2017), Chácobo, already cited | Full text (PubMed Central, PMC5634836) | Coconut: *Cocos nucifera*, edible fruit |
+| Churqui Fuentes et al. (2014), already cited | Species list, p. 191 | Apple, *Manzana* (Las Casas, Zapallar); apricot, *Damasco* (Las Casas) |
+
+**Recheck.** The species rows of the two PubMed Central articles were compared with every statement that cites them: 20 for the Chácobo study and 10 for Huacareta. Species, part and use match in all of them.
+
+### Decisions
+
+1. **DOI of the chia article left out.** The article prints doi:10.53287/wrtr5212bx24q, but Crossref returned no record for it. The reference links to the journal's page instead.
+2. **Use is not cultivation.** Anise and coconut are marked on the map as used, because these articles record use, not where the plant was grown.
+3. **Andean blackberry still without evidence.** Ballington et al. (1995, doi:10.21273/hortsci.30.4.833e; abstract read) name ten *Rubus* species of the Bolivian valleys. *Rubus glaucus* is not among them, so the article is not cited.
+4. **Searched without result.** Sesame, lima bean, thyme, linseed, coriander, pear and quince.
+
 ## Curation backlog
 
 In priority order:
@@ -1552,7 +1573,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.52.0, 25 crops cite none among their notes. Churqui Fuentes et al. (2014) can serve for apple, apricot and broccoli.
+30. **Crops without a peer-reviewed article.** At version 0.53.0, 20 crops cite none among their notes. Churqui Fuentes et al. (2014) can serve for broccoli.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open, and Tejerina et al. (1997). The articles cited later have not been rechecked yet.
 
 ## Candidates not added
@@ -1728,6 +1749,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - López-Anido, F.S. (2021) 'Cultivar-groups in Cucurbita maxima Duchesne: diversity and possible domestication pathways', *Diversity*, 13(8), 354. doi:10.3390/d13080354.
 - Mamani Álvarez, L.L. and Bonifacio Flores, A. (2020) 'Efecto de abonos orgánicos en dos variedades de zucchini (Cucúrbita pepo) en la comunidad de Chañurani, municipio de Palca, La Paz', *Revista Apthapi*, 6(1), pp. 1784–1796. Available at: <https://apthapi.umsa.bo/index.php/ATP/article/view/48>
 - Mamani Pucho, A. and Ticona Aliaga, J. (2019) 'Evaluación del comportamiento agronómico de la variedad "Red Lady" en la producción de papaya (Carica papaya L.), en la localidad de Bajo Inicua, del municipio de Palos Blancos', *Apthapi*, 5(1), pp. 1464–1473. doi:10.53287/uyqi6428kz89f *[DOI as printed; not checked in Crossref]*
+- Manzaneda Delgado, F. (2015) 'Evaluación de la producción de dos variedades de Chia (Salvia hispánica L.), en dos densidades de siembra', *Revista Apthapi*, 1(1), pp. 13–18. Available at: <https://apthapi.umsa.bo/index.php/ATP/article/view/125>
 - Mendieta-Aguilar, G., Pacheco, L.F. and Roldán, A.I. (2015) 'Dispersión de semillas de Mauritia flexuosa (Arecaceae) por frugívoros terrestres en Laguna Azul, Beni, Bolivia', *Acta Amazonica*, 45(1), pp. 45–56. doi:10.1590/1809-4392201400283
 - Ministerio de Salud y Deportes (2005) *Tabla boliviana de composición de alimentos*. La Paz: Ministerio de Salud y Deportes. *[Cited in other works; not seen.]*
 - Méndez-Ancca, S., Pepe-Victoriano, R., Gonzales, H.H.S., Zambrano-Cabanillas, A.W., Marín-Machuca, O., Rojas, J.C.Z., Maquera, M.M., Huanca, R.F., Aguilera, J.G., Zuffo, A.M. and Ratke, R.F. (2023) 'Physicochemical evaluation of cushuro (Nostoc sphaericum Vaucher ex Bornet & Flahault) in the region of Moquegua for food purposes', *Foods*, 12(10), article 1939. doi:10.3390/foods12101939
