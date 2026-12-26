@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.51.0] – 2026-12-26
+
+### Added
+
+- A peer-reviewed Bolivian source for papalisa (Choque Choque and Arragan Tancara, 2022), with its place at Choquenaira, La Paz.
+- The same for guava, soybean, pineapple and passion fruit (Churqui Fuentes et al., 2014), in the Serranía del Iñao.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#an-article-for-papalisa-guava-soybean-pineapple-and-passion-fruit).
+
 ## [0.50.0] – 2026-12-26
 
 ### Added

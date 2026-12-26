@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.50.0",
+    "version": "0.51.0",
     "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -2579,6 +2579,28 @@
       "pages": "1895",
       "doi": "10.1038/s41598-021-81384-4",
       "record_check": "crossref"
+    },
+    {
+      "id": "choque-arragan-2022",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Choque Choque",
+          "given": "Y."
+        },
+        {
+          "family": "Arragan Tancara",
+          "given": "F.B."
+        }
+      ],
+      "year": 2022,
+      "title": "Programación de riego deficitario controlado y volumen de agua consumido por tres ecotipos de papalisa (Ullucus tuberosus Caldas.)",
+      "container": "Revista Apthapi",
+      "volume": "8",
+      "issue": "2",
+      "pages": "2381–2392",
+      "doi": "10.53287/aevy8046fp84j",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -4488,6 +4510,14 @@
         }
       },
       "notes": [
+        {
+          "kind": "context",
+          "text": "A traditional high-altitude tuber in Bolivia, grown at 3,000–4,000 m; three local ecotypes were tested in an irrigation trial at Choquenaira, near Viacha, La Paz (source, p. 2382).",
+          "refs": [
+            "choque-arragan-2022"
+          ],
+          "checked": true
+        },
         {
           "kind": "context",
           "text": "Grown in the highlands of Totora, Cochabamba, Bolivia (source, p. 14).",
@@ -6801,6 +6831,14 @@
           "text": "Grown by farmers in the Chapare, Bolivia (source, p. 129).",
           "refs": [
             "agrecol-2018"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in four of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 189).",
+          "refs": [
+            "churqui-2014"
           ],
           "checked": true
         }
@@ -9846,6 +9884,14 @@
             "agrecol-2018"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in two of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 190).",
+          "refs": [
+            "churqui-2014"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -9959,6 +10005,14 @@
           "text": "Grown by farmers in the Bolivian Yungas (source, p. 130).",
           "refs": [
             "agrecol-2018"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in two of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 188).",
+          "refs": [
+            "churqui-2014"
           ],
           "checked": true
         }
@@ -10300,6 +10354,14 @@
           "text": "Grown in the cacao agroforestry plots of the Bolivian Yungas (source, p. 131).",
           "refs": [
             "agrecol-2018"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in five of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 190).",
+          "refs": [
+            "churqui-2014"
           ],
           "checked": true
         }

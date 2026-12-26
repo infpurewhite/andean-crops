@@ -300,6 +300,7 @@
     {"id": "mocomoco", "kind": "place", "names": {"en": "Mocomoco (La Paz)", "es": "Mocomoco (La Paz)"}, "centre": [-69.00, -15.52], "position": "source"},
     {"id": "irupana", "kind": "place", "names": {"en": "Irupana (Yungas, La Paz)", "es": "Irupana (Yungas, La Paz)"}, "centre": [-67.39, -16.48], "position": "source"},
     {"id": "omasuyos", "kind": "place", "names": {"en": "Apuvillque, Omasuyos (La Paz)", "es": "Apuvillque, Omasuyos (La Paz)"}, "centre": [-68.63, -16.13], "position": "source"},
+    {"id": "choquenaira", "kind": "place", "names": {"en": "Choquenaira, Viacha (La Paz)", "es": "Choquenaira, Viacha (La Paz)"}, "centre": [-68.28, -16.70], "position": "approximate"},
     {"id": "bolivia", "kind": "country", "names": {"en": "Bolivia (department not stated)", "es": "Bolivia (sin departamento indicado)"}}
   ],
   "occurrences": [
@@ -330,6 +331,11 @@
     { "crop": "avocado", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 190 },
     { "crop": "papaya", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 188 },
     { "crop": "canihua", "location": "altiplano", "evidence": "grown", "source": "limachi-2023" },
+    { "crop": "guava", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 190 },
+    { "crop": "soybean", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 189 },
+    { "crop": "pineapple", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 188 },
+    { "crop": "passion-fruit", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 190 },
+    { "crop": "ulluco", "location": "choquenaira", "evidence": "grown", "source": "choque-arragan-2022", "page": 2382 },
     { "crop": "melon", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 50 },
     { "crop": "cauliflower", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
     { "crop": "pea", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 189 },

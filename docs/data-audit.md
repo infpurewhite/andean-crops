@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, fifty-one curation records and one scope decision:
+This document records two audits, fifty-two curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -56,8 +56,9 @@ This document records two audits, fifty-one curation records and one scope decis
 52. [Academic sources for five crops](#academic-sources-for-five-crops) (25 December 2026), added in version 0.48.0.
 53. [Academic sources for camu-camu, maca and three valley crops](#academic-sources-for-camu-camu-maca-and-three-valley-crops) (25 December 2026), added in version 0.49.0.
 54. [Recheck of the oldest article citations](#recheck-of-the-oldest-article-citations) (26 December 2026), added in version 0.50.0.
+55. [An article for papalisa, guava, soybean, pineapple and passion fruit](#an-article-for-papalisa-guava-soybean-pineapple-and-passion-fruit) (26 December 2026), added in version 0.51.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifty-four.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifty-five.
 
 ## Audit of the version 0.1 dataset
 
@@ -1473,6 +1474,28 @@ Quince also gains the 2024–2025 area: 41.0 ha, of which 19.4 ha in Tarija and 
 3. **Purple corn corrected.** The note said that evidence from human studies is limited. The abstract of Lao et al. calls the evidence from cell and animal studies promising and asks for more attention to human health, so the note now says that.
 4. **Squalene: one figure not used.** Verma (2022, doi:10.1002/bab.2319) reports up to 7.66 % squalene in raw seeds of *Amaranthus caudatus*. That is more than ten times the figures of Amare et al., and close to the whole fat content they found (8.3–9.2 %). It was not used.
 
+## An article for papalisa, guava, soybean, pineapple and passion fruit
+
+**Scope:** a peer-reviewed Bolivian source for five crops that cited only a report, in version 0.51.0. No crop was added and no nutrient value changed.
+
+**Papalisa.** Choque Choque and Arragan Tancara (2022, Revista Apthapi; introduction and methods read, pp. 2381–2383) tested three local ecotypes at the Choquenaira experimental station from November 2016 to June 2017. They call papalisa an important alternative crop in Bolivia, adapted to 3,000–4,000 m.
+
+The other four are in the species list of Churqui Fuentes et al. (2014), pp. 187–193, which marks each crop in six communities: Azero Norte, Iripití, Las Casas, Pedernal, Potreros and Zapallar.
+
+| Crop | Name in the list | Communities | Page |
+|---|---|---|---|
+| Guava | *Guayaba* (*Psidium guajava*) | All except Potreros | 190 |
+| Soybean | *Soya* (*Glycine max*) | Iripití, Pedernal, Potreros and Zapallar | 189 |
+| Pineapple | *Piña* (*Ananas comosus*) | Iripití and Zapallar | 188 |
+| Passion fruit | *Maracuyá* (*Passiflora edulis*) | Las Casas and Zapallar | 190 |
+
+### Decisions
+
+1. **Reports kept.** The earlier notes stay next to the article.
+2. **Passion fruit form not given.** The list names the species only, so the note does not say whether the fruit is yellow or purple.
+3. **Coordinates of the article not used.** It places Choquenaira at 14°16′45″ S, 65°34′23″ W, which lies in the lowlands of Beni, yet also at 3,870 m and 8 km from Viacha. The map uses an approximate position near Viacha.
+4. **Searches.** Crossref searches for barley, chia, soursop, thyme, coriander and anise in Bolivia found no usable article. One on soursop (doi:10.70722/padx6478ur20d) studies the leaf, not the fruit.
+
 ## Curation backlog
 
 In priority order:
@@ -1510,7 +1533,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.49.0, 35 crops cite none among their notes. Churqui Fuentes et al. (2014) can serve for chickpea, soybean, broad bean, pineapple, guava, passion fruit, orange, grapefruit, apple, apricot and broccoli.
+30. **Crops without a peer-reviewed article.** At version 0.51.0, 30 crops cite none among their notes. Churqui Fuentes et al. (2014) can serve for chickpea, broad bean, orange, grapefruit, apple, apricot and broccoli.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open, and Tejerina et al. (1997). The articles cited later have not been rechecked yet.
 
 ## Candidates not added
@@ -1639,6 +1662,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Campos, D., Aguilar-Galvez, A., García-Ríos, D., Chirinos, R., Limaymanta, E. and Pedreschi, R. (2019) 'Postharvest storage and cooking techniques affect the stability of glucosinolates and myrosinase activity of Andean mashua tubers (Tropaeolum tuberosum)', *International Journal of Food Science & Technology*, 54(7), pp. 2387–2395. doi:10.1111/ijfs.14150
 - Carvajal-Larenas, F.E., Linnemann, A.R., Nout, M.J.R., Koziol, M. and van Boekel, M.A.J.S. (2016) 'Lupinus mutabilis: composition, uses, toxicology, and debittering', *Critical Reviews in Food Science and Nutrition*, 56(9), pp. 1454–1487. doi:10.1080/10408398.2013.772089
 - Castañeta, G., Castañeta, R. and Peñarrieta, J.M. (2022) 'Cambios fisicoquímicos por exposición a la radiación solar en tubérculos de Oxalis tuberosa, “oca” cultivados en Bolivia', *Revista Boliviana de Química*, 39(2), pp. 18–29. doi:10.34098/2078-3949.39.2.3
+- Choque Choque, Y. and Arragan Tancara, F.B. (2022) 'Programación de riego deficitario controlado y volumen de agua consumido por tres ecotipos de papalisa (Ullucus tuberosus Caldas.)', *Revista Apthapi*, 8(2), pp. 2381–2392. doi:10.53287/aevy8046fp84j
 - Choque Colque, V. (2026) 'Factores edafoclimáticos y fitoquímicos del maíz morado (Zea mays L.): revisión de su potencial productivo en Santa Cruz, Bolivia', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 13(1), pp. 100–116. doi:10.53287/vrfy2674xo35e.
 - Chumacero de Schawe, C., Durka, W., Tscharntke, T., Hensen, I. and Kessler, M. (2013) 'Gene flow and genetic diversity in cultivated and wild cacao (Theobroma cacao) in Bolivia', *American Journal of Botany*, 100(11), pp. 2271–2279. doi:10.3732/ajb.1300025
 - Chuntakaruk, H., Kongtawelert, P. and Pothacharoen, P. (2021) 'Chondroprotective effects of purple corn anthocyanins on advanced glycation end products induction through suppression of NF-κB and MAPK signaling', *Scientific Reports*, 11(1), 1895. doi:10.1038/s41598-021-81384-4
