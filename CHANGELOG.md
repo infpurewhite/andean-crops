@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.52.0] – 2026-12-26
+
+### Added
+
+- Peer-reviewed Bolivian sources for barley (Terán Céspedes, 2022), broad bean (Condori et al., 2016) and orange (Ticona Quispe and Zanga Pérez, 2025), with two new places on the map: Pucarani and Toralapa.
+- Churqui Fuentes et al. (2014) now also supports broad bean, orange, chickpea and grapefruit.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#articles-for-barley-broad-bean-orange-chickpea-and-grapefruit).
+
 ## [0.51.0] – 2026-12-26
 
 ### Added

@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, fifty-two curation records and one scope decision:
+This document records two audits, fifty-three curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -57,8 +57,9 @@ This document records two audits, fifty-two curation records and one scope decis
 53. [Academic sources for camu-camu, maca and three valley crops](#academic-sources-for-camu-camu-maca-and-three-valley-crops) (25 December 2026), added in version 0.49.0.
 54. [Recheck of the oldest article citations](#recheck-of-the-oldest-article-citations) (26 December 2026), added in version 0.50.0.
 55. [An article for papalisa, guava, soybean, pineapple and passion fruit](#an-article-for-papalisa-guava-soybean-pineapple-and-passion-fruit) (26 December 2026), added in version 0.51.0.
+56. [Articles for barley, broad bean, orange, chickpea and grapefruit](#articles-for-barley-broad-bean-orange-chickpea-and-grapefruit) (26 December 2026), added in version 0.52.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifty-five.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifty-six.
 
 ## Audit of the version 0.1 dataset
 
@@ -1496,6 +1497,24 @@ The other four are in the species list of Churqui Fuentes et al. (2014), pp. 187
 3. **Coordinates of the article not used.** It places Choquenaira at 14°16′45″ S, 65°34′23″ W, which lies in the lowlands of Beni, yet also at 3,870 m and 8 km from Viacha. The map uses an approximate position near Viacha.
 4. **Searches.** Crossref searches for barley, chia, soursop, thyme, coriander and anise in Bolivia found no usable article. One on soursop (doi:10.70722/padx6478ur20d) studies the leaf, not the fruit.
 
+## Articles for barley, broad bean, orange, chickpea and grapefruit
+
+**Scope:** a peer-reviewed Bolivian source for five crops that cited only a report or a census, in version 0.52.0. No crop was added and no nutrient value changed.
+
+| Article | Read | Used for |
+|---|---|---|
+| Terán Céspedes (2022) | Introduction and methods, pp. 52–54 | Barley: one of the two main crops of Pucarani, p. 53 |
+| Condori et al. (2016) | Abstract (Crossref) | Broad bean: rotation trial at Toralapa in 1993–1994; barley was in the same rotation |
+| Ticona Quispe and Zanga Pérez (2025) | Abstract (Crossref) and journal page | Orange: three varieties at Sapecho, Alto Beni |
+| Churqui Fuentes et al. (2014), already cited | Species list, pp. 188–192 | Orange, *criollo*, p. 192 (all six communities); chickpea, p. 189 (Pedernal, Potreros); broad bean, p. 189 (Las Casas); grapefruit, *Pomelo*, p. 192 (Las Casas, Zapallar) |
+
+### Decisions
+
+1. **Reports and census kept.** The earlier notes stay next to the articles.
+2. **Second author taken from the journal.** Crossref lists only Ticona Quispe for the citrus article, without volume or pages. The journal's own page gives Ruth Zanga Pérez as second author and volume 11(1), pp. 2781–2788.
+3. **Map positions.** Pucarani and Toralapa are approximate positions set by the curator; the texts read give no coordinates that were used.
+4. **Opened and not cited.** Vigabriel Navarro et al. (2024, doi:10.53287/iguo9951ru99j) estimate barley biomass by drone at Tiahuanaco, La Paz. Terán Céspedes shows more directly that farmers grow it.
+
 ## Curation backlog
 
 In priority order:
@@ -1533,7 +1552,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.51.0, 30 crops cite none among their notes. Churqui Fuentes et al. (2014) can serve for chickpea, broad bean, orange, grapefruit, apple, apricot and broccoli.
+30. **Crops without a peer-reviewed article.** At version 0.52.0, 25 crops cite none among their notes. Churqui Fuentes et al. (2014) can serve for apple, apricot and broccoli.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open, and Tejerina et al. (1997). The articles cited later have not been rechecked yet.
 
 ## Candidates not added
@@ -1668,6 +1687,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Chuntakaruk, H., Kongtawelert, P. and Pothacharoen, P. (2021) 'Chondroprotective effects of purple corn anthocyanins on advanced glycation end products induction through suppression of NF-κB and MAPK signaling', *Scientific Reports*, 11(1), 1895. doi:10.1038/s41598-021-81384-4
 - Churqui Fuentes, M., Lozano Ajata, R., Serrano, M. and Céspedes Llave, A.A. (2014) 'Evaluación de la agrobiodiversidad en los agroecosistemas del PN-ANMI Serranía del Iñao (Bolivia, Chuquisaca)', *Acta Nova*, 6(3), pp. 165–193. Available at: https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892014000100002 (Accessed: 25 December 2026).
 - Cocarico, S., Rivera, D., Beck, S., Rivera-Obón, D.J. and Obón, C. (2026) 'From tradition to nutrition: wild and cultivated Aymara food plants as sustainable resources in the Andean neotropics of Bolivia', *Frontiers in Nutrition*, 13, 1826362. doi:10.3389/fnut.2026.1826362.
+- Condori, B., Devaux, A., Mamani, P., Vallejos, J. and Blajos, J. (2016) 'Efecto residual de la fertilización del cultivo de papa sobre el cultivo de haba (Vicia faba L) en el sistema de rotación', *Revista Latinoamericana de la Papa*, 9(1), pp. 171–187. doi:10.37066/ralap.v9i1.88
 - Cortés-Avendaño, P., Tarvainen, M., Suomela, J.-P., Glorio-Paulet, P., Yang, B. and Repo-Carrasco-Valencia, R. (2020) 'Profile and content of residual alkaloids in ten ecotypes of Lupinus mutabilis Sweet after aqueous debittering process', *Plant Foods for Human Nutrition*, 75(2), pp. 184–191. doi:10.1007/s11130-020-00799-y
 - Dini, A., Migliuolo, G., Rastrelli, L., Saturnino, P. and Schettino, O. (1994) 'Chemical composition of Lepidium meyenii', *Food Chemistry*, 49(4), pp. 347–349. doi:10.1016/0308-8146(94)90003-5
 - El Hazzam, K., Hafsa, J., Sobeh, M., Mhada, M., Taourirte, M., El Kacimi, K. and Yasri, A. (2020) 'An insight into saponins from quinoa (Chenopodium quinoa Willd): a review', *Molecules*, 25(5), 1059. doi:10.3390/molecules25051059
@@ -1735,6 +1755,8 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Salm, A., Krishnan, S.R., Collu, M., Danton, O., Hamburger, M., Leonti, M., Almanza, G. and Gertsch, J. (2021) 'Phylobioactive hotspots in plant resources used to treat Chagas disease', *iScience*, 24(4), article 102310. doi:10.1016/j.isci.2021.102310.
 - Shin, B.-C., Lee, M.S., Yang, E.J., Lim, H.-S. and Ernst, E. (2010) 'Maca (L. meyenii) for improving sexual function: a systematic review', *BMC Complementary and Alternative Medicine*, 10(1), 44. doi:10.1186/1472-6882-10-44
 - Tejerina, J.C., Meriles, G., Stover, R.H., Ploetz, R.C. and Romanoff, S. (1997) 'First report of black Sigatoka in Bolivia', *Plant Disease*, 81(11), p. 1332. doi:10.1094/PDIS.1997.81.11.1332C.
+- Terán Céspedes, R. (2022) 'Fuentes de energía, modelos de uso y su influencia en los costos de producción de papa y cebada, Pucarani', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 9(2), pp. 52–62. doi:10.53287/qtei2439sq61o
+- Ticona Quispe, C. and Zanga Pérez, R. (2025) 'Caracterización morfológica de especies de portainjertos y variedades para copa en cítricos (Citrus spp.), Estación Experimental Sapecho', *Revista Apthapi*, 11(1), pp. 2781–2788. doi:10.53287/ttjq5564gx12w
 - Vilar, D.A. et al. (2014) 'Traditional uses, chemical constituents, and biological activities of Bixa orellana L.: a review', *The Scientific World Journal*, 2014, 857292. doi:10.1155/2014/857292.
 - Villacrés, E., Quelal, M.B., Jácome, X., Cueva, G. and Rosell, C.M. (2020) 'Effect of debittering and solid-state fermentation processes on the nutritional content of lupine (Lupinus mutabilis Sweet)', *International Journal of Food Science & Technology*, 55(6), pp. 2589–2598. doi:10.1111/ijfs.14512
 - Villarroel, T. and Plata, W. (2021) *Agricultura familiar campesina del trigo: situación actual y perspectivas en el Municipio de Totora, Cochabamba*. La Paz: Fundación TIERRA. Available at: <https://www.agrecolandes.org/wp-content/uploads/2022/01/Agricultura-familiar-campesina-del-trigo-peq.pdf>

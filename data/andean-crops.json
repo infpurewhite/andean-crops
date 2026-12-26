@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.51.0",
+    "version": "0.52.0",
     "date": "2026-12-26",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -2601,6 +2601,80 @@
       "pages": "2381–2392",
       "doi": "10.53287/aevy8046fp84j",
       "record_check": "crossref"
+    },
+    {
+      "id": "teran-2022",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Terán Céspedes",
+          "given": "R."
+        }
+      ],
+      "year": 2022,
+      "title": "Fuentes de energía, modelos de uso y su influencia en los costos de producción de papa y cebada, Pucarani",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "9",
+      "issue": "2",
+      "pages": "52–62",
+      "doi": "10.53287/qtei2439sq61o",
+      "record_check": "crossref"
+    },
+    {
+      "id": "condori-2016",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Condori",
+          "given": "B."
+        },
+        {
+          "family": "Devaux",
+          "given": "A."
+        },
+        {
+          "family": "Mamani",
+          "given": "P."
+        },
+        {
+          "family": "Vallejos",
+          "given": "J."
+        },
+        {
+          "family": "Blajos",
+          "given": "J."
+        }
+      ],
+      "year": 2016,
+      "title": "Efecto residual de la fertilización del cultivo de papa sobre el cultivo de haba (Vicia faba L) en el sistema de rotación",
+      "container": "Revista Latinoamericana de la Papa",
+      "volume": "9",
+      "issue": "1",
+      "pages": "171–187",
+      "doi": "10.37066/ralap.v9i1.88",
+      "record_check": "crossref"
+    },
+    {
+      "id": "ticona-zanga-2025",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Ticona Quispe",
+          "given": "C."
+        },
+        {
+          "family": "Zanga Pérez",
+          "given": "R."
+        }
+      ],
+      "year": 2025,
+      "title": "Caracterización morfológica de especies de portainjertos y variedades para copa en cítricos (Citrus spp.), Estación Experimental Sapecho",
+      "container": "Revista Apthapi",
+      "volume": "11",
+      "issue": "1",
+      "pages": "2781–2788",
+      "doi": "10.53287/ttjq5564gx12w",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -3502,6 +3576,14 @@
           "text": "Grown in the highlands of the municipality of Totora, Cochabamba, Bolivia (source, p. 14).",
           "refs": [
             "villarroel-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "One of the two main crops of Pucarani, La Paz, Bolivia, with potato (source, p. 53).",
+          "refs": [
+            "teran-2022"
           ],
           "checked": true
         }
@@ -6229,6 +6311,22 @@
             "villarroel-2021"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in rotation after potato in a field trial at Toralapa, Cochabamba, Bolivia, where it was the second most profitable crop of the rotation (abstract).",
+          "refs": [
+            "condori-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in one of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 189).",
+          "refs": [
+            "churqui-2014"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -6474,6 +6572,14 @@
           "text": "Grown on 311.2 ha in Bolivia in 2012–2013, according to the agricultural census (p. 50).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in two of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 189).",
+          "refs": [
+            "churqui-2014"
           ],
           "checked": true
         }
@@ -11270,6 +11376,22 @@
             "agrecol-2018"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Sweet orange, Valencia and Washington Navel trees are kept at the Sapecho experimental station, Alto Beni, Bolivia (abstract).",
+          "refs": [
+            "ticona-zanga-2025"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in all six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 192).",
+          "refs": [
+            "churqui-2014"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -11626,6 +11748,14 @@
           "text": "Grown in the cacao agroforestry plots of the Bolivian Yungas (source, p. 131), where the fruit is listed as toronja.",
           "refs": [
             "agrecol-2018"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in two of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 192), under the name pomelo.",
+          "refs": [
+            "churqui-2014"
           ],
           "checked": true
         }
