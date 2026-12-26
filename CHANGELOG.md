@@ -2,6 +2,99 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.57.0] – 2026-12-26
+
+### Added
+
+- A first note and source for Andean blackberry (Espinel Ortiz et al., 2024). The article knows of no collection of this species from Bolivia, and the card now says so.
+
+### Changed
+
+- The statements that cite nine more articles were compared again, including all 37 that cite Churqui Fuentes et al. (2014). None needed a correction. No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#andean-blackberry-and-nine-articles).
+
+## [0.56.0] – 2026-12-26
+
+### Added
+
+- A peer-reviewed Bolivian source for sweet granadilla (Beck et al., 2024), with a place on the map.
+
+### Changed
+
+- The rocket note said that the crop is little known in Bolivia. The article says this of its nutritional value, and the note now does too.
+- The other statements that cite six Bolivian articles were compared again. None needed a correction. No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#sweet-granadilla-and-six-bolivian-articles).
+
+## [0.55.1] – 2026-12-26
+
+### Changed
+
+- Twenty-three more cited articles were looked up again and compared with their statements. None needed a correction. The purple corn note now gives its page.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#second-recheck-of-article-citations).
+
+## [0.55.0] – 2026-12-26
+
+### Added
+
+- A peer-reviewed Bolivian source for lima bean (Blair et al., 2012) and soursop (Benquique Claure, 2018), and one on the origin of the common bean (Avila et al., 2012).
+- The statements that cite Cocarico et al. (2026) and Moreno-Quiroga et al. (2023) were compared again with the full text. None needed a correction.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#articles-for-lima-bean-soursop-and-common-bean).
+
+## [0.54.0] – 2026-12-26
+
+### Added
+
+- A peer-reviewed source for ñuña (Pearson et al., 2012; Pietrysiak et al., 2020), linseed (Gutierrez Durán et al., 2019), lime and broccoli (Churqui Fuentes et al., 2014) and coriander (Keleman Saxena et al., 2023).
+- The statements that cite Keleman Saxena et al. (2023) were compared again with the full text. None needed a correction.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#articles-for-ñuña-lime-broccoli-linseed-and-coriander).
+
+## [0.53.0] – 2026-12-26
+
+### Added
+
+- A peer-reviewed Bolivian source for chia (Manzaneda Delgado, 2015), anise (Quiroga et al., 2012), coconut (Paniagua-Zambrana et al., 2017), and apple and apricot (Churqui Fuentes et al., 2014), with their places on the map.
+- Every statement that cites Quiroga et al. (2012) or the Chácobo study of Paniagua-Zambrana et al. (2017) was compared again with the full text. None needed a correction.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#articles-for-chia-anise-coconut-apple-and-apricot).
+
+## [0.52.0] – 2026-12-26
+
+### Added
+
+- Peer-reviewed Bolivian sources for barley (Terán Céspedes, 2022), broad bean (Condori et al., 2016) and orange (Ticona Quispe and Zanga Pérez, 2025), with two new places on the map: Pucarani and Toralapa.
+- Churqui Fuentes et al. (2014) now also supports broad bean, orange, chickpea and grapefruit.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#articles-for-barley-broad-bean-orange-chickpea-and-grapefruit).
+
+## [0.51.0] – 2026-12-26
+
+### Added
+
+- A peer-reviewed Bolivian source for papalisa (Choque Choque and Arragan Tancara, 2022), with its place at Choquenaira, La Paz.
+- The same for guava, soybean, pineapple and passion fruit (Churqui Fuentes et al., 2014), in the Serranía del Iñao.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#an-article-for-papalisa-guava-soybean-pineapple-and-passion-fruit).
+
+## [0.50.0] – 2026-12-26
+
+### Added
+
+- One article whose abstract was read for each of five crops: quinoa, kiwicha, cañihua, purple corn and mashua. Some of the older articles behind them cannot be opened.
+- New notes: squalene in kiwicha seed, fatty acids and flavonoids in Bolivian cañihua cultivars, and the main glucosinolate of mashua and its stability in cooking.
+
+### Changed
+
+- Purple corn: the note on health effects now says only what the abstract of the review says.
+- The methodology states how the oldest statements were checked.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#recheck-of-the-oldest-article-citations).
+
+## [0.49.0] – 2026-12-25
+
+### Changed
+
+- Camu-camu's vitamin C statement now cites an article whose abstract was read. No unchecked statement remains.
+- Maca's statement on clinical evidence cited a review that can no longer be opened. It now cites a systematic review read in full, and covers only sexual function, as the review does.
+
+### Added
+
+- A peer-reviewed Bolivian source for common bean, avocado and papaya (Churqui Fuentes et al., 2014), with their place in the Serranía del Iñao.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#academic-sources-for-camu-camu-maca-and-three-valley-crops).
+
 ## [0.48.0] – 2026-12-25
 
 ### Changed

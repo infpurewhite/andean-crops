@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, forty-nine curation records and one scope decision:
+This document records two audits, fifty-nine curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -54,8 +54,18 @@ This document records two audits, forty-nine curation records and one scope deci
 50. [Curation of rye, and evidence for five crops](#curation-of-rye-and-evidence-for-five-crops) (25 December 2026), added in version 0.45.0.
 51. [Official figures for five crops](#official-figures-for-five-crops) (25 December 2026), added in version 0.46.0.
 52. [Academic sources for five crops](#academic-sources-for-five-crops) (25 December 2026), added in version 0.48.0.
+53. [Academic sources for camu-camu, maca and three valley crops](#academic-sources-for-camu-camu-maca-and-three-valley-crops) (25 December 2026), added in version 0.49.0.
+54. [Recheck of the oldest article citations](#recheck-of-the-oldest-article-citations) (26 December 2026), added in version 0.50.0.
+55. [An article for papalisa, guava, soybean, pineapple and passion fruit](#an-article-for-papalisa-guava-soybean-pineapple-and-passion-fruit) (26 December 2026), added in version 0.51.0.
+56. [Articles for barley, broad bean, orange, chickpea and grapefruit](#articles-for-barley-broad-bean-orange-chickpea-and-grapefruit) (26 December 2026), added in version 0.52.0.
+57. [Articles for chia, anise, coconut, apple and apricot](#articles-for-chia-anise-coconut-apple-and-apricot) (26 December 2026), added in version 0.53.0.
+58. [Articles for ñuña, lime, broccoli, linseed and coriander](#articles-for-ñuña-lime-broccoli-linseed-and-coriander) (26 December 2026), added in version 0.54.0.
+59. [Articles for lima bean, soursop and common bean](#articles-for-lima-bean-soursop-and-common-bean) (26 December 2026), added in version 0.55.0.
+60. [Second recheck of article citations](#second-recheck-of-article-citations) (26 December 2026), added in version 0.55.1.
+61. [Sweet granadilla and six Bolivian articles](#sweet-granadilla-and-six-bolivian-articles) (26 December 2026), added in version 0.56.0.
+62. [Andean blackberry and nine articles](#andean-blackberry-and-nine-articles) (26 December 2026), added in version 0.57.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all fifty-two.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all sixty-two.
 
 ## Audit of the version 0.1 dataset
 
@@ -1426,13 +1436,210 @@ Quince also gains the 2024–2025 area: 41.0 ha, of which 19.4 ha in Tarija and 
 5. **Oca in Omasuyos.** The tubers were grown for the study at Apuvillque, at about 4,000 m; the coordinates on the map are those of the article.
 6. **Camu-camu left for the next run.** The limit of five new documents was reached. A candidate is Arellano-Acuña et al. (2016, doi:10.17268/sci.agropecu.2016.04.08), whose abstract covers both the vitamin C content and the presence in Bolivia.
 
+## Academic sources for camu-camu, maca and three valley crops
+
+**Scope:** the last unchecked statement (camu-camu), one statement whose source cannot be opened (maca), and an article for common bean, avocado and papaya, in version 0.49.0. No crop was added and no nutrient value changed.
+
+| Article | Read | Used for |
+|---|---|---|
+| Arellano-Acuña et al. (2016) | Abstract (Crossref) | Camu-camu: vitamin C; native to the Amazon, Bolivia included |
+| Shin et al. (2010) | Full text (PubMed Central, PMC2928177) | Maca: clinical evidence |
+| Churqui Fuentes et al. (2014), already cited | Species list, pp. 188–190 | Papaya, p. 188 (six communities); common bean, p. 189 (five); avocado, p. 190 (two) |
+
+### Decisions
+
+1. **Maca, source replaced.** The note on limited clinical evidence cited Wang and Zhu (2019). It was marked as checked in version 0.2.0, whose audit compared statements with sources reached by web search. The review cannot be opened now and has no abstract in Crossref, so the mark could not be confirmed. It is replaced by Shin et al. (2010), who found four randomised trials and judged them too few and too small for firm conclusions. The review covers sexual function up to April 2010, so the note says no more than that.
+2. **Camu-camu, a claim not repeated.** The abstract says that camu-camu has the highest vitamin C content of any fruit. The note says only that it is very rich in it. The abstract names Bolivia among the countries of distribution, without a place, so the map does not change.
+3. **Common bean counted by grain types.** The five communities are those that grow at least one *poroto*; the green bean (*vainita*) is not counted.
+4. **Two reviews leave the dataset.** Akter et al. (2011) and Wang and Zhu (2019) are no longer cited there. Two tests used Wang and Zhu as their example of a reference with two authors; they now use Albihn and Savage (2001) and Zhang et al. (2020).
+5. **Crops without Bolivian evidence.** Six Crossref searches for Andean blackberry, naranjilla, mountain papaya, giant and sweet granadilla, lima bean, ñuña and pepino dulce found no usable article.
+
+## Recheck of the oldest article citations
+
+**Scope:** seventeen articles cited since the first versions were looked up again in Crossref, in version 0.50.0, and the five crops that relied on articles without a readable abstract gained one that was read. No crop was added and no nutrient value changed.
+
+| Result | Articles |
+|---|---|
+| Abstract read; statement confirmed | Campos et al. (2006); Chumacero de Schawe et al. (2013); Gutiérrez et al. (2011); Hancock et al. (2010); Larranaga et al. (2017); Montagnac et al. (2009); Park et al. (2012); Zuidema and Boot (2002) |
+| Abstract read; confirmed in part | Choque Colque (2026): the abstract names the inter-Andean valleys and limited yields, not the Chaco, which the note takes from p. 117 of the article |
+| Abstract read; statement corrected | Lao et al. (2017) |
+| No abstract in Crossref; article blocked | He et al. (2002); Nowak et al. (2016); Ortega et al. (2006); Pedreschi and Cisneros-Zevallos (2007); Repo-Carrasco et al. (2003); Repo-Carrasco-Valencia et al. (2010) |
+| Record not returned | Tejerina et al. (1997) |
+
+| New article (abstract read in Crossref) | Used for |
+|---|---|
+| El Hazzam et al. (2020) | Quinoa: bitter saponins, washing as the usual method, low-saponin varieties |
+| Amare et al. (2021) | Kiwicha: squalene in the seed |
+| Limachi et al. (2023) | Cañihua: fatty acids, phenols and flavonoids of 28 cultivars from the Bolivian Altiplano |
+| Campos et al. (2019) | Mashua: glucoaubrietin; effect of cooking |
+| Chuntakaruk et al. (2021) | Purple corn: its three main anthocyanins |
+
+### Decisions
+
+1. **Six articles that cannot be reopened stay cited.** Their statements were marked as checked in versions 0.2.0 and 0.3.0, whose audit compared statements with sources reached by web search. Nothing found in this run contradicts them, so they stay, but they could not be confirmed again. They are the first to read if the publishers' sites become reachable.
+2. **What the new articles do not support.** El Hazzam et al. do not say in the abstract that saponins lie in the outer layers; Chuntakaruk et al. do not cover the acylated forms, the phenolic acids or quercetin. Those parts still rest on the older article alone.
+3. **Purple corn corrected.** The note said that evidence from human studies is limited. The abstract of Lao et al. calls the evidence from cell and animal studies promising and asks for more attention to human health, so the note now says that.
+4. **Squalene: one figure not used.** Verma (2022, doi:10.1002/bab.2319) reports up to 7.66 % squalene in raw seeds of *Amaranthus caudatus*. That is more than ten times the figures of Amare et al., and close to the whole fat content they found (8.3–9.2 %). It was not used.
+
+## An article for papalisa, guava, soybean, pineapple and passion fruit
+
+**Scope:** a peer-reviewed Bolivian source for five crops that cited only a report, in version 0.51.0. No crop was added and no nutrient value changed.
+
+**Papalisa.** Choque Choque and Arragan Tancara (2022, Revista Apthapi; introduction and methods read, pp. 2381–2383) tested three local ecotypes at the Choquenaira experimental station from November 2016 to June 2017. They call papalisa an important alternative crop in Bolivia, adapted to 3,000–4,000 m.
+
+The other four are in the species list of Churqui Fuentes et al. (2014), pp. 187–193, which marks each crop in six communities: Azero Norte, Iripití, Las Casas, Pedernal, Potreros and Zapallar.
+
+| Crop | Name in the list | Communities | Page |
+|---|---|---|---|
+| Guava | *Guayaba* (*Psidium guajava*) | All except Potreros | 190 |
+| Soybean | *Soya* (*Glycine max*) | Iripití, Pedernal, Potreros and Zapallar | 189 |
+| Pineapple | *Piña* (*Ananas comosus*) | Iripití and Zapallar | 188 |
+| Passion fruit | *Maracuyá* (*Passiflora edulis*) | Las Casas and Zapallar | 190 |
+
+### Decisions
+
+1. **Reports kept.** The earlier notes stay next to the article.
+2. **Passion fruit form not given.** The list names the species only, so the note does not say whether the fruit is yellow or purple.
+3. **Coordinates of the article not used.** It places Choquenaira at 14°16′45″ S, 65°34′23″ W, which lies in the lowlands of Beni, yet also at 3,870 m and 8 km from Viacha. The map uses an approximate position near Viacha.
+4. **Searches.** Crossref searches for barley, chia, soursop, thyme, coriander and anise in Bolivia found no usable article. One on soursop (doi:10.70722/padx6478ur20d) studies the leaf, not the fruit.
+
+## Articles for barley, broad bean, orange, chickpea and grapefruit
+
+**Scope:** a peer-reviewed Bolivian source for five crops that cited only a report or a census, in version 0.52.0. No crop was added and no nutrient value changed.
+
+| Article | Read | Used for |
+|---|---|---|
+| Terán Céspedes (2022) | Introduction and methods, pp. 52–54 | Barley: one of the two main crops of Pucarani, p. 53 |
+| Condori et al. (2016) | Abstract (Crossref) | Broad bean: rotation trial at Toralapa in 1993–1994; barley was in the same rotation |
+| Ticona Quispe and Zanga Pérez (2025) | Abstract (Crossref) and journal page | Orange: three varieties at Sapecho, Alto Beni |
+| Churqui Fuentes et al. (2014), already cited | Species list, pp. 188–192 | Orange, *criollo*, p. 192 (all six communities); chickpea, p. 189 (Pedernal, Potreros); broad bean, p. 189 (Las Casas); grapefruit, *Pomelo*, p. 192 (Las Casas, Zapallar) |
+
+### Decisions
+
+1. **Reports and census kept.** The earlier notes stay next to the articles.
+2. **Second author taken from the journal.** Crossref lists only Ticona Quispe for the citrus article, without volume or pages. The journal's own page gives Ruth Zanga Pérez as second author and volume 11(1), pp. 2781–2788.
+3. **Map positions.** Pucarani and Toralapa are approximate positions set by the curator; the texts read give no coordinates that were used.
+4. **Opened and not cited.** Vigabriel Navarro et al. (2024, doi:10.53287/iguo9951ru99j) estimate barley biomass by drone at Tiahuanaco, La Paz. Terán Céspedes shows more directly that farmers grow it.
+
+## Articles for chia, anise, coconut, apple and apricot
+
+**Scope:** a peer-reviewed Bolivian source for five crops that cited only a report, and a recheck of two open-access articles, in version 0.53.0. No crop was added and no nutrient value changed.
+
+| Article | Read | Used for |
+|---|---|---|
+| Manzaneda Delgado (2015) | Abstract, introduction and methods, pp. 13–14 | Chia: field trial at the Sapecho station, Alto Beni |
+| Quiroga et al. (2012), already cited | Full text (PubMed Central, PMC3484016) | Anise: seed used in infusion (specimen RQ205) |
+| Paniagua-Zambrana et al. (2017), Chácobo, already cited | Full text (PubMed Central, PMC5634836) | Coconut: *Cocos nucifera*, edible fruit |
+| Churqui Fuentes et al. (2014), already cited | Species list, p. 191 | Apple, *Manzana* (Las Casas, Zapallar); apricot, *Damasco* (Las Casas) |
+
+**Recheck.** The species rows of the two PubMed Central articles were compared with every statement that cites them: 20 for the Chácobo study and 10 for Huacareta. Species, part and use match in all of them.
+
+### Decisions
+
+1. **DOI of the chia article left out.** The article prints doi:10.53287/wrtr5212bx24q, but Crossref returned no record for it. The reference links to the journal's page instead.
+2. **Use is not cultivation.** Anise and coconut are marked on the map as used, because these articles record use, not where the plant was grown.
+3. **Andean blackberry still without evidence.** Ballington et al. (1995, doi:10.21273/hortsci.30.4.833e; abstract read) name ten *Rubus* species of the Bolivian valleys. *Rubus glaucus* is not among them, so the article is not cited.
+4. **Searched without result.** Sesame, lima bean, thyme, linseed, coriander, pear and quince.
+
+## Articles for ñuña, lime, broccoli, linseed and coriander
+
+**Scope:** a peer-reviewed source for five crops that cited only statistics or reports, and a recheck of one open-access article, in version 0.54.0. No crop was added and no nutrient value changed.
+
+| Article | Read | Used for |
+|---|---|---|
+| Pearson et al. (2012) | Abstract (Crossref) | Ñuña: indigenous to the Andes of Ecuador, Peru and Bolivia; expands when heated |
+| Pietrysiak et al. (2020) | Abstract (Crossref) | Ñuña: important food crop in the same countries, eaten mainly as a snack |
+| Gutierrez Durán et al. (2019) | Abstract and methods (SciELO Bolivia) | Linseed: grain from Aiquile, Cochabamba |
+| Churqui Fuentes et al. (2014), already cited | Species list, pp. 187 and 192 | Broccoli, p. 187 (Iripití); lime, *Citrus latifolia*, p. 192 (all six communities) |
+| Keleman Saxena et al. (2023), already cited | Full text (Frontiers) | Coriander: *cilantro* among the herbs, note to Table 8 |
+
+**Recheck.** The six statements that cite Keleman Saxena et al. (2023) match the food list in its Table 8.
+
+### Decisions
+
+1. **Lime missed earlier.** Backlog 30 did not list lime among the crops that Churqui Fuentes et al. could serve, although the species is in their list. They call it *limón grande* in the table and *limón criollo* in the text.
+2. **Coriander identified by its common name.** Keleman Saxena et al. give no scientific name for *cilantro*. They list *quilquiña*, the other herb with a similar taste, separately.
+3. **Linseed not added to the map from this article.** It says where the grain came from, not that it was grown there.
+4. **Ñuña not added to the map from these articles.** They name the country only.
+5. **Lead for soursop.** Benquique Claure (2018, *Investigación & Negocios*, 11(18), pp. 123–129) surveyed 190 people in Cobija, Pando, who named the leaf of *sinini* (soursop) as the plant they use most. It is about the leaf, not the fruit, and is left for a later run.
+6. **Opened without result.** The study of the *chifleras* of La Paz and El Alto (SciELO Bolivia, S1605-25282015000200002) names none of the remaining crops in its text; its annexes were not read.
+
+## Articles for lima bean, soursop and common bean
+
+**Scope:** a peer-reviewed Bolivian source for two crops that cited only the census, one more for common bean, and a recheck of two open-access articles, in version 0.55.0. No crop was added and no nutrient value changed.
+
+| Article | Read | Used for |
+|---|---|---|
+| Blair et al. (2012) | Abstract (Crossref) | Lima bean: 22 of the 174 accessions studied |
+| Avila et al. (2012) | Abstract (Crossref) | Common bean: southern Bolivia as a probable place of domestication |
+| Benquique Claure (2018) | Full text (SciELO Bolivia) | Soursop: leaf used as medicine in Cobija, Pando |
+
+**Recheck.** The eight statements that cite Cocarico et al. (2026) and the one that cites Moreno-Quiroga et al. (2023) were compared with the full text on the publisher's site. They match.
+
+### Decisions
+
+1. **Soursop: use of the leaf.** The article shows that the tree is known and used in Pando under a local name. It does not describe the fruit as food, and the note says so. Its claims about health effects were not used.
+2. **Not used for rye, sesame, quince and pear.** Cortez Torrez (2019, *Apthapi*, 5(3), pp. 1757–1782, doi:10.53287/wxor2522ij84b) names all four, but only in a footnote that repeats the list of crops of the national statistics office. These crops already cite that office or a report, so the article would add no evidence.
+3. **Other articles opened without result.** Callisaya Mamani (2015, *Apthapi*, 1(1), pp. 94–104) lists pear and leek by their sensitivity to air pollution, not as crops of Bolivia. Web and Crossref searches for granadilla and giant granadilla found no usable article.
+
+## Second recheck of article citations
+
+**Scope:** twenty-three articles cited in earlier versions, checked again in version 0.55.1. Title, authors, year, volume, issue, pages and DOI were compared with Crossref, where it gives them, and each statement with the abstract or the full text. No crop was added and no nutrient value changed.
+
+| Read in this run | Articles | Result |
+|---|---|---|
+| Full text or its relevant part | Choque Colque (2026); Kaunda and Zhang (2019); Paniagua-Zambrana et al. (2017), *Euterpe*; Salm et al. (2021); Vilar et al. (2014) | Statements confirmed |
+| Abstract | Clement et al. (2010); El-Mostafa et al. (2014); Ikeda et al. (2022); Jamali and Nasimi (2014); López-Anido (2021); Méndez-Ancca et al. (2023); Mendieta-Aguilar et al. (2015); Olsen and Schaal (1999); Razifard et al. (2020); Rifqi and Chasani (2024); Rojas et al. (2018); Rüegg et al. (2025); Tejerina et al. (1997); Toro Mamani and Fernández Chávez (2023) | Statements confirmed |
+| Bibliographic record only | Angles et al. (2022); Espejo Quispe and Pozo Velázquez (2023); Virgolin et al. (2017); Yuyama et al. (2011) | The record matches. The abstracts do not give the details cited, which come from the full texts read in earlier versions |
+
+### Decisions
+
+1. **Purple corn confirmed in full.** The 0.50.0 recheck read only the abstract of Choque Colque, which does not name the Chaco. The article does, on the page printed as 117. Its footers give the range 100–116 but number the pages from 116 to 132; the reference keeps the range that the journal prints.
+2. **Asaí fat range explained.** The abstract of Yuyama et al. gives 4.24–9.74 % fat, while the note says 1.8 to 9.7 g. The lower figure is from the article's Table 3, read in full in version 0.38.0.
+3. **Sanky authors kept.** Crossref lists Susana Gómez twice for Rojas et al. (2018). This was treated as a duplicate, and the reference names Gómez once.
+
+## Sweet granadilla and six Bolivian articles
+
+**Scope:** a recheck of six cited articles, and a new source for sweet granadilla, in version 0.56.0. No crop was added and no nutrient value changed.
+
+| Article | Read | Result |
+|---|---|---|
+| Beck et al. (2024) | Full text, searched for the crops concerned; printed pages checked in the PDF | Taro, coffee, rosemary and turmeric confirmed. Also lists sweet granadilla |
+| Lino-Villalba et al. (2022) | Full text, searched for the crop | *Capsicum frutescens*, *aribibi*, confirmed on p. 82 |
+| Huaycho et al. (2016) | Full text, searched for the crops | Yacón, arracacha and achira confirmed |
+| Mamani Álvarez and Bonifacio Flores (2020) | Abstract | Courgette confirmed |
+| Hilaquita Ticona (2017) | Abstract | Kale confirmed |
+| Blanco Villacorta (2019) | Abstract | Rocket corrected (decision 2) |
+
+### Decisions
+
+1. **Sweet granadilla.** Beck et al. list *Passiflora ligularis* with a specimen (AF 24610) on p. 140, under the code for areas altered by people and without the code for cultivated plants. The map therefore records it as wild. On p. 104 they call several *Passiflora* species, under the name *granadilla*, common fruits, without naming *P. ligularis*. The note keeps the two statements apart. Earlier runs had missed this entry.
+2. **Rocket.** The note said that rocket is little known. The abstract says that people eat few vegetable species because the nutritional composition and benefits of some, such as rocket, are not known. The note was corrected.
+3. **Searches.** Crossref searches for giant granadilla, naranjilla, rye, sesame, leek, thyme and lentil, and web searches for cape gooseberry, pepino dulce and naranjilla, found no usable article. The Crossref search for Andean blackberry failed.
+
+## Andean blackberry and nine articles
+
+**Scope:** a recheck of nine cited articles that had not been compared again since they were added, and a first source for Andean blackberry, in version 0.57.0. No crop was added and no nutrient value changed.
+
+| Article | Read in this run | Result |
+|---|---|---|
+| Churqui Fuentes et al. (2014) | Species list in the PDF, pp. 187–193 | All 37 statements confirmed: species, number of communities and page |
+| Albihn and Savage (2001); Arellano-Acuña et al. (2016); Castañeta et al. (2022); Shin et al. (2010); Villacrés et al. (2020); Zhang et al. (2020) | Abstract | Statements confirmed. The abstract of Castañeta et al. names La Paz, not Omasuyos, which comes from the full text read in version 0.48.0 |
+| Cortés-Avendaño et al. (2020); Gonzales (2012) | Abstract | Confirmed in part. The percentages, washing time and share of each compound come from the full texts read in version 0.48.0 |
+| Espinel Ortiz et al. (2024), new | Full text (PubMed Central, PMC11484635), searched for *R. glaucus* | Used for Andean blackberry |
+
+### Decisions
+
+1. **Andean blackberry has no known collection from Bolivia.** Espinel Ortiz et al. re-identified the one specimen cited for *Rubus glaucus* (Rusby 471) as *R. ruizii*, know of no other, and place the southern limit of the species in the Andes of Ecuador. This does not exclude recent planting. The crop stays, because the methodology prefers but does not require evidence from Bolivia for Andean crops; whether to keep it is a question for the maintainer (backlog item 32).
+2. **Quince and pear.** One web search for both found no usable article on Bolivia.
+
 ## Curation backlog
 
 In priority order:
 
 1. ~~Replace the six undocumented records and fill the 20 pending records from the Peruvian national tables.~~ Done in 0.6.0 from the 11th edition (2023), retrieved from the Instituto Nacional de Salud repository: 25 records with table codes; Andean elderberry, which the tables lack, uses a USDA proxy. See the methodology, Section 6.1, for the choices made (cañihua variety, cooked tarwi, purple-corn flour). The tables are published under CC BY-NC-ND 3.0 US; the values are cited with attribution for non-commercial research and teaching.
 2. ~~Verify the nine USDA-derived records against the primary FoodData Central records and add the values left out in 0.3.0.~~ Done in 0.4.0 through the FoodData Central API: all 66 values agreed (five were stored rounded), 30 values were added including zinc and vitamin C, and every value from these records is `verified`. Cape-gooseberry fibre is not reported by the primary record.
-3. **Check unchecked statements.** ~~Tarwi, maca and oca.~~ Done in 0.48.0 (see the [curation record](#academic-sources-for-five-crops)). Camu-camu (ascorbic acid, Akter et al., 2011) remains; for a source that can be read, see decision 6 of that record.
+3. ~~**Check unchecked statements.**~~ Done in 0.48.0 for tarwi, maca and oca, and in 0.49.0 for camu-camu.
 4. ~~**Complete the oca oxalate citation.**~~ Done in 0.48.0 with Albihn and Savage (2001). The article on sunlight and dehydration (doi:10.1007/s11130-025-01330-x) could not be read; it may show that oxalate falls in the sun.
 5. ~~Add the DOI for Nowak, Du and Charrondière (2016).~~ Done in 0.3.0 (doi:10.1016/j.foodchem.2015.02.111, checked in Crossref).
 6. ~~Run `npm run check:references`.~~ Done in 0.3.0: all 11 DOIs match Crossref.
@@ -1463,7 +1670,9 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.48.0, 38 crops cite none among their notes. Churqui Fuentes et al. (2014) can serve for common bean, chickpea, soybean, broad bean, pineapple, guava, passion fruit, avocado, papaya, orange, grapefruit, apple, apricot and broccoli.
+30. **Crops without a peer-reviewed article.** At version 0.57.0, 11 crops cite none among their notes: rye, lentil, sesame, cape gooseberry, pepino dulce, giant granadilla, naranjilla, quince, pear, leek and thyme. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
+32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 
 ## Candidates not added
 
@@ -1583,19 +1792,30 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Albihn, P.B.E. and Savage, G.P. (2001) 'The effect of cooking on the location and concentration of oxalate in three cultivars of New Zealand-grown oca (Oxalis tuberosa Mol)', *Journal of the Science of Food and Agriculture*, 81(10), pp. 1027–1033. doi:10.1002/jsfa.890
 - Alem, M. (2022) *Construir un futuro compartido para todas las formas de vida*. Fundación AGRECOL Andes. Available at: <https://www.agrecolandes.org/construir-un-futuro-compartido-para-todas-las-formas-de-vida/>
 - Alem, M., Naranjo, H., Piepenstock, A., Castellón, R. and Cárdenas, A. (2018) *Productores y consumidores ecológicos: dos caminos por encontrarse*. Fundación AGRECOL Andes, reproduced from the magazine LEISA. Available at: <https://www.agrecolandes.org/productores-y-consumidores-ecologicos-dos-caminos-por-encontrarse/>
+- Amare, E., Grigoletto, L., Corich, V., Giacomini, A. and Lante, A. (2021) 'Fatty acid profile, lipid quality and squalene content of teff (Eragrostis teff (Zucc.) Trotter) and amaranth (Amaranthus caudatus L.) varieties from Ethiopia', *Applied Sciences*, 11(8), 3590. doi:10.3390/app11083590
 - Angles, R., Buchon, P., Valero, M.A., Bargues, M.D. and Mas-Coma, S. (2022) 'One Health Action against Human Fascioliasis in the Bolivian Altiplano: Food, Water, Housing, Behavioural Traditions, Social Aspects, and Livestock Management Linked to Disease Transmission and Infection Sources', *International Journal of Environmental Research and Public Health*, 19(3), article 1120. doi:10.3390/ijerph19031120.
+- Arellano-Acuña, E., Rojas-Zavaleta, I. and Paucar-Menacho, L.M. (2016) 'Camu-camu (Myrciaria dubia): fruta tropical de excelentes propiedades funcionales que ayudan a mejorar la calidad de vida', *Scientia Agropecuaria*, 7(4), pp. 433–443. doi:10.17268/sci.agropecu.2016.04.08
+- Avila, T., Blair, M.W., Reyes, X. and Bertin, P. (2012) 'Genetic diversity of bean (Phaseolus) landraces and wild relatives from the primary centre of origin of the Southern Andes', *Plant Genetic Resources*, 10(1), pp. 83–92. doi:10.1017/S1479262112000020
 - Beck, S.G., Fuentes, A.F., López, C.L., Cuba-Orozco, E. and Gallegos, S.C. (2024) 'Los bosques montanos húmedos de la serranía de Apa-Apa (Sud Yungas, La Paz, Bolivia): un centro de diversidad de plantas y fuente esencial de agua', *Ecología en Bolivia*, 59(2), pp. 85–151. Available at: https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1605-25282024000200085 (Accessed: 25 December 2026).
+- Benquique Claure, C.M. (2018) 'Las plantas de la amazonia, una puerta a la gestión empresarial', *Investigación & Negocios*, 11(18), pp. 123–129. Available at: <https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2521-27372018000200012>
+- Blair, M.W., Dávila, A.M., Reyes, X. and Ávila, T. (2012) 'Genetic diversity of Bolivian accessions of Phaseolus species evaluated with fluorescent microsatellite markers', *Crop Science*, 52(6), pp. 2619–2627. doi:10.2135/cropsci2012.01.0034
 - Blanco Villacorta, M.W. (2019) 'Determinación del efecto del humus de lombriz en el cultivo de rúcula (Eruca sativa Mill.) en la Estación Experimental Patacamaya', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 6(2), pp. 60–65. Available at: <https://riiarn.umsa.bo/index.php/RIIARn/article/view/128>
+- Campos, D., Aguilar-Galvez, A., García-Ríos, D., Chirinos, R., Limaymanta, E. and Pedreschi, R. (2019) 'Postharvest storage and cooking techniques affect the stability of glucosinolates and myrosinase activity of Andean mashua tubers (Tropaeolum tuberosum)', *International Journal of Food Science & Technology*, 54(7), pp. 2387–2395. doi:10.1111/ijfs.14150
 - Carvajal-Larenas, F.E., Linnemann, A.R., Nout, M.J.R., Koziol, M. and van Boekel, M.A.J.S. (2016) 'Lupinus mutabilis: composition, uses, toxicology, and debittering', *Critical Reviews in Food Science and Nutrition*, 56(9), pp. 1454–1487. doi:10.1080/10408398.2013.772089
 - Castañeta, G., Castañeta, R. and Peñarrieta, J.M. (2022) 'Cambios fisicoquímicos por exposición a la radiación solar en tubérculos de Oxalis tuberosa, “oca” cultivados en Bolivia', *Revista Boliviana de Química*, 39(2), pp. 18–29. doi:10.34098/2078-3949.39.2.3
+- Choque Choque, Y. and Arragan Tancara, F.B. (2022) 'Programación de riego deficitario controlado y volumen de agua consumido por tres ecotipos de papalisa (Ullucus tuberosus Caldas.)', *Revista Apthapi*, 8(2), pp. 2381–2392. doi:10.53287/aevy8046fp84j
 - Choque Colque, V. (2026) 'Factores edafoclimáticos y fitoquímicos del maíz morado (Zea mays L.): revisión de su potencial productivo en Santa Cruz, Bolivia', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 13(1), pp. 100–116. doi:10.53287/vrfy2674xo35e.
 - Chumacero de Schawe, C., Durka, W., Tscharntke, T., Hensen, I. and Kessler, M. (2013) 'Gene flow and genetic diversity in cultivated and wild cacao (Theobroma cacao) in Bolivia', *American Journal of Botany*, 100(11), pp. 2271–2279. doi:10.3732/ajb.1300025
+- Chuntakaruk, H., Kongtawelert, P. and Pothacharoen, P. (2021) 'Chondroprotective effects of purple corn anthocyanins on advanced glycation end products induction through suppression of NF-κB and MAPK signaling', *Scientific Reports*, 11(1), 1895. doi:10.1038/s41598-021-81384-4
 - Churqui Fuentes, M., Lozano Ajata, R., Serrano, M. and Céspedes Llave, A.A. (2014) 'Evaluación de la agrobiodiversidad en los agroecosistemas del PN-ANMI Serranía del Iñao (Bolivia, Chuquisaca)', *Acta Nova*, 6(3), pp. 165–193. Available at: https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892014000100002 (Accessed: 25 December 2026).
 - Cocarico, S., Rivera, D., Beck, S., Rivera-Obón, D.J. and Obón, C. (2026) 'From tradition to nutrition: wild and cultivated Aymara food plants as sustainable resources in the Andean neotropics of Bolivia', *Frontiers in Nutrition*, 13, 1826362. doi:10.3389/fnut.2026.1826362.
+- Condori, B., Devaux, A., Mamani, P., Vallejos, J. and Blajos, J. (2016) 'Efecto residual de la fertilización del cultivo de papa sobre el cultivo de haba (Vicia faba L) en el sistema de rotación', *Revista Latinoamericana de la Papa*, 9(1), pp. 171–187. doi:10.37066/ralap.v9i1.88
 - Cortés-Avendaño, P., Tarvainen, M., Suomela, J.-P., Glorio-Paulet, P., Yang, B. and Repo-Carrasco-Valencia, R. (2020) 'Profile and content of residual alkaloids in ten ecotypes of Lupinus mutabilis Sweet after aqueous debittering process', *Plant Foods for Human Nutrition*, 75(2), pp. 184–191. doi:10.1007/s11130-020-00799-y
 - Dini, A., Migliuolo, G., Rastrelli, L., Saturnino, P. and Schettino, O. (1994) 'Chemical composition of Lepidium meyenii', *Food Chemistry*, 49(4), pp. 347–349. doi:10.1016/0308-8146(94)90003-5
+- El Hazzam, K., Hafsa, J., Sobeh, M., Mhada, M., Taourirte, M., El Kacimi, K. and Yasri, A. (2020) 'An insight into saponins from quinoa (Chenopodium quinoa Willd): a review', *Molecules*, 25(5), 1059. doi:10.3390/molecules25051059
 - El-Mostafa, K., El Kharrassi, Y., Badreddine, A., Andreoletti, P., Vamecq, J., El Kebbaj, M., Latruffe, N., Lizard, G., Nasser, B. and Cherkaoui-Malki, M. (2014) 'Nopal cactus (Opuntia ficus-indica) as a source of bioactive compounds for nutrition, health and disease', *Molecules*, 19(9), pp. 14879–14901. doi:10.3390/molecules190914879
 - Espejo Quispe, F. and Pozo Velázquez, E. (2023) 'Identificación de malezas asociadas al cultivo de la sábila (Aloe vera barbadensis M.), en el departamento de La Paz, Bolivia', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 10(2), pp. 7–14. doi:10.53287/akmo9760po36m.
+- Espinel Ortiz, D.A., Romoleroux, K., Böhnert, T. and Weigend, M. (2024) 'Annotated checklist of Rubus L. (Rosaceae) from South America', *PhytoKeys*, 247, pp. 75–110. doi:10.3897/phytokeys.247.127527.
 - FAO/INFOODS (2012b) *FAO/INFOODS guidelines for food matching – Version 1.2*. Rome: FAO.
 - Fundación AGRECOL Andes (2019a) *Entrega de equipamiento para visibilización de productos frescos sin agroquímicos*. Available at: <https://www.agrecolandes.org/entrega-de-equipamiento-para-visibilizacion-de-productos-frescos-sin-agroquimicos/>
 - Fundación AGRECOL Andes (2019b) *Se establecerán puntos de venta de producción ecológica en la zona Sur de Cochabamba*. Available at: <https://www.agrecolandes.org/se-estableceran-puntos-de-venta-de-produccion-ecologica-en-la-zona-sur-de-cochabamba/>
@@ -1613,6 +1833,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Fundación AGRECOL Andes (2026a) *Cochabamba vibró con la Feria Elemental*. Available at: <https://www.agrecolandes.org/cochabamba-vibro-con-la-feria-elemental/>
 - Fundación AGRECOL Andes (2026b) *Feria Estacional promueve el consumo de temporada y la solidaridad entre productores y consumidores*. Available at: <https://www.agrecolandes.org/feria-estacional-promueve-el-consumo-de-temporada-y-la-solidaridad-entre-productores-y-consumidores/>
 - GreenMarked (2022) *Agroecología y arboricultura social para hacer frente a la crisis climática*. Fundación AGRECOL Andes. Available at: <https://www.agrecolandes.org/agroecologia-y-arboricultura-social-para-hacer-frente-a-la-crisis-climatica/>
+- Gutierrez Durán, M.P., Mamani Mayta, D.D. and Gonzales Dávalos, E. (2019) 'Evaluación de los extractos de Amaranthus caudatus (Amaranto), Lupinus mutabilis (Tarwi) y Linum usitatissimum (Linaza), sobre la hiperglicemia inducida por aloxano en ratones', *Revista CON-CIENCIA*, 7(2), pp. 21–28. Available at: <https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2310-02652019000200003>
 - Gutiérrez, L.F., Rosada, L.M. and Jiménez, Á. (2011) 'Chemical composition of sacha inchi (Plukenetia volubilis L.) seeds and characteristics of their lipid fraction', *Grasas y Aceites*, 62(1), pp. 76–83. doi:10.3989/gya044510
 - Hancock, J.F., Finn, C.E., Luby, J.J., Dale, A., Callow, P.W. and Serçe, S. (2010) 'Reconstruction of the strawberry, Fragaria ×ananassa, using genotypes of F. virginiana and F. chiloensis', *HortScience*, 45(7), pp. 1006–1013. doi:10.21273/HORTSCI.45.7.1006.
 - He, H.-P., Cai, Y., Sun, M. and Corke, H. (2002) 'Extraction and purification of squalene from Amaranthus grain', *Journal of Agricultural and Food Chemistry*, 50(2), pp. 368–372. doi:10.1021/jf010918p
@@ -1626,10 +1847,12 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Kates, H.R., López Anido, F., Sánchez-de la Vega, G., Eguiarte, L.E., Soltis, P.S. and Soltis, D.E. (2021) 'Targeted sequencing suggests wild-crop gene flow is central to different genetic consequences of two independent pumpkin domestications', *Frontiers in Ecology and Evolution*, 9, article 618380. doi:10.3389/fevo.2021.618380
 - Kaunda, J.S. and Zhang, Y.-J. (2019) 'The genus Solanum: an ethnopharmacological, phytochemical and biological properties review', *Natural Products and Bioprospecting*, 9(2), pp. 77–137. doi:10.1007/s13659-019-0201-6.
 - Larranaga, N., Albertazzi, F.J., Fontecha, G., Palmieri, M., Rainer, H., van Zonneveld, M. and Hormaza, J.I. (2017) 'A Mesoamerican origin of cherimoya (*Annona cherimola* Mill.): Implications for the conservation of plant genetic resources', *Molecular Ecology*, 26(16), pp. 4116–4130. doi:10.1111/mec.14157.
+- Limachi, J., Huanca, S., Castañeta, G., Miranda-Flores, D., Palma, V., Yañiquez, J., Tejeda, L., Mollinedo, P., Dimov, K., Popova, T. and Peñarrieta, M. (2023) 'Antioxidant potential and fatty acid profile of different canihua (Chenopodium pallidicaule) cultivars, raised in Bolivian Altiplano', *Food Science and Applied Biotechnology*, 6(2), 383. doi:10.30721/fsab2023.v6.i2.284
 - Lino-Villalba, O.A., Toledo, M., Martinez-Ugarteche, M.T., Arroyo-Herbas, L., Quiroga-Méndez, S., Montero, J.C., Klitgaard, B.B. and Villarroel, D. (2022) 'Plantas nativas con valor socioeconómico de la nación Monkoxɨ de Lomerío, Santa Cruz, Bolivia', *Ecología en Bolivia*, 57(2), pp. 57–82. Available at: https://www.scielo.org.bo/pdf/reb/v57n2/2075-5023-reb-57-02-57.pdf (Accessed: 25 December 2026).
 - López-Anido, F.S. (2021) 'Cultivar-groups in Cucurbita maxima Duchesne: diversity and possible domestication pathways', *Diversity*, 13(8), 354. doi:10.3390/d13080354.
 - Mamani Álvarez, L.L. and Bonifacio Flores, A. (2020) 'Efecto de abonos orgánicos en dos variedades de zucchini (Cucúrbita pepo) en la comunidad de Chañurani, municipio de Palca, La Paz', *Revista Apthapi*, 6(1), pp. 1784–1796. Available at: <https://apthapi.umsa.bo/index.php/ATP/article/view/48>
 - Mamani Pucho, A. and Ticona Aliaga, J. (2019) 'Evaluación del comportamiento agronómico de la variedad "Red Lady" en la producción de papaya (Carica papaya L.), en la localidad de Bajo Inicua, del municipio de Palos Blancos', *Apthapi*, 5(1), pp. 1464–1473. doi:10.53287/uyqi6428kz89f *[DOI as printed; not checked in Crossref]*
+- Manzaneda Delgado, F. (2015) 'Evaluación de la producción de dos variedades de Chia (Salvia hispánica L.), en dos densidades de siembra', *Revista Apthapi*, 1(1), pp. 13–18. Available at: <https://apthapi.umsa.bo/index.php/ATP/article/view/125>
 - Mendieta-Aguilar, G., Pacheco, L.F. and Roldán, A.I. (2015) 'Dispersión de semillas de Mauritia flexuosa (Arecaceae) por frugívoros terrestres en Laguna Azul, Beni, Bolivia', *Acta Amazonica*, 45(1), pp. 45–56. doi:10.1590/1809-4392201400283
 - Ministerio de Salud y Deportes (2005) *Tabla boliviana de composición de alimentos*. La Paz: Ministerio de Salud y Deportes. *[Cited in other works; not seen.]*
 - Méndez-Ancca, S., Pepe-Victoriano, R., Gonzales, H.H.S., Zambrano-Cabanillas, A.W., Marín-Machuca, O., Rojas, J.C.Z., Maquera, M.M., Huanca, R.F., Aguilera, J.G., Zuffo, A.M. and Ratke, R.F. (2023) 'Physicochemical evaluation of cushuro (Nostoc sphaericum Vaucher ex Bornet & Flahault) in the region of Moquegua for food purposes', *Foods*, 12(10), article 1939. doi:10.3390/foods12101939
@@ -1642,8 +1865,10 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Paniagua-Zambrana, N.Y., Bussmann, R.W. et al. (2017) 'Traditional knowledge hiding in plain sight – twenty-first century ethnobotany of the Chácobo in Beni, Bolivia', *Journal of Ethnobiology and Ethnomedicine*, 13, article 57. doi:10.1186/s13002-017-0179-2.
 - Paris, H.S. and Lust, T.A. (2020) 'Origin of the zucchini squash, *Cucurbita pepo* subsp. *pepo* Zucchini group', *Acta Horticulturae*, 1294, pp. 1–8. doi:10.17660/actahortic.2020.1294.1. (Title and record read only.)
 - Park, M.J., Cho, S.E., Wolcan, S. and Shin, H.D. (2012) 'First report of powdery mildew caused by Erysiphe betae on the invasive weed Dysphania ambrosioides in Korea', *Plant Disease*, 96(4), p. 592. doi:10.1094/pdis-11-11-1003
+- Pearson, C.H., Ogg, J.B., Brick, M.A. and Berrada, A. (2012) 'Popping and yield characteristics of nuña bean lines developed for temperate climates', *Agronomy Journal*, 104(6), pp. 1574–1578. doi:10.2134/agronj2012.0144
 - Pedreschi, R. and Cisneros-Zevallos, L. (2007) 'Phenolic profiles of Andean purple corn (Zea mays L.)', *Food Chemistry*, 100(3), pp. 956–963. doi:10.1016/j.foodchem.2005.11.004
 - Piepenstock, A. and Céspedes S., L. (2018) *Diagnóstico de producción ecológica en Bolivia e identificación de necesidades de capacitación*. Cochabamba: Fundación AGRECOL Andes. Available at: <https://www.agrecolandes.org/wp-content/uploads/2019/02/diagnostico-produccion-ecologica_final.pdf>
+- Pietrysiak, E., Zhu, Y., Gu, B.-J. and Ganjyal, G.M. (2020) 'Whole nuña bean (Phaseolus vulgaris L.) flour showed higher direct expansion during extrusion processing at relatively lower temperatures', *Journal of Food Science*, 85(7), pp. 2134–2142. doi:10.1111/1750-3841.15180
 - Proyecto GCP/BOL/037/ITA (2009) *Informe nacional sobre el estado de los recursos fitogenéticos para la agricultura y la alimentación: Bolivia*. Food and Agriculture Organization of the United Nations. Available at: <https://www.fao.org/4/i1500e/Bolivia.pdf>
 - Quiroga, R., Meneses, L. and Bussmann, R.W. (2012) 'Medicinal ethnobotany in Huacareta (Chuquisaca, Bolivia)', *Journal of Ethnobiology and Ethnomedicine*, 8, article 29. doi:10.1186/1746-4269-8-29.
 - Razifard, H., Ramos, A., Della Valle, A.L., Bodary, C., Goetz, E., Manser, E.J., Li, X., Zhang, L., Visa, S., Tieman, D., van der Knaap, E. and Caicedo, A.L. (2020) 'Genomic evidence for complex domestication history of the cultivated tomato in Latin America', *Molecular Biology and Evolution*, 37(4), pp. 1118–1132. doi:10.1093/molbev/msz297
@@ -1655,7 +1880,10 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Rüegg, J., Saj, S., Schneidewind, U., Milz, J., Schneider, M. and Armengot, L. (2025) 'Competitive yields in organic and agroforestry cacao cropping systems: results from 15 years of a long-term systems comparison trial in Bolivia', *Agronomy for Sustainable Development*, 45, article 76. doi:10.1007/s13593-025-01073-8.
 - Saldaña, C.L., Estrada, R., Suca, E., Cruz, C., Vilcara, E. and Arbizu, C.I. (2024) 'Complete chloroplast genome of a Peruvian landrace of Cucurbita moschata, loche, and its comparative analysis with other relative species', *Research Square* [preprint]. doi:10.21203/rs.3.rs-5034257/v1.
 - Salm, A., Krishnan, S.R., Collu, M., Danton, O., Hamburger, M., Leonti, M., Almanza, G. and Gertsch, J. (2021) 'Phylobioactive hotspots in plant resources used to treat Chagas disease', *iScience*, 24(4), article 102310. doi:10.1016/j.isci.2021.102310.
+- Shin, B.-C., Lee, M.S., Yang, E.J., Lim, H.-S. and Ernst, E. (2010) 'Maca (L. meyenii) for improving sexual function: a systematic review', *BMC Complementary and Alternative Medicine*, 10(1), 44. doi:10.1186/1472-6882-10-44
 - Tejerina, J.C., Meriles, G., Stover, R.H., Ploetz, R.C. and Romanoff, S. (1997) 'First report of black Sigatoka in Bolivia', *Plant Disease*, 81(11), p. 1332. doi:10.1094/PDIS.1997.81.11.1332C.
+- Terán Céspedes, R. (2022) 'Fuentes de energía, modelos de uso y su influencia en los costos de producción de papa y cebada, Pucarani', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 9(2), pp. 52–62. doi:10.53287/qtei2439sq61o
+- Ticona Quispe, C. and Zanga Pérez, R. (2025) 'Caracterización morfológica de especies de portainjertos y variedades para copa en cítricos (Citrus spp.), Estación Experimental Sapecho', *Revista Apthapi*, 11(1), pp. 2781–2788. doi:10.53287/ttjq5564gx12w
 - Vilar, D.A. et al. (2014) 'Traditional uses, chemical constituents, and biological activities of Bixa orellana L.: a review', *The Scientific World Journal*, 2014, 857292. doi:10.1155/2014/857292.
 - Villacrés, E., Quelal, M.B., Jácome, X., Cueva, G. and Rosell, C.M. (2020) 'Effect of debittering and solid-state fermentation processes on the nutritional content of lupine (Lupinus mutabilis Sweet)', *International Journal of Food Science & Technology*, 55(6), pp. 2589–2598. doi:10.1111/ijfs.14512
 - Villarroel, T. and Plata, W. (2021) *Agricultura familiar campesina del trigo: situación actual y perspectivas en el Municipio de Totora, Cochabamba*. La Paz: Fundación TIERRA. Available at: <https://www.agrecolandes.org/wp-content/uploads/2022/01/Agricultura-familiar-campesina-del-trigo-peq.pdf>
