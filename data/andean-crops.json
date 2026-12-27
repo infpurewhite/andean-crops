@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.82.0",
+    "version": "0.83.0",
     "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -4519,6 +4519,62 @@
       "issue": "2",
       "pages": "225–246",
       "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892011000200002",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "taboada-1997",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Taboada",
+          "given": "C."
+        },
+        {
+          "family": "Salm",
+          "given": "H."
+        }
+      ],
+      "year": 1997,
+      "title": "Caracterización morfológica y contenido de bixina en diferentes variedades de achiote (Bixa orellana) de los Yungas de La Paz",
+      "container": "Ecología en Bolivia",
+      "volume": "29",
+      "pages": "45–50",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1605-25281997000100045",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "vargas-1997",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Vargas R.",
+          "given": "L."
+        }
+      ],
+      "year": 1997,
+      "title": "Vida y Medicina Tradicional de los Mosetenes de Muchanes",
+      "container": "Ecología en Bolivia",
+      "volume": "29",
+      "pages": "19–44",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1605-25281997000100019",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "coppens-2014",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Coppens",
+          "given": "H."
+        }
+      ],
+      "year": 2014,
+      "title": "El Sistema Agroforestal de Tarata - Bolivia: una adopción dependiente de los conocimientos, actitudes y prácticas de los agricultores en relación con la implementación de un nuevo sistema",
+      "container": "Acta Nova",
+      "volume": "6",
+      "issue": "3",
+      "pages": "268–287",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892014000100007",
       "record_check": "indexed-record"
     }
   ],
@@ -13425,6 +13481,14 @@
             "flores-quispe-2017"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Planted with lemon and olive in trial agroforestry plots on three small farms in Tarata, Cochabamba, Bolivia, in 2012–2013 (source, pp. 271–272); the source does not name the species.",
+          "refs": [
+            "coppens-2014"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -14084,6 +14148,14 @@
             "quelali-2025"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Planted with pacay and olive in trial agroforestry plots on three small farms in Tarata, Cochabamba, Bolivia, in 2012–2013 (source, pp. 271–272).",
+          "refs": [
+            "coppens-2014"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -14590,6 +14662,14 @@
           "text": "Among the main crops of the farm plots sampled in a fruit-fly study in Coroico, in the Yungas of La Paz, Bolivia (source, p. 2).",
           "refs": [
             "gonzales-2011"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in the home gardens of the Mosetén community of Muchanes, La Paz, Bolivia, as one of the medicinal plants used most often (source, p. 32).",
+          "refs": [
+            "vargas-1997"
           ],
           "checked": true
         }
@@ -16110,6 +16190,14 @@
           "text": "Grown under the name damasco in one of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 191).",
           "refs": [
             "churqui-2014"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Planted with peach, apple and grape in trial agroforestry plots on three small farms in Tarata, Cochabamba, Bolivia, in 2012–2013 (source, pp. 271–272).",
+          "refs": [
+            "coppens-2014"
           ],
           "checked": true
         }
@@ -18377,6 +18465,14 @@
           "text": "The Chácobo people of Beni, in the Bolivian Amazon, use the seeds as food.",
           "refs": [
             "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Nine varieties were found among 45 trees in farming settlements near Caranavi, in the Yungas of La Paz, Bolivia; their seeds held 0.85 to 4.01 % pigment, expressed as bixin (source, pp. 45–46 and 48).",
+          "refs": [
+            "taboada-1997"
           ],
           "checked": true
         }

@@ -323,6 +323,9 @@
     {"id": "pasorapa", "kind": "place", "names": {"en": "Pasorapa (Cochabamba)", "es": "Pasorapa (Cochabamba)"}, "centre": [-64.66, -18.33], "position": "approximate"},
     {"id": "sipe-sipe", "kind": "place", "names": {"en": "Sipe Sipe (Cochabamba)", "es": "Sipe Sipe (Cochabamba)"}, "centre": [-66.43, -17.45], "position": "source"},
     {"id": "independencia", "kind": "place", "names": {"en": "Independencia (Cochabamba)", "es": "Independencia (Cochabamba)"}, "centre": [-66.82, -17.08], "position": "gazetteer"},
+    {"id": "caranavi", "kind": "place", "names": {"en": "Caranavi (La Paz)", "es": "Caranavi (La Paz)"}, "centre": [-67.57, -15.83], "position": "gazetteer"},
+    {"id": "muchanes", "kind": "place", "names": {"en": "Muchanes (La Paz)", "es": "Muchanes (La Paz)"}, "centre": [-67.25, -15.2], "position": "source"},
+    {"id": "tarata", "kind": "place", "names": {"en": "Tarata (Cochabamba)", "es": "Tarata (Cochabamba)"}, "centre": [-66.02, -17.61], "position": "gazetteer"},
     {"id": "bolivia", "kind": "country", "names": {"en": "Bolivia (department not stated)", "es": "Bolivia (sin departamento indicado)"}}
   ],
   "occurrences": [
@@ -485,6 +488,11 @@
     { "crop": "huito", "location": "masicuri", "evidence": "grown", "source": "hurtado-ulloa-2010", "page": 50 },
     { "crop": "watermelon", "location": "masicuri", "evidence": "grown", "source": "hurtado-ulloa-2010", "page": 40 },
     { "crop": "mandarin", "location": "masicuri", "evidence": "grown", "source": "hurtado-ulloa-2010", "page": 51 },
+    { "crop": "achiote", "location": "caranavi", "evidence": "grown", "source": "taboada-1997", "page": 45 },
+    { "crop": "avocado", "location": "muchanes", "evidence": "grown", "source": "vargas-1997", "page": 32 },
+    { "crop": "pacay", "location": "tarata", "evidence": "grown", "source": "coppens-2014", "page": 272 },
+    { "crop": "lemon", "location": "tarata", "evidence": "grown", "source": "coppens-2014", "page": 272 },
+    { "crop": "apricot", "location": "tarata", "evidence": "grown", "source": "coppens-2014", "page": 272 },
     { "crop": "melon", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 50 },
     { "crop": "cauliflower", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
     { "crop": "pea", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 189 },
