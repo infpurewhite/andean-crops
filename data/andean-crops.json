@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.84.0",
+    "version": "0.85.0",
     "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -4620,6 +4620,63 @@
       "pages": "111–119",
       "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S0250-54602012000100012",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "quelali-morales-2024",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Quelali Mamani",
+          "given": "L."
+        },
+        {
+          "family": "Morales Magne",
+          "given": "H.N."
+        }
+      ],
+      "year": 2024,
+      "title": "Comparación de dos sistemas agroforestales desde sus prácticas y manejo del cultivo del cacao y cítricos en la Estación Experimental Sapecho",
+      "container": "Revista Apthapi",
+      "volume": "10",
+      "issue": "3",
+      "pages": "2730–2743",
+      "doi": "10.53287/jkhy4242cg64v",
+      "record_check": "crossref"
+    },
+    {
+      "id": "guzman-delgado-2024",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Guzmán Delgado",
+          "given": "C.E."
+        }
+      ],
+      "year": 2024,
+      "title": "Determinantes del rendimiento de la qañawa",
+      "container": "Varianza",
+      "volume": "24",
+      "pages": "33–41",
+      "doi": "10.53287/dkut5788ek82x",
+      "record_check": "crossref"
+    },
+    {
+      "id": "lupaca-mamani-2023",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Lupaca Mamani",
+          "given": "W.R."
+        }
+      ],
+      "year": 2023,
+      "title": "Características de aceptabilidad del consumo de hojuelas de yacón (Smallanthus sonchifolius) deshidratado",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "10",
+      "issue": "3",
+      "pages": "83–93",
+      "doi": "10.53287/qvci5769kx36v",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -5032,6 +5089,14 @@
           "text": "In 2014, 188 producers in Oruro, La Paz and Potosí, Bolivia, held organic certification for cañahua (source, p. 40).",
           "refs": [
             "agrecol-2018"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In six varieties from the national bank of Andean grains at Kallutaca, La Paz, Bolivia, grain weight depended mostly on the number of branches and the weight of the chaff and stalks (abstract).",
+          "refs": [
+            "guzman-delgado-2024"
           ],
           "checked": true
         }
@@ -6801,6 +6866,14 @@
           "text": "In samples from farmers’ fields in Bolivia and Peru, carotenoids were found mostly in an orange-fleshed Bolivian landrace, kulli Mocomoco.",
           "refs": [
             "choquechambi-2019"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Dried yacón flakes were rated by 214 people in a consumer survey in the city of La Paz, Bolivia (source, p. 85).",
+          "refs": [
+            "lupaca-mamani-2023"
           ],
           "checked": true
         }
@@ -10560,6 +10633,14 @@
           "text": "Planted among aloe in an organic plot on former coca land at Incapampa, Coroico, in the Yungas of La Paz, Bolivia, at 1,500 m (source, pp. 31–32 and 34).",
           "refs": [
             "espejo-quispe-2023b"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "One of the trees found most often, after cacao, in two agroforestry plots of the Sapecho experimental station, Alto Beni, La Paz, Bolivia, in 2023 (source, p. 2733).",
+          "refs": [
+            "quelali-morales-2024"
           ],
           "checked": true
         }
@@ -17021,6 +17102,14 @@
             "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "A single tree was recorded among the cacao plots of the Sapecho experimental station, Alto Beni, La Paz, Bolivia, in 2023 (source, pp. 2733 and 2741).",
+          "refs": [
+            "quelali-morales-2024"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -18557,6 +18646,14 @@
           "text": "Nine varieties were found among 45 trees in farming settlements near Caranavi, in the Yungas of La Paz, Bolivia; their seeds held 0.85 to 4.01 % pigment, expressed as bixin (source, pp. 45–46 and 48).",
           "refs": [
             "taboada-1997"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown among cacao in agroforestry plots of the Sapecho experimental station, Alto Beni, La Paz, Bolivia, in 2023 (source, p. 2733).",
+          "refs": [
+            "quelali-morales-2024"
           ],
           "checked": true
         }

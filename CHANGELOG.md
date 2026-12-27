@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.85.0] – 2026-12-27
+
+### Added
+
+- Tamarind, soursop, annatto (achiote), cañahua and yacón: further evidence from three peer-reviewed articles. See the [curation record](docs/data-audit.md#tamarind-soursop-achiote-cañahua-and-yacón).
+
 ## [0.84.0] – 2026-12-27
 
 ### Added
