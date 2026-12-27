@@ -316,6 +316,8 @@
     {"id": "pampahasi", "kind": "place", "names": {"en": "Pampahasi, La Paz city", "es": "Pampahasi, ciudad de La Paz"}, "centre": [-68.10, -16.50], "position": "source"},
     {"id": "porongo", "kind": "place", "names": {"en": "Porongo (Santa Cruz)", "es": "Porongo (Santa Cruz)"}, "centre": [-63.30, -17.84], "position": "source"},
     {"id": "el-alto", "kind": "place", "names": {"en": "El Alto (La Paz)", "es": "El Alto (La Paz)"}, "centre": [-68.17, -16.62], "position": "source"},
+    {"id": "coroico", "kind": "place", "names": {"en": "Coroico (La Paz)", "es": "Coroico (La Paz)"}, "centre": [-67.7, -16.2], "position": "source"},
+    {"id": "challapata", "kind": "place", "names": {"en": "Challapata (Oruro)", "es": "Challapata (Oruro)"}, "centre": [-66.77, -18.9], "position": "approximate"},
     {"id": "bolivia", "kind": "country", "names": {"en": "Bolivia (department not stated)", "es": "Bolivia (sin departamento indicado)"}}
   ],
   "occurrences": [
@@ -425,6 +427,11 @@
     { "crop": "peanut", "location": "san-buenaventura", "evidence": "grown", "source": "lino-2016", "page": 32 },
     { "crop": "taro", "location": "amazonia", "evidence": "grown", "source": "lino-2016", "page": 32 },
     { "crop": "tomato", "location": "el-alto", "evidence": "grown", "source": "aguilar-paredes-2021", "page": 2237 },
+    { "crop": "pea", "location": "challapata", "evidence": "grown", "source": "maiza-2015", "page": 12 },
+    { "crop": "avocado", "location": "coroico", "evidence": "grown", "source": "gonzales-2011", "page": 2 },
+    { "crop": "guava", "location": "coroico", "evidence": "grown", "source": "gonzales-2011", "page": 2 },
+    { "crop": "walusa", "location": "coroico", "evidence": "grown", "source": "gonzales-2011", "page": 5 },
+    { "crop": "coffee", "location": "coroico", "evidence": "grown", "source": "gonzales-2011", "page": 5 },
     { "crop": "melon", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 50 },
     { "crop": "cauliflower", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
     { "crop": "pea", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 189 },

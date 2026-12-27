@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.69.0",
+    "version": "0.70.0",
     "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -3610,6 +3610,74 @@
       "pages": "2236–2241",
       "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/110",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "maiza-2015",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Maiza",
+          "given": "B."
+        },
+        {
+          "family": "Siles",
+          "given": "M."
+        },
+        {
+          "family": "Ríos",
+          "given": "R."
+        },
+        {
+          "family": "Gabriel",
+          "given": "J."
+        }
+      ],
+      "year": 2015,
+      "title": "Comportamiento de catorce líneas mejoradas de arveja (Pisum sativum L.) en la zona de Challapata, Oruro",
+      "container": "Journal of the Selva Andina Research Society",
+      "volume": "6",
+      "issue": "1",
+      "pages": "10–22",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2072-92942015000100003",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "gonzales-2011",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Gonzáles",
+          "given": "M."
+        },
+        {
+          "family": "Loza-Murguía",
+          "given": "M."
+        },
+        {
+          "family": "Smeltekop",
+          "given": "H."
+        },
+        {
+          "family": "Cuba",
+          "given": "N."
+        },
+        {
+          "family": "Almanza",
+          "given": "J.C."
+        },
+        {
+          "family": "Ruiz",
+          "given": "M."
+        }
+      ],
+      "year": 2011,
+      "title": "Dinámica poblacional de adultos de la mosca boliviana de la fruta Anastrepha sp. (Díptera: Tephritidae) en el Municipio de Coroico, Departamento de La Paz, Bolivia",
+      "container": "Journal of the Selva Andina Research Society",
+      "volume": "2",
+      "issue": "2",
+      "pages": "2–12",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2072-92942011000200002",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -6624,6 +6692,14 @@
             "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown for local consumption in Coroico, in the Yungas of La Paz, Bolivia (source, p. 5).",
+          "refs": [
+            "gonzales-2011"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -7524,6 +7600,14 @@
           "text": "Grown on 15,692.5 ha in Bolivia in 2012–2013, according to the agricultural census (p. 49).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Fourteen improved lines were compared with the local variety at three sites around Challapata, Oruro, Bolivia, at 3,750–3,860 m (source, p. 12).",
+          "refs": [
+            "maiza-2015"
           ],
           "checked": true
         }
@@ -11792,6 +11876,14 @@
             "churqui-2014"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "A main crop, with citrus and avocado, of the farm plots sampled in a fruit-fly study in Coroico, in the Yungas of La Paz, Bolivia (source, p. 2).",
+          "refs": [
+            "gonzales-2011"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -13360,6 +13452,14 @@
           "text": "Grown in two of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 190).",
           "refs": [
             "churqui-2014"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Among the main crops of the farm plots sampled in a fruit-fly study in Coroico, in the Yungas of La Paz, Bolivia (source, p. 2).",
+          "refs": [
+            "gonzales-2011"
           ],
           "checked": true
         }
@@ -19068,6 +19168,14 @@
           "text": "Grown on 22,685.9 ha in Bolivia in 2012–2013, of which 21,670.7 ha in La Paz, according to the agricultural census (p. 32).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in Coroico, in the Yungas of La Paz, Bolivia, where family orchards hold both traditional and improved varieties (source, p. 5).",
+          "refs": [
+            "gonzales-2011"
           ],
           "checked": true
         }

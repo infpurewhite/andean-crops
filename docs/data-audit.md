@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, seventy-one curation records and one scope decision:
+This document records two audits, seventy-two curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -76,8 +76,9 @@ This document records two audits, seventy-one curation records and one scope dec
 72. [Cape gooseberry and four field crops](#cape-gooseberry-and-four-field-crops) (26 December 2026), added in version 0.67.0.
 73. [Achachairu, nuna and three fruits](#achachairu-nuna-and-three-fruits) (27 December 2026), added in version 0.68.0.
 74. [Tacana crops and tomato](#tacana-crops-and-tomato) (27 December 2026), added in version 0.69.0.
+75. [Coroico crops and pea](#coroico-crops-and-pea) (27 December 2026), added in version 0.70.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventy-four.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventy-five.
 
 ## Audit of the version 0.1 dataset
 
@@ -1866,6 +1867,21 @@ Some crops cite an article, but not one that places them in Bolivia on the map. 
 4. **DOI.** The DOI given for the Tacana article (10.53287/fdxz3349vm82k) has no record in Crossref, so the reference links to the journal's page.
 5. **Searches without result.** Camu-camu in Beni and Pando, and cocona and giant granadilla among Amazonian peoples: no article showing them at a place in Bolivia was found.
 
+## Coroico crops and pea
+
+**Scope:** peer-reviewed sources for five crops, added in version 0.70.0. No nutrient value changes. Four articles were opened in full text; two are cited.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Gonzáles et al. (2011), *Journal of the Selva Andina Research Society* 2(2), 2–12 | Avocado, guava, walusa, coffee | Crops of the study area in Coroico (pp. 2, 5) |
+| Maiza et al. (2015), *Journal of the Selva Andina Research Society* 6(1), 10–22 | Pea | Fourteen lines and the local variety around Challapata (p. 12) |
+
+### Decisions
+
+1. **Names.** The Coroico article, a study of fruit flies, prints *Coffea arabica* and *Xanthosoma sagittifolia* (for *X. sagittifolium*). It names avocado (*palta*) and guava (*guayaba*) only in Spanish; both names are unambiguous in Bolivia.
+2. **Map.** Coroico is placed from the coordinates of the three communities in the article. The coordinates printed for Challapata (18°45′ S, 66°17′ W) lie well east of the town, so its position is marked as approximate.
+3. **Not used.** Antezana et al. (2023), *Acta Nova* 11(1): counts the species in agroforestry plots near Quillacollo but does not name the crops. Cortez Torrez (2019), *Apthapi* 5(3): repeats census figures for Beni, and had been rejected before.
+
 ## Curation backlog
 
 In priority order:
@@ -1903,7 +1919,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.69.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.70.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.70.0] – 2026-12-27
+
+### Added
+
+- Avocado, guava, walusa and coffee: an article that describes the crops of Coroico, in the Yungas of La Paz.
+- Pea: a trial of fourteen lines around Challapata, Oruro. See the [curation record](docs/data-audit.md#coroico-crops-and-pea).
+
 ## [0.69.0] – 2026-12-27
 
 ### Added
