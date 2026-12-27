@@ -2,8 +2,8 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.67.0",
-    "date": "2026-12-26",
+    "version": "0.68.0",
+    "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
     "verification_levels": {
@@ -3483,6 +3483,89 @@
       "pages": "76–86",
       "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2409-16182015000100010",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "ledezma-2013",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Ledezma A.",
+          "given": "J."
+        },
+        {
+          "family": "Amaya L.",
+          "given": "M."
+        },
+        {
+          "family": "Magne S.",
+          "given": "C."
+        },
+        {
+          "family": "Ramos C.",
+          "given": "A.C."
+        },
+        {
+          "family": "Torrico S.",
+          "given": "J."
+        },
+        {
+          "family": "Quisberth R.",
+          "given": "E."
+        }
+      ],
+      "year": 2013,
+      "title": "Parasitoides para el control biológico de las moscas de la fruta en Santa Cruz",
+      "container": "T'inkazos",
+      "volume": "16",
+      "issue": "34",
+      "pages": "93–117",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1990-74512013000200006",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "yuste-lisbona-2012",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Yuste-Lisbona",
+          "given": "F.J."
+        },
+        {
+          "family": "Santalla",
+          "given": "M."
+        },
+        {
+          "family": "Capel",
+          "given": "C."
+        },
+        {
+          "family": "García-Alcázar",
+          "given": "M."
+        },
+        {
+          "family": "De La Fuente",
+          "given": "M."
+        },
+        {
+          "family": "Capel",
+          "given": "J."
+        },
+        {
+          "family": "De Ron",
+          "given": "A.M."
+        },
+        {
+          "family": "Lozano",
+          "given": "R."
+        }
+      ],
+      "year": 2012,
+      "title": "Marker-based linkage map of Andean common bean (Phaseolus vulgaris L.) and mapping of QTLs underlying popping ability traits",
+      "container": "BMC Plant Biology",
+      "volume": "12",
+      "pages": "136",
+      "doi": "10.1186/1471-2229-12-136",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -6971,6 +7054,14 @@
           "refs": [
             "pearson-2012",
             "pietrysiak-2020"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "A popping bean from Bolivia, with purple flowers and large red seeds, was used to map the genes behind popping.",
+          "refs": [
+            "yuste-lisbona-2012"
           ],
           "checked": true
         }
@@ -10696,6 +10787,14 @@
             "virgolin-2017"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Achachairú is one of the main fruits of growers in Porongo and La Guardia, Santa Cruz, Bolivia, where it is harvested from December to February (source, Table 1).",
+          "refs": [
+            "ledezma-2013"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -12430,6 +12529,14 @@
             "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Mandarin is among the fruits of growers in Porongo and La Guardia, Santa Cruz, Bolivia, where it is harvested from March to August (source, Table 1).",
+          "refs": [
+            "ledezma-2013"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -13645,6 +13752,14 @@
             "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Mango is one of the main fruits of growers in Porongo and La Guardia, Santa Cruz, Bolivia, where it is harvested from November to January (source, Table 1).",
+          "refs": [
+            "ledezma-2013"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -14033,6 +14148,14 @@
           "text": "Grown on 102.5 ha in Bolivia in 2012–2013, according to the agricultural census (p. 48).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Loquat is among the fruits of growers in Porongo and La Guardia, Santa Cruz, Bolivia, where it is harvested in June and July (source, Table 1).",
+          "refs": [
+            "ledezma-2013"
           ],
           "checked": true
         }

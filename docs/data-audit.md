@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, sixty-nine curation records and one scope decision:
+This document records two audits, seventy curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -74,8 +74,9 @@ This document records two audits, sixty-nine curation records and one scope deci
 70. [Valley fruits and Amazonian palms](#valley-fruits-and-amazonian-palms) (26 December 2026), added in version 0.65.0.
 71. [Sesame, rice and wheat](#sesame-rice-and-wheat) (26 December 2026), added in version 0.66.0.
 72. [Cape gooseberry and four field crops](#cape-gooseberry-and-four-field-crops) (26 December 2026), added in version 0.67.0.
+73. [Achachairu, nuna and three fruits](#achachairu-nuna-and-three-fruits) (27 December 2026), added in version 0.68.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventy-two.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventy-three.
 
 ## Audit of the version 0.1 dataset
 
@@ -1829,6 +1830,24 @@ Some crops cite an article, but not one that places them in Bolivia on the map. 
 4. **Onion on the map.** Kallutaca, Conchiri and Toralapa are mapped. Cullahuani and Curahuara de Carangas are left out.
 5. **Test.** The expected number of mapped crops changes from 129 to 130, and cape gooseberry leaves the expected list of crops recorded only for the country.
 
+## Achachairu, nuna and three fruits
+
+**Scope:** peer-reviewed sources for five crops, added in version 0.68.0. No nutrient value changes. Three articles were opened in full text.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Ledezma A. et al. (2013), *T'inkazos* 16(34), 93–117 | Achachairú, mango, loquat, mandarin | Calendar of flowering and harvest in growers' plots in Porongo and La Guardia, with the species named (Table 1) |
+| Yuste-Lisbona et al. (2012), *BMC Plant Biology* 12, 136 | Ñuña | Accession PHA1037, a 'nuña popbean' from Bolivia, as a parent of a mapping population |
+| *Theoretical and Applied Genetics* article on the history of the common bean (PMC11805837) | None | Searched for Bolivia; it names accessions of common bean, with nothing on popping beans in Bolivia |
+
+### Decisions
+
+1. **Achachairú.** The table names *Garcinia humilis*, the species in the dataset. It is a picture in the article and was read by eye. The nutrient values stay `corroborated`; this article has none.
+2. **Citation details.** SciELO gives volume 16, issue 34; the printed page says number 33. The SciELO record was followed. The pages of the file carry no numbers, so the notes cite the table.
+3. **Mandarin.** The table lists *Citrus reticulata* as *criolla* (harvest March to June) and *ponkan* (March to August), and a hybrid, *Citrus × tangerina* (March to August). The note gives the full range for *C. reticulata*.
+4. **Ñuña.** The article gives no place in Bolivia, so the map does not change.
+5. **Not added.** The table also covers cherimoya, avocado, guava, coffee, limes and oranges, which already have other articles and are left for a later run. *Guapurú* and *guabirá* have no composition record. Acerola waits for the decision on lowland crops.
+
 ## Curation backlog
 
 In priority order:
@@ -1866,10 +1885,10 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.67.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.68.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
-33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, achachairú, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, and maca and asaí in 0.61.0. Some of the others cite a Bolivian article without a place.
+33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.
 
 ## Candidates not added
 

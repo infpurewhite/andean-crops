@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.68.0] – 2026-12-27
+
+### Added
+
+- Achachairú: the first journal article that shows it grown in Bolivia, from fruit growers in Porongo and La Guardia, Santa Cruz. The same article covers mango, loquat and mandarin.
+- Ñuña: a genetic study that used a popping bean from Bolivia. See the [curation record](docs/data-audit.md#achachairu-nuna-and-three-fruits).
+
 ## [0.67.0] – 2026-12-26
 
 ### Added
