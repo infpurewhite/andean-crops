@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.91.0] – 2026-12-27
+
+### Added
+
+- Sweet potato, peanut, fig, locoto and grape: further evidence from a peer-reviewed article on Vallegrande, Santa Cruz, already cited for other crops. See the [curation record](docs/data-audit.md#sweet-potato-peanut-fig-locoto-and-grape).
+
 ## [0.90.0] – 2026-12-27
 
 ### Added
