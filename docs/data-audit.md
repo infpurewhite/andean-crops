@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, seventy-three curation records and one scope decision:
+This document records two audits, seventy-four curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -78,8 +78,9 @@ This document records two audits, seventy-three curation records and one scope d
 74. [Tacana crops and tomato](#tacana-crops-and-tomato) (27 December 2026), added in version 0.69.0.
 75. [Coroico crops and pea](#coroico-crops-and-pea) (27 December 2026), added in version 0.70.0.
 76. [Altiplano potatoes and vegetables](#altiplano-potatoes-and-vegetables) (27 December 2026), added in version 0.71.0.
+77. [Alto Beni fruits, grape and broccoli](#alto-beni-fruits-grape-and-broccoli) (27 December 2026), added in version 0.72.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventy-six.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventy-seven.
 
 ## Audit of the version 0.1 dataset
 
@@ -1902,6 +1903,26 @@ Some crops cite an article, but not one that places them in Bolivia on the map. 
 5. **Not used.** Mamani Vargas and Echenique Quezada, *RIIARn* 8(2), from p. 38: four maize varieties at Sapecho. The dataset holds only purple maize, which the trial does not include.
 6. **Searches without result.** Leek, lentil and pepino dulce: no Bolivian article found.
 
+## Alto Beni fruits, grape and broccoli
+
+**Scope:** peer-reviewed sources for five crops, added in version 0.72.0. No nutrient value changes. Five articles were opened in full text and four are cited; the broccoli article was read in the previous run.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Quelali Mamani and Morales Magne (2024), *Apthapi* 10(3), 2744–2757 | Banana | Varieties of the growers surveyed in the municipality of Alto Beni (p. 2750) |
+| Ticona Quispe et al. (2023), *Apthapi* 9(1), 2488–2494 | Plantain | Four varieties at the Sapecho station (pp. 2488–2489) |
+| Mamani Pucho and Ticona Aliaga (2019), *Apthapi* 5(1), 1464–1473 | Papaya | Variety Red Lady at Bajo Inicua, Palos Blancos (p. 1464) |
+| Ceppi de Lecco and Castillo (2008), *Revista Boliviana de Química* 25(1), 62–69 | Grape | Vineyards of the Central Valley of Tarija (p. 62) |
+| Blanco Chura and Arragan Tancara (2020), *RIIARn* 7(2), 66–72 | Broccoli | Variety Di Cicco at Patacamaya (pp. 66, 68) |
+
+### Decisions
+
+1. **Banana or plantain.** The Alto Beni survey uses *banano* and *plátano* for the same crop. Its main variety, Grand Nain, is a Cavendish dessert banana, so the article is cited for banana. The survey is small, so the note gives no percentage.
+2. **Grape share.** The article states the figure of 80 % without a source. The note gives its year of publication, because the share may have changed.
+3. **DOI.** The DOI given for the papaya article (10.53287/uyqi6428kz89f) has no record in Crossref, so the reference links to the journal's page.
+4. **Papaya coordinates.** The article prints 5°20′ S, which is not in Bolivia. The trial is mapped in Alto Beni, the region it names.
+5. **Not used.** Espejo Quispe (2023), *RIIARn* 10(3), 29–38, opened again by mistake: it is about aloe and had been rejected before.
+
 ## Curation backlog
 
 In priority order:
@@ -1939,7 +1960,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.71.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.72.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.72.0] – 2026-12-27
+
+### Added
+
+- Banana, plantain and papaya: articles on growers and trials in Alto Beni.
+- Grape: an article on the vineyards of the Central Valley of Tarija.
+- Broccoli: a trial at Patacamaya. See the [curation record](docs/data-audit.md#alto-beni-fruits-grape-and-broccoli).
+
 ## [0.71.0] – 2026-12-27
 
 ### Added

@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.71.0",
+    "version": "0.72.0",
     "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -3756,6 +3756,120 @@
       "pages": "46–53",
       "doi": "10.53287/txas9876tc90q",
       "record_check": "crossref"
+    },
+    {
+      "id": "blanco-chura-2020",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Blanco Chura",
+          "given": "A."
+        },
+        {
+          "family": "Arragan Tancara",
+          "given": "F.B."
+        }
+      ],
+      "year": 2020,
+      "title": "Concentraciones de Abono Orgánico Líquido Aeróbico (AOLA) en el cultivo de brócoli (Brassica oleracea) mediante riego por goteo",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "7",
+      "issue": "2",
+      "pages": "66–72",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2409-16182020000200009",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "ceppi-2008",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Ceppi de Lecco",
+          "given": "C."
+        },
+        {
+          "family": "Castillo",
+          "given": "I.P."
+        }
+      ],
+      "year": 2008,
+      "title": "Caracterización de cepas y vinos Syrah y Cabernet Sauvignon en cuatro zonas del Valle Central de Tarija",
+      "container": "Revista Boliviana de Química",
+      "volume": "25",
+      "issue": "1",
+      "pages": "62–69",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S0250-54602008000100010",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "quelali-2024",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Quelali Mamani",
+          "given": "L."
+        },
+        {
+          "family": "Morales Magne",
+          "given": "H.N."
+        }
+      ],
+      "year": 2024,
+      "title": "Análisis técnico y económico de los sistemas agroforestales (SAF's) que emplean los productores de banano en el municipio de Alto Beni (Análisis de la producción y problemáticas del banano)",
+      "container": "Apthapi",
+      "volume": "10",
+      "issue": "3",
+      "pages": "2744–2757",
+      "doi": "10.53287/nvpx9453ja94j",
+      "record_check": "crossref"
+    },
+    {
+      "id": "ticona-quispe-2023",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Ticona Quispe",
+          "given": "C."
+        },
+        {
+          "family": "Choque Tarqui",
+          "given": "C.E."
+        },
+        {
+          "family": "Mamani",
+          "given": "E."
+        }
+      ],
+      "year": 2023,
+      "title": "Evaluación agronómica de cuatro variedades de platanos (Musa paradisiaca) en la Estación Experimental de Sapecho",
+      "container": "Apthapi",
+      "volume": "9",
+      "issue": "1",
+      "pages": "2488–2494",
+      "doi": "10.53287/guth6633mb18g",
+      "record_check": "crossref"
+    },
+    {
+      "id": "mamani-pucho-2019",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Mamani Pucho",
+          "given": "A."
+        },
+        {
+          "family": "Ticona Aliaga",
+          "given": "J."
+        }
+      ],
+      "year": 2019,
+      "title": "Evaluación del comportamiento agronómico de la variedad “Red Lady” en la producción de papaya (Carica papaya L.), en la localidad de Bajo Inicua, del municipio de Palos Blancos",
+      "container": "Apthapi",
+      "volume": "5",
+      "issue": "1",
+      "pages": "1464–1473",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/25",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -11736,6 +11850,14 @@
             "tejerina-1997"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grand Nain was the most common variety among the banana growers surveyed in the municipality of Alto Beni, La Paz, Bolivia, in 2024 (source, p. 2750).",
+          "refs": [
+            "quelali-2024"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -11845,6 +11967,14 @@
           "text": "French and Horn plantains are grown in the Chapare, Bolivia.",
           "refs": [
             "tejerina-1997"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Four varieties, Dominico, Guayana, Señorita and Turco, were compared at the Sapecho experimental station, Alto Beni, Bolivia (source, pp. 2488–2489).",
+          "refs": [
+            "ticona-quispe-2023"
           ],
           "checked": true
         }
@@ -13679,6 +13809,14 @@
             "churqui-2014"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The variety Red Lady was grown in a trial at Bajo Inicua, Palos Blancos, in the Alto Beni region of La Paz, Bolivia, in 2016–2017 (source, p. 1464).",
+          "refs": [
+            "mamani-pucho-2019"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -13904,6 +14042,14 @@
           "text": "Grown on 2,935.9 ha in Bolivia in 2012–2013, according to the agricultural census (p. 48).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The vineyards of the Central Valley of Tarija supply 80 % of the output of the grape and wine sector of Bolivia (source, p. 62; published in 2008).",
+          "refs": [
+            "ceppi-2008"
           ],
           "checked": true
         }
@@ -18915,6 +19061,14 @@
           "text": "Grown in one of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 187).",
           "refs": [
             "churqui-2014"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The variety Di Cicco was grown under cover at the Patacamaya experimental station, in the Altiplano of La Paz, Bolivia (source, pp. 66, 68).",
+          "refs": [
+            "blanco-chura-2020"
           ],
           "checked": true
         }
