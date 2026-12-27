@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.75.0",
+    "version": "0.76.0",
     "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -4147,6 +4147,96 @@
       "pages": "2871–2883",
       "doi": "10.53287/swks7378cx54d",
       "record_check": "crossref"
+    },
+    {
+      "id": "aruquipa-2016",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Aruquipa",
+          "given": "R."
+        },
+        {
+          "family": "Trigo",
+          "given": "R."
+        },
+        {
+          "family": "Bosque",
+          "given": "H."
+        },
+        {
+          "family": "Mercado",
+          "given": "G."
+        },
+        {
+          "family": "Condori",
+          "given": "J."
+        }
+      ],
+      "year": 2016,
+      "title": "El isaño (Tropaeolum tuberosum) un cultivo de consumo y medicina tradicional en Huatacana para el beneficio de la población boliviana",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "3",
+      "issue": "2",
+      "pages": "146–151",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2409-16182016000200004",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "ticona-guanto-2016",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Ticona Guanto",
+          "given": "O."
+        },
+        {
+          "family": "Céspedes",
+          "given": "R."
+        },
+        {
+          "family": "Martínez",
+          "given": "Z."
+        },
+        {
+          "family": "Chipana",
+          "given": "G."
+        }
+      ],
+      "year": 2016,
+      "title": "Aplicación de biol y riego por aspersión en la producción de cebada forrajera (Hordeum vulgare) en el municipio de Viacha",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "3",
+      "issue": "1",
+      "pages": "39–47",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2409-16182016000100006",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "carrasco-nina-2018",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Carrasco Nina",
+          "given": "K.E."
+        },
+        {
+          "family": "Chilon Camacho",
+          "given": "E."
+        },
+        {
+          "family": "Mena Herrera",
+          "given": "C."
+        }
+      ],
+      "year": 2018,
+      "title": "Efecto de tres niveles de abono orgánico líquido aeróbico en la producción de espinaca (Spinacea oleracea L.) en el Centro Experimental Cota Cota",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "5",
+      "issue": "1",
+      "pages": "79–88",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2409-16182018000100010",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -5090,6 +5180,14 @@
             "teran-2022"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown as cattle fodder on the Bolivian Altiplano; the variety IBTA-80 was tested with liquid manure and sprinkler irrigation at Choquenaira, near Viacha, La Paz (source, p. 39).",
+          "refs": [
+            "ticona-guanto-2016"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -5779,6 +5877,14 @@
             "choquechambi-2019"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Five local varieties are grown in the community of Huatacana, Mocomoco, La Paz, Bolivia, where isaño is eaten and used in traditional medicine; output is small because demand is low.",
+          "refs": [
+            "aruquipa-2016"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -5914,6 +6020,14 @@
           "text": "Grown by 2 of the 15 wheat farmers interviewed in a study of Totora, Cochabamba, Bolivia (source, p. 15).",
           "refs": [
             "villarroel-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Among the main crops of the community of Huatacana, Mocomoco, La Paz, Bolivia (source, p. 147), where it is grown together with isaño.",
+          "refs": [
+            "aruquipa-2016"
           ],
           "checked": true
         }
@@ -6165,6 +6279,14 @@
           "text": "Grown in the highlands of Totora, Cochabamba, Bolivia (source, p. 14).",
           "refs": [
             "villarroel-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown with isaño in the community of Huatacana, Mocomoco, La Paz, Bolivia, at about 3,470 m (source, p. 147).",
+          "refs": [
+            "aruquipa-2016"
           ],
           "checked": true
         }
@@ -19177,6 +19299,14 @@
           "text": "Grown on 93.8 ha in Bolivia in 2012–2013, according to the agricultural census (p. 50).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The variety Viroflay was grown with a liquid organic fertiliser in a greenhouse at Cota Cota, La Paz, Bolivia, at 3,293 m (source, p. 80).",
+          "refs": [
+            "carrasco-nina-2018"
           ],
           "checked": true
         }
