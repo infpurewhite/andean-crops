@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.72.0",
+    "version": "0.73.0",
     "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -3870,6 +3870,97 @@
       "pages": "1464–1473",
       "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/25",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "palombo-2024",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Palombo",
+          "given": "N.E."
+        },
+        {
+          "family": "Weiss-Schneeweiss",
+          "given": "H."
+        },
+        {
+          "family": "Carrizo García",
+          "given": "C."
+        }
+      ],
+      "year": 2024,
+      "title": "Evolutionary relationships, hybridization and diversification under domestication of the locoto chile (Capsicum pubescens) and its wild relatives",
+      "container": "Frontiers in Plant Science",
+      "volume": "15",
+      "pages": "1353991",
+      "doi": "10.3389/fpls.2024.1353991",
+      "record_check": "crossref"
+    },
+    {
+      "id": "van-zonneveld-2015",
+      "type": "article",
+      "authors": [
+        {
+          "family": "van Zonneveld",
+          "given": "M."
+        },
+        {
+          "family": "Ramirez",
+          "given": "M."
+        },
+        {
+          "family": "Williams",
+          "given": "D.E."
+        },
+        {
+          "family": "Petz",
+          "given": "M."
+        },
+        {
+          "family": "Meckelmann",
+          "given": "S."
+        },
+        {
+          "family": "Avila",
+          "given": "T."
+        },
+        {
+          "family": "Bejarano",
+          "given": "C."
+        },
+        {
+          "family": "Ríos",
+          "given": "L."
+        },
+        {
+          "family": "Peña",
+          "given": "K."
+        },
+        {
+          "family": "Jäger",
+          "given": "M."
+        },
+        {
+          "family": "Libreros",
+          "given": "D."
+        },
+        {
+          "family": "Amaya",
+          "given": "K."
+        },
+        {
+          "family": "Scheldeman",
+          "given": "X."
+        }
+      ],
+      "year": 2015,
+      "title": "Screening genetic resources of Capsicum peppers in their primary center of diversity in Bolivia and Peru",
+      "container": "PLoS ONE",
+      "volume": "10",
+      "issue": "9",
+      "pages": "e0134663",
+      "doi": "10.1371/journal.pone.0134663",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -16027,6 +16118,14 @@
             "cocarico-2026"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Bolivia is a primary centre of diversity of the cultivated form of this species (Capsicum baccatum var. pendulum), and a national collection conserves much of it.",
+          "refs": [
+            "van-zonneveld-2015"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -16142,6 +16241,14 @@
           "text": "Grown on 1,514.3 ha in Bolivia in 2012–2013, according to the agricultural census (p. 49).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "A genetic study places the likely origin of the crop in the highlands of central-western Bolivia; its authors call for wider sampling to test this.",
+          "refs": [
+            "palombo-2024"
           ],
           "checked": true
         }
@@ -18931,6 +19038,14 @@
             "churqui-2014"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Listed among the cultivated species observed in Hampaturi, a rural area next to the city of La Paz, Bolivia (source, p. 208).",
+          "refs": [
+            "becerra-cardona-2021"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -20051,6 +20166,14 @@
           "text": "Recorded among the medicinal plants used in San Pablo de Huacareta, in the valleys of Chuquisaca, Bolivia.",
           "refs": [
             "quiroga-2012"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Among the cultivated species observed in Hampaturi, a rural area next to the city of La Paz, Bolivia (source, p. 208).",
+          "refs": [
+            "becerra-cardona-2021"
           ],
           "checked": true
         }

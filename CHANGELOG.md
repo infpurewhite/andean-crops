@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.73.0] – 2026-12-27
+
+### Added
+
+- Locoto and ají amarillo: articles on the origin and diversity of these peppers in Bolivia.
+- Cabbage and parsley: grown in Hampaturi, next to the city of La Paz. See the [curation record](docs/data-audit.md#peppers-cabbage-and-parsley).
+
 ## [0.72.0] – 2026-12-27
 
 ### Added

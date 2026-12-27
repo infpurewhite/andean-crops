@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, seventy-four curation records and one scope decision:
+This document records two audits, seventy-five curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -79,8 +79,9 @@ This document records two audits, seventy-four curation records and one scope de
 75. [Coroico crops and pea](#coroico-crops-and-pea) (27 December 2026), added in version 0.70.0.
 76. [Altiplano potatoes and vegetables](#altiplano-potatoes-and-vegetables) (27 December 2026), added in version 0.71.0.
 77. [Alto Beni fruits, grape and broccoli](#alto-beni-fruits-grape-and-broccoli) (27 December 2026), added in version 0.72.0.
+78. [Peppers, cabbage and parsley](#peppers-cabbage-and-parsley) (27 December 2026), added in version 0.73.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventy-seven.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventy-eight.
 
 ## Audit of the version 0.1 dataset
 
@@ -1923,6 +1924,24 @@ Some crops cite an article, but not one that places them in Bolivia on the map. 
 4. **Papaya coordinates.** The article prints 5°20′ S, which is not in Bolivia. The trial is mapped in Alto Beni, the region it names.
 5. **Not used.** Espejo Quispe (2023), *RIIARn* 10(3), 29–38, opened again by mistake: it is about aloe and had been rejected before.
 
+## Peppers, cabbage and parsley
+
+**Scope:** peer-reviewed sources for four crops, added in version 0.73.0. No nutrient value changes. Three new articles were opened in full text and two are cited; one article already cited was opened again.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Palombo et al. (2024), *Frontiers in Plant Science* 15, 1353991 | Locoto | Origin of *Capsicum pubescens* inferred in the highlands of central-western Bolivia |
+| van Zonneveld et al. (2015), *PLoS ONE* 10(9), e0134663 | Ají amarillo | Bolivia as a primary centre of diversity of *C. baccatum* var. *pendulum*; the national collection |
+| Becerra Cardona (2021), *Temas Sociales* 49, opened again | Cabbage, parsley | Table 1, cultivated species observed at Hampaturi (p. 208) |
+
+### Decisions
+
+1. **Locoto origin.** The article calls its result a hypothesis that needs more samples. The note says so.
+2. **Ají amarillo.** The article is about the species and its varieties in Bolivia, not about the commercial type sold as ají amarillo. The note names the variety *pendulum*. No nutrient or pungency value from the article is used.
+3. **Hampaturi.** The table rests on the observations of a sociologist and cites no specimens (see the earlier record for thyme). Both plants are common and easy to recognise.
+4. **Map.** The two pepper articles add no place where the crop is grown.
+5. **Not used.** Castaño et al. (2025), *Frontiers in Sustainable Food Systems* 9, 1571012: it is about a collection in Colombia.
+
 ## Curation backlog
 
 In priority order:
@@ -1960,7 +1979,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.72.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.73.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.
