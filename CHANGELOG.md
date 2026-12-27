@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.87.0] – 2026-12-27
+
+### Added
+
+- Rosemary, artichoke, celery, parsley and ginger: further evidence from two peer-reviewed articles on plants used in La Paz, El Alto and Cochabamba. See the [curation record](docs/data-audit.md#rosemary-artichoke-celery-parsley-and-ginger).
+
 ## [0.86.0] – 2026-12-27
 
 ### Added

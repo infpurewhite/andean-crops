@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.86.0",
+    "version": "0.87.0",
     "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -4676,6 +4676,50 @@
       "issue": "3",
       "pages": "83–93",
       "doi": "10.53287/qvci5769kx36v",
+      "record_check": "crossref"
+    },
+    {
+      "id": "justo-chipana-2015",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Justo-Chipana",
+          "given": "M."
+        },
+        {
+          "family": "Moraes R.",
+          "given": "M."
+        }
+      ],
+      "year": 2015,
+      "title": "Plantas medicinales comercializadas por las chifleras de La Paz y El Alto (Bolivia)",
+      "container": "Ecología en Bolivia",
+      "volume": "50",
+      "issue": "2",
+      "pages": "66–90",
+      "record_check": "indexed-record",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1605-25282015000200002"
+    },
+    {
+      "id": "orellana-aguilar-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Orellana Aguilar",
+          "given": "M.L."
+        },
+        {
+          "family": "Mamani Rosas",
+          "given": "A.M."
+        }
+      ],
+      "year": 2021,
+      "title": "Remedios ancestrales como alternativa de tratamiento para infecciones respiratorias en tiempos de pandemia",
+      "container": "Revista Científica de Salud UNITEPC",
+      "volume": "8",
+      "issue": "2",
+      "pages": "53–60",
+      "doi": "10.36716/unitepc.v8i2.89",
       "record_check": "crossref"
     }
   ],
@@ -20629,6 +20673,14 @@
             "ine-2015-censo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Sold as a medicinal plant by market traders in La Paz and El Alto, Bolivia; the leaf and stem are used, not the edible head (source, p. 84).",
+          "refs": [
+            "justo-chipana-2015"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -21242,6 +21294,14 @@
             "becerra-cardona-2021"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The leaf is sold as a medicinal plant by market traders in El Alto, Bolivia (source, p. 83).",
+          "refs": [
+            "justo-chipana-2015"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -21362,6 +21422,14 @@
           "text": "Among the cultivated species observed in Hampaturi, a rural area next to the city of La Paz, Bolivia (source, p. 208).",
           "refs": [
             "becerra-cardona-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The leaf and stem are sold as a medicinal plant by market traders in El Alto, Bolivia (source, p. 83).",
+          "refs": [
+            "justo-chipana-2015"
           ],
           "checked": true
         }
@@ -21982,6 +22050,14 @@
           "text": "Recorded as a cultivated plant in the Apa-Apa mountains of Sud Yungas, La Paz (source, p. 132).",
           "refs": [
             "beck-2024"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Sold as a medicinal plant by market traders in La Paz and El Alto, Bolivia; it had one of the highest use values in the study (source, p. 88).",
+          "refs": [
+            "justo-chipana-2015"
           ],
           "checked": true
         }
@@ -22609,6 +22685,14 @@
           "text": "One of the medicinal plants found most often in the home gardens of two Tsimane’ villages on the Maniqui River, Beni, Bolivia, in 2012.",
           "refs": [
             "diaz-reviriego-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Among the natural products most often used as home remedies during the COVID-19 pandemic in a survey of 1,520 people in the metropolitan area of Cochabamba, Bolivia; the source does not test whether it works (p. 53).",
+          "refs": [
+            "orellana-aguilar-2021"
           ],
           "checked": true
         }
