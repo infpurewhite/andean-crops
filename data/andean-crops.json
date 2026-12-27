@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.74.0",
+    "version": "0.75.0",
     "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -4087,6 +4087,66 @@
       "pages": "78–90",
       "url": "https://www.scielo.org.bo/pdf/reb/v56n2/v56n2-a03.pdf",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "campos-2016",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Campos",
+          "given": "H."
+        },
+        {
+          "family": "Lazarte",
+          "given": "L."
+        },
+        {
+          "family": "Ramírez",
+          "given": "K."
+        },
+        {
+          "family": "Meneses",
+          "given": "R."
+        },
+        {
+          "family": "Espinoza",
+          "given": "J."
+        },
+        {
+          "family": "Achá",
+          "given": "N."
+        }
+      ],
+      "year": 2016,
+      "title": "Recuperación y valorización de cactáceas, para uso forrajero, como una forma de adaptación al cambio climático para apoyar la producción animal en zonas áridas y semiáridas de Bolivia",
+      "container": "Revista Ciencia, Tecnología e Innovación",
+      "volume": "13",
+      "issue": "14",
+      "pages": "815–826",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2225-87872016000200006",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "quelali-2025",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Quelali Mamani",
+          "given": "L."
+        },
+        {
+          "family": "Morales Magne",
+          "given": "H.N."
+        }
+      ],
+      "year": 2025,
+      "title": "Conocimiento técnico y percepción del riesgo de los productores de Alto Beni frente a la leprosis de los cítricos: un diagnóstico participativo",
+      "container": "Apthapi",
+      "volume": "11",
+      "issue": "2",
+      "pages": "2871–2883",
+      "doi": "10.53287/swks7378cx54d",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -9794,6 +9854,14 @@
             "churqui-2014"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Produced in the temperate valleys of Santa Cruz, Bolivia, with peach, plum and strawberry.",
+          "refs": [
+            "ledezma-2013"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -12610,6 +12678,14 @@
             "churqui-2014"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Sixty-seven spineless prickly pear accessions were collected in five departments of Bolivia and planted at Pasorapa and Tiquipaya, Cochabamba, as fodder for dry areas; the source names them only as Opuntia spp.",
+          "refs": [
+            "campos-2016"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -13307,7 +13383,7 @@
         },
         {
           "kind": "context",
-          "text": "Sweet orange, Valencia and Washington Navel trees are kept at the Sapecho experimental station, Alto Beni, Bolivia (abstract).",
+          "text": "Sweet orange, Valencia and Washington Navel trees are kept at the Sapecho experimental station, Alto Beni, Bolivia.",
           "refs": [
             "ticona-zanga-2025"
           ],
@@ -13441,6 +13517,14 @@
           "text": "The fruit is eaten as a remedy in San Pablo de Huacareta, in the valleys of Chuquisaca, Bolivia.",
           "refs": [
             "quiroga-2012"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown together with orange by some of the 157 citrus growers surveyed in the Alto Beni region, La Paz, Bolivia (source, pp. 2871 and 2875).",
+          "refs": [
+            "quelali-2025"
           ],
           "checked": true
         }
@@ -13692,6 +13776,14 @@
           "text": "Grown in two of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 192), under the name pomelo.",
           "refs": [
             "churqui-2014"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Listed as toronja among the main crops of the farm plots sampled in a fruit-fly study in Coroico, in the Yungas of La Paz, Bolivia (source, p. 2).",
+          "refs": [
+            "gonzales-2011"
           ],
           "checked": true
         }

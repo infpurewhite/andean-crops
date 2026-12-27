@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, seventy-six curation records and one scope decision:
+This document records two audits, seventy-seven curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -81,8 +81,9 @@ This document records two audits, seventy-six curation records and one scope dec
 77. [Alto Beni fruits, grape and broccoli](#alto-beni-fruits-grape-and-broccoli) (27 December 2026), added in version 0.72.0.
 78. [Peppers, cabbage and parsley](#peppers-cabbage-and-parsley) (27 December 2026), added in version 0.73.0.
 79. [Andean roots, Brazil nut and wild cacao](#andean-roots-brazil-nut-and-wild-cacao) (27 December 2026), added in version 0.74.0.
+80. [Prickly pear, lemon, cherimoya and grapefruit](#prickly-pear-lemon-cherimoya-and-grapefruit) (27 December 2026), added in version 0.75.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventy-nine.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all eighty.
 
 ## Audit of the version 0.1 dataset
 
@@ -1960,6 +1961,26 @@ Some crops cite an article, but not one that places them in Bolivia on the map. 
 3. **Test updated.** Cacao is now also mapped in Pando, as a wild tree, so the expected list of its places in the location test gained that department.
 4. **Not used.** Santacruz (2005), *Revista Boliviana de Química* 22(1), 27–33: starch of arracacha, achira and oca. Only the English abstract says that the plants were cultivated in the Bolivian Andean region; the text read says only Andean region and gives no place of collection. Romero (2017), *Revista Ciencia, Tecnología e Innovación* 14(15), 869–876: ají accessions at Yotala, named only as *Capsicum* spp.
 
+## Prickly pear, lemon, cherimoya and grapefruit
+
+**Scope:** peer-reviewed sources for four crops, added in version 0.75.0. No nutrient value changes. All texts below were read in full.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Campos et al. (2016), *Revista Ciencia, Tecnología e Innovación* 13(14), 815–826 | Prickly pear | Accessions from five departments, planted at Pasorapa and Tiquipaya |
+| Quelali Mamani and Morales Magne (2025), *Apthapi* 11(2), 2871–2883 | Lemon | Grown with orange in the Alto Beni region (Table 12, p. 2875) |
+| Ledezma et al. (2013), already cited | Cherimoya | Produced in the temperate valleys of Santa Cruz (introduction) |
+| Gonzáles et al. (2011), already cited | Grapefruit | *Toronja* among the main crops of the plots in Coroico (p. 2) |
+
+### Decisions
+
+1. **Prickly pear.** The article gives *Opuntia ficus-indica* only in its introduction and calls the accessions *Opuntia* spp. The use is fodder, not fruit. The note says both. Pasorapa is not in the GeoNames lists available here, so its position is approximate, set by the curator.
+2. **Common names.** Lemon, cherimoya and grapefruit are named only in Spanish in these articles. *Lima* was not used for Persian lime, because the name covers other species.
+3. **Lúcuma not used.** Ledezma et al. list *P. lucuma* among fruits sampled in lowland Porongo and La Guardia, with no specimen. It may be another *Pouteria*.
+4. **Read again.** Ticona Quispe and Zanga Pérez (2025), cited for orange from its abstract, was read in full. The statement holds, and the note no longer says "abstract". Its rootstock is rough lemon (*Citrus jambhiri*), not lemon.
+5. **Not used.** Stadler-Kaulich (2008) remains excluded, as decided before. The tarwi article opened (Chipana Mendoza et al., 2014) is already cited.
+6. **Searches without result.** Naranjilla, giant granadilla and pepino dulce: no Bolivian article found.
+
 ## Curation backlog
 
 In priority order:
@@ -1997,7 +2018,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.74.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.75.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

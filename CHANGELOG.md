@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.75.0] – 2026-12-27
+
+### Added
+
+- Prickly pear, lemon, cherimoya and grapefruit: articles that show them grown in Bolivia. See the [curation record](docs/data-audit.md#prickly-pear-lemon-cherimoya-and-grapefruit).
+
 ## [0.74.0] – 2026-12-27
 
 ### Added
