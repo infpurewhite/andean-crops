@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.80.0] – 2026-12-27
+
+### Added
+
+- Chuño, tumbo, watermelon, huito and loche squash: further articles on these crops in Bolivia. Sipe Sipe joins the map. See the [curation record](docs/data-audit.md#chuño-tumbo-watermelon-huito-and-loche-squash).
+
 ## [0.79.0] – 2026-12-27
 
 ### Added

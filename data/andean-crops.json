@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.79.0",
+    "version": "0.80.0",
     "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -4437,6 +4437,71 @@
       "pages": "2477–2487",
       "doi": "10.53287/txbn5623vk83k",
       "record_check": "crossref"
+    },
+    {
+      "id": "valdivieso-2025",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Valdivieso",
+          "given": "F."
+        },
+        {
+          "family": "Bravo",
+          "given": "J.A."
+        },
+        {
+          "family": "Mollinedo",
+          "given": "P."
+        }
+      ],
+      "year": 2025,
+      "title": "Chuño prepared experimentally from three varieties of Bolivian potatoes (Solanum spp.): starch extraction, amylose quantification, and microscopy imaging",
+      "container": "Revista Boliviana de Química",
+      "volume": "42",
+      "issue": "1",
+      "pages": "16–25",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S0250-54602025000100016",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "agreda-2009",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Agreda Vargas",
+          "given": "A."
+        },
+        {
+          "family": "Cuajera Nahui",
+          "given": "D."
+        }
+      ],
+      "year": 2009,
+      "title": "Manejo de frutales (Passiflora mollisima y Prunus persica) en asociación con cultivos agrícolas y plantas arbóreas nativas en las comunidades de Totorani, Capellani y Chacapaya, cantón Sipe Sipe, provincia Quillacollo, Cochabamba",
+      "container": "Acta Nova",
+      "volume": "4",
+      "issue": "2-3",
+      "pages": "201–216",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892009000100002",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "toledo-1996",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Toledo Gutiérrez",
+          "given": "M."
+        }
+      ],
+      "year": 1996,
+      "title": "Etnobotánica de los chiquitanos de la región de Lomerío, en Santa Cruz, Bolivia",
+      "container": "Ecología en Bolivia",
+      "volume": "27",
+      "pages": "31–42",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1605-25281996000200031",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -6971,6 +7036,14 @@
           "text": "Black chuño served with cheese is a traditional dish of Aymara communities in the Bolivian highlands.",
           "refs": [
             "cocarico-2026"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In Bolivia, chuño was traditionally made from bitter potatoes such as Luki; it is now also made from other varieties that cannot be sold as fresh potatoes (source, p. 17).",
+          "refs": [
+            "valdivieso-2025"
           ],
           "checked": true
         }
@@ -10938,6 +11011,14 @@
             "becerra-cardona-2021"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Planted among native molle trees by farmers in three communities of Sipe Sipe, Cochabamba, Bolivia, where it yielded 10 to 15 kg of fruit per plant in 2008 and 2009 (source, p. 213).",
+          "refs": [
+            "agreda-2009"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -12189,6 +12270,14 @@
           "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit.",
           "refs": [
             "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Eaten by the Chiquitano people of Lomerío, Santa Cruz, Bolivia, who call it bi (source, p. 36).",
+          "refs": [
+            "toledo-1996"
           ],
           "checked": true
         }
@@ -16196,6 +16285,14 @@
             "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Used as food and as medicine by the Chiquitano people of Lomerío, Santa Cruz, Bolivia (source, p. 35).",
+          "refs": [
+            "toledo-1996"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -17674,6 +17771,14 @@
           "text": "The Chácobo of Beni, in the Bolivian lowlands, eat the fruit of this species; the source does not say that it is the loche type.",
           "refs": [
             "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The species, called joco, is eaten by the Chiquitano people of Lomerío, Santa Cruz, Bolivia (source, p. 36).",
+          "refs": [
+            "toledo-1996"
           ],
           "checked": true
         }

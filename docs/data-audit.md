@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, eighty-one curation records and one scope decision:
+This document records two audits, eighty-two curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -86,8 +86,9 @@ This document records two audits, eighty-one curation records and one scope deci
 82. [Ginger, tembé, orange, chia and linseed](#ginger-tembé-orange-chia-and-linseed) (27 December 2026), added in version 0.77.0.
 83. [Pineapple, soursop, coconut and cassava](#pineapple-soursop-coconut-and-cassava) (27 December 2026), added in version 0.78.0.
 84. [Lúcuma, bell pepper, strawberry, basil and mint](#lúcuma-bell-pepper-strawberry-basil-and-mint) (27 December 2026), added in version 0.79.0.
+85. [Chuño, tumbo, watermelon, huito and loche squash](#chuño-tumbo-watermelon-huito-and-loche-squash) (27 December 2026), added in version 0.80.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all eighty-four.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all eighty-five.
 
 ## Audit of the version 0.1 dataset
 
@@ -2058,6 +2059,27 @@ Some crops cite an article, but not one that places them in Bolivia on the map. 
 6. **Not used.** From the abstract only: chuño biscuits (doi:10.53287/fhcw4226lh68n), made from potato starch, and nursery palms at Sapecho (doi:10.53287/oueo7678ve55p), which are ornamental species. Highland ethnobotany (doi:10.1155/2012/959285 and doi:10.1186/1746-4269-9-83): the texts were searched and name none of the crops looked for.
 7. **Lead for a new crop, not read.** Yellow pitahaya, named *Hylocereus megalanthus* (*Apthapi*, article 284), at Sapecho; a composition record has not been looked for. A study of copoazú at Sapecho also exists (article 230), but that crop still has no composition record.
 
+## Chuño, tumbo, watermelon, huito and loche squash
+
+**Scope:** peer-reviewed sources for five crops, added in version 0.80.0. No nutrient value changes. The three articles were opened in full text and the cited passages read.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Valdivieso et al. (2025), *Revista Boliviana de Química* 42(1), 16–25 | Chuño | Potatoes used, then and now (p. 17) |
+| Agreda Vargas and Cuajera Nahui (2009), *Acta Nova* 4(2-3), 201–216 | Tumbo | Planted by farmers at Sipe Sipe; yield (p. 213) |
+| Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, 31–42 | Watermelon, huito, loche squash | Table 1 of useful plants of Lomerío (pp. 34–39): column 2 is food, column 1 medicine |
+
+### Decisions
+
+1. **Use, not cultivation.** Table 1 mixes wild and cultivated plants without saying which is which, so the three crops are mapped at Lomerío as `use`.
+2. **Loche squash.** The dataset entry is the Peruvian landrace *loche* of *Cucurbita moschata*. The article shows the species, under the name *joco*, and the note says so.
+3. **Names.** The article writes *Citrullus vulgaris*, a synonym of *C. lanatus*, and *Passiflora mollissima* is the older name of tumbo.
+4. **Map.** Sipe Sipe is placed from the coordinates printed for its three communities (17°27′ S, 66°26′ W).
+5. **Rejected.** Two articles in Bolivian journals describe work elsewhere: garlic (S2072-92942012000100003) in Lara, Venezuela, and achira starch (S0250-54602013000100012) from Patate, Ecuador.
+6. **Pitahaya not added.** The study at Sapecho (*Apthapi*, article 284) was opened and concerns *Hylocereus megalanthus*. USDA SR Legacy has no pitahaya. The Peruvian tables were not consulted in this run.
+7. **Leads from the same table.** It also lists as food *Canna indica* (*orí*), soursop, pineapple, avocado, papaya, mango, pigeon pea and several vegetables; garlic is listed as medicine only.
+8. **How they were found.** Titles were listed from 298 issues of seven journals in SciELO Bolivia.
+
 ## Curation backlog
 
 In priority order:
@@ -2095,7 +2117,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.79.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.80.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.
