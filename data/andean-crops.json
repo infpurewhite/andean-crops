@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.87.0",
+    "version": "0.88.0",
     "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -5547,6 +5547,14 @@
             "choque-colque-2026"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Aymara communities in La Paz, Bolivia, use its flour to make api, a hot, thick drink taken at breakfast or as a snack (supplementary table 3).",
+          "refs": [
+            "cocarico-2026"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -5678,6 +5686,14 @@
           "text": "Grown as cattle fodder on the Bolivian Altiplano; the variety IBTA-80 was tested with liquid manure and sprinkler irrigation at Choquenaira, near Viacha, La Paz (source, p. 39).",
           "refs": [
             "ticona-guanto-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Aymara communities in La Paz, Bolivia, toast and mill it into aku or pitu, a flour eaten on its own or used to thicken soups (supplementary tables 2 and 3).",
+          "refs": [
+            "cocarico-2026"
           ],
           "checked": true
         }
@@ -8646,6 +8662,14 @@
             "chambi-2012"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Aymara communities in La Paz, Bolivia, eat it toasted, boiled as jawas mut’i, or baked in its pods in an earth oven (supplementary table 2).",
+          "refs": [
+            "cocarico-2026"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -8779,6 +8803,14 @@
           "text": "Fourteen improved lines were compared with the local variety at three sites around Challapata, Oruro, Bolivia, at 3,750–3,860 m (source, p. 12).",
           "refs": [
             "maiza-2015"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Aymara communities in La Paz, Bolivia, eat it toasted, boiled as alwirj mut’i, or baked in its pods in an earth oven (supplementary table 2).",
+          "refs": [
+            "cocarico-2026"
           ],
           "checked": true
         }
@@ -22310,6 +22342,14 @@
           "text": "Grown on 34.3 ha in Bolivia in 2012–2013, according to the agricultural census (p. 47).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "One of the condiments of Aymara communities in La Paz, Bolivia, with 47 of the food-use records of the study; it is added to wayk’a, a chilli sauce.",
+          "refs": [
+            "cocarico-2026"
           ],
           "checked": true
         }

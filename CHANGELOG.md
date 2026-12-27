@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.88.0] – 2026-12-27
+
+### Added
+
+- Cumin, barley, broad bean, pea and purple corn: food uses in Aymara communities of La Paz, from a peer-reviewed article already cited and its supplement. See the [curation record](docs/data-audit.md#cumin-barley-broad-bean-pea-and-purple-corn).
+
 ## [0.87.0] – 2026-12-27
 
 ### Added
