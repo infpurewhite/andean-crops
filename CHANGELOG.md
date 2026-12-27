@@ -2,6 +2,281 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.84.0] – 2026-12-27
+
+### Added
+
+- Asaí, majo, broad bean, guava and huito: further evidence from three peer-reviewed articles, two of them new. Poopó joins the map. See the [curation record](docs/data-audit.md#asaí-majo-broad-bean-guava-and-huito).
+
+## [0.83.0] – 2026-12-27
+
+### Added
+
+- Annatto (achiote), avocado, pacay, lemon and apricot: further evidence from three peer-reviewed articles. Caranavi, Muchanes and Tarata join the map. See the [curation record](docs/data-audit.md#achiote-avocado-pacay-lemon-and-apricot).
+
+## [0.82.0] – 2026-12-27
+
+### Added
+
+- Andean elderberry, cherimoya, huito, watermelon and mandarin: further evidence from peer-reviewed articles. Independencia joins the map. See the [curation record](docs/data-audit.md#elderberry-cherimoya-huito-watermelon-and-mandarin).
+
+## [0.81.0] – 2026-12-27
+
+### Added
+
+- Achojcha, loche squash, passion fruit, Andean elderberry and achira: evidence from the Vallegrande plant-use study, already cited for other crops. See the [curation record](docs/data-audit.md#five-crops-from-the-vallegrande-study).
+
+## [0.80.0] – 2026-12-27
+
+### Added
+
+- Chuño, tumbo, watermelon, huito and loche squash: further articles on these crops in Bolivia. Sipe Sipe joins the map. See the [curation record](docs/data-audit.md#chuño-tumbo-watermelon-huito-and-loche-squash).
+
+## [0.79.0] – 2026-12-27
+
+### Added
+
+- Lúcuma, bell pepper, strawberry, basil and mint: articles that show them grown in La Paz. See the [curation record](docs/data-audit.md#lúcuma-bell-pepper-strawberry-basil-and-mint).
+
+## [0.78.0] – 2026-12-27
+
+### Added
+
+- Pineapple, soursop, coconut and cassava: articles that show them grown in the Yungas and Alto Beni. See the [curation record](docs/data-audit.md#pineapple-soursop-coconut-and-cassava).
+
+## [0.77.0] – 2026-12-27
+
+### Added
+
+- Ginger, tembé, orange, chia and linseed: further articles on these crops in Bolivia. See the [curation record](docs/data-audit.md#ginger-tembé-orange-chia-and-linseed).
+
+## [0.76.0] – 2026-12-27
+
+### Added
+
+- Isaño, oca, papalisa, barley and spinach: articles that show them grown in Bolivia. See the [curation record](docs/data-audit.md#isaño-oca-papalisa-barley-and-spinach).
+
+## [0.75.0] – 2026-12-27
+
+### Added
+
+- Prickly pear, lemon, cherimoya and grapefruit: articles that show them grown in Bolivia. See the [curation record](docs/data-audit.md#prickly-pear-lemon-cherimoya-and-grapefruit).
+
+## [0.74.0] – 2026-12-27
+
+### Added
+
+- Isaño, arracacha and yacón: a comparison of samples from farmers' fields in Bolivia and Peru.
+- Brazil nut and cacao: articles on the Bolivian Amazon. See the [curation record](docs/data-audit.md#andean-roots-brazil-nut-and-wild-cacao).
+
+## [0.73.0] – 2026-12-27
+
+### Added
+
+- Locoto and ají amarillo: articles on the origin and diversity of these peppers in Bolivia.
+- Cabbage and parsley: grown in Hampaturi, next to the city of La Paz. See the [curation record](docs/data-audit.md#peppers-cabbage-and-parsley).
+
+## [0.72.0] – 2026-12-27
+
+### Added
+
+- Banana, plantain and papaya: articles on growers and trials in Alto Beni.
+- Grape: an article on the vineyards of the Central Valley of Tarija.
+- Broccoli: a trial at Patacamaya. See the [curation record](docs/data-audit.md#alto-beni-fruits-grape-and-broccoli).
+
+## [0.71.0] – 2026-12-27
+
+### Added
+
+- Potato, beetroot, radish, turnip and chard: articles on trials in the Bolivian Altiplano. See the [curation record](docs/data-audit.md#altiplano-potatoes-and-vegetables).
+
+## [0.70.0] – 2026-12-27
+
+### Added
+
+- Avocado, guava, walusa and coffee: an article that describes the crops of Coroico, in the Yungas of La Paz.
+- Pea: a trial of fourteen lines around Challapata, Oruro. See the [curation record](docs/data-audit.md#coroico-crops-and-pea).
+
+## [0.69.0] – 2026-12-27
+
+### Added
+
+- Cassava, sweet potato, peanut and taro: an article on the ancestral crops of the Tacana people, north of La Paz.
+- Tomato: a trial of six varieties in El Alto. See the [curation record](docs/data-audit.md#tacana-crops-and-tomato).
+
+## [0.68.0] – 2026-12-27
+
+### Added
+
+- Achachairú: the first journal article that shows it grown in Bolivia, from fruit growers in Porongo and La Guardia, Santa Cruz. The same article covers mango, loquat and mandarin.
+- Ñuña: a genetic study that used a popping bean from Bolivia. See the [curation record](docs/data-audit.md#achachairu-nuna-and-three-fruits).
+
+## [0.67.0] – 2026-12-26
+
+### Added
+
+- Cape gooseberry: its first journal article, a plant list of the dry valleys of Bolivia, and its first place on the map. Five crops now cite no article, and 130 crops are mapped.
+- Onion, oats, carrot and lettuce: Bolivian field and greenhouse studies. See the [curation record](docs/data-audit.md#cape-gooseberry-and-four-field-crops).
+
+## [0.66.0] – 2026-12-26
+
+### Added
+
+- Sesame: its first journal article, a 2025 study of Bolivian oilseeds. Six crops now cite none.
+- Rice and wheat: articles from San Buenaventura and Charazani, La Paz, both now on the map. See the [curation record](docs/data-audit.md#sesame-rice-and-wheat).
+
+## [0.65.0] – 2026-12-26
+
+### Added
+
+- Apple and peach: a flowering study of trees at La Tamborada, Cochabamba, which is now on the map. Peach previously had an article only for medicinal use.
+- Asaí and majo: harvest of the fruit for pulp in Pando.
+- Fig and pacay: reported crops of an estate at Luribay, La Paz, in 1952. See the [curation record](docs/data-audit.md#valley-fruits-and-amazonian-palms).
+
+## [0.64.0] – 2026-12-26
+
+### Added
+
+- Pigeon pea (*Cajanus cajan*) and Java plum (*Syzygium cumini*), two introduced crops, with values from USDA SR Legacy, a photograph and a peer-reviewed source from Bolivia. The dataset now covers 142 crops, 129 of them on the map.
+- White mulberry, sorghum and lemongrass were checked and not added. See the [curation record](docs/data-audit.md#pigeon-pea-and-java-plum).
+
+## [0.63.0] – 2026-12-26
+
+### Added
+
+- Field trials from Bolivia for soybean (Sapecho, Alto Beni) and for cucumber, aubergine and courgette (under cover at Patacamaya).
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#field-trials-for-soybean-cucumber-aubergine-and-courgette).
+
+## [0.62.0] – 2026-12-26
+
+### Added
+
+- A first journal article for rye (Sacaca, Potosí), quince (Loma Larga, Vallegrande) and pear (valleys of Tarija). Seven crops still cite no article.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#first-articles-for-rye-quince-and-pear).
+
+## [0.61.0] – 2026-12-26
+
+### Added
+
+- Peer-reviewed Bolivian articles for maca (plantations in La Paz, Potosí, Oruro and Cochabamba) and asaí (wild palms at Riberalta, Beni), both also on the map.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#bolivian-articles-for-maca-and-asaí).
+
+## [0.60.0] – 2026-12-26
+
+### Added
+
+- Peer-reviewed Bolivian field studies for wheat (Patacamaya), tarwi (Puerto Mayor Carabuco) and kiwicha (Alcalá, Chuquisaca), and the Serranía del Iñao survey for cherimoya.
+- The article already cited for Brazil nut now also supports its place on the map.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#bolivian-field-studies-for-wheat-tarwi-kiwicha-cherimoya-and-brazil-nut).
+
+## [0.59.0] – 2026-12-26
+
+### Added
+
+- A first Bolivian source for sacha inchi (Manzaneda Delgado, 2016), which is now on the map (127 crops), and a peer-reviewed one for strawberry (Mamani-Sánchez and Murillo-García, 2020), until now shown there only from official statistics.
+- Peer-reviewed evidence from the Serranía del Iñao for quinoa, prickly pear and tomato (Churqui Fuentes et al., 2014).
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#bolivian-articles-for-sacha-inchi-strawberry-quinoa-prickly-pear-and-tomato).
+
+## [0.58.0] – 2026-12-26
+
+### Added
+
+- A peer-reviewed Bolivian source (Becerra Cardona, 2021) that lists thyme, huacatay, celery, zapallo and tumbo as cultivated near the city of La Paz, with places on the map. It names thyme by genus only.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#an-article-for-thyme-huacatay-celery-zapallo-and-tumbo).
+
+## [0.57.0] – 2026-12-26
+
+### Added
+
+- A first note and source for Andean blackberry (Espinel Ortiz et al., 2024). The article knows of no collection of this species from Bolivia, and the card now says so.
+
+### Changed
+
+- The statements that cite nine more articles were compared again, including all 37 that cite Churqui Fuentes et al. (2014). None needed a correction. No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#andean-blackberry-and-nine-articles).
+
+## [0.56.0] – 2026-12-26
+
+### Added
+
+- A peer-reviewed Bolivian source for sweet granadilla (Beck et al., 2024), with a place on the map.
+
+### Changed
+
+- The rocket note said that the crop is little known in Bolivia. The article says this of its nutritional value, and the note now does too.
+- The other statements that cite six Bolivian articles were compared again. None needed a correction. No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#sweet-granadilla-and-six-bolivian-articles).
+
+## [0.55.1] – 2026-12-26
+
+### Changed
+
+- Twenty-three more cited articles were looked up again and compared with their statements. None needed a correction. The purple corn note now gives its page.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#second-recheck-of-article-citations).
+
+## [0.55.0] – 2026-12-26
+
+### Added
+
+- A peer-reviewed Bolivian source for lima bean (Blair et al., 2012) and soursop (Benquique Claure, 2018), and one on the origin of the common bean (Avila et al., 2012).
+- The statements that cite Cocarico et al. (2026) and Moreno-Quiroga et al. (2023) were compared again with the full text. None needed a correction.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#articles-for-lima-bean-soursop-and-common-bean).
+
+## [0.54.0] – 2026-12-26
+
+### Added
+
+- A peer-reviewed source for ñuña (Pearson et al., 2012; Pietrysiak et al., 2020), linseed (Gutierrez Durán et al., 2019), lime and broccoli (Churqui Fuentes et al., 2014) and coriander (Keleman Saxena et al., 2023).
+- The statements that cite Keleman Saxena et al. (2023) were compared again with the full text. None needed a correction.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#articles-for-ñuña-lime-broccoli-linseed-and-coriander).
+
+## [0.53.0] – 2026-12-26
+
+### Added
+
+- A peer-reviewed Bolivian source for chia (Manzaneda Delgado, 2015), anise (Quiroga et al., 2012), coconut (Paniagua-Zambrana et al., 2017), and apple and apricot (Churqui Fuentes et al., 2014), with their places on the map.
+- Every statement that cites Quiroga et al. (2012) or the Chácobo study of Paniagua-Zambrana et al. (2017) was compared again with the full text. None needed a correction.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#articles-for-chia-anise-coconut-apple-and-apricot).
+
+## [0.52.0] – 2026-12-26
+
+### Added
+
+- Peer-reviewed Bolivian sources for barley (Terán Céspedes, 2022), broad bean (Condori et al., 2016) and orange (Ticona Quispe and Zanga Pérez, 2025), with two new places on the map: Pucarani and Toralapa.
+- Churqui Fuentes et al. (2014) now also supports broad bean, orange, chickpea and grapefruit.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#articles-for-barley-broad-bean-orange-chickpea-and-grapefruit).
+
+## [0.51.0] – 2026-12-26
+
+### Added
+
+- A peer-reviewed Bolivian source for papalisa (Choque Choque and Arragan Tancara, 2022), with its place at Choquenaira, La Paz.
+- The same for guava, soybean, pineapple and passion fruit (Churqui Fuentes et al., 2014), in the Serranía del Iñao.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#an-article-for-papalisa-guava-soybean-pineapple-and-passion-fruit).
+
+## [0.50.0] – 2026-12-26
+
+### Added
+
+- One article whose abstract was read for each of five crops: quinoa, kiwicha, cañihua, purple corn and mashua. Some of the older articles behind them cannot be opened.
+- New notes: squalene in kiwicha seed, fatty acids and flavonoids in Bolivian cañihua cultivars, and the main glucosinolate of mashua and its stability in cooking.
+
+### Changed
+
+- Purple corn: the note on health effects now says only what the abstract of the review says.
+- The methodology states how the oldest statements were checked.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#recheck-of-the-oldest-article-citations).
+
+## [0.49.0] – 2026-12-25
+
+### Changed
+
+- Camu-camu's vitamin C statement now cites an article whose abstract was read. No unchecked statement remains.
+- Maca's statement on clinical evidence cited a review that can no longer be opened. It now cites a systematic review read in full, and covers only sexual function, as the review does.
+
+### Added
+
+- A peer-reviewed Bolivian source for common bean, avocado and papaya (Churqui Fuentes et al., 2014), with their place in the Serranía del Iñao.
+- No crop was added and no nutrient value changed. See the [curation record](docs/data-audit.md#academic-sources-for-camu-camu-maca-and-three-valley-crops).
+
 ## [0.48.0] – 2026-12-25
 
 ### Changed
