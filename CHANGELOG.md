@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.90.0] – 2026-12-27
+
+### Added
+
+- Peach, apple, apricot, beetroot and radish: further evidence from a peer-reviewed article on family orchards in Vinto, Cochabamba, which joins the map. The note on organic cacao now names the origin of its figure. See the [curation record](docs/data-audit.md#peach-apple-apricot-beetroot-and-radish).
+
 ## [0.89.0] – 2026-12-27
 
 ### Added

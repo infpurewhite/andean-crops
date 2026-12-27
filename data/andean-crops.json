@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.89.0",
+    "version": "0.90.0",
     "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -4785,6 +4785,24 @@
       "pages": "100–115",
       "record_check": "indexed-record",
       "url": "https://www.scielo.org.bo/pdf/reb/v52n2/v52n2_a05.pdf"
+    },
+    {
+      "id": "saravia-2009",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Saravia Paton",
+          "given": "M."
+        }
+      ],
+      "year": 2009,
+      "title": "Sistema silvoagrícola en la comunidad de Iscaypata, municipio de Vinto",
+      "container": "Acta Nova",
+      "volume": "4",
+      "issue": "2–3",
+      "pages": "230–235",
+      "record_check": "indexed-record",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892009000100004"
     }
   ],
   "crops": [
@@ -8077,6 +8095,14 @@
             "gonzales-torrico-2022"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Sown with lettuce, cabbage and radish between the fruit trees of small family orchards at Iscaypata, Vinto, Cochabamba, Bolivia (source, p. 232).",
+          "refs": [
+            "saravia-2009"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -10276,7 +10302,7 @@
         },
         {
           "kind": "context",
-          "text": "One of the most common crops of Alto Beni, La Paz, Bolivia, where about 40 % of the cacao-growing families had organic certification in 2012 (source, p. 354).",
+          "text": "One of the most common crops of Alto Beni, La Paz, Bolivia, where about 40 % of the cacao-growing families had organic certification in 2012, according to the cooperative El Ceibo (source, p. 354).",
           "refs": [
             "jacobi-2014"
           ],
@@ -16185,6 +16211,14 @@
             "mendoza-garcia-2020"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Planted with peach, apricot and tumbo in small family orchards set up at Iscaypata, Vinto, Cochabamba, Bolivia, as part of a soil-protection project (source, p. 232).",
+          "refs": [
+            "saravia-2009"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -16438,6 +16472,14 @@
             "mendoza-garcia-2020"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Planted with apple, apricot and tumbo in small family orchards set up at Iscaypata, Vinto, Cochabamba, Bolivia, as part of a soil-protection project (source, p. 232).",
+          "refs": [
+            "saravia-2009"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -16567,6 +16609,14 @@
           "text": "Planted with peach, apple and grape in trial agroforestry plots on three small farms in Tarata, Cochabamba, Bolivia, in 2012–2013 (source, pp. 271–272).",
           "refs": [
             "coppens-2014"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Planted under the name damasco, with peach, apple and tumbo, in small family orchards set up at Iscaypata, Vinto, Cochabamba, Bolivia (source, p. 232).",
+          "refs": [
+            "saravia-2009"
           ],
           "checked": true
         }
@@ -19756,6 +19806,14 @@
           "text": "Radish was one of six vegetables in a field trial of the Technical University of Oruro, in the Bolivian Altiplano, in 2017–2018 (source, p. 58).",
           "refs": [
             "gonzales-torrico-2022"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Sown with lettuce, cabbage and beetroot between the fruit trees of small family orchards at Iscaypata, Vinto, Cochabamba, Bolivia (source, p. 232).",
+          "refs": [
+            "saravia-2009"
           ],
           "checked": true
         }
