@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.73.0",
+    "version": "0.74.0",
     "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -3961,6 +3961,132 @@
       "pages": "e0134663",
       "doi": "10.1371/journal.pone.0134663",
       "record_check": "crossref"
+    },
+    {
+      "id": "choquechambi-2019",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Choquechambi",
+          "given": "L.A."
+        },
+        {
+          "family": "Callisaya",
+          "given": "I.R."
+        },
+        {
+          "family": "Ramos",
+          "given": "A."
+        },
+        {
+          "family": "Bosque",
+          "given": "H."
+        },
+        {
+          "family": "Mújica",
+          "given": "A."
+        },
+        {
+          "family": "Jacobsen",
+          "given": "S.-E."
+        },
+        {
+          "family": "Sørensen",
+          "given": "M."
+        },
+        {
+          "family": "Leidi",
+          "given": "E.O."
+        }
+      ],
+      "year": 2019,
+      "title": "Assessing the nutritional value of root and tuber crops from Bolivia and Peru",
+      "container": "Foods",
+      "volume": "8",
+      "issue": "11",
+      "pages": "526",
+      "doi": "10.3390/foods8110526",
+      "record_check": "crossref"
+    },
+    {
+      "id": "soriano-2017",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Soriano",
+          "given": "M."
+        },
+        {
+          "family": "Mohren",
+          "given": "F."
+        },
+        {
+          "family": "Ascarrunz",
+          "given": "N."
+        },
+        {
+          "family": "Dressler",
+          "given": "W."
+        },
+        {
+          "family": "Peña-Claros",
+          "given": "M."
+        }
+      ],
+      "year": 2017,
+      "title": "Socio-ecological costs of Amazon nut and timber production at community household forests in the Bolivian Amazon",
+      "container": "PLoS ONE",
+      "volume": "12",
+      "issue": "2",
+      "pages": "e0170594",
+      "doi": "10.1371/journal.pone.0170594",
+      "record_check": "crossref"
+    },
+    {
+      "id": "araujo-murakami-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Araujo-Murakami",
+          "given": "A."
+        },
+        {
+          "family": "Milliken",
+          "given": "W."
+        },
+        {
+          "family": "Klitgaard",
+          "given": "B."
+        },
+        {
+          "family": "Carrion-Cuellar",
+          "given": "A.M."
+        },
+        {
+          "family": "Vargas-Lucindo",
+          "given": "S."
+        },
+        {
+          "family": "Parada-Arias",
+          "given": "R."
+        },
+        {
+          "family": "Alvez de Oliveira",
+          "given": "P.S."
+        },
+        {
+          "family": "Vasquez-Colomo",
+          "given": "G."
+        }
+      ],
+      "year": 2021,
+      "title": "Diversidad, estructura y composición florística de los bosques de tierra firme y várzea en el oeste de Pando, Bolivia",
+      "container": "Ecología en Bolivia",
+      "volume": "56",
+      "issue": "2",
+      "pages": "78–90",
+      "url": "https://www.scielo.org.bo/pdf/reb/v56n2/v56n2-a03.pdf",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -5585,6 +5711,14 @@
             "ine-2015-censo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Compared with arracacha and yacón in samples from farmers’ fields in Bolivia and Peru, it had the most protein.",
+          "refs": [
+            "choquechambi-2019"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -6096,6 +6230,14 @@
             "ine-2015-censo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In samples from farmers’ fields in Bolivia and Peru, carotenoids were found mostly in an orange-fleshed Bolivian landrace, kulli Mocomoco.",
+          "refs": [
+            "choquechambi-2019"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -6221,6 +6363,14 @@
           "text": "Among the crops sown at San Juan de la Miel, Coroico, in the Yungas of La Paz (source, p. 161).",
           "refs": [
             "huaycho-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Compared with isaño and yacón in samples from farmers’ fields in Bolivia and Peru, it had the most starch.",
+          "refs": [
+            "choquechambi-2019"
           ],
           "checked": true
         }
@@ -9140,6 +9290,14 @@
             "zuidema-boot-2002"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The largest single source of income of 24 households surveyed in six farming communities of the Bolivian Amazon in 2014–2015.",
+          "refs": [
+            "soriano-2017"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -9247,6 +9405,14 @@
           "text": "Bolivia harbours truly wild cacao populations, genetically distinct from cultivated cacao; in the populations studied, 16–20 % of pollination events were between cultivated and wild trees.",
           "refs": [
             "chumacero-de-schawe-2013"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "One of the most important tree species in the flooded forests (várzea) surveyed in western Pando, Bolivia (source, p. 78).",
+          "refs": [
+            "araujo-murakami-2021"
           ],
           "checked": true
         }

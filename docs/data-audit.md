@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, seventy-five curation records and one scope decision:
+This document records two audits, seventy-six curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -80,8 +80,9 @@ This document records two audits, seventy-five curation records and one scope de
 76. [Altiplano potatoes and vegetables](#altiplano-potatoes-and-vegetables) (27 December 2026), added in version 0.71.0.
 77. [Alto Beni fruits, grape and broccoli](#alto-beni-fruits-grape-and-broccoli) (27 December 2026), added in version 0.72.0.
 78. [Peppers, cabbage and parsley](#peppers-cabbage-and-parsley) (27 December 2026), added in version 0.73.0.
+79. [Andean roots, Brazil nut and wild cacao](#andean-roots-brazil-nut-and-wild-cacao) (27 December 2026), added in version 0.74.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventy-eight.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventy-nine.
 
 ## Audit of the version 0.1 dataset
 
@@ -1942,6 +1943,23 @@ Some crops cite an article, but not one that places them in Bolivia on the map. 
 4. **Map.** The two pepper articles add no place where the crop is grown.
 5. **Not used.** Castaño et al. (2025), *Frontiers in Sustainable Food Systems* 9, 1571012: it is about a collection in Colombia.
 
+## Andean roots, Brazil nut and wild cacao
+
+**Scope:** peer-reviewed sources for five crops, added in version 0.74.0. No nutrient value changes. Five articles were opened in full text; three are cited.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Choquechambi et al. (2019), *Foods* 8(11), 526 | Isaño, arracacha, yacón | Samples from farmers' fields in Bolivia and Peru |
+| Soriano et al. (2017), *PLoS ONE* 12(2), e0170594 | Brazil nut | Income of 24 households in six communities |
+| Araujo-Murakami et al. (2021), *Ecología en Bolivia* 56(2), 78–90 | Cacao | Among the most important species of the várzea plots in western Pando (p. 78) |
+
+### Decisions
+
+1. **Composition not used as values.** The first article reports composition on a dry-matter basis. Values still come only from the two food tables; the notes give only the comparison. Its list of collection sites is in a supplement that was not opened, so no place is mapped.
+2. **Brazil nut share.** The article gives a share of 44 % of the median net income, but its own amounts (USD 2,811 of 9,389) give 30 %. The note says only that it was the largest source.
+3. **Test updated.** Cacao is now also mapped in Pando, as a wild tree, so the expected list of its places in the location test gained that department.
+4. **Not used.** Santacruz (2005), *Revista Boliviana de Química* 22(1), 27–33: starch of arracacha, achira and oca. Only the English abstract says that the plants were cultivated in the Bolivian Andean region; the text read says only Andean region and gives no place of collection. Romero (2017), *Revista Ciencia, Tecnología e Innovación* 14(15), 869–876: ají accessions at Yotala, named only as *Capsicum* spp.
+
 ## Curation backlog
 
 In priority order:
@@ -1979,7 +1997,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.73.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.74.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

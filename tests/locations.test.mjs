@@ -74,7 +74,7 @@ describe("area statistics", () => {
 describe("crop locations logic", () => {
   it("groups one crop by location, most precise first", () => {
     const groups = groupByLocation(load(), "cacao");
-    assert.deepEqual(groups.map((g) => g.location.id).sort(), ["alto-beni", "amazonia", "beni", "la-paz", "yungas"]);
+    assert.deepEqual(groups.map((g) => g.location.id).sort(), ["alto-beni", "amazonia", "beni", "la-paz", "pando", "yungas"]);
     assert.equal(groups[0].location.kind, "place");
     assert.equal(groups.at(-1).location.kind, "department");
   });
