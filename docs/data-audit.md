@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, eighty curation records and one scope decision:
+This document records two audits, eighty-one curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -85,8 +85,9 @@ This document records two audits, eighty curation records and one scope decision
 81. [Isaño, oca, papalisa, barley and spinach](#isaño-oca-papalisa-barley-and-spinach) (27 December 2026), added in version 0.76.0.
 82. [Ginger, tembé, orange, chia and linseed](#ginger-tembé-orange-chia-and-linseed) (27 December 2026), added in version 0.77.0.
 83. [Pineapple, soursop, coconut and cassava](#pineapple-soursop-coconut-and-cassava) (27 December 2026), added in version 0.78.0.
+84. [Lúcuma, bell pepper, strawberry, basil and mint](#lúcuma-bell-pepper-strawberry-basil-and-mint) (27 December 2026), added in version 0.79.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all eighty-three.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all eighty-four.
 
 ## Audit of the version 0.1 dataset
 
@@ -2035,6 +2036,28 @@ Some crops cite an article, but not one that places them in Bolivia on the map. 
 4. **Rejected.** Tibaduiza-Castañeda et al. (2024), *RIIARn* 11(1), from p. 78: the pineapple and cassava are in Colombia. Peredo Lazarte and Pinto Rios (2020), on Yuracaré medicinal plants, was searched for the crops of this dataset without result.
 5. **Sesame checked again.** The sesame note that cites Miranda-Flores et al. (2025) gives only the origin of the seed, so the doubtful fat values of that article do not affect it.
 
+## Lúcuma, bell pepper, strawberry, basil and mint
+
+**Scope:** peer-reviewed sources for five crops, added in version 0.79.0. No nutrient value changes. The five articles, all in *Apthapi*, were opened in full text and the cited passages read.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Mamani Callisaya and Tinco Mamani (2021), 7(2), 2158–2163 | Lúcuma | Grown at Río Abajo, sold in La Paz (p. 2159) |
+| Mendoza and Ortuño Rojas (2021), 7(1), 2152–2159 | Bell pepper | Trial of three varieties at Cota Cota (p. 2153) |
+| Sucojayo Choque et al. (2021), 7(2), 2119–2133 | Strawberry | Under cover in the inter-Andean valleys (p. 2119); trial at Cota Cota (p. 2120) |
+| Mamani Clemente et al. (2021), 7(3), 2201–2207 | Basil | Hydroponic trial in El Alto (p. 2202) |
+| Ticona Quenta and Fernández Chávez (2023), 9(1), 2477–2487 | Mint | Trial in the city of La Paz (p. 2478) |
+
+### Decisions
+
+1. **Lúcuma.** This is the first source here that shows *Pouteria lucuma* cultivated in Bolivia; the earlier note covers use in Beni. For the origin of the fruit, the article relies on what a market seller told its authors.
+2. **Map.** Río Abajo and the San Antonio district are mapped to the department of La Paz. The coordinates printed in the mint article (16°51' S, 68°10'72" W) are not in the city and were not used.
+3. **Trials are not farms.** Cota Cota is a university station. The notes say "trial".
+4. **DOI.** Crossref has no record of the four articles of 2021, so the journal page is linked.
+5. **How they were found.** The titles of both UMSA agronomy journals were listed from their contents pages and from Crossref, instead of by keyword search.
+6. **Not used.** From the abstract only: chuño biscuits (doi:10.53287/fhcw4226lh68n), made from potato starch, and nursery palms at Sapecho (doi:10.53287/oueo7678ve55p), which are ornamental species. Highland ethnobotany (doi:10.1155/2012/959285 and doi:10.1186/1746-4269-9-83): the texts were searched and name none of the crops looked for.
+7. **Lead for a new crop, not read.** Yellow pitahaya, named *Hylocereus megalanthus* (*Apthapi*, article 284), at Sapecho; a composition record has not been looked for. A study of copoazú at Sapecho also exists (article 230), but that crop still has no composition record.
+
 ## Curation backlog
 
 In priority order:
@@ -2072,7 +2095,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.78.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.79.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

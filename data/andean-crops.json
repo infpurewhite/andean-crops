@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.78.0",
+    "version": "0.79.0",
     "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -4314,6 +4314,128 @@
       "issue": "2",
       "pages": "114–125",
       "doi": "10.53287/jokm8050ea90h",
+      "record_check": "crossref"
+    },
+    {
+      "id": "mamani-callisaya-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Mamani Callisaya",
+          "given": "D."
+        },
+        {
+          "family": "Tinco Mamani",
+          "given": "E."
+        }
+      ],
+      "year": 2021,
+      "title": "Efecto de métodos de escarificación de la semilla de lúcumo (Pouteria lúcuma (Ruiz & Pav.) Kuntze)",
+      "container": "Apthapi",
+      "volume": "7",
+      "issue": "2",
+      "pages": "2158–2163",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/100",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "mendoza-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Mendoza",
+          "given": "F.M."
+        },
+        {
+          "family": "Ortuño Rojas",
+          "given": "L.H."
+        }
+      ],
+      "year": 2021,
+      "title": "Evaluación del efecto de soluciones nutritivas con fertirrigación en variedades de pimiento morrón (Capsicum annuum L.)",
+      "container": "Apthapi",
+      "volume": "7",
+      "issue": "1",
+      "pages": "2152–2159",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/83",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "sucojayo-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Sucojayo Choque",
+          "given": "E."
+        },
+        {
+          "family": "Tarqui Delgado",
+          "given": "M."
+        },
+        {
+          "family": "Bosque Sanchez",
+          "given": "H.D."
+        },
+        {
+          "family": "Murillo Oporto",
+          "given": "W.A."
+        }
+      ],
+      "year": 2021,
+      "title": "Producción de plantines de frutilla (Fragaria sp.) con la aplicación de enraizadores naturales, en esquejes, bajo ambiente protegido",
+      "container": "Apthapi",
+      "volume": "7",
+      "issue": "2",
+      "pages": "2119–2133",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/96",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "mamani-clemente-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Mamani Clemente",
+          "given": "S.E."
+        },
+        {
+          "family": "Blanco Villacorta",
+          "given": "M.W."
+        },
+        {
+          "family": "Vicente Rojas",
+          "given": "J.J."
+        }
+      ],
+      "year": 2021,
+      "title": "Evaluación de tres variedades de albahaca (Ocimum basilicum l.) en tres soluciones nutritivas en Sistema Hidropónico de raíz flotante en el Municipio de El Alto",
+      "container": "Apthapi",
+      "volume": "7",
+      "issue": "3",
+      "pages": "2201–2207",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/106",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "ticona-quenta-2023",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Ticona Quenta",
+          "given": "M.E."
+        },
+        {
+          "family": "Fernández Chávez",
+          "given": "C.M."
+        }
+      ],
+      "year": 2023,
+      "title": "Comparación de diferentes frecuencias de iluminación con luz led en el cultivo de menta (Mentha piperita L.)",
+      "container": "Apthapi",
+      "volume": "9",
+      "issue": "1",
+      "pages": "2477–2487",
+      "doi": "10.53287/txbn5623vk83k",
       "record_check": "crossref"
     }
   ],
@@ -10335,6 +10457,14 @@
             "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown at Río Abajo, in the valleys near La Paz, Bolivia, and sold in the city’s Rodríguez market; no production figures exist (source, p. 2159).",
+          "refs": [
+            "mamani-callisaya-2021"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -15943,6 +16073,14 @@
             "mamani-sanchez-2020"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Strawberry is grown under cover in the inter-Andean valleys of Bolivia; a trial at Cota Cota, La Paz, raised young plants of Oso Grande and Sweet Charlie (source, pp. 2119–2120).",
+          "refs": [
+            "sucojayo-2021"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -17026,6 +17164,14 @@
           "text": "Grown on 1,083.3 ha in Bolivia in 2012–2013, according to the agricultural census (p. 50).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Three varieties, California Wonder, Yolo Wonder and Mercury, were grown in a trial at Cota Cota, La Paz, Bolivia, at 3,445 m (source, pp. 2152–2153).",
+          "refs": [
+            "mendoza-2021"
           ],
           "checked": true
         }
@@ -20947,6 +21093,14 @@
             "quiroga-2012"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Three varieties, Americana, Sucre and Superbo, were grown in a hydroponic trial at a producers’ association in El Alto, Bolivia, at 3,870 m (source, pp. 2201–2202).",
+          "refs": [
+            "mamani-clemente-2021"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -21679,6 +21833,14 @@
           "text": "Recorded among the medicinal plants used in San Pablo de Huacareta, in the valleys of Chuquisaca, Bolivia.",
           "refs": [
             "quiroga-2012"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown from cuttings under LED light in a trial in the San Antonio district of the city of La Paz, Bolivia, in 2021 (source, pp. 2478–2479).",
+          "refs": [
+            "ticona-quenta-2023"
           ],
           "checked": true
         }

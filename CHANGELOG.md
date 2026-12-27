@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.79.0] – 2026-12-27
+
+### Added
+
+- Lúcuma, bell pepper, strawberry, basil and mint: articles that show them grown in La Paz. See the [curation record](docs/data-audit.md#lúcuma-bell-pepper-strawberry-basil-and-mint).
+
 ## [0.78.0] – 2026-12-27
 
 ### Added
