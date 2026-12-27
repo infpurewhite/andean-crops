@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.70.0",
+    "version": "0.71.0",
     "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -3678,6 +3678,84 @@
       "pages": "2–12",
       "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2072-92942011000200002",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "gonzales-torrico-2022",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Gonzales-Torrico",
+          "given": "E.M."
+        },
+        {
+          "family": "Pacasa-Quisbert",
+          "given": "F."
+        },
+        {
+          "family": "Hurtado-Barrero",
+          "given": "J."
+        }
+      ],
+      "year": 2022,
+      "title": "Sistemas de producción biointensiva y tradicional sobre parámetros agronómicos de hortalizas",
+      "container": "Journal of the Selva Andina Biosphere",
+      "volume": "10",
+      "issue": "1",
+      "pages": "57–65",
+      "doi": "10.36610/j.jsab.2022.100100057",
+      "record_check": "crossref"
+    },
+    {
+      "id": "candia-2018",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Candia Pacheco",
+          "given": "L.R."
+        },
+        {
+          "family": "Quiroga Sossa",
+          "given": "M."
+        }
+      ],
+      "year": 2018,
+      "title": "Producción de acelga (Beta vulgaris) en sistema vertical a diferentes distancias en ambiente protegido",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "5",
+      "issue": "2",
+      "pages": "101–116",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2409-16182018000200012",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "choque-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Choque P.",
+          "given": "G.N."
+        },
+        {
+          "family": "Oviedo F.",
+          "given": "E."
+        },
+        {
+          "family": "Mamani R.",
+          "given": "F."
+        },
+        {
+          "family": "Aparicio P.",
+          "given": "J.J."
+        }
+      ],
+      "year": 2021,
+      "title": "Producción de semilla a partir de brotes de tres variedades de papas nativas (Saq'ampaya, Imilla Negra y Waych'a) bajo ambiente protegido tipo túnel - La Paz",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "8",
+      "issue": "2",
+      "pages": "46–53",
+      "doi": "10.53287/txas9876tc90q",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -5563,6 +5641,14 @@
             "churqui-2014"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The native varieties Saq'ampaya, Imilla Negra and Waych'a were grown for seed in two communities near Tiahuanacu and Taraco, La Paz, Bolivia (source, pp. 46, 48).",
+          "refs": [
+            "choque-2021"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -6824,6 +6910,14 @@
           "text": "Grown on 432.7 ha in Bolivia in 2012–2013, according to the agricultural census (p. 50).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Beetroot was one of six vegetables in a field trial of the Technical University of Oruro, in the Bolivian Altiplano, in 2017–2018 (source, p. 58).",
+          "refs": [
+            "gonzales-torrico-2022"
           ],
           "checked": true
         }
@@ -18043,6 +18137,14 @@
             "ine-2015-censo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Radish was one of six vegetables in a field trial of the Technical University of Oruro, in the Bolivian Altiplano, in 2017–2018 (source, p. 58).",
+          "refs": [
+            "gonzales-torrico-2022"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -18166,6 +18268,14 @@
           "text": "Grown on 195.3 ha in Bolivia in 2012–2013, according to the agricultural census (p. 50).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Turnip was one of six vegetables in a field trial of the Technical University of Oruro, in the Bolivian Altiplano, in 2017–2018 (source, p. 58).",
+          "refs": [
+            "gonzales-torrico-2022"
           ],
           "checked": true
         }
@@ -18425,6 +18535,14 @@
           "text": "Grown on 555.0 ha in Bolivia in 2012–2013, according to the agricultural census (p. 50).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The variety Fordhook Giant was grown in vertical containers in a greenhouse in El Alto, La Paz, Bolivia, at 3,850 m (source, p. 102).",
+          "refs": [
+            "candia-2018"
           ],
           "checked": true
         }

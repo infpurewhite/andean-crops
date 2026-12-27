@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.71.0] – 2026-12-27
+
+### Added
+
+- Potato, beetroot, radish, turnip and chard: articles on trials in the Bolivian Altiplano. See the [curation record](docs/data-audit.md#altiplano-potatoes-and-vegetables).
+
 ## [0.70.0] – 2026-12-27
 
 ### Added

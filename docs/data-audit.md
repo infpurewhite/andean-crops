@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, seventy-two curation records and one scope decision:
+This document records two audits, seventy-three curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -77,8 +77,9 @@ This document records two audits, seventy-two curation records and one scope dec
 73. [Achachairu, nuna and three fruits](#achachairu-nuna-and-three-fruits) (27 December 2026), added in version 0.68.0.
 74. [Tacana crops and tomato](#tacana-crops-and-tomato) (27 December 2026), added in version 0.69.0.
 75. [Coroico crops and pea](#coroico-crops-and-pea) (27 December 2026), added in version 0.70.0.
+76. [Altiplano potatoes and vegetables](#altiplano-potatoes-and-vegetables) (27 December 2026), added in version 0.71.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventy-five.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all seventy-six.
 
 ## Audit of the version 0.1 dataset
 
@@ -1882,6 +1883,25 @@ Some crops cite an article, but not one that places them in Bolivia on the map. 
 2. **Map.** Coroico is placed from the coordinates of the three communities in the article. The coordinates printed for Challapata (18°45′ S, 66°17′ W) lie well east of the town, so its position is marked as approximate.
 3. **Not used.** Antezana et al. (2023), *Acta Nova* 11(1): counts the species in agroforestry plots near Quillacollo but does not name the crops. Cortez Torrez (2019), *Apthapi* 5(3): repeats census figures for Beni, and had been rejected before.
 
+## Altiplano potatoes and vegetables
+
+**Scope:** peer-reviewed sources for five crops, added in version 0.71.0. No nutrient value changes. Five articles were opened in full text; three are cited.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Choque P. et al. (2021), *RIIARn* 8(2), 46–53 | Potato | Three native varieties at Jiwasi Chico (Tiahuanacu) and Causaya (Taraco) (pp. 46, 48) |
+| Gonzales-Torrico et al. (2022), *Journal of the Selva Andina Biosphere* 10(1), 57–65 | Beetroot, radish, turnip | Three of the six vegetables in a trial at the Condoriri centre; the others are lettuce, carrot and onion (p. 58) |
+| Candia Pacheco and Quiroga Sossa (2018), *RIIARn* 5(2), 101–116 | Chard | One variety in a greenhouse in El Alto (p. 102) |
+
+### Decisions
+
+1. **Names.** The Condoriri article names its vegetables only in common English (*turnip, radish, beet*). They are unambiguous.
+2. **Map.** The article places the Condoriri centre only in the central highlands, so these crops are placed in the Altiplano.
+3. **Potato minerals not used.** The abstract calls Imilla Negra the variety richest in zinc but gives it the lowest figure (0.533 mg/100 g, against 0.900 and 0.690). In any case, values come only from the two food tables.
+4. **Read, not yet cited.** Blanco Chura and Arragan Tancara (2020), *RIIARn* 7(2), 66–72: broccoli, variety Di Cicco, at the Patacamaya station (p. 68). It supports a note for broccoli in a later run.
+5. **Not used.** Mamani Vargas and Echenique Quezada, *RIIARn* 8(2), from p. 38: four maize varieties at Sapecho. The dataset holds only purple maize, which the trial does not include.
+6. **Searches without result.** Leek, lentil and pepino dulce: no Bolivian article found.
+
 ## Curation backlog
 
 In priority order:
@@ -1919,7 +1939,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.70.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.71.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.
