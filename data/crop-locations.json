@@ -322,6 +322,7 @@
     {"id": "tarija-central-valley", "kind": "place", "names": {"en": "Central Valley of Tarija", "es": "Valle Central de Tarija"}, "centre": [-64.66, -21.68], "position": "source"},
     {"id": "pasorapa", "kind": "place", "names": {"en": "Pasorapa (Cochabamba)", "es": "Pasorapa (Cochabamba)"}, "centre": [-64.66, -18.33], "position": "approximate"},
     {"id": "sipe-sipe", "kind": "place", "names": {"en": "Sipe Sipe (Cochabamba)", "es": "Sipe Sipe (Cochabamba)"}, "centre": [-66.43, -17.45], "position": "source"},
+    {"id": "independencia", "kind": "place", "names": {"en": "Independencia (Cochabamba)", "es": "Independencia (Cochabamba)"}, "centre": [-66.82, -17.08], "position": "gazetteer"},
     {"id": "bolivia", "kind": "country", "names": {"en": "Bolivia (department not stated)", "es": "Bolivia (sin departamento indicado)"}}
   ],
   "occurrences": [
@@ -479,6 +480,11 @@
     { "crop": "passion-fruit", "location": "masicuri", "evidence": "grown", "source": "hurtado-ulloa-2010", "page": 48 },
     { "crop": "sauco", "location": "loma-larga", "evidence": "grown", "source": "hurtado-ulloa-2010", "page": 39 },
     { "crop": "achira", "location": "loma-larga", "evidence": "grown", "source": "hurtado-ulloa-2010", "page": 39 },
+    { "crop": "sauco", "location": "independencia", "evidence": "grown", "source": "ayma-2011", "page": 232 },
+    { "crop": "cherimoya", "location": "independencia", "evidence": "grown", "source": "ayma-2011", "page": 235 },
+    { "crop": "huito", "location": "masicuri", "evidence": "grown", "source": "hurtado-ulloa-2010", "page": 50 },
+    { "crop": "watermelon", "location": "masicuri", "evidence": "grown", "source": "hurtado-ulloa-2010", "page": 40 },
+    { "crop": "mandarin", "location": "masicuri", "evidence": "grown", "source": "hurtado-ulloa-2010", "page": 51 },
     { "crop": "melon", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 50 },
     { "crop": "cauliflower", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
     { "crop": "pea", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 189 },
