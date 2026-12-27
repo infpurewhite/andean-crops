@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.69.0] – 2026-12-27
+
+### Added
+
+- Cassava, sweet potato, peanut and taro: an article on the ancestral crops of the Tacana people, north of La Paz.
+- Tomato: a trial of six varieties in El Alto. See the [curation record](docs/data-audit.md#tacana-crops-and-tomato).
+
 ## [0.68.0] – 2026-12-27
 
 ### Added

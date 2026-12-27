@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.68.0",
+    "version": "0.69.0",
     "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -3566,6 +3566,50 @@
       "pages": "136",
       "doi": "10.1186/1471-2229-12-136",
       "record_check": "crossref"
+    },
+    {
+      "id": "lino-2016",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Lino",
+          "given": "F."
+        },
+        {
+          "family": "Padilla",
+          "given": "V."
+        }
+      ],
+      "year": 2016,
+      "title": "El saber agrícola del Pueblo Tacana: Cultivos ancestrales de las comunidades San Silvestre, Macahua, Carmen del Emero y Tumupasa",
+      "container": "Apthapi",
+      "volume": "2",
+      "issue": "2",
+      "pages": "26–35",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/148",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "aguilar-paredes-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Aguilar Paredes",
+          "given": "G.M."
+        },
+        {
+          "family": "Blanco Villacorta",
+          "given": "M.W."
+        }
+      ],
+      "year": 2021,
+      "title": "Evaluación de seis variedades de tomate (Solanum lycopersicum) en cultivo hidropónico con sustrato sólido en el municipio de El Alto",
+      "container": "Apthapi",
+      "volume": "7",
+      "issue": "3",
+      "pages": "2236–2241",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/110",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -6181,6 +6225,14 @@
             "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "One of the four crops that Tacana communities in the north of La Paz, Bolivia, generally grow in their fields, with rice, maize and plantain (source, p. 28).",
+          "refs": [
+            "lino-2016"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -6305,6 +6357,14 @@
             "ine-2015-censo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "An ancestral crop of the Tacana people in the north of La Paz, Bolivia; few families still grow it, and little is eaten (source, p. 33).",
+          "refs": [
+            "lino-2016"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -6424,6 +6484,14 @@
           "text": "Grown in the Apa-Apa mountains of Sud Yungas, La Paz, where it is called papa japonesa and is common in gardens and local markets (source, pp. 101, 104).",
           "refs": [
             "beck-2024"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown under the name hualusa by Tacana communities in the north of La Paz, Bolivia (source, pp. 32–33). In the Yungas, walusa usually means another species, Xanthosoma sagittifolium.",
+          "refs": [
+            "lino-2016"
           ],
           "checked": true
         }
@@ -7186,6 +7254,14 @@
           "text": "Grown in all six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 189).",
           "refs": [
             "churqui-2014"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "An ancestral crop that Tacana communities in the north of La Paz, Bolivia, sow in May on sandy river beaches (source, p. 32).",
+          "refs": [
+            "lino-2016"
           ],
           "checked": true
         }
@@ -17107,6 +17183,14 @@
           "text": "Grown in all six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 193).",
           "refs": [
             "churqui-2014"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Six varieties were grown in a greenhouse without soil in El Alto, La Paz, Bolivia, at 3,870 m (source, p. 2237).",
+          "refs": [
+            "aguilar-paredes-2021"
           ],
           "checked": true
         }

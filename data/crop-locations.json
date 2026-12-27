@@ -315,6 +315,7 @@
     {"id": "conchiri", "kind": "place", "names": {"en": "Conchiri (Oruro)", "es": "Conchiri (Oruro)"}, "centre": [-66.95, -17.73], "position": "source"},
     {"id": "pampahasi", "kind": "place", "names": {"en": "Pampahasi, La Paz city", "es": "Pampahasi, ciudad de La Paz"}, "centre": [-68.10, -16.50], "position": "source"},
     {"id": "porongo", "kind": "place", "names": {"en": "Porongo (Santa Cruz)", "es": "Porongo (Santa Cruz)"}, "centre": [-63.30, -17.84], "position": "source"},
+    {"id": "el-alto", "kind": "place", "names": {"en": "El Alto (La Paz)", "es": "El Alto (La Paz)"}, "centre": [-68.17, -16.62], "position": "source"},
     {"id": "bolivia", "kind": "country", "names": {"en": "Bolivia (department not stated)", "es": "Bolivia (sin departamento indicado)"}}
   ],
   "occurrences": [
@@ -419,6 +420,11 @@
     { "crop": "mango", "location": "porongo", "evidence": "grown", "source": "ledezma-2013" },
     { "crop": "loquat", "location": "porongo", "evidence": "grown", "source": "ledezma-2013" },
     { "crop": "mandarin", "location": "porongo", "evidence": "grown", "source": "ledezma-2013" },
+    { "crop": "cassava", "location": "san-buenaventura", "evidence": "grown", "source": "lino-2016", "page": 28 },
+    { "crop": "sweet-potato", "location": "san-buenaventura", "evidence": "grown", "source": "lino-2016", "page": 33 },
+    { "crop": "peanut", "location": "san-buenaventura", "evidence": "grown", "source": "lino-2016", "page": 32 },
+    { "crop": "taro", "location": "amazonia", "evidence": "grown", "source": "lino-2016", "page": 32 },
+    { "crop": "tomato", "location": "el-alto", "evidence": "grown", "source": "aguilar-paredes-2021", "page": 2237 },
     { "crop": "melon", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 50 },
     { "crop": "cauliflower", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
     { "crop": "pea", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 189 },
