@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.77.0] – 2026-12-27
+
+### Added
+
+- Ginger, tembé, orange, chia and linseed: further articles on these crops in Bolivia. See the [curation record](docs/data-audit.md#ginger-tembé-orange-chia-and-linseed).
+
 ## [0.76.0] – 2026-12-27
 
 ### Added

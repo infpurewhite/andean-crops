@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, seventy-eight curation records and one scope decision:
+This document records two audits, seventy-nine curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -83,8 +83,9 @@ This document records two audits, seventy-eight curation records and one scope d
 79. [Andean roots, Brazil nut and wild cacao](#andean-roots-brazil-nut-and-wild-cacao) (27 December 2026), added in version 0.74.0.
 80. [Prickly pear, lemon, cherimoya and grapefruit](#prickly-pear-lemon-cherimoya-and-grapefruit) (27 December 2026), added in version 0.75.0.
 81. [Isaño, oca, papalisa, barley and spinach](#isaño-oca-papalisa-barley-and-spinach) (27 December 2026), added in version 0.76.0.
+82. [Ginger, tembé, orange, chia and linseed](#ginger-tembé-orange-chia-and-linseed) (27 December 2026), added in version 0.77.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all eighty-one.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all eighty-two.
 
 ## Audit of the version 0.1 dataset
 
@@ -2000,6 +2001,22 @@ Some crops cite an article, but not one that places them in Bolivia on the map. 
 4. **Opened, not used.** Salluca et al. (2008), *Revista Boliviana de Química* 25(1), 59–62, analysed isaño, oca, papalisa and arracacha bought in the markets of La Paz; it does not say where they were grown. Barrientos Llanos et al. (2015) is already cited.
 5. **Searches without result.** Garlic, pineapple and artichoke: no further Bolivian article found.
 
+## Ginger, tembé, orange, chia and linseed
+
+**Scope:** peer-reviewed sources for five crops, added in version 0.77.0. No nutrient value changes. Both articles were opened in full text and the cited passages read.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Díaz-Reviriego et al. (2016), *Ecology and Society* 21(1), article 1 (author manuscript in PubMed Central) | Ginger, tembé, orange | Among the plants found most often in Tsimane’ home gardens |
+| Miranda-Flores et al. (2025), already cited for sesame | Chia, linseed | "Oilseeds produced in Bolivia" (p. 134); seed from an exporter in Warnes (p. 135) |
+
+### Decisions
+
+1. **Map.** The first article does not name the two villages, so the crops are mapped to the department of Beni. Warnes is where the exporter is based, not where the seed was grown, so it is not mapped.
+2. **Composition not used.** The proximate analysis of chia and linseed in Miranda-Flores et al. is not a source of values under the project's rules. Its Table 2 also gives far less fat for whole seed (chia 1.7 %, linseed 3.6 %) than for flour of the same seed (32.6 % and 43.5 %), so its laboratory results are not quoted.
+3. **Other crops named.** The first article also names grapefruit and mango, which already have two articles each.
+4. **Rejected.** An article on women's gardens (doi:10.3389/fsufs.2023.1295292) was opened: its sites are in Cauca, Colombia.
+
 ## Curation backlog
 
 In priority order:
@@ -2037,7 +2054,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.76.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.77.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

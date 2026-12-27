@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.76.0",
+    "version": "0.77.0",
     "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -4237,6 +4237,44 @@
       "pages": "79–88",
       "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2409-16182018000100010",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "diaz-reviriego-2016",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Díaz-Reviriego",
+          "given": "I."
+        },
+        {
+          "family": "González-Segura",
+          "given": "L."
+        },
+        {
+          "family": "Fernández-Llamazares",
+          "given": "Á."
+        },
+        {
+          "family": "Howard",
+          "given": "P.L."
+        },
+        {
+          "family": "Molina",
+          "given": "J.L."
+        },
+        {
+          "family": "Reyes-García",
+          "given": "V."
+        }
+      ],
+      "year": 2016,
+      "title": "Social organization influences the exchange and species richness of medicinal plants in Amazonian homegardens",
+      "container": "Ecology and Society",
+      "volume": "21",
+      "issue": "1",
+      "pages": "1",
+      "doi": "10.5751/ES-07944-210101",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -9101,6 +9139,14 @@
             "manzaneda-2015"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Chia is among the oilseeds produced in Bolivia; the black and white seed studied came from an exporter in Warnes, Santa Cruz (source, pp. 134–135).",
+          "refs": [
+            "miranda-flores-2025"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -9350,6 +9396,14 @@
           "text": "Whole linseed from Aiquile, Cochabamba, obtained in La Paz, was used in a laboratory study of Bolivian medicinal plants.",
           "refs": [
             "gutierrez-duran-2019"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Linseed is among the oilseeds produced in Bolivia; the seed studied came from an exporter in Warnes, Santa Cruz (source, pp. 134–135).",
+          "refs": [
+            "miranda-flores-2025"
           ],
           "checked": true
         }
@@ -11379,6 +11433,14 @@
           "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit.",
           "refs": [
             "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "One of the plants found most often in the home gardens of two Tsimane’ villages on the Maniqui River, Beni, Bolivia, in 2012.",
+          "refs": [
+            "diaz-reviriego-2016"
           ],
           "checked": true
         }
@@ -13516,6 +13578,14 @@
           "text": "Grown in all six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 192).",
           "refs": [
             "churqui-2014"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Orange trees were among the plants found most often in the home gardens of two Tsimane’ villages on the Maniqui River, Beni, Bolivia, in 2012.",
+          "refs": [
+            "diaz-reviriego-2016"
           ],
           "checked": true
         }
@@ -21777,6 +21847,14 @@
           "text": "Grown on 15.7 ha in Bolivia in 2012–2013, according to the agricultural census (p. 47).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "One of the medicinal plants found most often in the home gardens of two Tsimane’ villages on the Maniqui River, Beni, Bolivia, in 2012.",
+          "refs": [
+            "diaz-reviriego-2016"
           ],
           "checked": true
         }
