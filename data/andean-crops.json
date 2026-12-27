@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.88.0",
+    "version": "0.89.0",
     "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -4721,6 +4721,70 @@
       "pages": "53–60",
       "doi": "10.36716/unitepc.v8i2.89",
       "record_check": "crossref"
+    },
+    {
+      "id": "jacobi-2014",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Jacobi",
+          "given": "J."
+        },
+        {
+          "family": "Schneider",
+          "given": "M."
+        },
+        {
+          "family": "Pillco Mariscal",
+          "given": "M.I."
+        },
+        {
+          "family": "Huber",
+          "given": "S."
+        },
+        {
+          "family": "Weidmann",
+          "given": "S."
+        },
+        {
+          "family": "Rist",
+          "given": "S."
+        }
+      ],
+      "year": 2014,
+      "title": "La contribución de la producción del cacao orgánico a la resiliencia socio-ecológica en el contexto del cambio climático en el Alto Beni – La Paz",
+      "container": "Acta Nova",
+      "volume": "6",
+      "issue": "4",
+      "pages": "351–383",
+      "record_check": "indexed-record",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892014000200004"
+    },
+    {
+      "id": "naoki-2017",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Naoki",
+          "given": "K."
+        },
+        {
+          "family": "Gómez",
+          "given": "M.I."
+        },
+        {
+          "family": "Schneider",
+          "given": "M."
+        }
+      ],
+      "year": 2017,
+      "title": "Selección de diferentes sistemas de producción de cacao (Theobroma cacao, Malvaceae) por aves en Alto Beni, Bolivia - una prueba de cafetería en el campo",
+      "container": "Ecología en Bolivia",
+      "volume": "52",
+      "issue": "2",
+      "pages": "100–115",
+      "record_check": "indexed-record",
+      "url": "https://www.scielo.org.bo/pdf/reb/v52n2/v52n2_a05.pdf"
     }
   ],
   "crops": [
@@ -6230,6 +6294,14 @@
           "text": "Six varieties were compared under irrigation in San Buenaventura, in the Amazonian north of La Paz, Bolivia; the best dry-season yield was about 5 t/ha (source, abstract).",
           "refs": [
             "cordero-flores-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "One of the short-cycle crops sown in the first stage of the successional cacao system of a long-term trial at Sara Ana, Alto Beni, La Paz, Bolivia (source, p. 103).",
+          "refs": [
+            "naoki-2017"
           ],
           "checked": true
         }
@@ -9452,6 +9524,14 @@
             "jacobi-2018"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Sown with rice, maize and cassava in the first stage of the successional cacao plots of Alto Beni, La Paz, Bolivia (source, p. 362).",
+          "refs": [
+            "jacobi-2014"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -10191,6 +10271,14 @@
           "text": "One of the most important tree species in the flooded forests (várzea) surveyed in western Pando, Bolivia (source, p. 78).",
           "refs": [
             "araujo-murakami-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "One of the most common crops of Alto Beni, La Paz, Bolivia, where about 40 % of the cacao-growing families had organic certification in 2012 (source, p. 354).",
+          "refs": [
+            "jacobi-2014"
           ],
           "checked": true
         }
@@ -12049,6 +12137,14 @@
             "diaz-reviriego-2016"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "One of the trees that cacao growers named most often in interviews with 52 households in Alto Beni, La Paz, Bolivia, where it is called chima (source, p. 371).",
+          "refs": [
+            "jacobi-2014"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -12896,6 +12992,14 @@
           "text": "Planted with coffee, banana and other fruit in an organic plot of aloe on former coca land at Incapampa, Coroico, in the Yungas of La Paz, Bolivia, at 1,500 m (source, pp. 31–32 and 34).",
           "refs": [
             "espejo-quispe-2023b"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Planted in the first stage of the successional cacao system of a long-term trial at Sara Ana, Alto Beni, La Paz, Bolivia (source, p. 103).",
+          "refs": [
+            "naoki-2017"
           ],
           "checked": true
         }

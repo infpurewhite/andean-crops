@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.89.0] – 2026-12-27
+
+### Added
+
+- Cacao, pigeon pea, peach palm, rice and pineapple: further evidence from two peer-reviewed articles on cacao farming in Alto Beni. See the [curation record](docs/data-audit.md#cacao-pigeon-pea-peach-palm-rice-and-pineapple).
+
 ## [0.88.0] – 2026-12-27
 
 ### Added
