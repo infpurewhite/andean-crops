@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.77.0",
+    "version": "0.78.0",
     "date": "2026-12-27",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -4275,6 +4275,46 @@
       "pages": "1",
       "doi": "10.5751/ES-07944-210101",
       "record_check": "crossref"
+    },
+    {
+      "id": "espejo-quispe-2023b",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Espejo Quispe",
+          "given": "F."
+        }
+      ],
+      "year": 2023,
+      "title": "Recuperación de suelo abandonado ex cocal (Erythroxylum coca var. coca) mediante el manejo orgánico de sábila (Aloe vera barbadensis M.), en Nor Yungas de Bolivia",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "10",
+      "issue": "3",
+      "pages": "29–38",
+      "doi": "10.53287/vsck1816ar39i",
+      "record_check": "crossref"
+    },
+    {
+      "id": "mayta-riveros-2023",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Mayta Riveros",
+          "given": "E."
+        },
+        {
+          "family": "Manzaneda Delgado",
+          "given": "F."
+        }
+      ],
+      "year": 2023,
+      "title": "Comportamiento agronómico de diez variedades de yuca (Manihot esculenta Crantz), en la Estación Experimental Sapecho - Alto Beni",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "10",
+      "issue": "2",
+      "pages": "114–125",
+      "doi": "10.53287/jokm8050ea90h",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -6960,6 +7000,14 @@
           "text": "One of the four crops that Tacana communities in the north of La Paz, Bolivia, generally grow in their fields, with rice, maize and plantain (source, p. 28).",
           "refs": [
             "lino-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Ten varieties were compared in a field trial at Sapecho, Alto Beni, Bolivia, in 2019–2020; the root yield was 12.3 to 29.3 t/ha (source, p. 114).",
+          "refs": [
+            "mayta-riveros-2023"
           ],
           "checked": true
         }
@@ -9776,6 +9824,14 @@
             "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "A few coconut palms were planted among aloe in an organic plot at Incapampa, Coroico, in the Yungas of La Paz, Bolivia, at 1,500 m (source, pp. 31–32 and 34).",
+          "refs": [
+            "espejo-quispe-2023b"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -10159,6 +10215,14 @@
           "text": "In Cobija, Pando, where it is called sinini, its leaf was the most used medicinal plant in a survey of 190 people; the source does not cover the fruit as food.",
           "refs": [
             "benquique-claure-2018"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Planted among aloe in an organic plot on former coca land at Incapampa, Coroico, in the Yungas of La Paz, Bolivia, at 1,500 m (source, pp. 31–32 and 34).",
+          "refs": [
+            "espejo-quispe-2023b"
           ],
           "checked": true
         }
@@ -12242,6 +12306,14 @@
           "text": "Grown in two of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 188).",
           "refs": [
             "churqui-2014"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Planted with coffee, banana and other fruit in an organic plot of aloe on former coca land at Incapampa, Coroico, in the Yungas of La Paz, Bolivia, at 1,500 m (source, pp. 31–32 and 34).",
+          "refs": [
+            "espejo-quispe-2023b"
           ],
           "checked": true
         }

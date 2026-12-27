@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.78.0] – 2026-12-27
+
+### Added
+
+- Pineapple, soursop, coconut and cassava: articles that show them grown in the Yungas and Alto Beni. See the [curation record](docs/data-audit.md#pineapple-soursop-coconut-and-cassava).
+
 ## [0.77.0] – 2026-12-27
 
 ### Added
