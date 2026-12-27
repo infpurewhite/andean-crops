@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.84.0] – 2026-12-27
+
+### Added
+
+- Asaí, majo, broad bean, guava and huito: further evidence from three peer-reviewed articles, two of them new. Poopó joins the map. See the [curation record](docs/data-audit.md#asaí-majo-broad-bean-guava-and-huito).
+
 ## [0.83.0] – 2026-12-27
 
 ### Added

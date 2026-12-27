@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, eighty-five curation records and one scope decision:
+This document records two audits, eighty-six curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -90,8 +90,9 @@ This document records two audits, eighty-five curation records and one scope dec
 86. [Five crops from the Vallegrande study](#five-crops-from-the-vallegrande-study) (27 December 2026), added in version 0.81.0.
 87. [Elderberry, cherimoya, huito, watermelon and mandarin](#elderberry-cherimoya-huito-watermelon-and-mandarin) (27 December 2026), added in version 0.82.0.
 88. [Achiote, avocado, pacay, lemon and apricot](#achiote-avocado-pacay-lemon-and-apricot) (27 December 2026), added in version 0.83.0.
+89. [Asaí, majo, broad bean, guava and huito](#asaí-majo-broad-bean-guava-and-huito) (27 December 2026), added in version 0.84.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all eighty-eight.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all eighty-nine.
 
 ## Audit of the version 0.1 dataset
 
@@ -2142,6 +2143,25 @@ Hurtado Ulloa and Moraes R. (2010), *Ecología en Bolivia* 45(1), 20–54, was o
 4. **Map.** Muchanes is placed from the coordinates printed in the article (15°12′ S, 67°15′ W); Caranavi and Tarata at the positions GeoNames gives for the towns.
 5. **Opened without result.** Antezana et al. (2023), *Acta Nova* 11(1), 3–16 (doi:10.35319/acta-nova.202311), describes three agroforestry gardens near Cochabamba, but the text searched names none of the crops that need evidence. An earlier record had already rejected it.
 
+## Asaí, majo, broad bean, guava and huito
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.84.0. No nutrient value changes. The articles were opened in full text and the cited passages read.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Enriquez E. (2013), *Tinkazos* 16(34), 119–131, new | Asaí, majo | Suppliers in 16 de Mayo, Buyuyo and Limera, Pando; processing trials, November 2011 to November 2012 |
+| Chambi et al. (2012), *Revista Boliviana de Química* 29(1), 111–119, new | Broad bean | Sampled in farm plots of Poopó, Oruro; arsenic and lead results (p. 118) |
+| Lino-Villalba et al. (2022), *Ecología en Bolivia* 57(2), 57–82, already cited | Guava, huito | Food plants commonly grown in house yards at Lomerío (p. 62) |
+
+### Decisions
+
+1. **Page numbers.** The body of the *Tinkazos* article is only available as a web page without page numbers, so its notes give none. Its printed heading gives pp. 119–131; the index of the site says 130.
+2. **Nutrient figures not used.** The same article quotes protein and mineral contents from other works. They are not taken over.
+3. **Broad bean.** The limits are those the study adopted for plant samples, not food-safety limits for Bolivia. Potato at Poopó also exceeded the arsenic limit in one sample; no note was added for it.
+4. **Map.** Poopó is placed from the coordinates printed in the article (18°12′ S, 67°04′ W). Huito at Lomerío changes from "use" to "grown", because the 2022 article says that it is cultivated there.
+5. **Copoazú.** The *Tinkazos* article shows it in Pando, but the crop still has no composition record.
+6. **Opened without result.** Limpias Hurtado et al. (2025), *Ciencia y Cultura* 55 (doi:10.35319/rcyc.2025551389), studies wild fruits of the Chiquitanía. It names a *lúcuma* as *Pouteria lucuma*, while the Monkoxɨ article gives *P. macrophylla* for the *lúcuma* of that region, so it was not used for lúcuma.
+
 ## Curation backlog
 
 In priority order:
@@ -2179,7 +2199,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.83.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.84.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.
