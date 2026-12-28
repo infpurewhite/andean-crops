@@ -344,6 +344,11 @@
     {"id": "coromata-media", "kind": "place", "names": {"en": "Coromata Media, Huarina (La Paz)", "es": "Coromata Media, Huarina (La Paz)"}, "centre": [-68.55, -16.15], "position": "source"},
     {"id": "chulumani", "kind": "place", "names": {"en": "Chulumani (La Paz)", "es": "Chulumani (La Paz)"}, "centre": [-67.53, -16.41], "position": "gazetteer"},
     {"id": "kentupata", "kind": "place", "names": {"en": "Kentupata (La Paz)", "es": "Kentupata (La Paz)"}, "centre": [-68.52, -16.55], "position": "source"},
+    {"id": "tomina", "kind": "place", "names": {"en": "Tomina (Chuquisaca)", "es": "Tomina (Chuquisaca)"}, "centre": [-64.53, -19.18], "position": "gazetteer"},
+    {"id": "huancane", "kind": "place", "names": {"en": "Huancané (La Paz)", "es": "Huancané (La Paz)"}, "centre": [-68.54, -16.30], "position": "source"},
+    {"id": "penas", "kind": "place", "names": {"en": "Peñas, Batallas (La Paz)", "es": "Peñas, Batallas (La Paz)"}, "centre": [-68.49, -16.23], "position": "source"},
+    {"id": "ancoraimes", "kind": "place", "names": {"en": "Ancoraimes (La Paz)", "es": "Ancoraimes (La Paz)"}, "centre": [-68.90, -15.92], "position": "source"},
+    {"id": "tiahuanaco", "kind": "place", "names": {"en": "Tiahuanaco (La Paz)", "es": "Tiahuanaco (La Paz)"}, "centre": [-68.68, -16.55], "position": "gazetteer"},
     {"id": "bolivia", "kind": "country", "names": {"en": "Bolivia (department not stated)", "es": "Bolivia (sin departamento indicado)"}}
   ],
   "occurrences": [
@@ -634,6 +639,11 @@
     { "crop": "lemon", "location": "loma-larga", "evidence": "grown", "source": "hurtado-ulloa-2010", "page": 50 },
     { "crop": "lemon", "location": "masicuri", "evidence": "grown", "source": "hurtado-ulloa-2010", "page": 50 },
     { "crop": "soursop", "location": "lomerio", "evidence": "use", "source": "toledo-1996", "page": 34 },
+    { "crop": "kiwicha", "location": "tomina", "evidence": "grown", "source": "mamani-mayta-2017", "page": 29 },
+    { "crop": "quinoa", "location": "huancane", "evidence": "grown", "source": "mamani-mayta-2017", "page": 29 },
+    { "crop": "canihua", "location": "penas", "evidence": "grown", "source": "mamani-mayta-2017", "page": 29 },
+    { "crop": "tarwi", "location": "ancoraimes", "evidence": "grown", "source": "mamani-mayta-2017", "page": 29 },
+    { "crop": "chuno", "location": "tiahuanaco", "evidence": "use", "source": "bustillos-sinani-2018", "page": 120 },
     { "crop": "melon", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 50 },
     { "crop": "cauliflower", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
     { "crop": "pea", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 189 },

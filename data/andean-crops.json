@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.111.0",
+    "version": "0.112.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -5837,6 +5837,66 @@
       "pages": "22–25",
       "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1726-89582011000100004",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "mamani-mayta-2017",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Mamani Mayta",
+          "given": "D.D."
+        },
+        {
+          "family": "Gutierrez Durán",
+          "given": "M.P."
+        },
+        {
+          "family": "Serrudo Juárez",
+          "given": "J.A."
+        },
+        {
+          "family": "Gonzales Dávalos",
+          "given": "E."
+        }
+      ],
+      "year": 2017,
+      "title": "Parámetros de calidad de harinas de Amaranthus caudatus Linnaeus (amaranto), Chenopodium quinoa Willd (quinua), Chenopodium pallidicaule Aellen (kañahua), Lupinus mutabilis Sweet (tarwi)",
+      "container": "Revista CON-CIENCIA",
+      "volume": "5",
+      "issue": "1",
+      "pages": "27–38",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2310-02652017000100003",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "bustillos-sinani-2018",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Bustillos Siñani",
+          "given": "L."
+        },
+        {
+          "family": "Rojas Pardo",
+          "given": "A."
+        },
+        {
+          "family": "Fernández Chávez",
+          "given": "C."
+        },
+        {
+          "family": "Aparicio Porres",
+          "given": "J.J."
+        }
+      ],
+      "year": 2018,
+      "title": "Identificación de variedades de papa nativa (Solanum sp.) producidas en tres comunidades del municipio de Tiahuanaco",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "5",
+      "issue": "2",
+      "pages": "117–124",
+      "url": "https://riiarn.umsa.bo/index.php/RIIARn/article/view/120",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -5982,6 +6042,14 @@
             "cardenas-2015"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Collected from local growers in Huancané, La Paz, Bolivia, for a study of flour quality; the species was confirmed by the National Herbarium (source, p. 29).",
+          "refs": [
+            "mamani-mayta-2017"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -6120,6 +6188,14 @@
           "text": "Ten early lines were compared in a field trial at Alcalá, in the valleys of Chuquisaca, Bolivia, in 2023–2024 (source, pp. 48–49).",
           "refs": [
             "mamani-vargas-2026"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Collected from local growers in Tomina, in the valleys of Chuquisaca, Bolivia, for a study of flour quality; the species was confirmed by the National Herbarium (source, p. 29).",
+          "refs": [
+            "mamani-mayta-2017"
           ],
           "checked": true
         }
@@ -6273,6 +6349,14 @@
           "text": "Still grown and conserved in the community of Coromata Media, Huarina, in the northern Altiplano of La Paz, Bolivia, at about 3,967 m (source, p. 4).",
           "refs": [
             "condori-choque-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Collected from local growers in Peñas, municipality of Batallas, La Paz, Bolivia, for a study of flour quality; the species was confirmed by the National Herbarium (source, p. 29).",
+          "refs": [
+            "mamani-mayta-2017"
           ],
           "checked": true
         }
@@ -6433,6 +6517,14 @@
           "text": "Small farmers sell the grain at the fairs of Korahuasi and Escoma, in the northern Altiplano of La Paz, Bolivia; Escoma was the larger market in a study of 2010–2013 (source, pp. 1–2).",
           "refs": [
             "chipana-mendoza-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Collected from local growers in Ancoraimes, La Paz, Bolivia, for a study of flour quality; the species was confirmed by the National Herbarium (source, p. 29).",
+          "refs": [
+            "mamani-mayta-2017"
           ],
           "checked": true
         }
@@ -8579,6 +8671,14 @@
           "text": "In Bolivia, chuño was traditionally made from bitter potatoes such as Luki; it is now also made from other varieties that cannot be sold as fresh potatoes (source, p. 17).",
           "refs": [
             "valdivieso-2025"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In three communities of Tiahuanaco, La Paz, Bolivia, families eat the native potatoes Surimana, Luk’i and Saq’anpaya as chuño (source, pp. 120–121).",
+          "refs": [
+            "bustillos-sinani-2018"
           ],
           "checked": true
         }
