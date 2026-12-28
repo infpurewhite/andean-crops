@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 101 curation records and one scope decision:
+This document records two audits, 102 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -106,8 +106,9 @@ This document records two audits, 101 curation records and one scope decision:
 102. [Pigeon pea, rice and tree tomato](#pigeon-pea-rice-and-tree-tomato) (28 December 2026), added in version 0.97.0.
 103. [Onion, peach, broad bean, mango and grapefruit](#onion-peach-broad-bean-mango-and-grapefruit) (28 December 2026), added in version 0.98.0.
 104. [Paico, peppermint, spearmint, fig and basil](#paico-peppermint-spearmint-fig-and-basil) (28 December 2026), added in version 0.99.0.
+105. [Walusa, arracacha, yacón, lúcuma and mango](#walusa-arracacha-yacón-lúcuma-and-mango) (28 December 2026), added in version 0.100.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 104.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 105.
 
 ## Audit of the version 0.1 dataset
 
@@ -2450,6 +2451,20 @@ No new document was opened for the crops.
 2. **City.** Paico is listed for La Paz and El Alto, the other three for El Alto only. Paico is mapped at El Alto.
 3. **Turnip not used.** The study on traders lists *Brassica rapa* under the name *mostaza*, with leaf, stem, flower and root as a remedy. It is not shown to be the turnip.
 
+## Walusa, arracacha, yacón, lúcuma and mango
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.100.0. No nutrient value changes.
+
+| Source | Read | Used for | What it shows |
+|---|---|---|---|
+| Beck et al. (2024), *Ecología en Bolivia* 59(2), 85–151, already cited | Full text and species list | Walusa, arracacha, mango | *Xanthosoma sagittifolium* (pp. 101, 104, 120), *Arracacia xanthorrhiza* and mangoes (p. 101) are grown at Apa-Apa; specimens of cultivated *A. xanthorrhiza* and *Mangifera indica* (p. 119) |
+| The same | The same | Yacón, lúcuma | Listed as cultivated (*Smallanthus sonchifolius*, p. 124; *Pouteria lucuma*, p. 145) and among the food plants (p. 151) |
+
+### Decisions
+
+1. **Opened without use.** Roldán and Larrea (2003), *Ecología en Bolivia* 38(2), 125–140, title page and abstract: forest trees whose fruits are eaten by wild animals. *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales* 6(2), whole issue, searched by name: rocket only, already cited. An article in *Frontiers in Food Science and Technology* (2026, doi 10.3389/frfst.2026.1756456): its page does not mention Bolivia.
+2. **Searches without result.** Web searches limited to SciELO Bolivia, the journals of UMSA, PubMed Central and Frontiers found no new article for chickpea, sesame, cauliflower, kale, leek, naranjilla or cape gooseberry in Bolivia.
+
 ## Curation backlog
 
 In priority order:
@@ -2487,7 +2502,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.99.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.100.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

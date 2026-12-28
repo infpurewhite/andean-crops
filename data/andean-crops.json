@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.99.0",
+    "version": "0.100.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -7289,6 +7289,14 @@
             "lupaca-mamani-2023"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Recorded as a cultivated food plant in the Apa-Apa mountains of Sud Yungas, La Paz, Bolivia, under the names aricoma and yacón (source, pp. 124 and 151).",
+          "refs": [
+            "beck-2024"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -7422,6 +7430,14 @@
           "text": "Compared with isaño and yacón in samples from farmers’ fields in Bolivia and Peru, it had the most starch.",
           "refs": [
             "choquechambi-2019"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in the Apa-Apa mountains of Sud Yungas, La Paz, Bolivia, under the name racacha (source, pp. 101 and 119).",
+          "refs": [
+            "beck-2024"
           ],
           "checked": true
         }
@@ -8230,6 +8246,14 @@
           "text": "Grown for local consumption in Coroico, in the Yungas of La Paz, Bolivia (source, p. 5).",
           "refs": [
             "gonzales-2011"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in the Apa-Apa mountains of Sud Yungas, La Paz, Bolivia, where it is common in gardens and local markets (source, pp. 101 and 104).",
+          "refs": [
+            "beck-2024"
           ],
           "checked": true
         }
@@ -11276,6 +11300,14 @@
           "text": "Grown at Río Abajo, in the valleys near La Paz, Bolivia, and sold in the city’s Rodríguez market; no production figures exist (source, p. 2159).",
           "refs": [
             "mamani-callisaya-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Recorded as a cultivated plant with edible fruit in the Apa-Apa mountains of Sud Yungas, La Paz, Bolivia (source, pp. 145 and 151).",
+          "refs": [
+            "beck-2024"
           ],
           "checked": true
         }
@@ -15930,6 +15962,14 @@
           "text": "Grown in Masicurí, Vallegrande, Santa Cruz, Bolivia, under the name manga, for food at home and for local and provincial sale (source, p. 35).",
           "refs": [
             "hurtado-ulloa-2010"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in the Apa-Apa mountains of Sud Yungas, La Paz, Bolivia (source, pp. 101 and 119).",
+          "refs": [
+            "beck-2024"
           ],
           "checked": true
         }
