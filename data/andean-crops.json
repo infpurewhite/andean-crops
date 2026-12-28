@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.112.0",
+    "version": "0.113.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -5897,6 +5897,42 @@
       "pages": "117–124",
       "url": "https://riiarn.umsa.bo/index.php/RIIARn/article/view/120",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "blanco-capia-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Blanco-Capia",
+          "given": "L.E."
+        }
+      ],
+      "year": 2021,
+      "title": "La cadena de valor de hortalizas: consideraciones para el desarrollo local a partir del productor",
+      "container": "Journal of the Selva Andina Biosphere",
+      "volume": "9",
+      "issue": "1",
+      "pages": "41–52",
+      "doi": "10.36610/j.jsab.2021.090100041",
+      "record_check": "crossref"
+    },
+    {
+      "id": "stadler-kaulich-2011",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Stadler-Kaulich",
+          "given": "N."
+        }
+      ],
+      "year": 2011,
+      "title": "Producir logrando sinergias con la naturaleza",
+      "container": "Acta Nova",
+      "volume": "5",
+      "issue": "2",
+      "pages": "266–281",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892011000200005",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -10116,6 +10152,14 @@
           "text": "A local broad bean and the variety Gigante de Copacabana were compared in the municipality of Achocalla, La Paz, Bolivia (source, p. 553).",
           "refs": [
             "cruz-tintaya-2017"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown together with carrot and onion by vegetable growers in the Guardaña basin, Soracachi, Oruro, Bolivia (source, pp. 44–45).",
+          "refs": [
+            "blanco-capia-2021"
           ],
           "checked": true
         }
@@ -17298,6 +17342,14 @@
             "justo-chipana-2015"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Planted in 2008 between tara trees in an agroforestry plot at the foot of the Tunari range, Cochabamba, Bolivia (source, p. 276).",
+          "refs": [
+            "stadler-kaulich-2011"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -18100,6 +18152,14 @@
           "text": "Trees of the variety Gumucio Reyes were planted between annual crops in farm plots at Sipe Sipe, Cochabamba, Bolivia, and gave their first fruit in the third year (source, pp. 206 and 208).",
           "refs": [
             "agreda-2009"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Planted in 2008 with fig, avocado and lemon in an agroforestry plot at the foot of the Tunari range, Cochabamba, Bolivia (source, p. 276).",
+          "refs": [
+            "stadler-kaulich-2011"
           ],
           "checked": true
         }
@@ -21054,6 +21114,14 @@
             "colque-tancara-2019"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The main crop of about 26 % of the vegetable growers surveyed in the Guardaña basin, Soracachi, Oruro, Bolivia, in 2017–2018, second to carrot (source, pp. 44–45).",
+          "refs": [
+            "blanco-capia-2021"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -21448,6 +21516,14 @@
           "text": "Carrots were grown in a trial of organic liquid fertiliser at the Patacamaya experimental station, in the Altiplano of La Paz, Bolivia, at 3,799 m, in 2015–2016 (source, pp. 2174–2175).",
           "refs": [
             "sarzuri-mamani-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The main crop of about 63 % of the vegetable growers surveyed in the Guardaña basin, Soracachi, Oruro, Bolivia, in 2017–2018 (source, pp. 44–45).",
+          "refs": [
+            "blanco-capia-2021"
           ],
           "checked": true
         }

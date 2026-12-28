@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 114 curation records and one scope decision:
+This document records two audits, 115 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -119,8 +119,9 @@ This document records two audits, 114 curation records and one scope decision:
 115. [Huacatay, cherimoya, zapallo, arracacha and peanut](#huacatay-cherimoya-zapallo-arracacha-and-peanut) (28 December 2026), added in version 0.110.0.
 116. [Pineapple, apple, celery, lemon and soursop](#pineapple-apple-celery-lemon-and-soursop) (28 December 2026), added in version 0.111.0.
 117. [Kiwicha, quinoa, cañahua, tarwi and chuño](#kiwicha-quinoa-cañahua-tarwi-and-chuño) (28 December 2026), added in version 0.112.0.
+118. [Carrot, onion, broad bean, fig and peach](#carrot-onion-broad-bean-fig-and-peach) (28 December 2026), added in version 0.113.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 117.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 118.
 
 ## Audit of the version 0.1 dataset
 
@@ -2699,6 +2700,24 @@ No new document was opened for the crops.
 3. **Opened, not used.** Pinto Porcel and Rojas (2016), *RIIARn* 3(2), 15–22, describe 744 cañahua accessions in a germplasm collection; the passages read do not show where farmers grow them. Chipana Mendoza et al. (2015), *RIIARn* 2(1), 105–118, study quinoa and tarwi growers in Patacamaya and Carabuco; tarwi in Carabuco is already covered.
 4. **Rejected.** Mendoza Macias et al. (2023), *RIIARn* 10(1), 61–65, on tomato hybrids: the trial was in Ecuador.
 
+## Carrot, onion, broad bean, fig and peach
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.113.0. No nutrient value changes. Both articles were opened in full text, and the cited pages were read.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Blanco-Capia (2021), *Journal of the Selva Andina Biosphere* 9(1), 41–52 | Carrot, onion, broad bean | Crops of vegetable growers in the Guardaña basin, Oruro; interviews and surveys in a sample of 160 (pp. 44–45) |
+| Stadler-Kaulich (2011), *Acta Nova* 5(2), 266–281 | Fig, peach | *Ficus carica* and *Prunus persica* planted in an agroforestry plot started in November 2008 (p. 276) |
+
+### Decisions
+
+1. **Common names.** Blanco-Capia names the vegetables in common names only. Carrot, onion and broad bean are not ambiguous in the Altiplano.
+2. **Same author as an article set aside.** Stadler-Kaulich (2008) is excluded because it is in the news section. The 2011 article is in the section for scientific articles, and it is used only to show that the trees were planted.
+3. **Lemon not added.** The 2011 article gives lemon only as *Citrus* ssp.
+4. **Rejected.** Núñez Ramos et al. (2023), *RIIARn* 10(1), on aubergine: the trial was in the Dominican Republic. Camus and Trujillo (2011), *Revista Boliviana de Química* 28(1), on oregano oil: it does not say where the plant was grown.
+5. **Opened, not used.** Stadler-Kaulich (2014), *Acta Nova* 6(3), 288–293, on prickly pear at Combuyo, is an essay, and a 2009 article already covers that place.
+6. **Searches without a new result.** SciELO Bolivia was searched for garlic, sesame, passion fruit, maca and rosemary.
+
 ## Curation backlog
 
 In priority order:
@@ -2736,7 +2755,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.112.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.113.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

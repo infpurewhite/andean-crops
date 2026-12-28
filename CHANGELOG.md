@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.113.0] – 2026-12-28
+
+### Added
+
+- Carrot, onion, broad bean, fig and peach: evidence from two peer-reviewed articles, on vegetable growers in Oruro and on an agroforestry plot in Cochabamba. See the [curation record](docs/data-audit.md#carrot-onion-broad-bean-fig-and-peach).
+
 ## [0.112.0] – 2026-12-28
 
 ### Added
