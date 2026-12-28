@@ -2,6 +2,16 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.96.0] – 2026-12-28
+
+### Added
+
+- Common bean, lacayote, zapallo, cabbage and bell pepper: further evidence from a peer-reviewed article on Vallegrande, Santa Cruz, already cited for other crops.
+
+### Fixed
+
+- One reference links to the journal instead of a DOI that is not registered. The other references checked against an index were compared again and need no correction. Two journals that appeared under two names now have one: *Apthapi* and *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*. See the [curation record](docs/data-audit.md#journal-references-and-five-vallegrande-crops).
+
 ## [0.95.0] – 2026-12-28
 
 ### Fixed

@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, ninety-seven curation records and one scope decision:
+This document records two audits, ninety-eight curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -102,8 +102,9 @@ This document records two audits, ninety-seven curation records and one scope de
 98. [Carambola, papaya, coconut, onion and carrot](#carambola-papaya-coconut-onion-and-carrot) (28 December 2026), added in version 0.93.0.
 99. [Lettuce, radish, guava, prickly pear and lemon](#lettuce-radish-guava-prickly-pear-and-lemon) (28 December 2026), added in version 0.94.0.
 100. [Comparison of references with Crossref](#comparison-of-references-with-crossref) (28 December 2026), applied in version 0.95.0.
+101. [Journal references and five Vallegrande crops](#journal-references-and-five-vallegrande-crops) (28 December 2026), applied in version 0.96.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all one hundred.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 101.
 
 ## Audit of the version 0.1 dataset
 
@@ -2373,6 +2374,33 @@ Hurtado Ulloa and Moraes R. (2010), *Ecología en Bolivia* 45(1), 20–54, was o
 3. **Open question.** Crossref dates Rojas et al. to 31 December 2018, but the article is in volume 85(2) of its journal, which may be the issue of 2019. The site of the journal could not be reached, so the year stays as in Crossref.
 4. **Varianza.** Crossref gives 24 as both volume and issue of Guzmán Delgado (2024); only the volume is kept.
 
+## Journal references and five Vallegrande crops
+
+**Scope:** the journal references not confirmed in Crossref, and peer-reviewed evidence for five crops, in version 0.96.0. No nutrient value changes.
+
+### References compared
+
+Title, authors, year, volume, issue and pages were compared on 28 December 2026 with SciELO Bolivia (47 references; five of them with the header of the PDF) and with the journals of UMSA (15 references). Four more had been compared for version 0.95.0, and Ledezma Zurita et al. (2025) for version 0.94.0.
+
+1. **One link changed.** Ledezma Zurita et al. (2025) carried a DOI that Crossref does not hold. As for the other articles in that position, the reference now links to the journal's page. This replaces decision 5 of version 0.94.0.
+2. **Unregistered DOIs.** SciELO gives doi:10.53287/zhee8928ha24t for Valdivieso et al. (2025), and Crossref returned no record for it. It stays out, like those noted in earlier records.
+3. **Differences kept.** The PDF of Ceppi de Lecco and Castillo (2008) prints *Lecco*; SciELO writes *Lecho*. The article of Enriquez (2013) prints pp. 119–131; SciELO ends it at 130. Four references of journals numbered without volumes keep that number as the volume.
+4. **Journal names.** Nine references said *Revista Apthapi* and one *RIIARn*. They now use the names of the other references to the same journals.
+
+### Crops
+
+Hurtado Ulloa and Moraes R. (2010), *Ecología en Bolivia* 45(1), 20–54, already cited; rows of the species list (Annex 1), all marked as cultivated and edible.
+
+| Crop | Species in the list | Community | Page |
+|---|---|---|---|
+| Common bean | *Phaseolus vulgaris* | Loma Larga, Masicurí | 45 |
+| Lacayote | *Cucurbita ficifolia* | Loma Larga | 40 |
+| Zapallo | *Cucurbita maxima* | Loma Larga | 40 |
+| Cabbage | *Brassica oleracea* (*repollo*) | Masicurí | 39 |
+| Bell pepper | *Capsicum annuum* (*pimentón*) | Masicurí | 51 |
+
+No new document was opened for the crops.
+
 ## Curation backlog
 
 In priority order:
@@ -2410,7 +2438,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.95.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.96.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.
