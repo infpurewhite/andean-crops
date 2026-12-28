@@ -331,6 +331,8 @@
     {"id": "san-borja", "kind": "place", "names": {"en": "San Borja (Beni)", "es": "San Borja (Beni)"}, "centre": [-66.75, -14.85], "position": "gazetteer"},
     {"id": "chicani", "kind": "place", "names": {"en": "Chicani (La Paz)", "es": "Chicani (La Paz)"}, "centre": [-68.07, -16.47], "position": "source"},
     {"id": "pailon", "kind": "place", "names": {"en": "Tres Cruces, Pailón (Santa Cruz)", "es": "Tres Cruces, Pailón (Santa Cruz)"}, "centre": [-62.22, -17.72], "position": "source"},
+    {"id": "buena-vista", "kind": "place", "names": {"en": "Buena Vista (Santa Cruz)", "es": "Buena Vista (Santa Cruz)"}, "centre": [-63.67, -17.46], "position": "gazetteer"},
+    {"id": "popoy", "kind": "place", "names": {"en": "Popoy, Palos Blancos (La Paz)", "es": "Popoy, Palos Blancos (La Paz)"}, "centre": [-67.17, -15.63], "position": "source"},
     {"id": "bolivia", "kind": "country", "names": {"en": "Bolivia (department not stated)", "es": "Bolivia (sin departamento indicado)"}}
   ],
   "occurrences": [
@@ -583,6 +585,9 @@
     { "crop": "chard", "location": "cota-cota", "evidence": "grown", "source": "bolivar-2017", "page": 702 },
     { "crop": "soybean", "location": "pailon", "evidence": "grown", "source": "canaza-bravo-2016", "page": 40 },
     { "crop": "common-bean", "location": "alto-beni", "evidence": "grown", "source": "arismendi-sirpa-2018", "page": 978 },
+    { "crop": "lettuce", "location": "el-alto", "evidence": "grown", "source": "carita-tarqui-2019", "page": 1694 },
+    { "crop": "coffee", "location": "buena-vista", "evidence": "grown", "source": "flores-mancilla-2016", "page": 58 },
+    { "crop": "orange", "location": "popoy", "evidence": "grown", "source": "ticona-mamani-2023", "page": 2567 },
     { "crop": "melon", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 50 },
     { "crop": "cauliflower", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
     { "crop": "pea", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 189 },

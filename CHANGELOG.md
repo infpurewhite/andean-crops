@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.104.0] – 2026-12-28
+
+### Added
+
+- Lettuce, coffee and orange: evidence from three peer-reviewed articles new to the dataset, on El Alto, the province of Ichilo (Santa Cruz) and Alto Beni. See the [curation record](docs/data-audit.md#lettuce-coffee-and-orange).
+
 ## [0.103.0] – 2026-12-28
 
 ### Added

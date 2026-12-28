@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.103.0",
+    "version": "0.104.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -5219,6 +5219,72 @@
       "pages": "978–992",
       "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/208",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "carita-tarqui-2019",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Carita Tarqui",
+          "given": "R."
+        },
+        {
+          "family": "Huanca Chui",
+          "given": "C."
+        },
+        {
+          "family": "Fernández Chávez",
+          "given": "C.M."
+        }
+      ],
+      "year": 2019,
+      "title": "Evaluación de niveles de nitrógeno en el cultivo de lechuga (Lactuca sativa L.) en el sistema hidropónico NFT, en la ciudad de El Alto - La Paz",
+      "container": "Apthapi",
+      "volume": "5",
+      "issue": "3",
+      "pages": "1694–1703",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/33",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "flores-mancilla-2016",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Flores Mancilla",
+          "given": "W.M."
+        }
+      ],
+      "year": 2016,
+      "title": "Estudio de cadena productiva del cultivo de café (Coffea arabica) en la provincia Ichilo del departamento de Santa Cruz",
+      "container": "Apthapi",
+      "volume": "2",
+      "issue": "1",
+      "pages": "58–77",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/142",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "ticona-mamani-2023",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Ticona Quispe",
+          "given": "C."
+        },
+        {
+          "family": "Mamani",
+          "given": "E."
+        }
+      ],
+      "year": 2023,
+      "title": "Accion de los acaricidas sobre la leprosis de citricos (Citrus sinensis) en el distrito de Popoy",
+      "container": "Apthapi",
+      "volume": "9",
+      "issue": "3",
+      "pages": "2565–2571",
+      "doi": "10.53287/crqf9231np73p",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -15012,6 +15078,14 @@
             "diaz-reviriego-2016"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Trees of the variety called lima naranja were used in a trial against citrus leprosis at Popoy, Palos Blancos, in the Alto Beni region of La Paz, Bolivia (source, p. 2567).",
+          "refs": [
+            "ticona-mamani-2023"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -20897,6 +20971,14 @@
             "gonzales-torrico-2022"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Two varieties, Crocantela and Romanela, were grown without soil by a vegetable business in El Alto, La Paz, Bolivia, in a trial of nitrogen levels (source, p. 1694).",
+          "refs": [
+            "carita-tarqui-2019"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -21853,6 +21935,14 @@
           "text": "One of the six dominant crops of Alto Beni, La Paz, Bolivia, with cacao, citrus, banana, papaya and rice (source, p. 264).",
           "refs": [
             "guzman-rivero-2009"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown by 174 families on 175 ha in Yapacaní, San Carlos and Buena Vista, in the province of Ichilo, Santa Cruz, Bolivia (source, p. 58).",
+          "refs": [
+            "flores-mancilla-2016"
           ],
           "checked": true
         }
