@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.100.0",
+    "version": "0.101.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -10122,6 +10122,14 @@
             "miranda-flores-2025"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Recorded in areas altered by people in the Apa-Apa mountains of Sud Yungas, La Paz, Bolivia; the source does not say that it is grown there (p. 132).",
+          "refs": [
+            "beck-2024"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -15450,6 +15458,14 @@
             "vargas-1997"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Recorded as a cultivated plant in the Apa-Apa mountains of Sud Yungas, La Paz, Bolivia, where trees also persist or grow wild in secondary forest (source, pp. 98 and 133).",
+          "refs": [
+            "beck-2024"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -15587,6 +15603,14 @@
           "text": "Grown in demonstration agroforestry plots in Alto Beni, La Paz, Bolivia, where it does well in the first two to four years (source, p. 294).",
           "refs": [
             "busch-2009"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Listed among the food plants of the Apa-Apa mountains of Sud Yungas, La Paz, Bolivia (source, p. 151).",
+          "refs": [
+            "beck-2024"
           ],
           "checked": true
         }
@@ -18060,6 +18084,14 @@
             "hurtado-ulloa-2010"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in the Apa-Apa mountains of Sud Yungas, La Paz, Bolivia; the authors report that the ancestral populations of locoto are those grown in communities of Nor and Sud Yungas (source, pp. 101 and 104).",
+          "refs": [
+            "beck-2024"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -19262,6 +19294,14 @@
           "text": "The leaf and stem are sold as a medicinal plant by market traders in La Paz and El Alto, Bolivia; the Aymara name is paik’u (source, p. 83).",
           "refs": [
             "justo-chipana-2015"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Recorded in areas altered by people in the Apa-Apa mountains of Sud Yungas, La Paz, Bolivia, and listed there among the medicinal and ritual plants (source, pp. 119 and 151).",
+          "refs": [
+            "beck-2024"
           ],
           "checked": true
         }
