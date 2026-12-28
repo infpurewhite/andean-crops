@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 115 curation records and one scope decision:
+This document records two audits, 116 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -120,8 +120,9 @@ This document records two audits, 115 curation records and one scope decision:
 116. [Pineapple, apple, celery, lemon and soursop](#pineapple-apple-celery-lemon-and-soursop) (28 December 2026), added in version 0.111.0.
 117. [Kiwicha, quinoa, cañahua, tarwi and chuño](#kiwicha-quinoa-cañahua-tarwi-and-chuño) (28 December 2026), added in version 0.112.0.
 118. [Carrot, onion, broad bean, fig and peach](#carrot-onion-broad-bean-fig-and-peach) (28 December 2026), added in version 0.113.0.
+119. [Guava, orange, prickly pear, sweet potato and bell pepper](#guava-orange-prickly-pear-sweet-potato-and-bell-pepper) (28 December 2026), added in version 0.114.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 118.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 119.
 
 ## Audit of the version 0.1 dataset
 
@@ -2718,6 +2719,24 @@ No new document was opened for the crops.
 5. **Opened, not used.** Stadler-Kaulich (2014), *Acta Nova* 6(3), 288–293, on prickly pear at Combuyo, is an essay, and a 2009 article already covers that place.
 6. **Searches without a new result.** SciELO Bolivia was searched for garlic, sesame, passion fruit, maca and rosemary.
 
+## Guava, orange, prickly pear, sweet potato and bell pepper
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.114.0. No nutrient value changes and no new source.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Hurtado Ulloa and Moraes R. (2010), *Ecología en Bolivia* 45(1), Annex 1 | Guava | *Psidium guajava*, cultivated and eaten in Masicurí (p. 47) |
+| Same article | Orange | *Citrus sinensis*, cultivated in Loma Larga and Masicurí (p. 51) |
+| Same article | Prickly pear | *Opuntia ficus-indica*, cultivated and eaten in Loma Larga (p. 39) |
+| Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, checked on the page image | Sweet potato, bell pepper | *Ipomoea batatas* (printed *batata*, p. 36) and *Capsicum annuum* (*pimentón*, p. 35), marked as food |
+
+### Decisions
+
+1. **Use, not cultivation.** The Lomerío list does not say which plants are cultivated, so the map records a use for sweet potato and bell pepper.
+2. **Not used.** The Vallegrande list names *Capsicum baccatum* as *aribibe* (p. 51), not as the *ají amarillo* of this dataset. It gives *Hordeum vulgare* the common name *arveja* (pea, p. 44), so that row is not used for barley or pea.
+3. **Cited articles opened again, no correction needed.** Pea at Challapata (2015, p. 12), pigeon pea in Tsimane' communities (2009, pp. 398–399), cassava at Sapecho (2023, p. 114) and chard in El Alto (2018, p. 102): title, volume, pages and place match the dataset.
+4. **Opened, not used.** Nina Luque and Fernández Chávez (2017), *RIIARn* 4(2), 48–55, grew barley shoots without soil at Cota Cota as green fodder, not as a grain.
+
 ## Curation backlog
 
 In priority order:
@@ -2755,7 +2774,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.113.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.114.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

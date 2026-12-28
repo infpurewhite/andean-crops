@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.114.0] – 2026-12-28
+
+### Added
+
+- Guava, orange, prickly pear, sweet potato and bell pepper: new statements from two peer-reviewed articles already cited, on Vallegrande and Lomerío, Santa Cruz. See the [curation record](docs/data-audit.md#guava-orange-prickly-pear-sweet-potato-and-bell-pepper).
+
 ## [0.113.0] – 2026-12-28
 
 ### Added

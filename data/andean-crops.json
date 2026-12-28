@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.113.0",
+    "version": "0.114.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -9016,6 +9016,14 @@
             "hurtado-ulloa-2010"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Listed among the food plants of the Chiquitano people of Lomerío, Santa Cruz, Bolivia (source, p. 36).",
+          "refs": [
+            "toledo-1996"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -14931,6 +14939,14 @@
             "stadler-kaulich-2009"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in Masicurí, Vallegrande, Santa Cruz, Bolivia, where families eat the fruit and also sell it (source, p. 47).",
+          "refs": [
+            "hurtado-ulloa-2010"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -15190,6 +15206,14 @@
           "text": "Planted in 2001 in an agroforestry plot on degraded land at Combuyo Alto, in the Cochabamba valley, Bolivia, where the first fruit was picked in 2007 (source, pp. 333 and 335).",
           "refs": [
             "stadler-kaulich-2009"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in Loma Larga, Vallegrande, Santa Cruz, Bolivia, where the fruit is eaten at home and sold locally (source, p. 39).",
+          "refs": [
+            "hurtado-ulloa-2010"
           ],
           "checked": true
         }
@@ -15956,6 +15980,14 @@
           "text": "Trees of the variety called lima naranja were used in a trial against citrus leprosis at Popoy, Palos Blancos, in the Alto Beni region of La Paz, Bolivia (source, p. 2567).",
           "refs": [
             "ticona-mamani-2023"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in Loma Larga and Masicurí, Vallegrande, Santa Cruz, Bolivia, for food at home, as medicine, and for local and provincial sale (source, p. 51).",
+          "refs": [
+            "hurtado-ulloa-2010"
           ],
           "checked": true
         }
@@ -19580,6 +19612,14 @@
           "text": "Grown in Masicurí, Vallegrande, Santa Cruz, Bolivia, for food at home and for provincial sale, under the name pimentón (source, p. 51).",
           "refs": [
             "hurtado-ulloa-2010"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Listed under the name pimentón among the food plants of the Chiquitano people of Lomerío, Santa Cruz, Bolivia (source, p. 35).",
+          "refs": [
+            "toledo-1996"
           ],
           "checked": true
         }
