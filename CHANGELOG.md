@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.106.0] – 2026-12-28
+
+### Added
+
+- Carrot, broad bean, wheat, onion and tomato: evidence from five peer-reviewed articles new to the dataset, on the highlands of La Paz and the valleys of Santa Cruz. See the [curation record](docs/data-audit.md#carrot-broad-bean-wheat-onion-and-tomato).
+
 ## [0.105.0] – 2026-12-28
 
 ### Added

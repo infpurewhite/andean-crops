@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.105.0",
+    "version": "0.106.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -5369,6 +5369,100 @@
       "pages": "58–65",
       "url": "https://riiarn.umsa.bo/index.php/RIIARn/article/view/160",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "sarzuri-mamani-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Sarzuri Mamani",
+          "given": "T."
+        },
+        {
+          "family": "Arragan Tancara",
+          "given": "F.B."
+        }
+      ],
+      "year": 2021,
+      "title": "Abono orgánico líquido enriquecido y su efecto en el comportamiento agronómico del cultivo de zanahoria (Daucus carota L.)",
+      "container": "Apthapi",
+      "volume": "7",
+      "issue": "1",
+      "pages": "2174–2181",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/86",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "cruz-tintaya-2017",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Cruz Tintaya",
+          "given": "R.H."
+        }
+      ],
+      "year": 2017,
+      "title": "Efecto de diferentes dosis de Vigortop en dos variedades de Haba (Vicia faba L.), en el municipio de Achocalla del departamento de La Paz",
+      "container": "Apthapi",
+      "volume": "3",
+      "issue": "2",
+      "pages": "552–561",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/174",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "paucara-sanchez-2018",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Paucara Sánchez",
+          "given": "K."
+        }
+      ],
+      "year": 2018,
+      "title": "Evaluación de dos variedades de trigo (Triticum aestivum L.) para la producción de semilla en tres municipios de la provincia Vallegrande-Santa Cruz",
+      "container": "Apthapi",
+      "volume": "4",
+      "issue": "3",
+      "pages": "1287–1294",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/231",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "colque-tancara-2019",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Colque Tancara",
+          "given": "J."
+        }
+      ],
+      "year": 2019,
+      "title": "Evaluación económica de la producción de pequeños productores de cebollas (Allium cepa L.) en municipios de Achacachi y Ancoraimes del departamento de La Paz",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "6",
+      "issue": "1",
+      "pages": "70–78",
+      "url": "https://riiarn.umsa.bo/index.php/RIIARn/article/view/25",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "blanco-callata-2019",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Blanco Callata",
+          "given": "P.D."
+        }
+      ],
+      "year": 2019,
+      "title": "Aplicación de diferentes dosis de humus de lombriz en el cultivo de tomate (Lycopersicum esculentum miller) variedad cherry en ambientes atemperados en el municipio de El Alto",
+      "container": "Apthapi",
+      "volume": "5",
+      "issue": "1",
+      "pages": "1390–1406",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/16",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -6624,6 +6718,14 @@
           "text": "Farmers in the inter-Andean valleys of Charazani, La Paz, Bolivia, grow local types of wheat, mostly for their own food (source, p. 8).",
           "refs": [
             "ticona-quispe-2022"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The varieties Motacú and Urubó were grown for seed in Vallegrande, Trigal and Moro Moro, in the valleys of Santa Cruz, Bolivia; Motacú yielded most, 2.46 t/ha, in Moro Moro (source, pp. 1287–1292).",
+          "refs": [
+            "paucara-sanchez-2018"
           ],
           "checked": true
         }
@@ -9460,6 +9562,14 @@
           "text": "Two varieties, Criolla and Pairumani I, were sown between young peach trees in farm plots at Sipe Sipe, Cochabamba, Bolivia (source, p. 207).",
           "refs": [
             "agreda-2009"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "A local broad bean and the variety Gigante de Copacabana were compared in the municipality of Achocalla, La Paz, Bolivia (source, p. 553).",
+          "refs": [
+            "cruz-tintaya-2017"
           ],
           "checked": true
         }
@@ -19984,6 +20094,14 @@
             "aguilar-paredes-2021"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Cherry tomatoes were grown in a greenhouse at Villa Juliana, El Alto, La Paz, Bolivia, at 4,014 m, from August 2015 (source, pp. 1391–1392).",
+          "refs": [
+            "blanco-callata-2019"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -20268,6 +20386,14 @@
           "text": "Onion was one of six vegetables in a field trial of the Technical University of Oruro, in the Bolivian Altiplano, in 2017–2018 (source, p. 58).",
           "refs": [
             "gonzales-torrico-2022"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Small growers in Merke-Achacachi and Pocoata, two highland communities of La Paz, Bolivia, grow the variety Perilla Arequipeña to sell (source, pp. 71–73).",
+          "refs": [
+            "colque-tancara-2019"
           ],
           "checked": true
         }
@@ -20656,6 +20782,14 @@
           "text": "Carrot was one of six vegetables in a field trial of the Technical University of Oruro, in the Bolivian Altiplano, in 2017–2018 (source, p. 58).",
           "refs": [
             "gonzales-torrico-2022"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Carrots were grown in a trial of organic liquid fertiliser at the Patacamaya experimental station, in the Altiplano of La Paz, Bolivia, at 3,799 m, in 2015–2016 (source, pp. 2174–2175).",
+          "refs": [
+            "sarzuri-mamani-2021"
           ],
           "checked": true
         }

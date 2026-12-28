@@ -336,6 +336,9 @@
     {"id": "ticamori", "kind": "place", "names": {"en": "Ticamori, Chuma (La Paz)", "es": "Ticamori, Chuma (La Paz)"}, "centre": [-68.82, -15.50], "position": "source"},
     {"id": "huatapampa", "kind": "place", "names": {"en": "Huatapampa, Tito Yupanqui (La Paz)", "es": "Huatapampa, Tito Yupanqui (La Paz)"}, "centre": [-69.13, -16.31], "position": "source"},
     {"id": "samaipata", "kind": "place", "names": {"en": "Samaipata (Santa Cruz)", "es": "Samaipata (Santa Cruz)"}, "centre": [-63.88, -18.18], "position": "gazetteer"},
+    {"id": "achocalla", "kind": "place", "names": {"en": "Achocalla (La Paz)", "es": "Achocalla (La Paz)"}, "centre": [-68.15, -16.57], "position": "gazetteer"},
+    {"id": "vallegrande", "kind": "place", "names": {"en": "Vallegrande (Santa Cruz)", "es": "Vallegrande (Santa Cruz)"}, "centre": [-64.11, -18.49], "position": "gazetteer"},
+    {"id": "merke-achacachi", "kind": "place", "names": {"en": "Merke-Achacachi, Achacachi (La Paz)", "es": "Merke-Achacachi, Achacachi (La Paz)"}, "centre": [-68.74, -15.94], "position": "source"},
     {"id": "bolivia", "kind": "country", "names": {"en": "Bolivia (department not stated)", "es": "Bolivia (sin departamento indicado)"}}
   ],
   "occurrences": [
@@ -595,6 +598,11 @@
     { "crop": "oca", "location": "huatapampa", "evidence": "grown", "source": "nina-gutierrez-2018", "page": 1324 },
     { "crop": "purple-corn", "location": "samaipata", "evidence": "grown", "source": "choque-padilla-2026", "page": 19 },
     { "crop": "grape", "location": "tarija-central-valley", "evidence": "grown", "source": "oliva-oller-2020", "page": 59 },
+    { "crop": "carrot", "location": "patacamaya", "evidence": "grown", "source": "sarzuri-mamani-2021", "page": 2175 },
+    { "crop": "broad-bean", "location": "achocalla", "evidence": "grown", "source": "cruz-tintaya-2017", "page": 553 },
+    { "crop": "wheat", "location": "vallegrande", "evidence": "grown", "source": "paucara-sanchez-2018", "page": 1288 },
+    { "crop": "onion", "location": "merke-achacachi", "evidence": "grown", "source": "colque-tancara-2019", "page": 71 },
+    { "crop": "tomato", "location": "el-alto", "evidence": "grown", "source": "blanco-callata-2019", "page": 1391 },
     { "crop": "melon", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 50 },
     { "crop": "cauliflower", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
     { "crop": "pea", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 189 },
