@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.98.0] – 2026-12-28
+
+### Added
+
+- Onion, peach, broad bean, mango and grapefruit: further evidence from two peer-reviewed articles already cited for other crops, on Sipe Sipe, Cochabamba, and Vallegrande, Santa Cruz. See the [curation record](docs/data-audit.md#onion-peach-broad-bean-mango-and-grapefruit).
+
 ## [0.97.0] – 2026-12-28
 
 ### Added

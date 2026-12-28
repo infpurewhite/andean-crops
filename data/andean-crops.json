@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.97.0",
+    "version": "0.98.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -9055,6 +9055,14 @@
             "cocarico-2026"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Two varieties, Criolla and Pairumani I, were sown between young peach trees in farm plots at Sipe Sipe, Cochabamba, Bolivia (source, p. 207).",
+          "refs": [
+            "agreda-2009"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -15145,6 +15153,14 @@
             "gonzales-2011"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in Masicurí, Vallegrande, Santa Cruz, Bolivia, under the name grey, for food at home and for provincial sale (source, p. 51).",
+          "refs": [
+            "hurtado-ulloa-2010"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -15906,6 +15922,14 @@
           "text": "Mango is one of the main fruits of growers in Porongo and La Guardia, Santa Cruz, Bolivia, where it is harvested from November to January (source, Table 1).",
           "refs": [
             "ledezma-2013"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in Masicurí, Vallegrande, Santa Cruz, Bolivia, under the name manga, for food at home and for local and provincial sale (source, p. 35).",
+          "refs": [
+            "hurtado-ulloa-2010"
           ],
           "checked": true
         }
@@ -16837,6 +16861,14 @@
           "text": "Planted with apple, apricot and tumbo in small family orchards set up at Iscaypata, Vinto, Cochabamba, Bolivia, as part of a soil-protection project (source, p. 232).",
           "refs": [
             "saravia-2009"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Trees of the variety Gumucio Reyes were planted between annual crops in farm plots at Sipe Sipe, Cochabamba, Bolivia, and gave their first fruit in the third year (source, pp. 206 and 208).",
+          "refs": [
+            "agreda-2009"
           ],
           "checked": true
         }
@@ -19709,6 +19741,14 @@
           "text": "Grown with carrot, broad bean and forest trees in agroforestry plots of three communities of Caracollo, Oruro, Bolivia, at about 3,625 m (source, p. 133).",
           "refs": [
             "saavedra-loayza-2026"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The variety Perilla yielded 18 to 20 t/ha between young peach trees in farm plots at Sipe Sipe, Cochabamba, Bolivia (source, p. 206).",
+          "refs": [
+            "agreda-2009"
           ],
           "checked": true
         }
