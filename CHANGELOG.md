@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.99.0] – 2026-12-28
+
+### Added
+
+- Paico, peppermint, spearmint, fig and basil: further evidence of use from two peer-reviewed articles already cited for other crops, on market traders in La Paz and El Alto and on the Chiquitano people of Lomerío. See the [curation record](docs/data-audit.md#paico-peppermint-spearmint-fig-and-basil).
+
 ## [0.98.0] – 2026-12-28
 
 ### Added

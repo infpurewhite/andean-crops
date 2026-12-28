@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, one hundred curation records and one scope decision:
+This document records two audits, 101 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -105,8 +105,9 @@ This document records two audits, one hundred curation records and one scope dec
 101. [Journal references and five Vallegrande crops](#journal-references-and-five-vallegrande-crops) (28 December 2026), applied in version 0.96.0.
 102. [Pigeon pea, rice and tree tomato](#pigeon-pea-rice-and-tree-tomato) (28 December 2026), added in version 0.97.0.
 103. [Onion, peach, broad bean, mango and grapefruit](#onion-peach-broad-bean-mango-and-grapefruit) (28 December 2026), added in version 0.98.0.
+104. [Paico, peppermint, spearmint, fig and basil](#paico-peppermint-spearmint-fig-and-basil) (28 December 2026), added in version 0.99.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 103.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 104.
 
 ## Audit of the version 0.1 dataset
 
@@ -2434,6 +2435,21 @@ No new document was opened for the crops.
 2. **Opened again without use.** Justo-Chipana and Moraes R. (2015), on medicinal plants sold in La Paz and El Alto, names no coriander, anise (*Pimpinella anisum*) or thyme.
 3. **Searches without result.** Web searches limited to SciELO Bolivia, PubMed Central, Frontiers and the journals of UMSA found no new article for pear, quince, pomegranate, melon, coriander, anise or thyme.
 
+## Paico, peppermint, spearmint, fig and basil
+
+**Scope:** peer-reviewed evidence of use for five crops, added in version 0.99.0. No nutrient value changes.
+
+| Source, already cited | Crop | What it shows |
+|---|---|---|
+| Justo-Chipana and Moraes R. (2015), *Ecología en Bolivia* 50(2), 66–90, Annex 3 | Paico, peppermint, spearmint, fig | *Dysphania ambrosioides* (p. 83), *Mentha* × *piperita* and *M. spicata* (p. 87) and *Ficus carica* (p. 88), each with a herbarium voucher |
+| Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, 31–42, Table 1 | Basil | *Ocimum basilicum*, medicine only (p. 37, checked on the page image) |
+
+### Decisions
+
+1. **Use, not cultivation.** Both sources record plants sold or used as remedies. The map marks them as use, and the notes give no medical claim as fact.
+2. **City.** Paico is listed for La Paz and El Alto, the other three for El Alto only. Paico is mapped at El Alto.
+3. **Turnip not used.** The study on traders lists *Brassica rapa* under the name *mostaza*, with leaf, stem, flower and root as a remedy. It is not shown to be the turnip.
+
 ## Curation backlog
 
 In priority order:
@@ -2471,7 +2487,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.98.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.99.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

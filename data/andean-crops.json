@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.98.0",
+    "version": "0.99.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -16075,6 +16075,14 @@
             "hurtado-ulloa-2010"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The leaf is sold as a medicinal plant by market traders in El Alto, Bolivia (source, p. 88).",
+          "refs": [
+            "justo-chipana-2015"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -19206,6 +19214,14 @@
           "text": "Cultivated in the Chiquitania, in the Bolivian lowlands, where the Chiquitano use its leaves and roots as a traditional remedy; the source does not describe it as a food.",
           "refs": [
             "salm-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The leaf and stem are sold as a medicinal plant by market traders in La Paz and El Alto, Bolivia; the Aymara name is paik’u (source, p. 83).",
+          "refs": [
+            "justo-chipana-2015"
           ],
           "checked": true
         }
@@ -22362,6 +22378,14 @@
             "mamani-clemente-2021"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Listed among the medicinal plants of the Chiquitano people of Lomerío, Santa Cruz, Bolivia; the source does not list it as food (p. 37).",
+          "refs": [
+            "toledo-1996"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -23128,6 +23152,14 @@
             "ticona-quenta-2023"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The leaf and stem are sold as a medicinal plant, under the name menta, by market traders in El Alto, Bolivia (source, p. 87).",
+          "refs": [
+            "justo-chipana-2015"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -23242,6 +23274,14 @@
           "refs": [
             "churqui-2014",
             "quiroga-2012"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The leaf and stem are sold under the name hierba buena by market traders in El Alto, Bolivia, as a remedy taken as an infusion or in soup (source, p. 87).",
+          "refs": [
+            "justo-chipana-2015"
           ],
           "checked": true
         }
