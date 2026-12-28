@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.92.0",
+    "version": "0.93.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -4855,6 +4855,50 @@
       "pages": "263–280",
       "record_check": "indexed-record",
       "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892009000100006"
+    },
+    {
+      "id": "busch-2009",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Busch",
+          "given": "K."
+        }
+      ],
+      "year": 2009,
+      "title": "Presentación de datos socioeconómicos y forestales de parcelas demostrativas de sistemas agroforestales en el Alto Beni",
+      "container": "Acta Nova",
+      "volume": "4",
+      "issue": "2–3",
+      "pages": "284–299",
+      "record_check": "indexed-record",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892009000100008"
+    },
+    {
+      "id": "saavedra-loayza-2026",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Saavedra Loayza",
+          "given": "B."
+        },
+        {
+          "family": "Navarro Fuentes",
+          "given": "Z."
+        },
+        {
+          "family": "Cortes Gumucio",
+          "given": "C.S."
+        }
+      ],
+      "year": 2026,
+      "title": "Percepción de familias productoras de hortalizas sobre los beneficios y la sostenibilidad de los sistemas agroforestales en Caracollo, Oruro",
+      "container": "Journal of the Selva Andina Biosphere",
+      "volume": "14",
+      "issue": "2",
+      "pages": "130–145",
+      "doi": "10.36610/j.jsabs.20262310",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -10540,6 +10584,14 @@
             "espejo-quispe-2023b"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Coconut palms do not develop well under shade in agroforestry plots of Alto Beni, La Paz, Bolivia (source, p. 294).",
+          "refs": [
+            "busch-2009"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -15298,6 +15350,14 @@
             "mamani-pucho-2019"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in demonstration agroforestry plots in Alto Beni, La Paz, Bolivia, where it does well in the first two to four years (source, p. 294).",
+          "refs": [
+            "busch-2009"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -17241,6 +17301,14 @@
           "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit.",
           "refs": [
             "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in one of six demonstration agroforestry plots in Alto Beni, La Paz, Bolivia, where the family eats the fruit (source, p. 294).",
+          "refs": [
+            "busch-2009"
           ],
           "checked": true
         }
@@ -19428,6 +19496,14 @@
             "quispe-choque-2024"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown with carrot, broad bean and forest trees in agroforestry plots of three communities of Caracollo, Oruro, Bolivia, at about 3,625 m (source, p. 133).",
+          "refs": [
+            "saavedra-loayza-2026"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -19798,6 +19874,14 @@
           "text": "Carrots were grown in a greenhouse at Pampahasi, La Paz city, Bolivia, at 3,838 m, in 2014 (source, p. 77).",
           "refs": [
             "barrientos-llanos-2015"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown with onion, broad bean and forest trees in agroforestry plots of three communities of Caracollo, Oruro, Bolivia, at about 3,625 m (source, p. 133).",
+          "refs": [
+            "saavedra-loayza-2026"
           ],
           "checked": true
         }

@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, ninety-four curation records and one scope decision:
+This document records two audits, ninety-five curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -99,8 +99,9 @@ This document records two audits, ninety-four curation records and one scope dec
 95. [Peach, apple, apricot, beetroot and radish](#peach-apple-apricot-beetroot-and-radish) (27 December 2026), added in version 0.90.0.
 96. [Sweet potato, peanut, fig, locoto and grape](#sweet-potato-peanut-fig-locoto-and-grape) (27 December 2026), added in version 0.91.0.
 97. [Potato, oca, ulluco, oats and coffee](#potato-oca-ulluco-oats-and-coffee) (28 December 2026), added in version 0.92.0.
+98. [Carambola, papaya, coconut, onion and carrot](#carambola-papaya-coconut-onion-and-carrot) (28 December 2026), added in version 0.93.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all ninety-seven.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all ninety-eight.
 
 ## Audit of the version 0.1 dataset
 
@@ -2315,6 +2316,22 @@ Hurtado Ulloa and Moraes R. (2010), *Ecología en Bolivia* 45(1), 20–54, was o
 4. **Special issue.** Both are in an issue of *Acta Nova* with papers of a national agroforestry congress.
 5. **Opened without use.** Gruberg Cazón and Azero (2009), a sustainability assessment in Alto Beni (S1683-07892009000100005), names none of the thinly sourced crops.
 
+## Carambola, papaya, coconut, onion and carrot
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.93.0. No nutrient value changes.
+
+| Source | Read | Crop | What it shows |
+|---|---|---|---|
+| Busch (2009), *Acta Nova* 4(2–3), 284–299 | Full text, searched by crop | Carambola, papaya, coconut | Fruit in agroforestry plots of Alto Beni (p. 294) |
+| Saavedra Loayza et al. (2026), *Journal of the Selva Andina Biosphere* 14(2), 130–145 | Full text, searched by crop | Onion, carrot | *Allium cepa* and *Daucus carota* in agroforestry plots of three communities of Caracollo (p. 133) |
+
+### Decisions
+
+1. **Common names.** Busch gives Spanish names only: *carambola*, *papaya* and *coco*. The article is an extract of a project report on six plots, in an issue with papers of a national agroforestry congress.
+2. **Coconut.** The article says only that coconut and mango grow poorly under shade in other plots. The note repeats that and does not present coconut as a main crop. Mango can use the same sentence in a later run.
+3. **Map.** Caracollo is not in the gazetteer, so onion and carrot are placed at the department of Oruro.
+4. **Opened again without use.** Stadler-Kaulich (2008) and Antezana et al. (2023) had been set aside in earlier runs, and those decisions stand.
+
 ## Curation backlog
 
 In priority order:
@@ -2352,7 +2369,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.92.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.93.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.
