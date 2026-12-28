@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.110.0] – 2026-12-28
+
+### Added
+
+- Huacatay, cherimoya, zapallo, arracacha and peanut: evidence from one peer-reviewed article new to the dataset, on huacatay in Bolivia, and from an article on the Yungas of La Paz that was already cited for pigeon pea. See the [curation record](docs/data-audit.md#huacatay-cherimoya-zapallo-arracacha-and-peanut).
+
 ## [0.109.0] – 2026-12-28
 
 ### Added

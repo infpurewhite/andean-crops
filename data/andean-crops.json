@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.109.0",
+    "version": "0.110.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -5807,6 +5807,36 @@
       "pages": "2229–2235",
       "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/109",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "rocabado-2011",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Rocabado",
+          "given": "G."
+        },
+        {
+          "family": "Gonzáles",
+          "given": "E."
+        },
+        {
+          "family": "De La Fuente",
+          "given": "F."
+        },
+        {
+          "family": "Araya",
+          "given": "P."
+        }
+      ],
+      "year": 2011,
+      "title": "Estudios de la actividad ansiolítica-sedante de la especie Tagetes minuta L.",
+      "container": "Revista Médica La Paz",
+      "volume": "17",
+      "issue": "1",
+      "pages": "22–25",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1726-89582011000100004",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -8301,6 +8331,14 @@
             "beck-2024"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Called racacha in the Yungas of La Paz, Bolivia, where this traditional food crop has been losing ground to coca in recent decades (source, p. 607).",
+          "refs": [
+            "jacobi-2018"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -9803,6 +9841,14 @@
           "text": "Grown in Loma Larga and Masicurí, Vallegrande, Santa Cruz, Bolivia, for food at home and for local and provincial sale (source, p. 44).",
           "refs": [
             "hurtado-ulloa-2010"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The former inhabitants of the Yungas of La Paz, Bolivia, grew it together with coca, fruit trees, walusa and ají (source, p. 621).",
+          "refs": [
+            "jacobi-2018"
           ],
           "checked": true
         }
@@ -11968,6 +12014,14 @@
           "text": "Planted near houses or in small orchards by farmers in the north of Independencia, Cochabamba, Bolivia (source, p. 235).",
           "refs": [
             "ayma-2011"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "One of the traditional crops of the Yungas of La Paz, Bolivia, that farmers have been replacing with coca in recent decades (source, p. 607).",
+          "refs": [
+            "jacobi-2018"
           ],
           "checked": true
         }
@@ -19606,6 +19660,14 @@
             "hurtado-ulloa-2010"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Among the traditional food crops of the Yungas of La Paz, Bolivia, that have been giving way to coca in recent decades (source, p. 607).",
+          "refs": [
+            "jacobi-2018"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -20130,6 +20192,22 @@
           "text": "Listed among the cultivated species of Hampaturi, a rural area next to the city of La Paz (source, p. 208).",
           "refs": [
             "becerra-cardona-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Known as wacataya in Bolivia, where it is used in traditional medicine for stomach pain, wind, fever and anxiety (source, p. 23). This records a traditional use; it is not evidence that the plant works.",
+          "refs": [
+            "rocabado-2011"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "A coca grower in the Yungas of La Paz, Bolivia, planted wakataya around the coca plots to keep insects away (source, p. 613).",
+          "refs": [
+            "jacobi-2018"
           ],
           "checked": true
         }
