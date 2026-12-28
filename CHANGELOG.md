@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.95.0] – 2026-12-28
+
+### Fixed
+
+- References: the page range of the purple maize review is corrected to 116–132, 15 issue numbers are added, and four references are now marked as checked against the journal, because their Crossref records are incomplete. See the [curation record](docs/data-audit.md#comparison-of-references-with-crossref).
+
 ## [0.94.0] – 2026-12-28
 
 ### Added

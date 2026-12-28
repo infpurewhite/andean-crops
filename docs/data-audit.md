@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, ninety-six curation records and one scope decision:
+This document records two audits, ninety-seven curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -101,8 +101,9 @@ This document records two audits, ninety-six curation records and one scope deci
 97. [Potato, oca, ulluco, oats and coffee](#potato-oca-ulluco-oats-and-coffee) (28 December 2026), added in version 0.92.0.
 98. [Carambola, papaya, coconut, onion and carrot](#carambola-papaya-coconut-onion-and-carrot) (28 December 2026), added in version 0.93.0.
 99. [Lettuce, radish, guava, prickly pear and lemon](#lettuce-radish-guava-prickly-pear-and-lemon) (28 December 2026), added in version 0.94.0.
+100. [Comparison of references with Crossref](#comparison-of-references-with-crossref) (28 December 2026), applied in version 0.95.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all ninety-nine.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all one hundred.
 
 ## Audit of the version 0.1 dataset
 
@@ -2350,6 +2351,28 @@ Hurtado Ulloa and Moraes R. (2010), *Ecología en Bolivia* 45(1), 20–54, was o
 4. **Opened without use.** Vallejos Arnéz et al. (2021), *Journal of the Selva Andina Biosphere* 9(2) (doi:10.36610/j.jsab.2021.090200069), tests *Lupinus albus* and *L. angustifolius*, which are not the tarwi of the dataset. Beck (2009), *Acta Nova* 4(2–3), 439–443, names none of the crops that need evidence.
 5. **DOI.** The DOI of Ledezma Zurita et al. (2025) is printed on the article and given by SciELO Bolivia, but Crossref returned no record for it on 28 December 2026. The reference is therefore marked as checked against the index, not against Crossref.
 
+## Comparison of references with Crossref
+
+**Scope:** the 92 references marked `crossref`, compared on 28 December 2026 and corrected in version 0.95.0. No nutrient value and no statement about a crop changes.
+
+**Method:** title, year, volume, issue, pages and all authors of each reference were compared with the Crossref record for its DOI. All 92 DOIs have a record; all were compared in full. Four articles were also compared with their pages on the journals' own sites, and the PDF of one was opened.
+
+### Corrections
+
+| Reference | Change | Reason |
+|---|---|---|
+| Choque Colque (2026) | Pages 100–116 become 116–132 | The pages of the PDF are numbered 116 to 132 and the journal's record gives that range; Crossref starts at 116. Only the footer prints 100–116. This replaces the earlier decision to keep the footer's range |
+| Choque Colque (2026); Quelali Mamani and Morales Magne (2024, 2025) | Marked `indexed-record` | Crossref gives no volume; the journal's record or PDF does |
+| Mayta Riveros and Manzaneda Delgado (2023) | Marked `indexed-record` | Crossref lists the second author only; the journal lists both |
+| 15 references | Issue number added | Given by Crossref and missing here. One of them, Repo-Carrasco et al. (2003), was the example in the test for references without an issue; the test now uses Guzmán Delgado (2024) and also checks the corrected reference |
+
+### Differences kept
+
+1. **Authors.** The Crossref records for Castañeta et al. (2022) and Rojas et al. (2018) hold empty or repeated authors. Two others leave out a co-author: Quelali Mamani and Morales Magne, above, and Ticona Quispe et al. (2023).
+2. **Pages.** Article numbers are kept where Crossref gives the page count (Gonzales, 2012; Vilar et al., 2014), and full ranges where it gives one page or starts late (Cordero Flores, 2021; Gonzales Torrico, 2022).
+3. **Open question.** Crossref dates Rojas et al. to 31 December 2018, but the article is in volume 85(2) of its journal, which may be the issue of 2019. The site of the journal could not be reached, so the year stays as in Crossref.
+4. **Varianza.** Crossref gives 24 as both volume and issue of Guzmán Delgado (2024); only the volume is kept.
+
 ## Curation backlog
 
 In priority order:
@@ -2387,7 +2410,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.94.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.95.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.
@@ -2529,7 +2552,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Chipana Machaca, G. and Calle M., B.H. (2017) 'Comportamiento agronómico de ocho variedades de soya (Glycine max) en relación a tres densidades de siembra, en Alto Beni-La Paz', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 4(2), pp. 37–47. Available at: https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2409-16182017000200006 (Accessed: 26 December 2026).
 - Chipana Mendoza, G.J., Trigo Riveros, R.J., Bosque Sánchez, H., Jacobsen, S.-E., Mercado Ramos, G., Rodríguez Calle, J.P., Callisaya Estrada, I., Contreras Fernández, E. and Condori Mamani, J. (2014) 'El tarwi (Lupinus mutabilis) y su importancia social y económica en las familias del Altiplano Norte de Bolivia', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 1(1), pp. 49–57. Available at: https://riiarn.umsa.bo/index.php/RIIARn/article/view/33 (Accessed: 26 December 2026).
 - Choque Choque, Y. and Arragan Tancara, F.B. (2022) 'Programación de riego deficitario controlado y volumen de agua consumido por tres ecotipos de papalisa (Ullucus tuberosus Caldas.)', *Revista Apthapi*, 8(2), pp. 2381–2392. doi:10.53287/aevy8046fp84j
-- Choque Colque, V. (2026) 'Factores edafoclimáticos y fitoquímicos del maíz morado (Zea mays L.): revisión de su potencial productivo en Santa Cruz, Bolivia', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 13(1), pp. 100–116. doi:10.53287/vrfy2674xo35e.
+- Choque Colque, V. (2026) 'Factores edafoclimáticos y fitoquímicos del maíz morado (Zea mays L.): revisión de su potencial productivo en Santa Cruz, Bolivia', *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*, 13(1), pp. 116–132. doi:10.53287/vrfy2674xo35e.
 - Chumacero de Schawe, C., Durka, W., Tscharntke, T., Hensen, I. and Kessler, M. (2013) 'Gene flow and genetic diversity in cultivated and wild cacao (Theobroma cacao) in Bolivia', *American Journal of Botany*, 100(11), pp. 2271–2279. doi:10.3732/ajb.1300025
 - Chuntakaruk, H., Kongtawelert, P. and Pothacharoen, P. (2021) 'Chondroprotective effects of purple corn anthocyanins on advanced glycation end products induction through suppression of NF-κB and MAPK signaling', *Scientific Reports*, 11(1), 1895. doi:10.1038/s41598-021-81384-4
 - Churqui Fuentes, M., Lozano Ajata, R., Serrano, M. and Céspedes Llave, A.A. (2014) 'Evaluación de la agrobiodiversidad en los agroecosistemas del PN-ANMI Serranía del Iñao (Bolivia, Chuquisaca)', *Acta Nova*, 6(3), pp. 165–193. Available at: https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892014000100002 (Accessed: 25 December 2026).

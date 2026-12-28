@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.94.0",
+    "version": "0.95.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -430,6 +430,7 @@
       "title": "Nutritional value and use of the Andean crops quinoa (Chenopodium quinoa) and kañiwa (Chenopodium pallidicaule)",
       "container": "Food Reviews International",
       "volume": "19",
+      "issue": "1–2",
       "pages": "179–189",
       "doi": "10.1081/FRI-120018884",
       "record_check": "crossref"
@@ -1227,6 +1228,7 @@
       "title": "The socioeconomic context of the use of Euterpe precatoria Mart. and E. oleracea Mart. in Bolivia and Peru",
       "container": "Journal of Ethnobiology and Ethnomedicine",
       "volume": "13",
+      "issue": "1",
       "pages": "32",
       "doi": "10.1186/s13002-017-0160-0",
       "record_check": "crossref"
@@ -1281,6 +1283,7 @@
       "title": "First report of black-foot disease, caused by Cylindrocarpon destructans, on ornamental marigold (Tagetes minuta) in Iran",
       "container": "Journal of Plant Protection Research",
       "volume": "54",
+      "issue": "2",
       "pages": "139–143",
       "doi": "10.2478/jppr-2014-0022",
       "record_check": "crossref"
@@ -1310,6 +1313,7 @@
       "title": "First report of powdery mildew caused by Erysiphe betae on the invasive weed Dysphania ambrosioides in Korea",
       "container": "Plant Disease",
       "volume": "96",
+      "issue": "4",
       "pages": "592",
       "doi": "10.1094/pdis-11-11-1003",
       "record_check": "crossref"
@@ -1331,6 +1335,7 @@
       "title": "Diversity and phenetic relationship of mountain papaya (Vasconcellea pubescens) in Dieng Plateau based on morphological marker",
       "container": "Journal of Tropical Biodiversity and Biotechnology",
       "volume": "9",
+      "issue": "2",
       "pages": "88061",
       "doi": "10.22146/jtbb.88061",
       "record_check": "crossref"
@@ -1392,6 +1397,7 @@
       "title": "Genomic evidence for complex domestication history of the cultivated tomato in Latin America",
       "container": "Molecular Biology and Evolution",
       "volume": "37",
+      "issue": "4",
       "pages": "1118–1132",
       "doi": "10.1093/molbev/msz297",
       "record_check": "crossref"
@@ -1409,6 +1415,7 @@
       "title": "Cultivar-groups in Cucurbita maxima Duchesne: diversity and possible domestication pathways",
       "container": "Diversity",
       "volume": "13",
+      "issue": "8",
       "pages": "354",
       "doi": "10.3390/d13080354",
       "record_check": "crossref"
@@ -1481,6 +1488,7 @@
       "title": "Reconstruction of the strawberry, Fragaria ×ananassa, using genotypes of F. virginiana and F. chiloensis",
       "container": "HortScience",
       "volume": "45",
+      "issue": "7",
       "pages": "1006–1013",
       "doi": "10.21273/HORTSCI.45.7.1006",
       "record_check": "crossref"
@@ -1514,6 +1522,7 @@
       "title": "Extracción asistida por ultrasonido de compuestos fenólicos de la cáscara de sanky (Corryocactus brevistylus)",
       "container": "Revista de la Sociedad Química del Perú",
       "volume": "85",
+      "issue": "2",
       "pages": "258–267",
       "doi": "10.37761/rsqp.v85i2.82",
       "record_check": "crossref"
@@ -1661,6 +1670,7 @@
       "title": "Traditional knowledge hiding in plain sight – twenty-first century ethnobotany of the Chácobo in Beni, Bolivia",
       "container": "Journal of Ethnobiology and Ethnomedicine",
       "volume": "13",
+      "issue": "1",
       "pages": "57",
       "doi": "10.1186/s13002-017-0179-2",
       "record_check": "crossref"
@@ -1682,6 +1692,7 @@
       "title": "The genus Solanum: an ethnopharmacological, phytochemical and biological properties review",
       "container": "Natural Products and Bioprospecting",
       "volume": "9",
+      "issue": "2",
       "pages": "77–137",
       "doi": "10.1007/s13659-019-0201-6",
       "record_check": "crossref"
@@ -1820,6 +1831,7 @@
       "title": "Medicinal ethnobotany in Huacareta (Chuquisaca, Bolivia)",
       "container": "Journal of Ethnobiology and Ethnomedicine",
       "volume": "8",
+      "issue": "1",
       "pages": "29",
       "doi": "10.1186/1746-4269-8-29",
       "record_check": "crossref"
@@ -1857,6 +1869,7 @@
       "title": "Competitive yields in organic and agroforestry cacao cropping systems: results from 15 years of a long-term systems comparison trial in Bolivia",
       "container": "Agronomy for Sustainable Development",
       "volume": "45",
+      "issue": "6",
       "pages": "76",
       "doi": "10.1007/s13593-025-01073-8",
       "record_check": "crossref"
@@ -1890,6 +1903,7 @@
       "title": "First report of black Sigatoka in Bolivia",
       "container": "Plant Disease",
       "volume": "81",
+      "issue": "11",
       "pages": "1332",
       "doi": "10.1094/pdis.1997.81.11.1332c",
       "record_check": "crossref"
@@ -2208,9 +2222,9 @@
       "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
       "volume": "13",
       "issue": "1",
-      "pages": "100–116",
+      "pages": "116–132",
       "doi": "10.53287/vrfy2674xo35e",
-      "record_check": "crossref"
+      "record_check": "indexed-record"
     },
     {
       "id": "beck-2024",
@@ -3563,6 +3577,7 @@
       "title": "Marker-based linkage map of Andean common bean (Phaseolus vulgaris L.) and mapping of QTLs underlying popping ability traits",
       "container": "BMC Plant Biology",
       "volume": "12",
+      "issue": "1",
       "pages": "136",
       "doi": "10.1186/1471-2229-12-136",
       "record_check": "crossref"
@@ -3821,7 +3836,7 @@
       "issue": "3",
       "pages": "2744–2757",
       "doi": "10.53287/nvpx9453ja94j",
-      "record_check": "crossref"
+      "record_check": "indexed-record"
     },
     {
       "id": "ticona-quispe-2023",
@@ -4146,7 +4161,7 @@
       "issue": "2",
       "pages": "2871–2883",
       "doi": "10.53287/swks7378cx54d",
-      "record_check": "crossref"
+      "record_check": "indexed-record"
     },
     {
       "id": "aruquipa-2016",
@@ -4314,7 +4329,7 @@
       "issue": "2",
       "pages": "114–125",
       "doi": "10.53287/jokm8050ea90h",
-      "record_check": "crossref"
+      "record_check": "indexed-record"
     },
     {
       "id": "mamani-callisaya-2021",

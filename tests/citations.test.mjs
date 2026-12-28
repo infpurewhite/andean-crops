@@ -46,7 +46,8 @@ describe("formatReference", () => {
 
   it("formats article numbers and missing issues", () => {
     assert.match(formatReference(sources.get("gonzales-2012")), /, 2012, article 193496\. doi:10\.1155\/2012\/193496$/);
-    assert.match(formatReference(sources.get("repo-carrasco-2003")), /Food Reviews International, 19, pp\. 179–189\./);
+    assert.match(formatReference(sources.get("guzman-delgado-2024")), /Varianza, 24, pp\. 33–41\./);
+    assert.match(formatReference(sources.get("repo-carrasco-2003")), /Food Reviews International, 19\(1–2\), pp\. 179–189\./);
   });
 
   it("formats books and reports with edition, imprint and URL", () => {

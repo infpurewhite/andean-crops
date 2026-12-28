@@ -1,10 +1,10 @@
 # Methodology
 
-This document specifies how the dataset is structured, how values are expressed and checked, and what the verification levels mean. It applies to dataset version 0.94.0.
+This document specifies how the dataset is structured, how values are expressed and checked, and what the verification levels mean. It applies to dataset version 0.95.0.
 
 ## 1. Scope and unit of observation
 
-The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.94.0 covers 142 crops in eight crop groups and two natural regions. All have composition values, 83 from the Peruvian national food composition tables, 57 from USDA SR Legacy and two from published analyses (Section 6.1); none is pending (Section 6.4).
+The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.95.0 covers 142 crops in eight crop groups and two natural regions. All have composition values, 83 from the Peruvian national food composition tables, 57 from USDA SR Legacy and two from published analyses (Section 6.1); none is pending (Section 6.4).
 
 The scope is crops of the Andes and, since version 0.7.0, Amazonian foods eaten in Bolivia. Each record states its natural region (`andes` or `amazonia`). Camu-camu and sacha inchi, added in version 0.4.0, are Amazonian crops and are listed under `amazonia`; prickly pear was domesticated in Mexico, and cushuro is a cyanobacterium collected from the wild (see the [data audit](data-audit.md#audit-of-the-pull-request-2-dataset)). The eight Amazonian foods added in version 0.7.0 are described in the [data audit](data-audit.md#curation-of-amazonian-foods-eaten-in-bolivia). Passion fruit, added in version 0.8.0 at the maintainer's request, is listed under `amazonia` as a lowland fruit; no source on its use in Bolivia is cited yet (see the [data audit](data-audit.md#curation-of-passion-fruit)). Version 0.9.0 added sweet potato, listed under `andes`, and soursop, pineapple, caimito and huito, listed under `amazonia` as lowland fruits; no source on the use of these four in Bolivia is cited yet (see the [data audit](data-audit.md#curation-of-sweet-potato-soursop-pineapple-caimito-and-huito)). Version 0.10.0 added guava and cashew apple, listed under `amazonia` as lowland fruits, also without a cited source on their use in Bolivia (see the [data audit](data-audit.md#curation-of-guava-and-cashew-apple)).
 
@@ -229,7 +229,7 @@ In version 0.3.0, before the API could be used, values were `corroborated` again
 
 ### 6.3 Bibliographic records
 
-`record_check` documents how each reference was confirmed: `crossref` (title, year, first author and volume match the Crossref record for the DOI), `indexed-record` (a bibliographic index or publisher listing, such as PubMed or AGRIS), `secondary-reference` (the reference list of another work), `not-checked` or `not-applicable`. All 23 DOIs were checked with `npm run check:references` on 10 December 2026. Behind an HTTP proxy, Node.js needs `NODE_USE_ENV_PROXY=1` for this check.
+`record_check` documents how each reference was confirmed: `crossref` (title, year, first author and volume match the Crossref record for the DOI), `indexed-record` (a bibliographic index or publisher listing, such as PubMed or AGRIS), `secondary-reference` (the reference list of another work), `not-checked` or `not-applicable`. All 23 DOIs then in the dataset were checked with `npm run check:references` on 10 December 2026; the 92 references then marked `crossref` were compared field by field on 28 December 2026. Behind an HTTP proxy, Node.js needs `NODE_USE_ENV_PROXY=1` for this check.
 
 ### 6.4 Pending composition
 
