@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.102.0",
+    "version": "0.103.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -5115,6 +5115,110 @@
       "pages": "494",
       "doi": "10.3389/fevo.2019.00494",
       "record_check": "crossref"
+    },
+    {
+      "id": "huanca-ojeda-2019",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Huanca Ojeda",
+          "given": "G.M."
+        },
+        {
+          "family": "Fernández Chávez",
+          "given": "C.M."
+        }
+      ],
+      "year": 2019,
+      "title": "Efecto de tres dosis de compost en el cultivo de brócoli (Brassica oleracea) en ambiente atemperado en el municipio de El Alto",
+      "container": "Apthapi",
+      "volume": "5",
+      "issue": "3",
+      "pages": "1652–1658",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/31",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "bolivar-2017",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Bolivar",
+          "given": "S.R."
+        },
+        {
+          "family": "Del Castillo",
+          "given": "C."
+        },
+        {
+          "family": "Murillo",
+          "given": "W."
+        },
+        {
+          "family": "Vicente",
+          "given": "J.J."
+        },
+        {
+          "family": "Chilon",
+          "given": "E."
+        },
+        {
+          "family": "Miranda",
+          "given": "R."
+        },
+        {
+          "family": "Orsag",
+          "given": "V."
+        }
+      ],
+      "year": 2017,
+      "title": "Evaluación del efecto de mulch en tres variedades de acelga (Beta vulgaris var. cicla) La Paz, Bolivia",
+      "container": "Apthapi",
+      "volume": "3",
+      "issue": "3",
+      "pages": "702–712",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/186",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "canaza-bravo-2016",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Canaza Bravo",
+          "given": "L."
+        },
+        {
+          "family": "Fernández Chávez",
+          "given": "C.M."
+        }
+      ],
+      "year": 2016,
+      "title": "Efecto de la aplicación de diferentes herbicidas para el control de malezas, en pre siembras de Soya (Glycine max (L.) Merr.), zona Este, del departamento de Santa Cruz",
+      "container": "Apthapi",
+      "volume": "2",
+      "issue": "1",
+      "pages": "37–57",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/141",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "arismendi-sirpa-2018",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Arismendi Sirpa",
+          "given": "R."
+        }
+      ],
+      "year": 2018,
+      "title": "Comportamiento de cuatro variedades de frijol (Phaseolus vulgaris L.) sometidos a dos densidades de siembra en la Estación Experimental Sapecho – Alto Beni",
+      "container": "Apthapi",
+      "volume": "4",
+      "issue": "1",
+      "pages": "978–992",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/208",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -8753,6 +8857,14 @@
             "hurtado-ulloa-2010"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Four varieties were compared in a field trial at the Sapecho experimental station, Alto Beni, La Paz, Bolivia; Negro Sen gave the highest yield, 816 kg/ha (source, p. 978).",
+          "refs": [
+            "arismendi-sirpa-2018"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -9826,6 +9938,14 @@
           "text": "Eight varieties were compared in a trial at Sapecho, Alto Beni, La Paz, Bolivia (source, p. 37).",
           "refs": [
             "chipana-machaca-2017"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "One of the two main summer crops, with maize, of a large farm in the municipality of Pailón, Santa Cruz, Bolivia, where weed control was studied in 2014–2015 (source, pp. 37 and 40).",
+          "refs": [
+            "canaza-bravo-2016"
           ],
           "checked": true
         }
@@ -20912,6 +21032,14 @@
             "candia-2018"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Three varieties, Large White, Fordhook Giant and Magenta Sunset, were compared in a greenhouse at Cota Cota, La Paz, Bolivia (source, p. 702).",
+          "refs": [
+            "bolivar-2017"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -21322,6 +21450,14 @@
           "text": "The variety Di Cicco was grown under cover at the Patacamaya experimental station, in the Altiplano of La Paz, Bolivia (source, pp. 66, 68).",
           "refs": [
             "blanco-chura-2020"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown with compost in a greenhouse trial in El Alto, La Paz, Bolivia (source, p. 1653).",
+          "refs": [
+            "huanca-ojeda-2019"
           ],
           "checked": true
         }

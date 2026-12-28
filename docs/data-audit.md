@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 104 curation records and one scope decision:
+This document records two audits, 105 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -109,8 +109,9 @@ This document records two audits, 104 curation records and one scope decision:
 105. [Walusa, arracacha, yacón, lúcuma and mango](#walusa-arracacha-yacón-lúcuma-and-mango) (28 December 2026), added in version 0.100.0.
 106. [Locoto, avocado, papaya, paico and chia](#locoto-avocado-papaya-paico-and-chia) (28 December 2026), added in version 0.101.0.
 107. [Spinach, Brazil nut, lettuce, carrot and onion](#spinach-brazil-nut-lettuce-carrot-and-onion) (28 December 2026), added in version 0.102.0.
+108. [Broccoli, chard, soybean and common bean](#broccoli-chard-soybean-and-common-bean) (28 December 2026), added in version 0.103.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 107.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 108.
 
 ## Audit of the version 0.1 dataset
 
@@ -2502,6 +2503,24 @@ No new document was opened for the crops.
 2. **No values taken.** The phenol results for the Brazil nut are not used: the dataset takes values only from the Peruvian tables and USDA.
 3. **Not used.** Gabriel-Ortega et al. (2022), *Journal of the Selva Andina Research Society* 13(2), on cucumber and tomato: the trial was in Manabí, Ecuador.
 
+## Broccoli, chard, soybean and common bean
+
+**Scope:** peer-reviewed evidence for four crops, added in version 0.103.0. No nutrient value changes. The articles, all in *Apthapi*, were opened in full text and searched for place, varieties and results; the cited passages were read.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Huanca Ojeda and Fernández Chávez (2019), 5(3), 1652–1658 | Broccoli | Greenhouse trial with three doses of compost in El Alto (p. 1653) |
+| Bolivar et al. (2017), 3(3), 702–712 | Chard | Three varieties in a greenhouse at Cota Cota (p. 702) |
+| Canaza Bravo and Fernández Chávez (2016), 2(1), 37–57 | Soybean | Trial on a farm in Pailón, summer 2014–2015 (p. 37); soybean and maize are the main summer crops of the farm, which has 2,521 ha to crop and gives its coordinates (p. 40) |
+| Arismendi Sirpa (2018), 4(1), 978–992 | Common bean | Four varieties at Sapecho; best yield 816.24 kg/ha, Negro Sen at 40 × 30 cm (p. 978) |
+
+### Decisions
+
+1. **DOIs.** The articles print DOIs that Crossref does not hold (checked for all four), so the references link to the journal pages.
+2. **Common bean.** The trial grew the species for dry seed, the part in this dataset. It is not evidence for green beans.
+3. **Not used.** Gil Marín et al. (2020), *Apthapi* 6(3), 2013–2026, on aubergine: the trial was in Monagas, Venezuela.
+4. **Searches without result.** The search page of *Apthapi* found no article on leek, cowpea, sesame or passion fruit.
+
 ## Curation backlog
 
 In priority order:
@@ -2539,7 +2558,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.102.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.103.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.103.0] – 2026-12-28
+
+### Added
+
+- Broccoli, chard, soybean and common bean: evidence from four peer-reviewed articles new to the dataset, on El Alto, the city of La Paz, Pailón (Santa Cruz) and Alto Beni. See the [curation record](docs/data-audit.md#broccoli-chard-soybean-and-common-bean).
+
 ## [0.102.0] – 2026-12-28
 
 ### Added
