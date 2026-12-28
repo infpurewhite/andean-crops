@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.96.0",
+    "version": "0.97.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -4970,6 +4970,62 @@
       "pages": "330–337",
       "record_check": "indexed-record",
       "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892009000100012"
+    },
+    {
+      "id": "nunez-2009",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Núñez Núñez",
+          "given": "M.A."
+        }
+      ],
+      "year": 2009,
+      "title": "Evaluación del comportamiento de cinco líneas de gandul (Cajanus cajan L. Mill sp.) en comunidades Tsimane’, provincia Ballivian, Beni",
+      "container": "Acta Nova",
+      "volume": "4",
+      "issue": "2–3",
+      "pages": "396–407",
+      "record_check": "indexed-record",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892009000100018"
+    },
+    {
+      "id": "morillo-2025",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Morillo",
+          "given": "E."
+        },
+        {
+          "family": "Buitron",
+          "given": "J."
+        },
+        {
+          "family": "Yanez",
+          "given": "D."
+        },
+        {
+          "family": "Mournet",
+          "given": "P."
+        },
+        {
+          "family": "Vásquez-Castillo",
+          "given": "W."
+        },
+        {
+          "family": "Viteri",
+          "given": "P."
+        }
+      ],
+      "year": 2025,
+      "title": "Genetic assessment in the Andean tropical fruits Solanum quitoense Lam. and S. betaceum Cav.: efforts towards a molecular breeding approach",
+      "container": "Plants",
+      "volume": "14",
+      "issue": "6",
+      "pages": "874",
+      "doi": "10.3390/plants14060874",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -6495,6 +6551,14 @@
           "text": "One of the short-cycle crops sown in the first stage of the successional cacao system of a long-term trial at Sara Ana, Alto Beni, La Paz, Bolivia (source, p. 103).",
           "refs": [
             "naoki-2017"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown, with maize, by small and medium farmers around San Borja, Beni, Bolivia; the source names the growing area as one cause of forest loss there (p. 398).",
+          "refs": [
+            "nunez-2009"
           ],
           "checked": true
         }
@@ -9781,6 +9845,14 @@
             "jacobi-2014"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Five lines were compared with farmers of three Tsimane’ communities near San Borja, Beni, Bolivia, as a crop to eat, sell and restore the soil (source, pp. 398–399).",
+          "refs": [
+            "nunez-2009"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -11313,6 +11385,14 @@
           "text": "Collected in 2001 from an apparently cultivated shrub near the Unduavi River, Sud Yungas, La Paz, Bolivia (herbarium specimen).",
           "refs": [
             "nybg-724771"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Earlier work cited in a genetic study places its most probable centre of origin in the forests of southern Bolivia and north-western Argentina, and its domestication in northern Peru and southern Ecuador.",
+          "refs": [
+            "morillo-2025"
           ],
           "checked": true
         }

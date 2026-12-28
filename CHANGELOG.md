@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.97.0] – 2026-12-28
+
+### Added
+
+- Pigeon pea, rice and tree tomato: further evidence from two peer-reviewed articles, on Tsimane’ communities near San Borja, Beni, and on the genetics of tree tomato. See the [curation record](docs/data-audit.md#pigeon-pea-rice-and-tree-tomato).
+
 ## [0.96.0] – 2026-12-28
 
 ### Added
