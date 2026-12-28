@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 106 curation records and one scope decision:
+This document records two audits, 107 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -111,8 +111,9 @@ This document records two audits, 106 curation records and one scope decision:
 107. [Spinach, Brazil nut, lettuce, carrot and onion](#spinach-brazil-nut-lettuce-carrot-and-onion) (28 December 2026), added in version 0.102.0.
 108. [Broccoli, chard, soybean and common bean](#broccoli-chard-soybean-and-common-bean) (28 December 2026), added in version 0.103.0.
 109. [Lettuce, coffee and orange](#lettuce-coffee-and-orange) (28 December 2026), added in version 0.104.0.
+110. [Isaño, oca, purple corn and grape](#isaño-oca-purple-corn-and-grape) (28 December 2026), added in version 0.105.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 109.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 110.
 
 ## Audit of the version 0.1 dataset
 
@@ -2539,6 +2540,24 @@ No new document was opened for the crops.
 3. **Opened without use.** Tumiri Tumiri (2019), *Apthapi* 5(1), 1475–1495, on barley fodder at Choquenaira: the dataset already cites a trial of the same variety at that station. Rodríguez Soto et al. (2023), *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales* 10(1), on sweet potato: the trial was in Cañete, Peru.
 4. **Searches without result.** The search pages of the two UMSA journals found nothing on coriander, oregano, rye, sesame, chickpea, cauliflower or leek.
 
+## Isaño, oca, purple corn and grape
+
+**Scope:** peer-reviewed evidence for four crops, added in version 0.105.0. No nutrient value changes. The articles were opened in full text and searched for place, varieties and uses; the cited passages were read. *RIIARn* is short for *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Apaza Otoya and Bonifacio Flores (2018), *Apthapi* 4(3), 1318–1323 | Isaño | Four local varieties at Ticamori, with coordinates and altitude (pp. 1318–1319) |
+| Nina Gutiérrez and Murillo García (2018), *Apthapi* 4(3), 1324–1333 | Oca | Ten families interviewed at Huatapampa; ways of eating and preserving (pp. 1324 and 1330) |
+| Choque Colque and Padilla Ayala (2026), *RIIARn* 13(2), 17–32 | Purple corn | Six *kculli* varieties, with the origin of the seed and the places (Table 1, p. 19) |
+| Oliva Oller (2020), *RIIARn* 7(2), 58–65 | Grape | Main variety, and the vineyards of Calamuchita (p. 59) |
+
+### Decisions
+
+1. **No values taken.** The anthocyanin results for purple corn are not used: the dataset takes values only from the Peruvian tables and USDA.
+2. **Grape.** The variety and the number of families are cited in the article from earlier reports (2007 and 2010).
+3. **DOIs.** Crossref does not hold the DOIs printed for the articles on isaño, oca and purple corn, and none was found for the one on grape, so all four link to the journal pages.
+4. **Opened without use.** Mamani-Vargas et al. (2026), *RIIARn* 13(1), on kiwicha at Alcalá, is already cited.
+
 ## Curation backlog
 
 In priority order:
@@ -2576,7 +2595,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.104.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.105.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

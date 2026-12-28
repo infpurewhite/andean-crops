@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.104.0",
+    "version": "0.105.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -5285,6 +5285,90 @@
       "pages": "2565–2571",
       "doi": "10.53287/crqf9231np73p",
       "record_check": "crossref"
+    },
+    {
+      "id": "apaza-otoya-2018",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Apaza Otoya",
+          "given": "G."
+        },
+        {
+          "family": "Bonifacio Flores",
+          "given": "A."
+        }
+      ],
+      "year": 2018,
+      "title": "Caracterización de etno-variedades de isaño (Tropaeolum tuberosum Ruíz y Pavón) y formación de semilla botánica en la comunidad de Ticamori, Municipio Chuma",
+      "container": "Apthapi",
+      "volume": "4",
+      "issue": "3",
+      "pages": "1318–1323",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/234",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "nina-gutierrez-2018",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Nina Gutiérrez",
+          "given": "A.P."
+        },
+        {
+          "family": "Murillo García",
+          "given": "R."
+        }
+      ],
+      "year": 2018,
+      "title": "Evaluación del comportamiento agronómico de tres Ecotipos de oca (Oxalis tuberosa) y revalorización de las prácticas alimenticias ancestrales de la comunidad Huatapampa del municipio de Tito Yupanqui",
+      "container": "Apthapi",
+      "volume": "4",
+      "issue": "3",
+      "pages": "1324–1333",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/235",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "choque-padilla-2026",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Choque Colque",
+          "given": "V."
+        },
+        {
+          "family": "Padilla Ayala",
+          "given": "J."
+        }
+      ],
+      "year": 2026,
+      "title": "Evaluación agronómica y contenido de antocianinas en maíz morado (Zea mays L.) tipo kculli en Valle de Santa Cruz, Bolivia",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "13",
+      "issue": "2",
+      "pages": "17–32",
+      "url": "https://riiarn.umsa.bo/index.php/RIIARn/article/view/454",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "oliva-oller-2020",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Oliva Oller",
+          "given": "P.R."
+        }
+      ],
+      "year": 2020,
+      "title": "Periodos críticos de las principales enfermedades de la vid en dos zonas del valle central de Tarija, Bolivia",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "7",
+      "issue": "2",
+      "pages": "58–65",
+      "url": "https://riiarn.umsa.bo/index.php/RIIARn/article/view/160",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -6117,6 +6201,14 @@
           "text": "Aymara communities in La Paz, Bolivia, use its flour to make api, a hot, thick drink taken at breakfast or as a snack (supplementary table 3).",
           "refs": [
             "cocarico-2026"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Six varieties of the kulli type were grown in Samaipata and Quirusillas, in the valleys of Santa Cruz, Bolivia, in 2023–2024; five of the seed lots came from Bolivia and one from Argentina (source, p. 19).",
+          "refs": [
+            "choque-padilla-2026"
           ],
           "checked": true
         }
@@ -6981,6 +7073,14 @@
             "aruquipa-2016"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Four local varieties, K’illu, Ch’eje k’illu, Yana and Puka yana, were compared at Ticamori, Chuma, La Paz, Bolivia, at 2,700 m, in 2016–2017 (source, pp. 1318–1319).",
+          "refs": [
+            "apaza-otoya-2018"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -7132,6 +7232,14 @@
           "text": "Usually grown with potato, ulluco and quinoa in the highland communities of Tallija and Antakahua, Tapacarí, Cochabamba, Bolivia (source, p. 220).",
           "refs": [
             "medrano-ocampo-2009"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Families of Huatapampa, Tito Yupanqui, by Lake Titicaca in La Paz, Bolivia, eat it in dishes such as watia and soup, and preserve it as kaya (source, pp. 1324 and 1330).",
+          "refs": [
+            "nina-gutierrez-2018"
           ],
           "checked": true
         }
@@ -16153,6 +16261,14 @@
           "text": "Grown in Masicurí, Vallegrande, Santa Cruz, Bolivia, where families eat the fruit (source, p. 53).",
           "refs": [
             "hurtado-ulloa-2010"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Moscatel de Alejandría is the main grape variety of the Central Valley of Tarija, Bolivia; about 500 families of small growers farm the vineyards of Calamuchita (source, p. 59).",
+          "refs": [
+            "oliva-oller-2020"
           ],
           "checked": true
         }

@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.105.0] – 2026-12-28
+
+### Added
+
+- Isaño, oca, purple corn and grape: evidence from four peer-reviewed articles new to the dataset, on communities of La Paz, the valleys of Santa Cruz and the Central Valley of Tarija. See the [curation record](docs/data-audit.md#isaño-oca-purple-corn-and-grape).
+
 ## [0.104.0] – 2026-12-28
 
 ### Added
