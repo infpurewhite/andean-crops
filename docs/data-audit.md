@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, ninety-three curation records and one scope decision:
+This document records two audits, ninety-four curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -98,8 +98,9 @@ This document records two audits, ninety-three curation records and one scope de
 94. [Cacao, pigeon pea, peach palm, rice and pineapple](#cacao-pigeon-pea-peach-palm-rice-and-pineapple) (27 December 2026), added in version 0.89.0.
 95. [Peach, apple, apricot, beetroot and radish](#peach-apple-apricot-beetroot-and-radish) (27 December 2026), added in version 0.90.0.
 96. [Sweet potato, peanut, fig, locoto and grape](#sweet-potato-peanut-fig-locoto-and-grape) (27 December 2026), added in version 0.91.0.
+97. [Potato, oca, ulluco, oats and coffee](#potato-oca-ulluco-oats-and-coffee) (28 December 2026), added in version 0.92.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all ninety-six.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all ninety-seven.
 
 ## Audit of the version 0.1 dataset
 
@@ -2297,6 +2298,23 @@ Hurtado Ulloa and Moraes R. (2010), *Ecología en Bolivia* 45(1), 20–54, was o
 2. **Rows not used.** The list prints *Hordeum vulgare* with the name *arveja* (pea), so that row is not reliable for barley or pea. It gives *Citrus limetta* for *lima*, which is not the lime of the dataset.
 3. **No new document** was opened in this run.
 
+## Potato, oca, ulluco, oats and coffee
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.92.0. No nutrient value changes.
+
+| Source | Read | Crop | What it shows |
+|---|---|---|---|
+| Medrano Ocampo et al. (2009), *Acta Nova* 4(2–3), 217–229 | Full text, searched by crop | Potato, oca, ulluco, oats | Crops usually grown in two communities of Tapacarí (p. 220) |
+| Guzmán Rivero and Levy Mérida (2009), *Acta Nova* 4(2–3), 263–280 | Full text, searched by crop | Coffee | One of six dominant crops of Alto Beni (p. 264) |
+
+### Decisions
+
+1. **Common names.** Both articles give Spanish names only: *papa*, *oca*, *papalisa*, *avena* and *café*. *Papalisa* is the Bolivian name of ulluco. The coffee species is not stated.
+2. **Kind of study.** The Tapacarí article is a participatory survey, which its authors do not call research. It is used only for the crops that people grow.
+3. **Mango and grapefruit not used.** The second article names them only as fruit trees to which one biomass equation applies.
+4. **Special issue.** Both are in an issue of *Acta Nova* with papers of a national agroforestry congress.
+5. **Opened without use.** Gruberg Cazón and Azero (2009), a sustainability assessment in Alto Beni (S1683-07892009000100005), names none of the thinly sourced crops.
+
 ## Curation backlog
 
 In priority order:
@@ -2334,7 +2352,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.91.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.92.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

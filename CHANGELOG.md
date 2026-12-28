@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.92.0] – 2026-12-28
+
+### Added
+
+- Potato, oca, ulluco (papalisa), oats and coffee: further evidence from two peer-reviewed articles on Tapacarí, Cochabamba, and Alto Beni, La Paz. See the [curation record](docs/data-audit.md#potato-oca-ulluco-oats-and-coffee).
+
 ## [0.91.0] – 2026-12-27
 
 ### Added
