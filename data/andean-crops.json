@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.108.0",
+    "version": "0.109.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -5711,6 +5711,102 @@
       "pages": "529–537",
       "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/171",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "sandoval-montes-2024",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Sandoval-Montes",
+          "given": "Y."
+        },
+        {
+          "family": "Nuñez Villalba",
+          "given": "J."
+        },
+        {
+          "family": "Machicado Sanchez",
+          "given": "C."
+        },
+        {
+          "family": "Cabrera",
+          "given": "L."
+        }
+      ],
+      "year": 2024,
+      "title": "Saberes forestales y cambio climático en cacao (Theobroma cacao), majo (Oenocarpus bataua) y asaí (Euterpe precatoria), en el norte de La Paz",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "11",
+      "issue": "3",
+      "pages": "98–110",
+      "doi": "10.53287/utcb5946so64b",
+      "record_check": "crossref"
+    },
+    {
+      "id": "quelali-mamani-2023",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Quelali Mamani",
+          "given": "L."
+        }
+      ],
+      "year": 2023,
+      "title": "Análisis de la cadena valor de café orgánico para generar una estrategia de liderazgo en costos para la Central Local de Cooperativas Cafetaleras –CELCCAR L. de la Provincia de Caranavi La Paz",
+      "container": "Apthapi",
+      "volume": "9",
+      "issue": "2",
+      "pages": "2547–2556",
+      "doi": "10.53287/uvvi8391ck22o",
+      "record_check": "crossref"
+    },
+    {
+      "id": "chipana-valero-2022",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Chipana Valero",
+          "given": "C."
+        },
+        {
+          "family": "Manzaneda Delgado",
+          "given": "F.F."
+        },
+        {
+          "family": "Choque Tarqui",
+          "given": "C.E."
+        }
+      ],
+      "year": 2022,
+      "title": "Evaluación de dos variedades de arroz (Oryza sativa L.), en dos sistemas de manejo de suelos en Sapecho Alto- Beni",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "9",
+      "issue": "1",
+      "pages": "7–13",
+      "doi": "10.53287/umzz8646dq14v",
+      "record_check": "crossref"
+    },
+    {
+      "id": "mollericona-alfaro-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Mollericona Alfaro",
+          "given": "M.D."
+        },
+        {
+          "family": "Calle Laime",
+          "given": "E.E."
+        }
+      ],
+      "year": 2021,
+      "title": "Evaluación morfométrica de plantines de cacao (Theobroma cacao L.) y palta (Persiana americana Mill) en fase de vivero, Estación Experimental Sapecho",
+      "container": "Apthapi",
+      "volume": "7",
+      "issue": "3",
+      "pages": "2229–2235",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/109",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -7292,6 +7388,14 @@
           "text": "Grown, with maize, by small and medium farmers around San Borja, Beni, Bolivia; the source names the growing area as one cause of forest loss there (p. 398).",
           "refs": [
             "nunez-2009"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The varieties MAC FL 18 and Estaquilla Blanca were grown at Sapecho, Alto Beni, La Paz, Bolivia, on land cleared with and without burning; soil fertility was better without burning (source, p. 7).",
+          "refs": [
+            "chipana-valero-2022"
           ],
           "checked": true
         }
@@ -13198,6 +13302,14 @@
             "enriquez-2013"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In the Amazonian north of La Paz, Bolivia, majo grows wild in the forest and is known mainly for the drink called leche de majo; few farmers plant it (source, p. 103).",
+          "refs": [
+            "sandoval-montes-2024"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -13477,6 +13589,14 @@
           "text": "Suppliers in three communities of Pando, Bolivia, took part in trials of pasteurised juice at the Amazonian University of Pando in 2011–2012; its season there lasts about six months.",
           "refs": [
             "enriquez-2013"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In the Amazonian north of La Paz, Bolivia, asaí grows wild and is taken mainly at breakfast; some people cut the palms for their heart before they can fruit (source, pp. 103–104).",
+          "refs": [
+            "sandoval-montes-2024"
           ],
           "checked": true
         }
@@ -16301,6 +16421,14 @@
           "text": "Recorded as a cultivated plant in the Apa-Apa mountains of Sud Yungas, La Paz, Bolivia, where trees also persist or grow wild in secondary forest (source, pp. 98 and 133).",
           "refs": [
             "beck-2024"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Avocado growing is increasing in Palos Blancos, La Paz, Bolivia; the Sapecho station there raises young trees of Hass, Fuerte and Lorena (source, p. 2229).",
+          "refs": [
+            "mollericona-alfaro-2021"
           ],
           "checked": true
         }
@@ -22521,6 +22649,14 @@
           "text": "Grown by 174 families on 175 ha in Yapacaní, San Carlos and Buena Vista, in the province of Ichilo, Santa Cruz, Bolivia (source, p. 58).",
           "refs": [
             "flores-mancilla-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Caranavi, called the coffee capital of Bolivia, has about 19,000 producers and 17,000 hectares of coffee (source, p. 2547).",
+          "refs": [
+            "quelali-mamani-2023"
           ],
           "checked": true
         }

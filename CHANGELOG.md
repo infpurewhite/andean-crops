@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.109.0] – 2026-12-28
+
+### Added
+
+- Asaí, majo, coffee, rice and avocado: evidence from four peer-reviewed articles new to the dataset, on the Yungas, the Alto Beni and the Amazonian north of La Paz. See the [curation record](docs/data-audit.md#asaí-majo-coffee-rice-and-avocado).
+
 ## [0.108.0] – 2026-12-28
 
 ### Added
