@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.114.0",
+    "version": "0.115.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -3179,8 +3179,8 @@
       "volume": "9",
       "issue": "1",
       "pages": "3–24",
-      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2072-92942018000100002",
-      "record_check": "indexed-record"
+      "doi": "10.36610/j.jsars.2018.090100003",
+      "record_check": "crossref"
     },
     {
       "id": "blanco-villacorta-2024",
@@ -3653,8 +3653,8 @@
       "volume": "6",
       "issue": "1",
       "pages": "10–22",
-      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2072-92942015000100003",
-      "record_check": "indexed-record"
+      "doi": "10.36610/j.jsars.2015.060100010",
+      "record_check": "crossref"
     },
     {
       "id": "gonzales-2011",
@@ -3691,8 +3691,8 @@
       "volume": "2",
       "issue": "2",
       "pages": "2–12",
-      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2072-92942011000200002",
-      "record_check": "indexed-record"
+      "doi": "10.36610/j.jsars.2011.020200002",
+      "record_check": "crossref"
     },
     {
       "id": "gonzales-torrico-2022",
@@ -5933,6 +5933,84 @@
       "pages": "266–281",
       "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892011000200005",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "gabriel-2014",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Gabriel",
+          "given": "J."
+        },
+        {
+          "family": "Botello",
+          "given": "R."
+        },
+        {
+          "family": "Casazola",
+          "given": "J.L."
+        },
+        {
+          "family": "Vera",
+          "given": "R."
+        },
+        {
+          "family": "Rodríguez",
+          "given": "F."
+        },
+        {
+          "family": "Angulo",
+          "given": "A."
+        }
+      ],
+      "year": 2014,
+      "title": "Revalorización de las papas nativas de Bolivia (Solanum tuberosum L.) como fuente de hierro y zinc",
+      "container": "Journal of the Selva Andina Research Society",
+      "volume": "5",
+      "issue": "1",
+      "pages": "3–12",
+      "doi": "10.36610/j.jsars.2014.050100003",
+      "record_check": "crossref"
+    },
+    {
+      "id": "echenique-2020",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Echenique Quezada",
+          "given": "M.A."
+        },
+        {
+          "family": "Mollo Ayra",
+          "given": "G."
+        }
+      ],
+      "year": 2020,
+      "title": "Establecimiento in vitro de segmentos nodales de guanabana (Annona muricata L.) en la Estación Experimental Sapecho - Bolivia",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "7",
+      "issue": "1",
+      "pages": "62–68",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2409-16182020000100009",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "middelanis-2019",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Middelanis",
+          "given": "T."
+        }
+      ],
+      "year": 2019,
+      "title": "El biocarbón aplicado al suelo retiene agua y nutrientes en los valles interandinos del Departamento de Cochabamba, Bolivia",
+      "container": "Acta Nova",
+      "volume": "9",
+      "issue": "3",
+      "pages": "429–449",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892019000300007",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -8032,6 +8110,14 @@
           "text": "Farmers of the Bolivian Altiplano watch wild plants such as the tola, and animals, to decide when to sow potatoes and to judge the coming harvest (source, pp. 2621–2624).",
           "refs": [
             "cari-2023"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In 2012 and 2013, 164 native cultivars, not all of them Solanum tuberosum, were collected from farmers’ fields in 19 communities of northern Potosí, La Paz and Cochabamba, Bolivia (source, p. 5).",
+          "refs": [
+            "gabriel-2014"
           ],
           "checked": true
         }
@@ -12176,6 +12262,14 @@
             "jacobi-2018"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "One of the fruit crops gaining importance for smallholders in the inter-Andean valleys of Cochabamba, Bolivia (source, p. 430).",
+          "refs": [
+            "middelanis-2019"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -12321,6 +12415,14 @@
           "text": "A food plant of the Chiquitano people of Lomerío, Santa Cruz, Bolivia, who call it sinini del monte (source, p. 34).",
           "refs": [
             "toledo-1996"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in the field at the Sapecho experimental station, Alto Beni, La Paz, Bolivia, where shoots were taken to multiply the best trees in the laboratory (source, p. 63).",
+          "refs": [
+            "echenique-2020"
           ],
           "checked": true
         }
@@ -15216,6 +15318,14 @@
             "hurtado-ulloa-2010"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "A typical plant of the landscape in the inter-Andean valleys of Cochabamba, Bolivia, grown by smallholders alongside fruit trees (source, p. 430).",
+          "refs": [
+            "middelanis-2019"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -17915,6 +18025,14 @@
           "text": "Grown in Loma Larga, Vallegrande, Santa Cruz, Bolivia, for food at home and for local sale; the source names it Malus sylvestris (p. 50).",
           "refs": [
             "hurtado-ulloa-2010"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "A typical fruit tree of the inter-Andean valleys of Cochabamba, Bolivia, and one that is gaining importance for smallholders (source, p. 430).",
+          "refs": [
+            "middelanis-2019"
           ],
           "checked": true
         }

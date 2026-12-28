@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 116 curation records and one scope decision:
+This document records two audits, 117 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -121,8 +121,9 @@ This document records two audits, 116 curation records and one scope decision:
 117. [Kiwicha, quinoa, cañahua, tarwi and chuño](#kiwicha-quinoa-cañahua-tarwi-and-chuño) (28 December 2026), added in version 0.112.0.
 118. [Carrot, onion, broad bean, fig and peach](#carrot-onion-broad-bean-fig-and-peach) (28 December 2026), added in version 0.113.0.
 119. [Guava, orange, prickly pear, sweet potato and bell pepper](#guava-orange-prickly-pear-sweet-potato-and-bell-pepper) (28 December 2026), added in version 0.114.0.
+120. [Potato, soursop, cherimoya, apple and prickly pear](#potato-soursop-cherimoya-apple-and-prickly-pear) (28 December 2026), added in version 0.115.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 119.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 120.
 
 ## Audit of the version 0.1 dataset
 
@@ -2737,6 +2738,25 @@ No new document was opened for the crops.
 3. **Cited articles opened again, no correction needed.** Pea at Challapata (2015, p. 12), pigeon pea in Tsimane' communities (2009, pp. 398–399), cassava at Sapecho (2023, p. 114) and chard in El Alto (2018, p. 102): title, volume, pages and place match the dataset.
 4. **Opened, not used.** Nina Luque and Fernández Chávez (2017), *RIIARn* 4(2), 48–55, grew barley shoots without soil at Cota Cota as green fodder, not as a grain.
 
+## Potato, soursop, cherimoya, apple and prickly pear
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.115.0. No nutrient value changes. All articles were opened in full text, and the cited pages were read.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Gabriel et al. (2014), *Journal of the Selva Andina Research Society* 5(1), 3–12 | Potato | 164 native cultivars from farmers' fields in 19 communities (p. 5) |
+| Echenique Quezada and Mollo Ayra (2020), *RIIARn* 7(1), 62–68 | Soursop | *Annona muricata* trees grown in the field at Sapecho (p. 63) |
+| Middelanis (2019), *Acta Nova* 9(3), 429–449 | Cherimoya, apple, prickly pear | Crops of growing importance for smallholders in the valleys of Cochabamba (p. 430) |
+
+### Decisions
+
+1. **No values taken.** Gabriel et al. report iron and zinc for each cultivar. The dataset takes its values from the food tables only.
+2. **Species of potato.** The 164 cultivars belong to several species, 88 of them to *Solanum andigena*, which many authors treat as a group of *S. tuberosum*. The note says that not all are *S. tuberosum*.
+3. **Second-hand statement.** Middelanis takes the statement on fruit crops partly from an earlier work by Stadler-Kaulich. The article gives scientific names for cherimoya and prickly pear, and a common name for apple.
+4. **Map corrected.** Version 0.112.0 added a place for Tiahuanaco, although the municipality was already on the map as Tiahuanacu. The duplicate is removed, and chuño now uses the first place.
+5. **Opened, not used.** Pillco-Tancara and Quezada-Portugal (2017), *Journal of the Selva Andina Research Society* 8(1), 69–82, multiplied strawberry plants from a university greenhouse in La Paz; the articles already cited show the same two varieties.
+6. **DOIs completed.** The articles from the *Journal of the Selva Andina Research Society* that were cited by web address were looked up in Crossref. Gabriel et al. (2014) and three articles already cited, Conde-Blanco et al. (2018), Maiza et al. (2015) and Gonzáles et al. (2011), have registered DOIs. The title, volume, issue, pages and authors match, so they are now cited by DOI.
+
 ## Curation backlog
 
 In priority order:
@@ -2774,7 +2794,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.114.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.115.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

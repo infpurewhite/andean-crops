@@ -2,6 +2,17 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.115.0] – 2026-12-28
+
+### Added
+
+- Potato, soursop, cherimoya, apple and prickly pear: evidence from three peer-reviewed articles on Bolivia.
+
+### Fixed
+
+- The map had two places for the municipality of Tiahuanacu, one of them added in 0.112.0. They are now one.
+- Three articles already cited (Conde-Blanco et al. 2018, Maiza et al. 2015 and Gonzáles et al. 2011) are now cited by their registered DOI instead of a web address. See the [curation record](docs/data-audit.md#potato-soursop-cherimoya-apple-and-prickly-pear).
+
 ## [0.114.0] – 2026-12-28
 
 ### Added
