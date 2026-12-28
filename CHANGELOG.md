@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.94.0] – 2026-12-28
+
+### Added
+
+- Lettuce, radish, guava, prickly pear (tuna) and lemon: further evidence from two peer-reviewed articles on Tiraque and the Cochabamba valley. See the [curation record](docs/data-audit.md#lettuce-radish-guava-prickly-pear-and-lemon).
+
 ## [0.93.0] – 2026-12-28
 
 ### Added

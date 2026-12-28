@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, ninety-five curation records and one scope decision:
+This document records two audits, ninety-six curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -100,8 +100,9 @@ This document records two audits, ninety-five curation records and one scope dec
 96. [Sweet potato, peanut, fig, locoto and grape](#sweet-potato-peanut-fig-locoto-and-grape) (27 December 2026), added in version 0.91.0.
 97. [Potato, oca, ulluco, oats and coffee](#potato-oca-ulluco-oats-and-coffee) (28 December 2026), added in version 0.92.0.
 98. [Carambola, papaya, coconut, onion and carrot](#carambola-papaya-coconut-onion-and-carrot) (28 December 2026), added in version 0.93.0.
+99. [Lettuce, radish, guava, prickly pear and lemon](#lettuce-radish-guava-prickly-pear-and-lemon) (28 December 2026), added in version 0.94.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all ninety-eight.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all ninety-nine.
 
 ## Audit of the version 0.1 dataset
 
@@ -2332,6 +2333,23 @@ Hurtado Ulloa and Moraes R. (2010), *Ecología en Bolivia* 45(1), 20–54, was o
 3. **Map.** Caracollo is not in the gazetteer, so onion and carrot are placed at the department of Oruro.
 4. **Opened again without use.** Stadler-Kaulich (2008) and Antezana et al. (2023) had been set aside in earlier runs, and those decisions stand.
 
+## Lettuce, radish, guava, prickly pear and lemon
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.94.0. No nutrient value changes.
+
+| Source | Read | Crop | What it shows |
+|---|---|---|---|
+| Ledezma Zurita et al. (2025), *Acta Nova* 12(2), 174–187 | Full text, searched by crop | Lettuce, radish | *Lactuca sativa* and *Raphanus sativus* in a greenhouse trial in Tiraque (pp. 177 and 181) |
+| Stadler-Kaulich and Mamani (2009), *Acta Nova* 4(2–3), 330–337 | Full text, searched by crop | Guava, prickly pear, lemon | *Psidium guajava*, *Opuntia ficus-indica* and *Citrus limon* (printed *lemon*) planted at Combuyo Alto (pp. 333 and 335) |
+
+### Decisions
+
+1. **Same plot as an article set aside.** Stadler-Kaulich (2008) describes this plot too, in the section for news and outreach, and stays excluded. The 2009 article is in the issue with papers of a national agroforestry congress. It is a reflection with one practical example, so it is used only for what was planted and picked.
+2. **Cape gooseberry not used.** The 2009 article also names *Physalis peruviana*, as a plant that came up by itself. The earlier decision not to use that observation stands.
+3. **Map.** Combuyo Alto is placed at Vinto, the municipality that the 2008 article gives for the plot. Tiraque is not in the gazetteer, so lettuce and radish are placed at the department of Cochabamba.
+4. **Opened without use.** Vallejos Arnéz et al. (2021), *Journal of the Selva Andina Biosphere* 9(2) (doi:10.36610/j.jsab.2021.090200069), tests *Lupinus albus* and *L. angustifolius*, which are not the tarwi of the dataset. Beck (2009), *Acta Nova* 4(2–3), 439–443, names none of the crops that need evidence.
+5. **DOI.** The DOI of Ledezma Zurita et al. (2025) is printed on the article and given by SciELO Bolivia, but Crossref returned no record for it on 28 December 2026. The reference is therefore marked as checked against the index, not against Crossref.
+
 ## Curation backlog
 
 In priority order:
@@ -2369,7 +2387,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.93.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.94.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.
