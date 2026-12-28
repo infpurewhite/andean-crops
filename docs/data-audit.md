@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 103 curation records and one scope decision:
+This document records two audits, 104 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -108,8 +108,9 @@ This document records two audits, 103 curation records and one scope decision:
 104. [Paico, peppermint, spearmint, fig and basil](#paico-peppermint-spearmint-fig-and-basil) (28 December 2026), added in version 0.99.0.
 105. [Walusa, arracacha, yacón, lúcuma and mango](#walusa-arracacha-yacón-lúcuma-and-mango) (28 December 2026), added in version 0.100.0.
 106. [Locoto, avocado, papaya, paico and chia](#locoto-avocado-papaya-paico-and-chia) (28 December 2026), added in version 0.101.0.
+107. [Spinach, Brazil nut, lettuce, carrot and onion](#spinach-brazil-nut-lettuce-carrot-and-onion) (28 December 2026), added in version 0.102.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 106.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 107.
 
 ## Audit of the version 0.1 dataset
 
@@ -2484,6 +2485,23 @@ No new document was opened for the crops.
 2. **Papaya.** It is in the list of useful plants but not in the species list with specimens, so the note does not say that it is grown. Papaya was already on the map in the Yungas, from another source.
 3. **Finished source.** Every crop of the dataset that this article names by species has now been taken from it, matched on the species name used in the dataset, except cassava (p. 130), which already cites five articles. Its *mora*, *frutilla*, *níspero* and *pacay* are not identified to species and are not used.
 
+## Spinach, Brazil nut, lettuce, carrot and onion
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.102.0. No nutrient value changes.
+
+| Source | Read | Used for | What it shows |
+|---|---|---|---|
+| Rocha Orellana and Fernández Chávez (2016), *Apthapi* 2(2), 47–61 | Full text | Spinach | Greenhouse trial of two varieties at Chicani; altitude and coordinates (p. 50) |
+| Knox et al. (2019), *Frontiers in Ecology and Evolution* 7, 494 | Study-area section of the full text | Brazil nut | The economy of the north-western Bolivian Amazon centres on the nut; about 7,000 local workers, migrants not counted. The article gives this as background, with a footnote |
+| Callisaya A. and Alvarado K. (2016), *Revista Boliviana de Química* 33(1), 34–42 | Full text, searched for origin | Brazil nut | Sample from a processing company in Pando |
+| Gonzales-Torrico et al. (2022), *Journal of the Selva Andina Biosphere* 10(1), 57–65, already cited | Full text | Lettuce, carrot, onion | Three of the six vegetables of the trial at Condoriri (p. 58) |
+
+### Decisions
+
+1. **DOI.** The spinach article prints 10.53287/uspt9425mw40b, which Crossref does not hold, so the reference links to the journal page.
+2. **No values taken.** The phenol results for the Brazil nut are not used: the dataset takes values only from the Peruvian tables and USDA.
+3. **Not used.** Gabriel-Ortega et al. (2022), *Journal of the Selva Andina Research Society* 13(2), on cucumber and tomato: the trial was in Manabí, Ecuador.
+
 ## Curation backlog
 
 In priority order:
@@ -2521,7 +2539,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.101.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.102.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

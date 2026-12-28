@@ -2,6 +2,13 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.102.0] – 2026-12-28
+
+### Added
+
+- Spinach and Brazil nut: evidence from three peer-reviewed articles new to the dataset, on Chicani, La Paz, and the Bolivian Amazon.
+- Lettuce, carrot and onion: further evidence from an article on a field trial in the Altiplano, already cited for other vegetables. See the [curation record](docs/data-audit.md#spinach-brazil-nut-lettuce-carrot-and-onion).
+
 ## [0.101.0] – 2026-12-28
 
 ### Added

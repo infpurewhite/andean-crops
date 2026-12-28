@@ -329,6 +329,7 @@
     {"id": "poopo", "kind": "place", "names": {"en": "Poopó (Oruro)", "es": "Poopó (Oruro)"}, "centre": [-67.07, -18.21], "position": "source"},
     {"id": "vinto", "kind": "place", "names": {"en": "Vinto (Cochabamba)", "es": "Vinto (Cochabamba)"}, "centre": [-66.32, -17.39], "position": "gazetteer"},
     {"id": "san-borja", "kind": "place", "names": {"en": "San Borja (Beni)", "es": "San Borja (Beni)"}, "centre": [-66.75, -14.85], "position": "gazetteer"},
+    {"id": "chicani", "kind": "place", "names": {"en": "Chicani (La Paz)", "es": "Chicani (La Paz)"}, "centre": [-68.07, -16.47], "position": "source"},
     {"id": "bolivia", "kind": "country", "names": {"en": "Bolivia (department not stated)", "es": "Bolivia (sin departamento indicado)"}}
   ],
   "occurrences": [
@@ -573,6 +574,10 @@
     { "crop": "avocado", "location": "yungas", "evidence": "grown", "source": "beck-2024", "page": 133 },
     { "crop": "paico", "location": "yungas", "evidence": "wild", "source": "beck-2024", "page": 119 },
     { "crop": "chia", "location": "yungas", "evidence": "wild", "source": "beck-2024", "page": 132 },
+    { "crop": "spinach", "location": "chicani", "evidence": "grown", "source": "rocha-orellana-2016", "page": 50 },
+    { "crop": "lettuce", "location": "altiplano", "evidence": "grown", "source": "gonzales-torrico-2022", "page": 58 },
+    { "crop": "carrot", "location": "altiplano", "evidence": "grown", "source": "gonzales-torrico-2022", "page": 58 },
+    { "crop": "onion", "location": "altiplano", "evidence": "grown", "source": "gonzales-torrico-2022", "page": 58 },
     { "crop": "melon", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 50 },
     { "crop": "cauliflower", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
     { "crop": "pea", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 189 },

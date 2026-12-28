@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.101.0",
+    "version": "0.102.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -5025,6 +5025,95 @@
       "issue": "6",
       "pages": "874",
       "doi": "10.3390/plants14060874",
+      "record_check": "crossref"
+    },
+    {
+      "id": "rocha-orellana-2016",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Rocha Orellana",
+          "given": "J.P."
+        },
+        {
+          "family": "Fernández Chávez",
+          "given": "C.M."
+        }
+      ],
+      "year": 2016,
+      "title": "Evaluación agronómica de dos variedades de Espinaca (Spinacea olerácea l.) con dos abonos orgánicos en carpa solar, en Chicani - La Paz",
+      "container": "Apthapi",
+      "volume": "2",
+      "issue": "2",
+      "pages": "47–61",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/150",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "callisaya-2016",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Callisaya A.",
+          "given": "J.C."
+        },
+        {
+          "family": "Alvarado K.",
+          "given": "J.A."
+        }
+      ],
+      "year": 2016,
+      "title": "Total phenol contents and antioxidant capacity of bertholletia excelsa, amazonian almonds from Bolivia",
+      "container": "Revista Boliviana de Química",
+      "volume": "33",
+      "issue": "1",
+      "pages": "34–42",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S0250-54602016000100005",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "knox-2019",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Knox",
+          "given": "J."
+        },
+        {
+          "family": "Negrões",
+          "given": "N."
+        },
+        {
+          "family": "Marchini",
+          "given": "S."
+        },
+        {
+          "family": "Barboza",
+          "given": "K."
+        },
+        {
+          "family": "Guanacoma",
+          "given": "G."
+        },
+        {
+          "family": "Balhau",
+          "given": "P."
+        },
+        {
+          "family": "Tobler",
+          "given": "M.W."
+        },
+        {
+          "family": "Glikman",
+          "given": "J.A."
+        }
+      ],
+      "year": 2019,
+      "title": "Jaguar Persecution Without “Cowflict”: Insights From Protected Territories in the Bolivian Amazon",
+      "container": "Frontiers in Ecology and Evolution",
+      "volume": "7",
+      "pages": "494",
+      "doi": "10.3389/fevo.2019.00494",
       "record_check": "crossref"
     }
   ],
@@ -10515,6 +10604,22 @@
           "text": "The largest single source of income of 24 households surveyed in six farming communities of the Bolivian Amazon in 2014–2015.",
           "refs": [
             "soriano-2017"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The economy of the north-western Bolivian Amazon centres on collecting the nut; its use, production and export employ about 7,000 people from local communities, according to a study of protected areas there.",
+          "refs": [
+            "knox-2019"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Shelled nuts from a processing company in Pando, Bolivia, were used in a study of the effect of heat on their phenols and antioxidant capacity (source, p. 35).",
+          "refs": [
+            "callisaya-2016"
           ],
           "checked": true
         }
@@ -19847,6 +19952,14 @@
             "agreda-2009"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Onion was one of six vegetables in a field trial of the Technical University of Oruro, in the Bolivian Altiplano, in 2017–2018 (source, p. 58).",
+          "refs": [
+            "gonzales-torrico-2022"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -20225,6 +20338,14 @@
           "text": "Grown with onion, broad bean and forest trees in agroforestry plots of three communities of Caracollo, Oruro, Bolivia, at about 3,625 m (source, p. 133).",
           "refs": [
             "saavedra-loayza-2026"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Carrot was one of six vegetables in a field trial of the Technical University of Oruro, in the Bolivian Altiplano, in 2017–2018 (source, p. 58).",
+          "refs": [
+            "gonzales-torrico-2022"
           ],
           "checked": true
         }
@@ -20648,6 +20769,14 @@
             "ledezma-zurita-2025"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Lettuce was one of six vegetables in a field trial of the Technical University of Oruro, in the Bolivian Altiplano, in 2017–2018 (source, p. 58).",
+          "refs": [
+            "gonzales-torrico-2022"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -20912,6 +21041,14 @@
           "text": "The variety Viroflay was grown with a liquid organic fertiliser in a greenhouse at Cota Cota, La Paz, Bolivia, at 3,293 m (source, p. 80).",
           "refs": [
             "carrasco-nina-2018"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Two varieties, Quinto and Viroflay, were compared in a greenhouse trial at Chicani, on the eastern side of the city of La Paz, Bolivia, at 3,506 m (source, p. 50).",
+          "refs": [
+            "rocha-orellana-2016"
           ],
           "checked": true
         }
