@@ -341,6 +341,9 @@
     {"id": "merke-achacachi", "kind": "place", "names": {"en": "Merke-Achacachi, Achacachi (La Paz)", "es": "Merke-Achacachi, Achacachi (La Paz)"}, "centre": [-68.74, -15.94], "position": "source"},
     {"id": "escoma", "kind": "place", "names": {"en": "Escoma (La Paz)", "es": "Escoma (La Paz)"}, "centre": [-69.13, -15.66], "position": "source"},
     {"id": "intersalar", "kind": "place", "names": {"en": "Intersalar, between the Uyuni and Coipasa salt flats", "es": "Intersalar, entre los salares de Uyuni y Coipasa"}, "centre": [-67.8, -19.6], "position": "approximate"},
+    {"id": "coromata-media", "kind": "place", "names": {"en": "Coromata Media, Huarina (La Paz)", "es": "Coromata Media, Huarina (La Paz)"}, "centre": [-68.55, -16.15], "position": "source"},
+    {"id": "chulumani", "kind": "place", "names": {"en": "Chulumani (La Paz)", "es": "Chulumani (La Paz)"}, "centre": [-67.53, -16.41], "position": "gazetteer"},
+    {"id": "kentupata", "kind": "place", "names": {"en": "Kentupata (La Paz)", "es": "Kentupata (La Paz)"}, "centre": [-68.52, -16.55], "position": "source"},
     {"id": "bolivia", "kind": "country", "names": {"en": "Bolivia (department not stated)", "es": "Bolivia (sin departamento indicado)"}}
   ],
   "occurrences": [
@@ -610,6 +613,11 @@
     { "crop": "oats", "location": "kallutaca", "evidence": "grown", "source": "gutierrez-gonzales-2021", "page": 18 },
     { "crop": "tarwi", "location": "escoma", "evidence": "grown", "source": "chipana-mendoza-2016", "page": 2 },
     { "crop": "quinoa", "location": "intersalar", "evidence": "grown", "source": "cardenas-2015", "page": 59 },
+    { "crop": "potato", "location": "altiplano", "evidence": "grown", "source": "cari-2023", "page": 2618 },
+    { "crop": "canihua", "location": "coromata-media", "evidence": "grown", "source": "condori-choque-2016", "page": 4 },
+    { "crop": "cacao", "location": "la-paz", "evidence": "grown", "source": "july-martinez-2016", "page": 80 },
+    { "crop": "mandarin", "location": "chulumani", "evidence": "grown", "source": "romero-condori-2020", "page": 42 },
+    { "crop": "lettuce", "location": "kentupata", "evidence": "grown", "source": "serrano-coronel-2017", "page": 530 },
     { "crop": "melon", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 50 },
     { "crop": "cauliflower", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
     { "crop": "pea", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 189 },

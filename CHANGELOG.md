@@ -2,6 +2,12 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.108.0] – 2026-12-28
+
+### Added
+
+- Potato, cañahua, cacao, mandarin and lettuce: evidence from five peer-reviewed articles new to the dataset, on the Altiplano, the Yungas and the Amazonian north of La Paz. See the [curation record](docs/data-audit.md#potato-cañahua-cacao-mandarin-and-lettuce).
+
 ## [0.107.0] – 2026-12-28
 
 ### Added
