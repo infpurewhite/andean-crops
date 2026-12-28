@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.106.0",
+    "version": "0.107.0",
     "date": "2026-12-28",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -5463,6 +5463,132 @@
       "pages": "1390–1406",
       "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/16",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "huanca-apaza-2019",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Huanca Apaza",
+          "given": "O."
+        },
+        {
+          "family": "Blanco Villacorta",
+          "given": "M.W."
+        }
+      ],
+      "year": 2019,
+      "title": "Efecto de la aplicación de abonos orgánicos en el rendimiento del cultivo de beterraga (Beta vulgaris L.) en la Estación Experimental de Patacamaya",
+      "container": "Apthapi",
+      "volume": "5",
+      "issue": "3",
+      "pages": "1704–1711",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/34",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "ticona-aliaga-2018",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Ticona Aliaga",
+          "given": "J."
+        },
+        {
+          "family": "Condori Chipana",
+          "given": "M."
+        }
+      ],
+      "year": 2018,
+      "title": "Caracterización agromorfológica de seis variedades del género musa en la Estación Experimental de Sapecho, Alto Beni - La Paz",
+      "container": "Apthapi",
+      "volume": "4",
+      "issue": "2",
+      "pages": "1063–1072",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/215",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "gutierrez-gonzales-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Gutiérrez Gonzales",
+          "given": "E.D."
+        },
+        {
+          "family": "Coria Garcia",
+          "given": "O.M."
+        },
+        {
+          "family": "Condori Murga",
+          "given": "V.E."
+        }
+      ],
+      "year": 2021,
+      "title": "Comportamiento agronómico de variedades de avena (Avena sativa L.), con niveles de hoja de coca (Erythroxylum coca) molida como abono verde en Kallutaca, La Paz",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "8",
+      "issue": "1",
+      "pages": "17–24",
+      "doi": "10.53287/iwow6036su98o",
+      "record_check": "crossref"
+    },
+    {
+      "id": "chipana-mendoza-2016",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Chipana Mendoza",
+          "given": "G.J."
+        },
+        {
+          "family": "Trigo Riveros",
+          "given": "R."
+        }
+      ],
+      "year": 2016,
+      "title": "La comercialización del grano de Tarwi (Lupinus mutabilis) en el Altiplano Norte de Bolivia",
+      "container": "Apthapi",
+      "volume": "2",
+      "issue": "1",
+      "pages": "1–11",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/138",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "cardenas-2015",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Cárdenas",
+          "given": "J.E."
+        },
+        {
+          "family": "Urquizo",
+          "given": "O.V."
+        },
+        {
+          "family": "Cárdenas",
+          "given": "M.I."
+        },
+        {
+          "family": "Fernández",
+          "given": "R."
+        },
+        {
+          "family": "Orzag",
+          "given": "V."
+        }
+      ],
+      "year": 2015,
+      "title": "Degradación de suelos y tipología de productores para la sostenibilidad del cultivo de quinua (Chenopodium quinoa Wild) en el intersalar del departamento de Oruro, Bolivia",
+      "container": "Apthapi",
+      "volume": "1",
+      "issue": "1",
+      "pages": "58–68",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/129",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -5598,6 +5724,14 @@
           "text": "Grown in two of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 187).",
           "refs": [
             "churqui-2014"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown as a single crop between the Uyuni and Coipasa salt flats, in the southern Altiplano of Bolivia, where soils lost organic matter and nitrogen from 2007 to 2014 (source, pp. 58–59).",
+          "refs": [
+            "cardenas-2015"
           ],
           "checked": true
         }
@@ -6035,6 +6169,14 @@
           "text": "Sown by 25 % of the farmers surveyed in Puerto Mayor Carabuco, in the northern Altiplano of La Paz, Bolivia, in 2010–2012; little of it is eaten there (source, p. 49).",
           "refs": [
             "chipana-mendoza-2014"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Small farmers sell the grain at the fairs of Korahuasi and Escoma, in the northern Altiplano of La Paz, Bolivia; Escoma was the larger market in a study of 2010–2013 (source, pp. 1–2).",
+          "refs": [
+            "chipana-mendoza-2016"
           ],
           "checked": true
         }
@@ -6868,6 +7010,14 @@
           "text": "Usually grown with barley, potato and quinoa in the highland communities of Tallija and Antakahua, Tapacarí, Cochabamba, Bolivia (source, p. 220).",
           "refs": [
             "medrano-ocampo-2009"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Three varieties of fodder oats, Águila, Gaviota and Texas, were compared at Kallutaca, in the Altiplano of La Paz, Bolivia, at 3,908 m (source, p. 18).",
+          "refs": [
+            "gutierrez-gonzales-2021"
           ],
           "checked": true
         }
@@ -8865,6 +9015,14 @@
           "text": "Sown with lettuce, cabbage and radish between the fruit trees of small family orchards at Iscaypata, Vinto, Cochabamba, Bolivia (source, p. 232).",
           "refs": [
             "saravia-2009"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Beetroot was grown with compost and other organic fertilisers at the Patacamaya experimental station, in the Altiplano of La Paz, Bolivia, at about 3,789 m (source, p. 1705).",
+          "refs": [
+            "huanca-apaza-2019"
           ],
           "checked": true
         }
@@ -14017,6 +14175,14 @@
           "text": "Grand Nain was the most common variety among the banana growers surveyed in the municipality of Alto Beni, La Paz, Bolivia, in 2024 (source, p. 2750).",
           "refs": [
             "quelali-2024"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Six local types, Guayaquil, Manzano Amarillo, Manzano Rojo, Motakusillo, Sedita and Isla, were described at the Sapecho experimental station, Alto Beni, Bolivia; some are grown only in home gardens (source, pp. 1063–1064).",
+          "refs": [
+            "ticona-aliaga-2018"
           ],
           "checked": true
         }

@@ -339,6 +339,8 @@
     {"id": "achocalla", "kind": "place", "names": {"en": "Achocalla (La Paz)", "es": "Achocalla (La Paz)"}, "centre": [-68.15, -16.57], "position": "gazetteer"},
     {"id": "vallegrande", "kind": "place", "names": {"en": "Vallegrande (Santa Cruz)", "es": "Vallegrande (Santa Cruz)"}, "centre": [-64.11, -18.49], "position": "gazetteer"},
     {"id": "merke-achacachi", "kind": "place", "names": {"en": "Merke-Achacachi, Achacachi (La Paz)", "es": "Merke-Achacachi, Achacachi (La Paz)"}, "centre": [-68.74, -15.94], "position": "source"},
+    {"id": "escoma", "kind": "place", "names": {"en": "Escoma (La Paz)", "es": "Escoma (La Paz)"}, "centre": [-69.13, -15.66], "position": "source"},
+    {"id": "intersalar", "kind": "place", "names": {"en": "Intersalar, between the Uyuni and Coipasa salt flats", "es": "Intersalar, entre los salares de Uyuni y Coipasa"}, "centre": [-67.8, -19.6], "position": "approximate"},
     {"id": "bolivia", "kind": "country", "names": {"en": "Bolivia (department not stated)", "es": "Bolivia (sin departamento indicado)"}}
   ],
   "occurrences": [
@@ -603,6 +605,11 @@
     { "crop": "wheat", "location": "vallegrande", "evidence": "grown", "source": "paucara-sanchez-2018", "page": 1288 },
     { "crop": "onion", "location": "merke-achacachi", "evidence": "grown", "source": "colque-tancara-2019", "page": 71 },
     { "crop": "tomato", "location": "el-alto", "evidence": "grown", "source": "blanco-callata-2019", "page": 1391 },
+    { "crop": "beetroot", "location": "patacamaya", "evidence": "grown", "source": "huanca-apaza-2019", "page": 1705 },
+    { "crop": "banana", "location": "alto-beni", "evidence": "grown", "source": "ticona-aliaga-2018", "page": 1064 },
+    { "crop": "oats", "location": "kallutaca", "evidence": "grown", "source": "gutierrez-gonzales-2021", "page": 18 },
+    { "crop": "tarwi", "location": "escoma", "evidence": "grown", "source": "chipana-mendoza-2016", "page": 2 },
+    { "crop": "quinoa", "location": "intersalar", "evidence": "grown", "source": "cardenas-2015", "page": 59 },
     { "crop": "melon", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 50 },
     { "crop": "cauliflower", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
     { "crop": "pea", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 189 },

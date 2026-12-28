@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 108 curation records and one scope decision:
+This document records two audits, 109 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -113,8 +113,9 @@ This document records two audits, 108 curation records and one scope decision:
 109. [Lettuce, coffee and orange](#lettuce-coffee-and-orange) (28 December 2026), added in version 0.104.0.
 110. [Isaño, oca, purple corn and grape](#isaño-oca-purple-corn-and-grape) (28 December 2026), added in version 0.105.0.
 111. [Carrot, broad bean, wheat, onion and tomato](#carrot-broad-bean-wheat-onion-and-tomato) (28 December 2026), added in version 0.106.0.
+112. [Quinoa, tarwi, banana, beetroot and oats](#quinoa-tarwi-banana-beetroot-and-oats) (28 December 2026), added in version 0.107.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 111.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 112.
 
 ## Audit of the version 0.1 dataset
 
@@ -2578,6 +2579,27 @@ No new document was opened for the crops.
 3. **Trials.** The articles on carrot, broad bean, wheat and tomato report trials. They show that the crop was grown at the place, not how common it is there.
 4. **DOIs.** Crossref does not hold the DOIs printed for the articles on broad bean, wheat and tomato, and none was found for the other two, so all five link to the journal pages.
 
+## Quinoa, tarwi, banana, beetroot and oats
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.107.0. No nutrient value changes. The articles were opened in full text and searched for place, varieties and dates; the cited passages were read. *RIIARn* is short for *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Cárdenas et al. (2015), *Apthapi* 1(1), 58–68 | Quinoa | Survey of 63 growers and soil analyses in the Intersalar (pp. 58–59) |
+| Chipana Mendoza and Trigo Riveros (2016), *Apthapi* 2(1), 1–11 | Tarwi | Interviews at the fairs of Korahuasi and Escoma, 2010–2013 (pp. 1–2) |
+| Ticona Aliaga and Condori Chipana (2018), *Apthapi* 4(2), 1063–1072 | Banana | Six types with their genome groups (Table 1, p. 1064) |
+| Huanca Apaza and Blanco Villacorta (2019), *Apthapi* 5(3), 1704–1711 | Beetroot | Trial at Patacamaya (p. 1705) |
+| Gutiérrez Gonzales et al. (2021), *RIIARn* 8(1), 17–24 | Oats | Three fodder varieties at Kallutaca (p. 18) |
+
+**Opened again:** the articles already cited for strawberry (Sucojayo Choque et al., 2021), courgette (Mamani Álvarez and Bonifacio Flores, 2020), broccoli (Huanca Ojeda and Fernández Chávez, 2019), cassava (Mayta Riveros and Manzaneda Delgado, 2023), rice (Cordero Flores and Manzaneda Delgado, 2021) and the Tacana crops (Lino and Padilla, 2016). The first page of each was compared with the reference and the note. No correction was needed.
+
+### Decisions
+
+1. **Oats.** The varieties are grown for fodder, and the note says so. The article is not evidence of oats as food.
+2. **Map.** The position of the Intersalar is approximate: the article describes a region, not a point. Escoma is placed at the coordinates printed in the article.
+3. **Tarwi.** A second article by the same group as Chipana-Mendoza et al. (2014), on a neighbouring subject; the two are not independent.
+4. **DOIs.** Crossref holds the DOI of the article on oats. It does not hold those printed for the other four, which link to the journal pages.
+
 ## Curation backlog
 
 In priority order:
@@ -2615,7 +2637,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.106.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.107.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.
