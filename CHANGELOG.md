@@ -2,6 +2,100 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.99.0] – 2026-12-28
+
+### Added
+
+- Paico, peppermint, spearmint, fig and basil: further evidence of use from two peer-reviewed articles already cited for other crops, on market traders in La Paz and El Alto and on the Chiquitano people of Lomerío. See the [curation record](docs/data-audit.md#paico-peppermint-spearmint-fig-and-basil).
+
+## [0.98.0] – 2026-12-28
+
+### Added
+
+- Onion, peach, broad bean, mango and grapefruit: further evidence from two peer-reviewed articles already cited for other crops, on Sipe Sipe, Cochabamba, and Vallegrande, Santa Cruz. See the [curation record](docs/data-audit.md#onion-peach-broad-bean-mango-and-grapefruit).
+
+## [0.97.0] – 2026-12-28
+
+### Added
+
+- Pigeon pea, rice and tree tomato: further evidence from two peer-reviewed articles, on Tsimane’ communities near San Borja, Beni, and on the genetics of tree tomato. See the [curation record](docs/data-audit.md#pigeon-pea-rice-and-tree-tomato).
+
+## [0.96.0] – 2026-12-28
+
+### Added
+
+- Common bean, lacayote, zapallo, cabbage and bell pepper: further evidence from a peer-reviewed article on Vallegrande, Santa Cruz, already cited for other crops.
+
+### Fixed
+
+- One reference links to the journal instead of a DOI that is not registered. The other references checked against an index were compared again and need no correction. Two journals that appeared under two names now have one: *Apthapi* and *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*. See the [curation record](docs/data-audit.md#journal-references-and-five-vallegrande-crops).
+
+## [0.95.0] – 2026-12-28
+
+### Fixed
+
+- References: the page range of the purple maize review is corrected to 116–132, 15 issue numbers are added, and four references are now marked as checked against the journal, because their Crossref records are incomplete. See the [curation record](docs/data-audit.md#comparison-of-references-with-crossref).
+
+## [0.94.0] – 2026-12-28
+
+### Added
+
+- Lettuce, radish, guava, prickly pear (tuna) and lemon: further evidence from two peer-reviewed articles on Tiraque and the Cochabamba valley. See the [curation record](docs/data-audit.md#lettuce-radish-guava-prickly-pear-and-lemon).
+
+## [0.93.0] – 2026-12-28
+
+### Added
+
+- Carambola, papaya, coconut, onion and carrot: further evidence from two peer-reviewed articles on agroforestry plots in Alto Beni, La Paz, and Caracollo, Oruro. See the [curation record](docs/data-audit.md#carambola-papaya-coconut-onion-and-carrot).
+
+## [0.92.0] – 2026-12-28
+
+### Added
+
+- Potato, oca, ulluco (papalisa), oats and coffee: further evidence from two peer-reviewed articles on Tapacarí, Cochabamba, and Alto Beni, La Paz. See the [curation record](docs/data-audit.md#potato-oca-ulluco-oats-and-coffee).
+
+## [0.91.0] – 2026-12-27
+
+### Added
+
+- Sweet potato, peanut, fig, locoto and grape: further evidence from a peer-reviewed article on Vallegrande, Santa Cruz, already cited for other crops. See the [curation record](docs/data-audit.md#sweet-potato-peanut-fig-locoto-and-grape).
+
+## [0.90.0] – 2026-12-27
+
+### Added
+
+- Peach, apple, apricot, beetroot and radish: further evidence from a peer-reviewed article on family orchards in Vinto, Cochabamba, which joins the map. The note on organic cacao now names the origin of its figure. See the [curation record](docs/data-audit.md#peach-apple-apricot-beetroot-and-radish).
+
+## [0.89.0] – 2026-12-27
+
+### Added
+
+- Cacao, pigeon pea, peach palm, rice and pineapple: further evidence from two peer-reviewed articles on cacao farming in Alto Beni. See the [curation record](docs/data-audit.md#cacao-pigeon-pea-peach-palm-rice-and-pineapple).
+
+## [0.88.0] – 2026-12-27
+
+### Added
+
+- Cumin, barley, broad bean, pea and purple corn: food uses in Aymara communities of La Paz, from a peer-reviewed article already cited and its supplement. See the [curation record](docs/data-audit.md#cumin-barley-broad-bean-pea-and-purple-corn).
+
+## [0.87.0] – 2026-12-27
+
+### Added
+
+- Rosemary, artichoke, celery, parsley and ginger: further evidence from two peer-reviewed articles on plants used in La Paz, El Alto and Cochabamba. See the [curation record](docs/data-audit.md#rosemary-artichoke-celery-parsley-and-ginger).
+
+## [0.86.0] – 2026-12-27
+
+### Added
+
+- Aguaje, cowpea, oregano, garlic and achira: further evidence from three peer-reviewed articles already cited for other crops. See the [curation record](docs/data-audit.md#aguaje-cowpea-oregano-garlic-and-achira).
+
+## [0.85.0] – 2026-12-27
+
+### Added
+
+- Tamarind, soursop, annatto (achiote), cañahua and yacón: further evidence from three peer-reviewed articles. See the [curation record](docs/data-audit.md#tamarind-soursop-achiote-cañahua-and-yacón).
+
 ## [0.84.0] – 2026-12-27
 
 ### Added
