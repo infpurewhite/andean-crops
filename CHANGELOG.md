@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.134.0] – 2026-12-29
+
+### Added
+
+- *Isaño*, peanut, chia, potato and quinoa: one Bolivian study each, from five peer-reviewed articles new to the dataset. All five were read in abstract only, and the statements say so.
+
+See the [curation record](docs/data-audit.md#five-abstracts-from-a-wider-search).
+
 ## [0.133.0] – 2026-12-29
 
 ### Added

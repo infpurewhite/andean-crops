@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.133.0",
+    "version": "0.134.0",
     "date": "2026-12-29",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -6492,6 +6492,135 @@
       "pages": "55–65",
       "doi": "10.37066/ralap.v22i2.304",
       "record_check": "crossref"
+    },
+    {
+      "id": "marquez-cardona-2025",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Márquez-Cardona",
+          "given": "M.P."
+        },
+        {
+          "family": "Terán-Pérez",
+          "given": "W."
+        },
+        {
+          "family": "Ruíz-Mateus",
+          "given": "D."
+        }
+      ],
+      "year": 2025,
+      "title": "Cubio tuber (Tropaeolum tuberosum, Tropaeolaceae) morphological diversity in Colombia and Bolivia",
+      "container": "Universitas Scientiarum",
+      "volume": "30",
+      "pages": "176–193",
+      "doi": "10.11144/javeriana.sc30.ctmd",
+      "record_check": "crossref"
+    },
+    {
+      "id": "ramirez-2018",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Ramírez",
+          "given": "T."
+        },
+        {
+          "family": "Serrano Pacheco",
+          "given": "M."
+        }
+      ],
+      "year": 2018,
+      "title": "Caracterización agromorfológica de ecotipos de maní (Arachis hypogaea) en Pedernal, Chuquisaca",
+      "container": "Agro-Ecológica",
+      "volume": "2",
+      "issue": "1",
+      "pages": "155–168",
+      "doi": "10.56469/rae.v2i1.101",
+      "record_check": "crossref"
+    },
+    {
+      "id": "ayerza-2019",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Ayerza",
+          "given": "R."
+        }
+      ],
+      "year": 2019,
+      "title": "Antioxidants, protein, oil content and fatty acids profiles of chia seeds (Salvia hispanica L.) genotype Tzotzol growing in three tropical ecosystems of Bolivia, Ecuador and Paraguay",
+      "container": "International Journal of Agriculture Environment and Food Sciences",
+      "volume": "3",
+      "issue": "3",
+      "pages": "191–196",
+      "doi": "10.31015/jaefs.2019.3.11",
+      "record_check": "crossref"
+    },
+    {
+      "id": "gabriel-2016",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Gabriel",
+          "given": "J."
+        },
+        {
+          "family": "Botello",
+          "given": "R."
+        },
+        {
+          "family": "Angulo",
+          "given": "A."
+        },
+        {
+          "family": "Velasco",
+          "given": "J."
+        },
+        {
+          "family": "Rodríguez",
+          "given": "F."
+        }
+      ],
+      "year": 2016,
+      "title": "Contenido de hierro y zinc en variedades y clones mejorados de papas (Solanum tuberosum L.) de Bolivia",
+      "container": "Revista Latinoamericana de la Papa",
+      "volume": "18",
+      "issue": "1",
+      "pages": "141–155",
+      "doi": "10.37066/ralap.v18i1.211",
+      "record_check": "crossref"
+    },
+    {
+      "id": "cocarico-2024",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Cocarico",
+          "given": "S."
+        },
+        {
+          "family": "Rivera",
+          "given": "D."
+        },
+        {
+          "family": "Beck",
+          "given": "S."
+        },
+        {
+          "family": "Obón",
+          "given": "C."
+        }
+      ],
+      "year": 2024,
+      "title": "Qarasiña culinary tradition: conserving quinoa (Chenopodium quinoa) as an intangible cultural heritage in Jach’a Puni (Andean community), Bolivia",
+      "container": "Heritage",
+      "volume": "7",
+      "issue": "10",
+      "pages": "5390–5412",
+      "doi": "10.3390/heritage7100254",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -6651,6 +6780,14 @@
           "text": "In communities of Anzaldo, Cochabamba, Bolivia, ploughing in tarwi crop residues raised quinoa yields by 58% (abstract).",
           "refs": [
             "calisaya-vargas-2019"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In Jach’a Puni, an Andean community of Bolivia, flour of cultivated and wild quinoa is made into qarasiña, a food served at community banquets that may disappear (abstract).",
+          "refs": [
+            "cocarico-2024"
           ],
           "checked": true
         }
@@ -8380,6 +8517,14 @@
             "flores-quispe-2016"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The tubers of 15 samples from Colombia and Bolivia were compared, and each proved to be a distinct type (abstract).",
+          "refs": [
+            "marquez-cardona-2025"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -8735,6 +8880,14 @@
           "text": "In communities of Anzaldo, Cochabamba, Bolivia, ploughing in tarwi crop residues raised potato yields by 51% (abstract).",
           "refs": [
             "calisaya-vargas-2019"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Of 19 improved varieties and clones collected in 2012 around Tiraque, Cochabamba, Bolivia, Chota Ñawi had the most iron and zinc (abstract).",
+          "refs": [
+            "gabriel-2016"
           ],
           "checked": true
         }
@@ -10802,6 +10955,14 @@
             "huaycho-2016"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Eight Bolivian ecotypes were compared in a field trial at Pedernal, in the subtropical part of Chuquisaca, Bolivia; Tubito Bayo was the earliest (abstract).",
+          "refs": [
+            "ramirez-2018"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -12074,6 +12235,14 @@
           "text": "Recorded in areas altered by people in the Apa-Apa mountains of Sud Yungas, La Paz, Bolivia; the source does not say that it is grown there (p. 132).",
           "refs": [
             "beck-2024"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Seed of the genotype Tzotzol grown commercially in the subhumid Chaco of Bolivia had 32.5% oil, between that grown in Ecuador (34.2%) and in Paraguay (31.6%) (abstract).",
+          "refs": [
+            "ayerza-2019"
           ],
           "checked": true
         }

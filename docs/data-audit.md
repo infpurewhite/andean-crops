@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 135 curation records and one scope decision:
+This document records two audits, 136 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -140,8 +140,9 @@ This document records two audits, 135 curation records and one scope decision:
 136. [Food crops beside coca in Muñecas](#food-crops-beside-coca-in-muñecas) (29 December 2026), added in version 0.131.0.
 137. [Orchards and vegetable plots](#orchards-and-vegetable-plots) (29 December 2026), added in version 0.132.0.
 138. [Andean grains and tarwi residues](#andean-grains-and-tarwi-residues) (29 December 2026), added in version 0.133.0.
+139. [Five abstracts from a wider search](#five-abstracts-from-a-wider-search) (29 December 2026), added in version 0.134.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 138.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 139.
 
 ## Audit of the version 0.1 dataset
 
@@ -3099,6 +3100,29 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 5. **Crops still without an article.** The same search gave nothing for leek, naranjilla, pepino dulce or giant granadilla in Bolivia. For *Passiflora* it gave only new wild species.
 6. **Left for a later run.** Mérida-López et al. (2023), *Foods* 12(8), 1734, on six *cañahua* cultivars, and (2023), *Crops* 3(1), 78–87, on six amaranth varieties; only the abstracts were read.
 
+## Five abstracts from a wider search
+
+**Scope:** new evidence for five crops from five articles, in version 0.134.0. No nutrient value changes.
+
+| Source, new to the dataset, abstract only (Crossref) | Crop | What it shows |
+|---|---|---|
+| Márquez-Cardona et al. (2025), *Universitas Scientiarum* 30, 176–193 | *Isaño* | Tuber types from Colombia and Bolivia |
+| Ramírez and Serrano Pacheco (2018), *Agro-Ecológica* 2(1), 155–168 | Peanut | Eight ecotypes at Pedernal, Chuquisaca |
+| Ayerza (2019), *International Journal of Agriculture Environment and Food Sciences* 3(3), 191–196 | Chia | Seed from the subhumid Chaco of Bolivia |
+| Gabriel et al. (2016), *Revista Latinoamericana de la Papa* 18(1), 141–155 | Potato | Improved varieties from Tiraque, Cochabamba |
+| Cocarico et al. (2024), *Heritage* 7(10), 5390–5412 | Quinoa | *Qarasiña* in Jach’a Puni |
+
+### Decisions
+
+1. **Method.** The Crossref search of version 0.133.0 was continued over the remaining species, crop by crop with 'Bolivia'. It was stopped after orange; the crops listed after orange in the dataset, and pea, whose request failed, are still to be searched.
+2. **Not nutrient values.** Oil, iron and zinc from these studies are context. The value table keeps its two sources.
+3. **Volume.** Crossref gives no volume for the *Universitas Scientiarum* article. Volume 30 is inferred from 'sc30' in its DOI.
+4. **Year.** Crossref dates the potato article 2016; its abstract says it was accepted in January 2014. The year of the record is used.
+5. **Map.** The abstract on *isaño* names no place in Bolivia, so nothing was added for it. Quinoa is shown for the Altiplano, peanut for Chuquisaca, potato for Cochabamba.
+6. **Read in abstract, not used.** Two articles of 2024 in *Cibum Scientia*, on the pollination of *majo* at Tumupasa (doi:10.53287/rfvq6313yt13p) and on mother plants of *majo*, *asaí* and wild cacao (doi:10.53287/myzc9394uf64t): Crossref gives no volume and the journal's site is blocked, so the reference cannot be completed. An article on oca starch in *Medwave* (2023) does not say where its plants grew.
+7. **Leads without an abstract, not read.** Chumacero de Schawe et al. (2016), *Agroforestry Systems* 92(1), on cacao flowers, and Guariguata et al. (2009), *Forest Ecology and Management* 258(5), on Brazil nut trees.
+8. **Leads not opened.** Chia: doi:10.9755/ejfa.2015-05-323 and doi:10.26559/mersinsbd.711103. Quinoa: doi:10.1007/s12520-011-0060-5. *Isaño*: doi:10.1007/s44187-024-00078-8. Potato: doi:10.37066/ralap.v20i2.250. Cacao: doi:10.53287/esee1176fm44p.
+
 ## Curation backlog
 
 In priority order:
@@ -3136,7 +3160,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.133.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.134.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.
