@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.133.0] – 2026-12-29
+
+### Added
+
+- Amaranth, *cañahua*, *tarwi*, potato and quinoa: Bolivian studies of starch, domestication and crop rotation, from three peer-reviewed articles new to the dataset. Two of them were read in abstract only, and their statements say so.
+
+See the [curation record](docs/data-audit.md#andean-grains-and-tarwi-residues).
+
 ## [0.132.0] – 2026-12-29
 
 ### Added

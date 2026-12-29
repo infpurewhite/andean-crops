@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.132.0",
+    "version": "0.133.0",
     "date": "2026-12-29",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -6422,6 +6422,76 @@
       "pages": "269–319",
       "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S0040-29152015000200012",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "merida-lopez-2024",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Mérida-López",
+          "given": "J."
+        },
+        {
+          "family": "Rojas",
+          "given": "C.C."
+        },
+        {
+          "family": "Bergenståhl",
+          "given": "B."
+        },
+        {
+          "family": "Purhagen",
+          "given": "J."
+        }
+      ],
+      "year": 2024,
+      "title": "Functional properties of starch cultivars of two Andean grains grown in Bolivia: Amaranth (Amaranthus caudatus) and canihua (Chenopodium pallidicaule)",
+      "container": "Heliyon",
+      "volume": "10",
+      "issue": "15",
+      "pages": "e35140",
+      "doi": "10.1016/j.heliyon.2024.e35140",
+      "record_check": "crossref"
+    },
+    {
+      "id": "bruno-2023",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Bruno",
+          "given": "M.C."
+        }
+      ],
+      "year": 2023,
+      "title": "Archaeobotanical insights into kañawa (Chenopodium pallidicaule Aellen) domestication: a rustic seed crop of the Andean Altiplano",
+      "container": "Agronomy",
+      "volume": "13",
+      "issue": "8",
+      "pages": "2085",
+      "doi": "10.3390/agronomy13082085",
+      "record_check": "crossref"
+    },
+    {
+      "id": "calisaya-vargas-2019",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Calisaya-Vargas",
+          "given": "J.J."
+        },
+        {
+          "family": "Mamani-Rojas",
+          "given": "P."
+        }
+      ],
+      "year": 2019,
+      "title": "Efecto de la incorporación de residuos de cosecha de tarwi (Lupinus mutabilis Sweet) en sistemas marginales de producción de papa de regiones andinas semiáridas de Cochabamba, Bolivia",
+      "container": "Revista Latinoamericana de la Papa",
+      "volume": "22",
+      "issue": "2",
+      "pages": "55–65",
+      "doi": "10.37066/ralap.v22i2.304",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -6575,6 +6645,14 @@
             "mamani-mayta-2017"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In communities of Anzaldo, Cochabamba, Bolivia, ploughing in tarwi crop residues raised quinoa yields by 58% (abstract).",
+          "refs": [
+            "calisaya-vargas-2019"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -6721,6 +6799,14 @@
           "text": "Collected from local growers in Tomina, in the valleys of Chuquisaca, Bolivia, for a study of flour quality; the species was confirmed by the National Herbarium (source, p. 29).",
           "refs": [
             "mamani-mayta-2017"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Three cultivars harvested in 2019 in the valleys of Chuquisaca, Bolivia, Oscar Blanco from Zudáñez and Pucara and Cotahuasi from Tomina, had waxy starch, with less than 5% amylose (source, Tables 1 and 2).",
+          "refs": [
+            "merida-lopez-2024"
           ],
           "checked": true
         }
@@ -6882,6 +6968,22 @@
           "text": "Collected from local growers in Peñas, municipality of Batallas, La Paz, Bolivia, for a study of flour quality; the species was confirmed by the National Herbarium (source, p. 29).",
           "refs": [
             "mamani-mayta-2017"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The cultivars Illimani, Cañawiri and Saigua L24, harvested in 2019 in Ingavi, La Paz, Bolivia, at 3,857 m, had starch with 21 to 23% amylose (source, Tables 1 and 2).",
+          "refs": [
+            "merida-lopez-2024"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Seeds from archaeological sites in the southern Lake Titicaca basin of Bolivia suggest that it was domesticated late, not before about AD 250 (abstract).",
+          "refs": [
+            "bruno-2023"
           ],
           "checked": true
         }
@@ -7058,6 +7160,14 @@
           "text": "In Colomi, Cochabamba, Bolivia, the grain is boiled and then rinsed in a river for about a week to remove its bitterness, and eaten as mote.",
           "refs": [
             "keleman-saxena-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In communities of Anzaldo, Cochabamba, Bolivia, at 3,040 m, ploughing in tarwi crop residues raised the yields of the potato and quinoa grown after it (abstract).",
+          "refs": [
+            "calisaya-vargas-2019"
           ],
           "checked": true
         }
@@ -8617,6 +8727,14 @@
           "text": "The main crop of the highland communities of Araca, Cairoma, La Paz, Bolivia, which grow it mostly for sale, with irrigation (milli) or on rain-fed communal fields (source, pp. 272, 279 and 282).",
           "refs": [
             "flores-quispe-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In communities of Anzaldo, Cochabamba, Bolivia, ploughing in tarwi crop residues raised potato yields by 51% (abstract).",
+          "refs": [
+            "calisaya-vargas-2019"
           ],
           "checked": true
         }

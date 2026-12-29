@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 134 curation records and one scope decision:
+This document records two audits, 135 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -139,8 +139,9 @@ This document records two audits, 134 curation records and one scope decision:
 135. [Crops of Coroico and Mocomoco](#crops-of-coroico-and-mocomoco) (29 December 2026), added in version 0.130.0.
 136. [Food crops beside coca in Muñecas](#food-crops-beside-coca-in-muñecas) (29 December 2026), added in version 0.131.0.
 137. [Orchards and vegetable plots](#orchards-and-vegetable-plots) (29 December 2026), added in version 0.132.0.
+138. [Andean grains and tarwi residues](#andean-grains-and-tarwi-residues) (29 December 2026), added in version 0.133.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 137.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 138.
 
 ## Audit of the version 0.1 dataset
 
@@ -3079,6 +3080,25 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 4. **Searches without result.** Cumin, anise, coriander, chickpea and sesame in the Bolivian valleys: no new article found.
 5. **Left for a later run.** Onion at Mocomoco (Huaycho et al., p. 158), and rice, cassava, *walusa*, coffee, avocado, orange and mandarin at Muñecas (Llanos Layme, p. 284).
 
+## Andean grains and tarwi residues
+
+**Scope:** new evidence for five crops from three articles, in version 0.133.0. No nutrient value changes.
+
+| Source, new to the dataset | Read | Crops | What it shows |
+|---|---|---|---|
+| Mérida-López et al. (2024), *Heliyon* 10(15), e35140 | Full text (PubMed Central, PMC11328089) | Amaranth, *cañahua* | Origin of six Bolivian cultivars (Table 1) and amylose in their starch |
+| Bruno (2023), *Agronomy* 13(8), 2085 | Abstract only (Crossref) | *Cañahua* | Archaeological seeds from the southern Lake Titicaca basin |
+| Calisaya-Vargas and Mamani-Rojas (2019), *Revista Latinoamericana de la Papa* 22(2), 55–65 | Abstract only (Crossref) | *Tarwi*, potato, quinoa | Residue trials at Anzaldo, 2014–2016 |
+
+### Decisions
+
+1. **Method.** Crossref was searched for each of 43 crops together with 'Bolivia', keeping articles that name both in the title or abstract. This finds articles outside the journals searched so far, but only where the publisher deposits an abstract or the title names the country.
+2. **Not a nutrient value.** The amylose figures describe isolated starch. They are given as context and not entered in the value table.
+3. **Names in Crossref.** The record of the 2019 article joins its two authors in one entry, 'J.J. Calisaya-Vargas' and 'P. Mamani-Rojas'. They are separated here. The year is the one Crossref gives; the journal's own page is blocked and could not be compared.
+4. **Map.** No gazetteer entry was found for Anzaldo, Zudáñez or Ingavi. Amaranth is shown at Tomina, *cañahua* for the department of La Paz, and the others for the department of Cochabamba.
+5. **Crops still without an article.** The same search gave nothing for leek, naranjilla, pepino dulce or giant granadilla in Bolivia. For *Passiflora* it gave only new wild species.
+6. **Left for a later run.** Mérida-López et al. (2023), *Foods* 12(8), 1734, on six *cañahua* cultivars, and (2023), *Crops* 3(1), 78–87, on six amaranth varieties; only the abstracts were read.
+
 ## Curation backlog
 
 In priority order:
@@ -3116,7 +3136,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.132.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.133.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.
