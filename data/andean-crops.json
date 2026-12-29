@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.118.0",
+    "version": "0.119.0",
     "date": "2026-12-29",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -6141,6 +6141,27 @@
       "pages": "1505",
       "doi": "10.3390/genes13091505",
       "record_check": "crossref"
+    },
+    {
+      "id": "chacon-sanchez-2017",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Chacón-Sánchez",
+          "given": "M.I."
+        },
+        {
+          "family": "Martínez-Castillo",
+          "given": "J."
+        }
+      ],
+      "year": 2017,
+      "title": "Testing domestication scenarios of lima bean (Phaseolus lunatus L.) in Mesoamerica: insights from genome-wide genetic markers",
+      "container": "Frontiers in Plant Science",
+      "volume": "8",
+      "pages": "1551",
+      "doi": "10.3389/fpls.2017.01551",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -9819,6 +9840,14 @@
           "text": "A genetic study of Phaseolus species native to Bolivia included 22 lima beans (abstract).",
           "refs": [
             "blair-2012"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "A genetic study of 270 wild and cultivated samples included a cultivated lima bean from Bolivia, with the large seeds typical of Andean beans.",
+          "refs": [
+            "chacon-sanchez-2017"
           ],
           "checked": true
         }
@@ -15235,6 +15264,14 @@
             "hurtado-ulloa-2010"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Guava is among the fruits of growers in Porongo and La Guardia, Santa Cruz, Bolivia, where it is harvested twice a year: from December to February, and in June and July (source, Table 1).",
+          "refs": [
+            "ledezma-2013"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -16294,6 +16331,14 @@
             "hurtado-ulloa-2010"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Two types, Criolla and Valencia Tardía, are grown in Porongo and La Guardia, Santa Cruz, Bolivia, and together give a harvest from March to November (source, Table 1).",
+          "refs": [
+            "ledezma-2013"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -16987,6 +17032,14 @@
           "text": "Avocado growing is increasing in Palos Blancos, La Paz, Bolivia; the Sapecho station there raises young trees of Hass, Fuerte and Lorena (source, p. 2229).",
           "refs": [
             "mollericona-alfaro-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Avocado is among the fruits of growers in Porongo and La Guardia, Santa Cruz, Bolivia, where the local type is harvested from January to April (source, Table 1).",
+          "refs": [
+            "ledezma-2013"
           ],
           "checked": true
         }

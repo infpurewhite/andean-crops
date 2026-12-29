@@ -2,6 +2,15 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.119.0] – 2026-12-29
+
+### Added
+
+- Lima bean: evidence from a peer-reviewed genetic study with a cultivated sample from Bolivia.
+- Avocado, guava and orange: harvest months in Porongo and La Guardia, Santa Cruz, from a peer-reviewed article already cited.
+
+See the [curation record](docs/data-audit.md#lima-bean-avocado-guava-and-orange).
+
 ## [0.118.0] – 2026-12-29
 
 ### Added
