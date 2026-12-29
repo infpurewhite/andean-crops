@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.139.0] – 2026-12-29
+
+### Added
+
+- *Tarwi*, barley, lettuce and banana: where each is grown in La Paz, from four peer-reviewed articles new to the dataset, all read in full text.
+
+See the [curation record](docs/data-audit.md#four-more-crops-of-la-paz).
+
 ## [0.138.0] – 2026-12-29
 
 ### Added
