@@ -349,6 +349,7 @@
     {"id": "penas", "kind": "place", "names": {"en": "Peñas, Batallas (La Paz)", "es": "Peñas, Batallas (La Paz)"}, "centre": [-68.49, -16.23], "position": "source"},
     {"id": "ancoraimes", "kind": "place", "names": {"en": "Ancoraimes (La Paz)", "es": "Ancoraimes (La Paz)"}, "centre": [-68.90, -15.92], "position": "source"},
     {"id": "colomi", "kind": "place", "names": {"en": "Colomi (Cochabamba)", "es": "Colomi (Cochabamba)"}, "centre": [-65.87, -17.35], "position": "gazetteer"},
+    {"id": "laja", "kind": "place", "names": {"en": "Laja (La Paz)", "es": "Laja (La Paz)"}, "centre": [-68.48, -16.58], "position": "source"},
     {"id": "bolivia", "kind": "country", "names": {"en": "Bolivia (department not stated)", "es": "Bolivia (sin departamento indicado)"}}
   ],
   "occurrences": [
@@ -683,6 +684,11 @@
     { "crop": "papaya", "location": "masicuri", "evidence": "grown", "source": "hurtado-ulloa-2010", "page": 40 },
     { "crop": "cassava", "location": "masicuri", "evidence": "grown", "source": "hurtado-ulloa-2010", "page": 42 },
     { "crop": "rice", "location": "masicuri", "evidence": "grown", "source": "hurtado-ulloa-2010", "page": 49 },
+    { "crop": "huito", "location": "beni", "evidence": "use", "source": "gueze-2014" },
+    { "crop": "asai", "location": "beni", "evidence": "use", "source": "gueze-2014" },
+    { "crop": "grapefruit", "location": "beni", "evidence": "grown", "source": "diaz-reviriego-2016" },
+    { "crop": "mango", "location": "beni", "evidence": "grown", "source": "diaz-reviriego-2016" },
+    { "crop": "oats", "location": "laja", "evidence": "grown", "source": "teran-cespedes-2023", "page": 42 },
     { "crop": "melon", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 50 },
     { "crop": "cauliflower", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
     { "crop": "pea", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 189 },

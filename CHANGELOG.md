@@ -2,6 +2,15 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.121.0] – 2026-12-29
+
+### Added
+
+- Huito and asaí: food uses among the Tsimane’ people, from a peer-reviewed article new to the dataset.
+- Grapefruit, mango and oats: new statements from two peer-reviewed articles already cited, opened again.
+
+See the [curation record](docs/data-audit.md#huito-asaí-grapefruit-mango-and-oats).
+
 ## [0.120.0] – 2026-12-29
 
 ### Added
