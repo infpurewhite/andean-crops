@@ -2,7 +2,17 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
-## [0.116.0] – 2026-12-28
+## [0.117.0] – 2026-12-29
+
+### Added
+
+- Oca, ulluco, tarwi, chuño and plantain: evidence from two peer-reviewed articles, on native crops in Colomi, Cochabamba, and on plantain in Pando.
+
+### Fixed
+
+- Version 0.116.0 was dated 28 December 2026; it was made on 29 December. See the [curation record](docs/data-audit.md#oca-ulluco-tarwi-chuño-and-plantain).
+
+## [0.116.0] – 2026-12-29
 
 ### Added
 

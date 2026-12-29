@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 118 curation records and one scope decision:
+This document records two audits, 119 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -122,9 +122,10 @@ This document records two audits, 118 curation records and one scope decision:
 118. [Carrot, onion, broad bean, fig and peach](#carrot-onion-broad-bean-fig-and-peach) (28 December 2026), added in version 0.113.0.
 119. [Guava, orange, prickly pear, sweet potato and bell pepper](#guava-orange-prickly-pear-sweet-potato-and-bell-pepper) (28 December 2026), added in version 0.114.0.
 120. [Potato, soursop, cherimoya, apple and prickly pear](#potato-soursop-cherimoya-apple-and-prickly-pear) (28 December 2026), added in version 0.115.0.
-121. [Check of article references, and five crops of Lomerío](#check-of-article-references-and-five-crops-of-lomerío) (28 December 2026), added in version 0.116.0.
+121. [Check of article references, and five crops of Lomerío](#check-of-article-references-and-five-crops-of-lomerío) (29 December 2026), added in version 0.116.0.
+122. [Oca, ulluco, tarwi, chuño and plantain](#oca-ulluco-tarwi-chuño-and-plantain) (29 December 2026), added in version 0.117.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 121.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 122.
 
 ## Audit of the version 0.1 dataset
 
@@ -2784,6 +2785,23 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 1. **Use, not cultivation.** The list does not say which plants are cultivated, so the map records a use.
 2. **Not used.** Prickly pear is marked as medicine only. The list has *Musa* sp. without separating banana from plantain, and its *achachairú* is *Rheedia brasiliensis*, not the species of this dataset.
 
+## Oca, ulluco, tarwi, chuño and plantain
+
+**Scope:** peer-reviewed evidence for five foods, added in version 0.117.0. No nutrient value changes. Both articles were opened in full text.
+
+| Source | Food | What it shows |
+|---|---|---|
+| Keleman Saxena et al. (2016), *Frontiers in Public Health* 4, 20 | Oca, ulluco, tarwi, chuño | How farmers in Colomi, Cochabamba, harvest, process and eat them; workshops in 2014 |
+| Ancasi-Espejo et al. (2016), *Journal of the Selva Andina Research Society* 7(2), 104–111 | Plantain | *Musa paradisiaca* plants from a research centre in Pando (p. 105) |
+
+### Decisions
+
+1. **No page numbers for Colomi.** The article was read as text from PubMed Central, which has no pages, so the notes give none.
+2. **Chuño.** The article says that chuño can be made from several potato species, and also from oca. The note does not name a species.
+3. **Plantain.** The article shows plants at a research centre, not a farm crop. The official statistics already in the dataset give the area grown in Pando.
+4. **Opened, not used.** Albrecht et al. (2012), *BMC Genetics* 13, 68, on *Capsicum baccatum*, supports the origin in Bolivia and Peru already covered by van Zonneveld et al. (2015). Romero (2017), *Revista Ciencia, Tecnología e Innovación* 14(15), 869–876, describes the care of a chilli collection at Yotala, Chuquisaca, and the passages read do not say which species it holds.
+5. **Not opened.** The search also gave *Garcinia madruno*, *Revista Boliviana de Química* (2012), a fruit that is not in this dataset.
+
 ## Curation backlog
 
 In priority order:
@@ -2821,7 +2839,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.116.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.117.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

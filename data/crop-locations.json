@@ -348,6 +348,7 @@
     {"id": "huancane", "kind": "place", "names": {"en": "Huancané (La Paz)", "es": "Huancané (La Paz)"}, "centre": [-68.54, -16.30], "position": "source"},
     {"id": "penas", "kind": "place", "names": {"en": "Peñas, Batallas (La Paz)", "es": "Peñas, Batallas (La Paz)"}, "centre": [-68.49, -16.23], "position": "source"},
     {"id": "ancoraimes", "kind": "place", "names": {"en": "Ancoraimes (La Paz)", "es": "Ancoraimes (La Paz)"}, "centre": [-68.90, -15.92], "position": "source"},
+    {"id": "colomi", "kind": "place", "names": {"en": "Colomi (Cochabamba)", "es": "Colomi (Cochabamba)"}, "centre": [-65.87, -17.35], "position": "gazetteer"},
     {"id": "bolivia", "kind": "country", "names": {"en": "Bolivia (department not stated)", "es": "Bolivia (sin departamento indicado)"}}
   ],
   "occurrences": [
@@ -666,6 +667,11 @@
     { "crop": "papaya", "location": "lomerio", "evidence": "use", "source": "toledo-1996", "page": 35 },
     { "crop": "mango", "location": "lomerio", "evidence": "use", "source": "toledo-1996", "page": 37 },
     { "crop": "common-bean", "location": "lomerio", "evidence": "use", "source": "toledo-1996", "page": 38 },
+    { "crop": "oca", "location": "colomi", "evidence": "grown", "source": "keleman-saxena-2016" },
+    { "crop": "ulluco", "location": "colomi", "evidence": "grown", "source": "keleman-saxena-2016" },
+    { "crop": "tarwi", "location": "colomi", "evidence": "grown", "source": "keleman-saxena-2016" },
+    { "crop": "chuno", "location": "colomi", "evidence": "use", "source": "keleman-saxena-2016" },
+    { "crop": "plantain", "location": "pando", "evidence": "grown", "source": "ancasi-espejo-2016", "page": 105 },
     { "crop": "melon", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 50 },
     { "crop": "cauliflower", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
     { "crop": "pea", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 189 },
