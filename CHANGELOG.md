@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.128.0] – 2026-12-29
+
+### Added
+
+- Potato, barley, broad bean, *isaño* and *papalisa*: how they are rotated at Araca, La Paz, from a peer-reviewed article new to the dataset.
+
+See the [curation record](docs/data-audit.md#crop-rotation-at-araca).
+
 ## [0.127.0] – 2026-12-29
 
 ### Added

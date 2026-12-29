@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.127.0",
+    "version": "0.128.0",
     "date": "2026-12-29",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -6362,6 +6362,23 @@
       "pages": "101–110",
       "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S0250-54602009000200009",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "flores-quispe-2016",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Flores Quispe",
+          "given": "G."
+        }
+      ],
+      "year": 2016,
+      "title": "Economía campesina de Araca",
+      "container": "Temas Sociales",
+      "volume": "38",
+      "pages": "269–293",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S0040-29152016000100010",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -7409,6 +7426,14 @@
             "cocarico-2026"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Sown after potato in the crop rotations of Araca, Cairoma, La Paz, Bolivia (source, pp. 279 and 282).",
+          "refs": [
+            "flores-quispe-2016"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -8186,6 +8211,14 @@
             "apaza-otoya-2018"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "One of the crops that may follow potato on the communal fields of Araca, Cairoma, La Paz, Bolivia (source, p. 279).",
+          "refs": [
+            "flores-quispe-2016"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -8519,6 +8552,14 @@
             "hurtado-ulloa-2010"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The main crop of the highland communities of Araca, Cairoma, La Paz, Bolivia, which grow it mostly for sale, with irrigation (milli) or on rain-fed communal fields (source, pp. 272, 279 and 282).",
+          "refs": [
+            "flores-quispe-2016"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -8660,6 +8701,14 @@
           "text": "Called papalisa in Colomi, Cochabamba, Bolivia, where it is grown mostly for sale, above all for Easter dishes. It is boiled and rinsed before it is used in soups and stews.",
           "refs": [
             "keleman-saxena-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Sown in some communal fields of Araca, Cairoma, La Paz, Bolivia, in the year after potato (source, p. 279).",
+          "refs": [
+            "flores-quispe-2016"
           ],
           "checked": true
         }
@@ -10717,6 +10766,14 @@
           "text": "Grown together with carrot and onion by vegetable growers in the Guardaña basin, Soracachi, Oruro, Bolivia (source, pp. 44–45).",
           "refs": [
             "blanco-capia-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Sown in the year after potato on irrigated family plots in the community of Cairoma, La Paz, Bolivia (source, p. 282).",
+          "refs": [
+            "flores-quispe-2016"
           ],
           "checked": true
         }
