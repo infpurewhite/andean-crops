@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.119.0",
+    "version": "0.120.0",
     "date": "2026-12-29",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -6162,6 +6162,78 @@
       "pages": "1551",
       "doi": "10.3389/fpls.2017.01551",
       "record_check": "crossref"
+    },
+    {
+      "id": "smid-2017",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Šmíd",
+          "given": "J."
+        },
+        {
+          "family": "Kalousová",
+          "given": "M."
+        },
+        {
+          "family": "Mandák",
+          "given": "B."
+        },
+        {
+          "family": "Houška",
+          "given": "J."
+        },
+        {
+          "family": "Chládová",
+          "given": "A."
+        },
+        {
+          "family": "Pinedo",
+          "given": "M."
+        },
+        {
+          "family": "Lojka",
+          "given": "B."
+        }
+      ],
+      "year": 2017,
+      "title": "Morphological and genetic diversity of camu-camu [Myrciaria dubia (Kunth) McVaugh] in the Peruvian Amazon",
+      "container": "PLOS ONE",
+      "volume": "12",
+      "issue": "6",
+      "pages": "e0179886",
+      "doi": "10.1371/journal.pone.0179886",
+      "record_check": "crossref"
+    },
+    {
+      "id": "simirgiotis-2013",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Simirgiotis",
+          "given": "M.J."
+        },
+        {
+          "family": "Schmeda-Hirschmann",
+          "given": "G."
+        },
+        {
+          "family": "Bórquez",
+          "given": "J."
+        },
+        {
+          "family": "Kennelly",
+          "given": "E.J."
+        }
+      ],
+      "year": 2013,
+      "title": "The Passiflora tripartita (banana passion) fruit: a source of bioactive flavonoid C-glycosides isolated by HSCCC and characterized by HPLC–DAD–ESI/MS/MS",
+      "container": "Molecules",
+      "volume": "18",
+      "issue": "2",
+      "pages": "1672–1692",
+      "doi": "10.3390/molecules18021672",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -7793,6 +7865,14 @@
             "chipana-valero-2022"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in Masicurí, Vallegrande, Santa Cruz, Bolivia, for food at home and for local and provincial sale (source, p. 49).",
+          "refs": [
+            "hurtado-ulloa-2010"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -9143,6 +9223,14 @@
           "text": "Ten varieties were compared in a field trial at Sapecho, Alto Beni, Bolivia, in 2019–2020; the root yield was 12.3 to 29.3 t/ha (source, p. 114).",
           "refs": [
             "mayta-riveros-2023"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in Masicurí, Vallegrande, Santa Cruz, Bolivia, for food at home and for local and provincial sale (source, p. 42).",
+          "refs": [
+            "hurtado-ulloa-2010"
           ],
           "checked": true
         }
@@ -13247,6 +13335,14 @@
             "agreda-2009"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Native to the Andes, where it grows from Venezuela to Bolivia at 1,800–3,600 m.",
+          "refs": [
+            "simirgiotis-2013"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -13569,6 +13665,14 @@
           "text": "Grown on 222.4 ha in Bolivia in 2012–2013, according to the agricultural census (p. 48).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "A genetic study from Peru names Bolivia, with Peru, Brazil and Colombia, among the countries where this fruit is grown.",
+          "refs": [
+            "smid-2017"
           ],
           "checked": true
         }
@@ -17195,6 +17299,14 @@
           "text": "Used as food and medicine by the Chiquitano people of Lomerío, Santa Cruz, Bolivia (source, p. 35).",
           "refs": [
             "toledo-1996"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in Masicurí, Vallegrande, Santa Cruz, Bolivia, for food at home, as medicine, and for local and provincial sale (source, p. 40).",
+          "refs": [
+            "hurtado-ulloa-2010"
           ],
           "checked": true
         }

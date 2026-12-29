@@ -2,6 +2,15 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.120.0] – 2026-12-29
+
+### Added
+
+- Camu-camu and tumbo: evidence from two peer-reviewed articles new to the dataset.
+- Papaya, cassava and rice: grown in Masicurí, Santa Cruz, from a peer-reviewed article already cited.
+
+See the [curation record](docs/data-audit.md#camu-camu-tumbo-papaya-cassava-and-rice).
+
 ## [0.119.0] – 2026-12-29
 
 ### Added

@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 121 curation records and one scope decision:
+This document records two audits, 122 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -126,8 +126,9 @@ This document records two audits, 121 curation records and one scope decision:
 122. [Oca, ulluco, tarwi, chuño and plantain](#oca-ulluco-tarwi-chuño-and-plantain) (29 December 2026), added in version 0.117.0.
 123. [Caigua, spinach, parsley, broccoli and tomato](#caigua-spinach-parsley-broccoli-and-tomato) (29 December 2026), added in version 0.118.0.
 124. [Lima bean, avocado, guava and orange](#lima-bean-avocado-guava-and-orange) (29 December 2026), added in version 0.119.0.
+125. [Camu-camu, tumbo, papaya, cassava and rice](#camu-camu-tumbo-papaya-cassava-and-rice) (29 December 2026), added in version 0.120.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 124.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 125.
 
 ## Audit of the version 0.1 dataset
 
@@ -2838,6 +2839,23 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 4. **Lima bean.** The article also names a second Bolivian sample (G27337) but does not say in that passage whether it is cultivated, so the note counts one.
 5. **Opened, not used.** A review of camu-camu (2023), *ACS Omega*, doi:10.1021/acsomega.2c07245, does not name Bolivia. Blanco Villacorta and Challco Challco (2025), *Apthapi* 11(1), 2789–2797, is on seedlings eaten as microgreens, a different food from the roots and leaves in this dataset. Antezana et al. (2023) had already been opened and names no crop species that could be used.
 
+## Camu-camu, tumbo, papaya, cassava and rice
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.120.0. No nutrient value changes. The two new articles were opened in full text; the third was read in earlier runs and its plant list was consulted again.
+
+| Source | Crops | What it shows |
+|---|---|---|
+| Šmíd et al. (2017), *PLOS ONE* 12(6), e0179886 | Camu-camu | Names Bolivia among the countries where it is grown |
+| Simirgiotis et al. (2013), *Molecules* 18(2), 1672–1692 | Tumbo | Range from Venezuela to Bolivia, 1,800–3,600 m |
+| Hurtado Ulloa and Moraes R. (2010), *Ecología en Bolivia*, already cited | Papaya, cassava, rice | Plant list of Masicurí, Vallegrande (pp. 40, 42 and 49) |
+
+### Decisions
+
+1. **Statements about range.** The articles on camu-camu and tumbo name Bolivia in their introductions; they did not work there. The notes say no more than that, and neither article adds a place to the map.
+2. **Camu-camu already had an article.** Arellano-Acuña et al. (2016) was added in 0.49.0. The new article adds that the fruit is grown, not only native, in Bolivia.
+3. **Pepino dulce left without an article.** Li et al. (2024), *BMC Plant Biology* 24, 361, gives a range "from Colombia to Bolivia", but the work it cites for this is on the aroma of the fruit, and Kaunda and Zhang (2019) do not list Bolivia. The claim is too weak to use.
+4. **Opened, not used.** A second article on camu-camu (2026), *Molecules*, doi:10.3390/molecules31183167, gives only the general range of the species. An article on a camu-camu collection in Peru, *Frontiers in Conservation Science* (2025), doi:10.3389/fcosc.2025.1623515, does not name Bolivia in the text searched.
+
 ## Curation backlog
 
 In priority order:
@@ -2875,7 +2893,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.119.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.120.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.
