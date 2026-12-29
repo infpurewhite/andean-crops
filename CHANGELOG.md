@@ -2,6 +2,16 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.137.0] – 2026-12-29
+
+### Added
+
+- *Ají amarillo*, chard, spinach and parsley: grown in the Serranía del Iñao, Chuquisaca.
+- *Paico*: a medicinal plant in Huacareta, Chuquisaca.
+- Both articles were already cited and were read in full text.
+
+See the [curation record](docs/data-audit.md#five-crops-of-chuquisaca).
+
 ## [0.136.0] – 2026-12-29
 
 ### Added
