@@ -2,6 +2,15 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.129.0] – 2026-12-29
+
+### Added
+
+- *Arracacha* and *yacón*: how farmers of Coroico and Mocomoco tried to sell them, from a peer-reviewed article new to the dataset.
+- Oca, pea and broad bean: where they are grown in La Paz, from two articles already cited.
+
+See the [curation record](docs/data-audit.md#native-roots-and-their-buyers).
+
 ## [0.128.0] – 2026-12-29
 
 ### Added
