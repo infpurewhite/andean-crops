@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 139 curation records and one scope decision:
+This document records two audits, 140 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -144,8 +144,9 @@ This document records two audits, 139 curation records and one scope decision:
 140. [End of the search by species](#end-of-the-search-by-species) (29 December 2026), added in version 0.135.0.
 141. [Two Andean grains and three Chácobo fruits](#two-andean-grains-and-three-chácobo-fruits) (29 December 2026), added in version 0.136.0.
 142. [Five crops of Chuquisaca](#five-crops-of-chuquisaca) (29 December 2026), added in version 0.137.0.
+143. [Four trials in La Paz](#four-trials-in-la-paz) (29 December 2026), added in version 0.138.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 142.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 143.
 
 ## Audit of the version 0.1 dataset
 
@@ -3184,6 +3185,26 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 3. ***Paico*.** The article uses the synonym *Chenopodium ambrosioides*. It gives a medicinal use, not a food use, and no effect is claimed here.
 4. **Rows not used.** Common bean types in the same list are not *ñuña* beans. *Rheedia brasiliensis*, called *achachairú* in Lomerío, is another species than *Garcinia humilis*. Rows for cabbage do not show cauliflower or kale.
 
+## Four trials in La Paz
+
+**Scope:** new evidence for four crops from four articles, in version 0.138.0. No nutrient value changes.
+
+| Source, new to the dataset, full text | Crop | What it shows |
+|---|---|---|
+| Tinco Mamani (2024), *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales* 11(1), 47–56 | Fig | Rooting of cuttings at Cota Cota, pp. 48–49 |
+| Pérez Quispe et al. (2017), same journal, 4(1), 53–59 | Coffee | Plantations at Alto Lima, Caranavi, p. 54 |
+| Ticona Quispe and Quispe Calle (2021), *Revista Apthapi* 7(1), 2169–2173 | Common bean | Trial at Sapecho, p. 2170 |
+| Blanco Villacorta et al. (2024), *Revista Apthapi* 10(3), 2758–2766 | Tomato | Trial at Patacamaya, pp. 2758–2760 |
+
+### Decisions
+
+1. **How they were found.** The search pages of the two UMSA journals were queried by common name for about 60 crops, first those with few articles. Neither journal has a Bolivian article on the four crops that still cite none.
+2. **DOI.** Two articles have a DOI that Crossref confirms. For the tomato article Crossref holds only the first author and no volume or pages; the rest was taken from the article. The other two give none, so the journal page is linked.
+3. **Fig.** The nursery trial shows propagation at Cota Cota. The mother tree no longer bore fruit, so no harvest is stated.
+4. **Common bean.** The compost tea had no significant effect, so no benefit is stated.
+5. **Not used, trials outside Bolivia.** Two on aubergine: Gil Marín et al. (2020), *Revista Apthapi* 6(3), in Venezuela, and Núñez Ramos et al., doi:10.53287/micm4819ke36s, in the Dominican Republic.
+6. **Lead not opened.** A snack of maca and lucuma, article 395 of the *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*.
+
 ## Curation backlog
 
 In priority order:
@@ -3221,7 +3242,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.137.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.138.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

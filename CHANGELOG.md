@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.138.0] – 2026-12-29
+
+### Added
+
+- Fig, coffee, common bean and tomato: where each was grown in La Paz, from four peer-reviewed articles new to the dataset, all read in full text.
+
+See the [curation record](docs/data-audit.md#four-trials-in-la-paz).
+
 ## [0.137.0] – 2026-12-29
 
 ### Added
