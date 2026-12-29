@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.126.0",
+    "version": "0.127.0",
     "date": "2026-12-29",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -12205,6 +12205,14 @@
             "callisaya-2016"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Almost all the Chácobo people of Beni, in the Bolivian Amazon, move to the south of their territory for the harvest from January to March; they sell the nuts to companies in Riberalta.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -15179,6 +15187,14 @@
             "hurtado-ulloa-2010"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit and also use the plant in traditional medicine.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -15435,6 +15451,14 @@
           "text": "Plants from a research centre of the Universidad Amazónica de Pando, in the Bolivian Amazon, were used in 2014 to test laboratory propagation (source, p. 105).",
           "refs": [
             "ancasi-espejo-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit, also as chipilo and chivé, and make chicha from it; the source groups plantains and bananas under one name.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
         }
@@ -20251,6 +20275,14 @@
             "lino-villalba-2022"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "A Bolivian national collection of peppers held 25 samples of this species, Capsicum frutescens (source, Table 3).",
+          "refs": [
+            "van-zonneveld-2015"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -22138,6 +22170,14 @@
           "text": "Listed among the medicinal plants of the Chiquitano people of Lomerío, Santa Cruz, Bolivia; the source does not list it as food (p. 34).",
           "refs": [
             "toledo-1996"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, use the bulb in traditional medicine; the source does not list it as food.",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
         }

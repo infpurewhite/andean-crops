@@ -2,6 +2,15 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.127.0] – 2026-12-29
+
+### Added
+
+- Garlic, plantain, Brazil nut and pineapple: how the Chácobo people of Beni use them, from an article already cited.
+- *Cumbaro* chilli: its samples in a Bolivian national collection, from an article already cited.
+
+See the [curation record](docs/data-audit.md#four-plants-of-the-chácobo-and-the-cumbaro-chilli).
+
 ## [0.126.0] – 2026-12-29
 
 ### Added
