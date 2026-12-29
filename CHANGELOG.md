@@ -2,6 +2,15 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.126.0] – 2026-12-29
+
+### Added
+
+- Zapallo, grapefruit, cabbage and lemon: food plants of the Chiquitano people of Lomerío, Santa Cruz, from an article already cited.
+- Wheat: a traditional remedy in Huacareta, Chuquisaca, from an article already cited.
+
+See the [curation record](docs/data-audit.md#three-plant-lists-compared-again).
+
 ## [0.125.0] – 2026-12-29
 
 ### Added
