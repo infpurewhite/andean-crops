@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.131.0] – 2026-12-29
+
+### Added
+
+- Banana, plantain, *achiote*, papaya and mango: food crops that coca farmers of Muñecas, La Paz, grow for home use, from a peer-reviewed article new to the dataset.
+
+See the [curation record](docs/data-audit.md#food-crops-beside-coca-in-muñecas).
+
 ## [0.130.0] – 2026-12-29
 
 ### Added

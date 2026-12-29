@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.130.0",
+    "version": "0.131.0",
     "date": "2026-12-29",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -6404,6 +6404,23 @@
       "issue": "2",
       "pages": "179–187",
       "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S2409-16182016000200007",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "llanos-layme-2015",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Llanos Layme",
+          "given": "D."
+        }
+      ],
+      "year": 2015,
+      "title": "Cocales y economía campesina originaria",
+      "container": "Temas Sociales",
+      "volume": "37",
+      "pages": "269–319",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S0040-29152015000200012",
       "record_check": "indexed-record"
     }
   ],
@@ -15465,6 +15482,14 @@
             "ticona-aliaga-2018"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Two types, guineo and isla, are grown for home use beside coca in the subtropical communities of Sacaya and San Martín, Muñecas, La Paz, Bolivia (source, p. 284).",
+          "refs": [
+            "llanos-layme-2015"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -15598,6 +15623,14 @@
           "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit, also as chipilo and chivé, and make chicha from it; the source groups plantains and bananas under one name.",
           "refs": [
             "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Yellow and white types, eaten boiled as phuti, are grown for home use beside coca in Sacaya and San Martín, Muñecas, La Paz, Bolivia (source, p. 284).",
+          "refs": [
+            "llanos-layme-2015"
           ],
           "checked": true
         }
@@ -17744,6 +17777,14 @@
             "hurtado-ulloa-2010"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Among the fruits grown for home use by coca farmers in Sacaya and San Martín, Muñecas, La Paz, Bolivia (source, p. 284).",
+          "refs": [
+            "llanos-layme-2015"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -18149,6 +18190,14 @@
           "text": "Mango trees were among the plants found most often in the home gardens of two Tsimane’ villages on the Maniqui River, Beni, Bolivia, in 2012.",
           "refs": [
             "diaz-reviriego-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Among the fruits that coca farmers of Sacaya and San Martín, Muñecas, La Paz, Bolivia, grow for their own use (source, p. 284).",
+          "refs": [
+            "llanos-layme-2015"
           ],
           "checked": true
         }
@@ -21734,6 +21783,14 @@
           "text": "Grown in Masicurí, Vallegrande, Santa Cruz, Bolivia, for household use and for local and provincial sale; the source lists the seed as a material, not as a food (source, p. 39).",
           "refs": [
             "hurtado-ulloa-2010"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "One of the crops grown for home use beside coca in Sacaya and San Martín, Muñecas, La Paz, Bolivia (source, p. 284).",
+          "refs": [
+            "llanos-layme-2015"
           ],
           "checked": true
         }
