@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 126 curation records and one scope decision:
+This document records two audits, 127 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -131,8 +131,9 @@ This document records two audits, 126 curation records and one scope decision:
 127. [Potato, peach, peanut, avocado and tomato](#potato-peach-peanut-avocado-and-tomato) (29 December 2026), added in version 0.122.0.
 128. [Lentil and four other foods of the Chapare](#lentil-and-four-other-foods-of-the-chapare) (29 December 2026), added in version 0.123.0.
 129. [Asaí, carrot, onion, achiote and orange](#asaí-carrot-onion-achiote-and-orange) (29 December 2026), added in version 0.124.0.
+130. [Five crops of the Serranía del Iñao](#five-crops-of-the-serranía-del-iñao) (29 December 2026), added in version 0.125.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 129.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 130.
 
 ## Audit of the version 0.1 dataset
 
@@ -2930,6 +2931,24 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 4. **Not read.** The site of *Food and Nutrition Sciences* (Lazarte et al. 2015, 10.4236/fns.2015.64041) is blocked.
 5. **Searches without result.** Pepino dulce, giant granadilla, naranjilla and leek: no Bolivian article found.
 
+## Five crops of the Serranía del Iñao
+
+**Scope:** peer-reviewed evidence for five crops, and a second check of an article cited for 43 crops, in version 0.125.0. No nutrient value changes.
+
+| Source | Crops | What it shows |
+|---|---|---|
+| Churqui Fuentes et al. (2014), *Acta Nova* 6(3), 165–193, already cited, species list | Cucumber, watermelon (*sandía verde*), p. 188 | All six communities |
+| The same | *Lacayote* (*Cucurbita ficifolia*), p. 188 | Azero Norte, Las Casas, Potreros |
+| The same | *Achojcha* (*Cyclanthera pedata*), p. 189 | Iripití, Las Casas, Potreros |
+| The same | Turmeric (*Curcuma longa*), as *palillo*, p. 193 | Iripití, Pedernal, Zapallar |
+
+### Decisions
+
+1. **Earlier statements confirmed.** The 43 statements already taken from this article were compared again with its list: species, number of communities and page. All match.
+2. **Not used from the list.** *Angolina* (*Cucurbita pepo*) is a squash of the same species as courgette, but the article does not say that it is eaten unripe. *Gualusa* is given as *Colocasia esculenta*, a name that usually means *Xanthosoma*. Spinach, onion, carrot, parsley and other crops in the list already have several articles.
+3. **Opened, not used.** Two articles by Cortez Torrez in *Apthapi*, 5(3), 1757–1782 (2019) and 6(3), 2094–2121 (2020), on energy costs and World Bank indicators, show no crop in a named place.
+4. **Searches without result.** Rye, chickpea, melon, pomegranate, quince, *caimito*, cashew apple, *cocona*, cape gooseberry, mountain papaya and *granadilla*: no new Bolivian article found.
+
 ## Curation backlog
 
 In priority order:
@@ -2967,7 +2986,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.124.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.125.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

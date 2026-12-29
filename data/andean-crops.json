@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.124.0",
+    "version": "0.125.0",
     "date": "2026-12-29",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -19345,6 +19345,14 @@
             "hurtado-ulloa-2010"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in all six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 188).",
+          "refs": [
+            "churqui-2014"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -20507,6 +20515,14 @@
             "omonte-ferrufino-2026"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in three of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 189).",
+          "refs": [
+            "churqui-2014"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -21056,6 +21072,14 @@
           "text": "Grown in Loma Larga, Vallegrande, Santa Cruz, Bolivia, for food at home and for local and provincial sale, under the name lacayota (source, p. 40).",
           "refs": [
             "hurtado-ulloa-2010"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in three of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 188).",
+          "refs": [
+            "churqui-2014"
           ],
           "checked": true
         }
@@ -24165,6 +24189,14 @@
             "blanco-villacorta-2024"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in all six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 188).",
+          "refs": [
+            "churqui-2014"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -25852,6 +25884,14 @@
           "text": "Recorded as a cultivated plant in the Apa-Apa mountains of Sud Yungas, La Paz (source, p. 148).",
           "refs": [
             "beck-2024"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown under the name palillo in three of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 193).",
+          "refs": [
+            "churqui-2014"
           ],
           "checked": true
         }

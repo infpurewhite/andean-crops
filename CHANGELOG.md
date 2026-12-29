@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.125.0] – 2026-12-29
+
+### Added
+
+- Cucumber, watermelon, *lacayote*, *achojcha* and turmeric: new statements and places from a peer-reviewed survey of six farming communities in the Serranía del Iñao, Chuquisaca, already cited for other crops.
+
+See the [curation record](docs/data-audit.md#five-crops-of-the-serranía-del-iñao).
+
 ## [0.124.0] – 2026-12-29
 
 ### Added
