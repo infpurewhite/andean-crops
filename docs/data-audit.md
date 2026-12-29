@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 123 curation records and one scope decision:
+This document records two audits, 124 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -128,8 +128,9 @@ This document records two audits, 123 curation records and one scope decision:
 124. [Lima bean, avocado, guava and orange](#lima-bean-avocado-guava-and-orange) (29 December 2026), added in version 0.119.0.
 125. [Camu-camu, tumbo, papaya, cassava and rice](#camu-camu-tumbo-papaya-cassava-and-rice) (29 December 2026), added in version 0.120.0.
 126. [Huito, asaí, grapefruit, mango and oats](#huito-asaí-grapefruit-mango-and-oats) (29 December 2026), added in version 0.121.0.
+127. [Potato, peach, peanut, avocado and tomato](#potato-peach-peanut-avocado-and-tomato) (29 December 2026), added in version 0.122.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 126.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 127.
 
 ## Audit of the version 0.1 dataset
 
@@ -2874,6 +2875,21 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 3. **Map.** Guèze et al. describe the villages only as in the Bolivian Amazon. Huito and asaí are marked for Beni, where Díaz-Reviriego et al. place the Tsimane’ villages of their own study. Laja uses the coordinates given in the article.
 4. **Leek.** One more search of Bolivian journals found no article.
 
+## Potato, peach, peanut, avocado and tomato
+
+**Scope:** peer-reviewed evidence for five crops, and a second reading of three articles already cited, in version 0.122.0. No nutrient value changes.
+
+| Source | Crops | What it shows |
+|---|---|---|
+| Hurtado Ulloa and Moraes R. (2010), *Ecología en Bolivia* 45(1), 20–54, already cited | Potato, peach | Plant list of Loma Larga and Masicurí, Vallegrande (pp. 52 and 50) |
+| Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, 31–42, already cited | Peanut, avocado, tomato | Marked as food plants of Lomerío in Table 1 (pp. 34 and 37) |
+
+### Decisions
+
+1. **Articles opened again, no correction.** Miranda-Flores et al. (2025), on sesame, chia and linseed (samples, p. 135); Manzaneda Delgado (2015), on chia at Sapecho (yields of 718 to 745 kg/ha); and Mamani Mayta et al. (2017), on the origin of the amaranth, quinoa, cañahua and tarwi samples. The statements taken from them match.
+2. **Opened, not used.** Jiménez-Esparza et al. (2018), *Journal of the Selva Andina Biosphere*, on two amaranths, was done in Ecuador. Ruiz Díaz Lovera et al. (2024), *Alfa* 8(24), on sesame, was done in Paraguay and had been rejected before.
+3. **Lettuce, onion and broad bean left out.** They are in the Vallegrande list too, but already have seven or more statements each.
+
 ## Curation backlog
 
 In priority order:
@@ -2911,7 +2927,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.121.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.122.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

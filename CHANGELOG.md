@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.122.0] – 2026-12-29
+
+### Added
+
+- Potato, peach, peanut, avocado and tomato: new statements and places from two peer-reviewed articles already cited, on Vallegrande and Lomerío, Santa Cruz.
+
+See the [curation record](docs/data-audit.md#potato-peach-peanut-avocado-and-tomato).
+
 ## [0.121.0] – 2026-12-29
 
 ### Added
