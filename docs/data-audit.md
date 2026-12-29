@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 125 curation records and one scope decision:
+This document records two audits, 126 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -130,8 +130,9 @@ This document records two audits, 125 curation records and one scope decision:
 126. [Huito, asaí, grapefruit, mango and oats](#huito-asaí-grapefruit-mango-and-oats) (29 December 2026), added in version 0.121.0.
 127. [Potato, peach, peanut, avocado and tomato](#potato-peach-peanut-avocado-and-tomato) (29 December 2026), added in version 0.122.0.
 128. [Lentil and four other foods of the Chapare](#lentil-and-four-other-foods-of-the-chapare) (29 December 2026), added in version 0.123.0.
+129. [Asaí, carrot, onion, achiote and orange](#asaí-carrot-onion-achiote-and-orange) (29 December 2026), added in version 0.124.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 128.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 129.
 
 ## Audit of the version 0.1 dataset
 
@@ -2910,6 +2911,25 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 7. **Still without an article:** pepino dulce, giant granadilla, naranjilla and leek.
 8. **Two tests updated.** With a place for lentil, 131 crops are mapped instead of 130, and lentil is no longer among the crops recorded only nationally. Only the expected values changed.
 
+## Asaí, carrot, onion, achiote and orange
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.124.0. No nutrient value changes.
+
+| Source | Crops | What it shows |
+|---|---|---|
+| Chávez Cury et al. (2021), *Revista Boliviana de Química* 38(5), 223–232, new, abstract, introduction and sampling (pp. 223–226) read | Asaí | Fruit and palm heart of *Euterpe precatoria* collected at Ixiamas, La Paz (p. 226) |
+| Mercado, García and Quintanilla (2009), *Revista Boliviana de Química* 26(2), 101–110, new, full text searched, passages on the two crops read | Carrot, onion | Plots near the Vinto smelter, Oruro; lead and arsenic in plants and soil |
+| Hurtado Ulloa and Moraes R. (2010), *Ecología en Bolivia* 45(1), 20–54, already cited | Achiote | Cultivated in Masicurí; use category 'materials' (p. 39) |
+| Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, 31–42, already cited | Orange | Marked as food and as medicine in Lomerío (Table 1, p. 35) |
+
+### Decisions
+
+1. **Composition data not used.** The asaí article reports about 515 kcal and 442 µg of vitamin A per 100 g for the fruit. The dataset takes values only from the two composition databases.
+2. **Contamination.** The Vinto results are for plots chosen near a smelter. They do not describe carrots or onions grown elsewhere in Bolivia, and the concentrations are not repeated in the notes. The article gives no coordinates that could be read as text, so the map uses the department of Oruro.
+3. **Opened, not used.** Coca-Salazar et al. (2023), *Acta Nova* 11(1), on metals in soils of Cochabamba, names only maize and alfalfa as crops. Rioja Antezana et al. (2018), *Revista Boliviana de Química* 35(5), 168–176, is on a quinoa drink, and quinoa has several articles. Rosales et al. (2026), on asaí and majo seeds, was already cited, and the statements taken from it match.
+4. **Not read.** The site of *Food and Nutrition Sciences* (Lazarte et al. 2015, 10.4236/fns.2015.64041) is blocked.
+5. **Searches without result.** Pepino dulce, giant granadilla, naranjilla and leek: no Bolivian article found.
+
 ## Curation backlog
 
 In priority order:
@@ -2947,7 +2967,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.123.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.124.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

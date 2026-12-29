@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.123.0",
+    "version": "0.124.0",
     "date": "2026-12-29",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -6306,6 +6306,62 @@
       "pages": "2854–2865",
       "doi": "10.1002/fsn3.1127",
       "record_check": "crossref"
+    },
+    {
+      "id": "chavez-cury-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Chávez Cury",
+          "given": "G."
+        },
+        {
+          "family": "Rendón Porcel",
+          "given": "W.J."
+        },
+        {
+          "family": "Peñarrieta",
+          "given": "J.M."
+        },
+        {
+          "family": "Abela Gisbert",
+          "given": "M. del C."
+        }
+      ],
+      "year": 2021,
+      "title": "Estudio bromatológico del fruto y palma de la especie arbórea Euterpe precatoria, palmera de asaí, Ixiamas, departamento de La Paz, Bolivia",
+      "container": "Revista Boliviana de Química",
+      "volume": "38",
+      "issue": "5",
+      "pages": "223–232",
+      "doi": "10.34098/2078-3949.38.5.4",
+      "record_check": "crossref"
+    },
+    {
+      "id": "mercado-2009",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Mercado",
+          "given": "M."
+        },
+        {
+          "family": "García",
+          "given": "M.E."
+        },
+        {
+          "family": "Quintanilla",
+          "given": "J."
+        }
+      ],
+      "year": 2009,
+      "title": "Evaluación de los niveles de contaminación por plomo y arsénico en muestras de suelos y productos agrícolas procedentes de la región cercana al complejo metalúrgico Vinto",
+      "container": "Revista Boliviana de Química",
+      "volume": "26",
+      "issue": "2",
+      "pages": "101–110",
+      "url": "https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S0250-54602009000200009",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -14370,6 +14426,14 @@
             "gueze-2014"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Fruit from the forests near Ixiamas, in the Amazonian north of La Paz, Bolivia, was analysed in a study of the edible parts of this palm, its fruit and its heart (source, p. 226).",
+          "refs": [
+            "chavez-cury-2021"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -16593,6 +16657,14 @@
           "text": "Two types, Criolla and Valencia Tardía, are grown in Porongo and La Guardia, Santa Cruz, Bolivia, and together give a harvest from March to November (source, Table 1).",
           "refs": [
             "ledezma-2013"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Used as food and as medicine by the Chiquitano people of Lomerío, Santa Cruz, Bolivia, according to a list of useful plants (source, p. 35).",
+          "refs": [
+            "toledo-1996"
           ],
           "checked": true
         }
@@ -21405,6 +21477,14 @@
             "quelali-morales-2024"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in Masicurí, Vallegrande, Santa Cruz, Bolivia, for household use and for local and provincial sale; the source lists the seed as a material, not as a food (source, p. 39).",
+          "refs": [
+            "hurtado-ulloa-2010"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -21863,6 +21943,14 @@
             "blanco-capia-2021"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in farm plots near the Vinto metal smelter, Oruro, Bolivia, where a study found lead and arsenic in the plants and in the soil.",
+          "refs": [
+            "mercado-2009"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -22265,6 +22353,14 @@
           "text": "The main crop of about 63 % of the vegetable growers surveyed in the Guardaña basin, Soracachi, Oruro, Bolivia, in 2017–2018 (source, pp. 44–45).",
           "refs": [
             "blanco-capia-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in farm plots near the Vinto metal smelter, Oruro, Bolivia; a study found lead and arsenic in the plants and in the soil.",
+          "refs": [
+            "mercado-2009"
           ],
           "checked": true
         }

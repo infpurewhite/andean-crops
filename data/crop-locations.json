@@ -350,6 +350,7 @@
     {"id": "ancoraimes", "kind": "place", "names": {"en": "Ancoraimes (La Paz)", "es": "Ancoraimes (La Paz)"}, "centre": [-68.90, -15.92], "position": "source"},
     {"id": "colomi", "kind": "place", "names": {"en": "Colomi (Cochabamba)", "es": "Colomi (Cochabamba)"}, "centre": [-65.87, -17.35], "position": "gazetteer"},
     {"id": "laja", "kind": "place", "names": {"en": "Laja (La Paz)", "es": "Laja (La Paz)"}, "centre": [-68.48, -16.58], "position": "source"},
+    {"id": "ixiamas", "kind": "place", "names": {"en": "Ixiamas (La Paz)", "es": "Ixiamas (La Paz)"}, "centre": [-68.15, -13.75], "position": "source"},
     {"id": "bolivia", "kind": "country", "names": {"en": "Bolivia (department not stated)", "es": "Bolivia (sin departamento indicado)"}}
   ],
   "occurrences": [
@@ -701,6 +702,11 @@
     { "crop": "linseed", "location": "chapare", "evidence": "use", "source": "castro-alba-2019" },
     { "crop": "pea", "location": "chapare", "evidence": "use", "source": "castro-alba-2019" },
     { "crop": "sweet-potato", "location": "chapare", "evidence": "use", "source": "castro-alba-2019" },
+    { "crop": "asai", "location": "ixiamas", "evidence": "wild", "source": "chavez-cury-2021", "page": 226 },
+    { "crop": "carrot", "location": "oruro", "evidence": "grown", "source": "mercado-2009" },
+    { "crop": "onion", "location": "oruro", "evidence": "grown", "source": "mercado-2009" },
+    { "crop": "achiote", "location": "masicuri", "evidence": "grown", "source": "hurtado-ulloa-2010", "page": 39 },
+    { "crop": "orange", "location": "lomerio", "evidence": "use", "source": "toledo-1996", "page": 35 },
     { "crop": "melon", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 50 },
     { "crop": "cauliflower", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
     { "crop": "pea", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 189 },

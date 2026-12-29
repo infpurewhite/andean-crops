@@ -2,6 +2,16 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.124.0] – 2026-12-29
+
+### Added
+
+- Asaí: a peer-reviewed article on the fruit and palm heart from Ixiamas, La Paz, and its place on the map.
+- Carrot and onion: a peer-reviewed article on farm plots near the Vinto smelter, Oruro, that found lead and arsenic in the plants.
+- Achiote and orange: new statements and places from two articles already cited.
+
+See the [curation record](docs/data-audit.md#asaí-carrot-onion-achiote-and-orange).
+
 ## [0.123.0] – 2026-12-29
 
 ### Added
