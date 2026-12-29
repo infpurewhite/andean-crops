@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.135.0] – 2026-12-29
+
+### Added
+
+- Cacao, *achojcha* (caigua), potato and *papalisa* (ulluco): one statement each, from four peer-reviewed articles new to the dataset. The cacao article was read in full text; the other three in abstract only, and the statements say so.
+
+See the [curation record](docs/data-audit.md#end-of-the-search-by-species).
+
 ## [0.134.0] – 2026-12-29
 
 ### Added

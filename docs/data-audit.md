@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 136 curation records and one scope decision:
+This document records two audits, 137 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -141,8 +141,9 @@ This document records two audits, 136 curation records and one scope decision:
 137. [Orchards and vegetable plots](#orchards-and-vegetable-plots) (29 December 2026), added in version 0.132.0.
 138. [Andean grains and tarwi residues](#andean-grains-and-tarwi-residues) (29 December 2026), added in version 0.133.0.
 139. [Five abstracts from a wider search](#five-abstracts-from-a-wider-search) (29 December 2026), added in version 0.134.0.
+140. [End of the search by species](#end-of-the-search-by-species) (29 December 2026), added in version 0.135.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 139.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 140.
 
 ## Audit of the version 0.1 dataset
 
@@ -3123,6 +3124,27 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 7. **Leads without an abstract, not read.** Chumacero de Schawe et al. (2016), *Agroforestry Systems* 92(1), on cacao flowers, and Guariguata et al. (2009), *Forest Ecology and Management* 258(5), on Brazil nut trees.
 8. **Leads not opened.** Chia: doi:10.9755/ejfa.2015-05-323 and doi:10.26559/mersinsbd.711103. Quinoa: doi:10.1007/s12520-011-0060-5. *Isaño*: doi:10.1007/s44187-024-00078-8. Potato: doi:10.37066/ralap.v20i2.250. Cacao: doi:10.53287/esee1176fm44p.
 
+## End of the search by species
+
+**Scope:** new evidence for four crops from four articles, in version 0.135.0. No nutrient value changes.
+
+| Source, new to the dataset | Read | Crop | What it shows |
+|---|---|---|---|
+| Condori Loreño et al. (2024), *Revista Apthapi* 10(1), 2644–2650 | Full text | Cacao | Share of Alto Beni in national production, p. 2644 |
+| Hidalgo Filipovich et al. (2018), *Revista de Investigación e Información en Salud* 13(32), 5–16 | Abstract (Crossref) | *Achojcha* | Eaten in Bolivia |
+| Mamani et al. (2016), *Revista Latinoamericana de la Papa* 20(2), 14–25 | Abstract (Crossref) | Potato | Trial at Pocona, Cochabamba |
+| Pietilä and Jokela (1988), *Agricultural and Food Science* 60(2), 87–92 | Abstract (Crossref) | *Papalisa* | Size and site of fields |
+
+### Decisions
+
+1. **Search finished, with gaps.** The Crossref search by species plus 'Bolivia' has now been run over the whole dataset. The requests for pea and basil did not succeed and may be repeated. A Bolivian article is missed when Crossref holds no abstract and the title does not name the country.
+2. **No health claim.** The *achojcha* article reports lower blood lipids in a trial with 42 patients. The trial was small and single-blind, and only the abstract was read, so the effect is not stated in the dataset.
+3. **Wrong abstract in Crossref.** The Crossref record of the cacao article carries the abstract of a study of camelid fibre. The article itself was read at the journal's site. Its 97% is stated in the introduction without a source of its own.
+4. **Three countries.** The 55 *papalisa* fields lay in Peru, Bolivia and Argentina; the abstract gives no number for Bolivia, so nothing was added to the map.
+5. **Read in abstract, not used.** Garcia-Yi (2014), *Sustainability* 6(11), 7768–7786, on native chilli products in La Paz and Santa Cruz: the abstract names only *Capsicum* spp.
+6. **Leads without an abstract, not read.** Coffee, doi:10.18271/ria.2019.505, and chia, doi:10.9755/ejfa.2015-05-323.
+7. **Leads not opened.** Agrobiodiversity in Chuquisaca, doi:10.56469/rae.v3i1.1593; native maize, doi:10.56469/rae.v3i2.1560; native and traditional crops in Cochabamba, two meeting abstracts in *The FASEB Journal* (2015, 2016), which are not full articles.
+
 ## Curation backlog
 
 In priority order:
@@ -3160,7 +3182,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.134.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.135.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

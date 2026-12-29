@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.134.0",
+    "version": "0.135.0",
     "date": "2026-12-29",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -6621,6 +6621,122 @@
       "pages": "5390–5412",
       "doi": "10.3390/heritage7100254",
       "record_check": "crossref"
+    },
+    {
+      "id": "condori-loreno-2024",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Condori Loreño",
+          "given": "C."
+        },
+        {
+          "family": "Maldonado Fuentes",
+          "given": "C."
+        },
+        {
+          "family": "Marino Pérez",
+          "given": "J."
+        }
+      ],
+      "year": 2024,
+      "title": "Aplicación de bocashi en plantines de cacao (Theobroma cacao L.), en campo definitivo, Sapecho - Bolivia",
+      "container": "Revista Apthapi",
+      "volume": "10",
+      "issue": "1",
+      "pages": "2644–2650",
+      "doi": "10.53287/esee1176fm44p",
+      "record_check": "crossref"
+    },
+    {
+      "id": "hidalgo-filipovich-2018",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Hidalgo Filipovich",
+          "given": "R."
+        },
+        {
+          "family": "Coloccini",
+          "given": "A."
+        },
+        {
+          "family": "León Maldonado",
+          "given": "W."
+        },
+        {
+          "family": "Gómez Ugarte",
+          "given": "M."
+        },
+        {
+          "family": "Escalera Cruz",
+          "given": "D.Á."
+        },
+        {
+          "family": "Uriona",
+          "given": "M."
+        },
+        {
+          "family": "Uriona",
+          "given": "X."
+        }
+      ],
+      "year": 2018,
+      "title": "Efecto hipolipemiante del deshidratado de Cyclanthera pedata (achojcha) con seguimiento al paciente a través de aplicaciones móviles. Centro Experimental de Fitofármacos de la Universidad Privada del Valle 2016",
+      "container": "Revista de Investigación e Información en Salud",
+      "volume": "13",
+      "issue": "32",
+      "pages": "5–16",
+      "doi": "10.52428/20756208.v13i32.624",
+      "record_check": "crossref"
+    },
+    {
+      "id": "mamani-2016",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Mamani",
+          "given": "E."
+        },
+        {
+          "family": "Morales",
+          "given": "V."
+        },
+        {
+          "family": "Ortuño",
+          "given": "N."
+        }
+      ],
+      "year": 2016,
+      "title": "Aplicación de biofertilizantes foliares en el cultivar Huaycha (Solanum tuberosum subsp. andigena) en los valles interandinos de Bolivia",
+      "container": "Revista Latinoamericana de la Papa",
+      "volume": "20",
+      "issue": "2",
+      "pages": "14–25",
+      "doi": "10.37066/ralap.v20i2.250",
+      "record_check": "crossref"
+    },
+    {
+      "id": "pietila-1988",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Pietilä",
+          "given": "L."
+        },
+        {
+          "family": "Jokela",
+          "given": "P."
+        }
+      ],
+      "year": 1988,
+      "title": "Cultivation of minor tuber crops in Peru and Bolivia",
+      "container": "Agricultural and Food Science",
+      "volume": "60",
+      "issue": "2",
+      "pages": "87–92",
+      "doi": "10.23986/afsci.72279",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -8890,6 +9006,14 @@
             "gabriel-2016"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In a trial of the cultivar Huaycha at Pocona, Cochabamba, Bolivia, a foliar biofertiliser raised the weight of tubers harvested by 45% (abstract).",
+          "refs": [
+            "mamani-2016"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -9039,6 +9163,14 @@
           "text": "Sown in some communal fields of Araca, Cairoma, La Paz, Bolivia, in the year after potato (source, p. 279).",
           "refs": [
             "flores-quispe-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "A collecting mission that visited 55 fields in southern Peru, Bolivia and northern Argentina found them small, 240 m² on average, and mostly on mountain slopes (abstract).",
+          "refs": [
+            "pietila-1988"
           ],
           "checked": true
         }
@@ -12795,6 +12927,14 @@
           "text": "In a study of the native cacao of Bolivia at 19 sites in the north of La Paz, Beni and Alto Beni, genetic variability was high in the wild trees and medium in the cultivated ones (source, pp. 78 and 80).",
           "refs": [
             "july-martinez-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Alto Beni, La Paz, Bolivia, leads the country’s cacao production with 97% of the total; about 70% of its cacao is for the national market (source, p. 2644).",
+          "refs": [
+            "condori-loreno-2024"
           ],
           "checked": true
         }
@@ -21092,6 +21232,14 @@
           "text": "Grown in three of six farming communities surveyed in the Serranía del Iñao, Chuquisaca (source, p. 189).",
           "refs": [
             "churqui-2014"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Eaten in Bolivia, Peru and Ecuador, where it is also part of traditional medicine (abstract).",
+          "refs": [
+            "hidalgo-filipovich-2018"
           ],
           "checked": true
         }
