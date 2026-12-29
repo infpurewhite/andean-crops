@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.118.0] – 2026-12-29
+
+### Added
+
+- Caigua, spinach, parsley, broccoli and tomato: evidence from two peer-reviewed articles, on farmers who sell at markets in Cochabamba and on the genetic diversity of Bolivian tomatoes.
+
+See the [curation record](docs/data-audit.md#caigua-spinach-parsley-broccoli-and-tomato).
+
 ## [0.117.0] – 2026-12-29
 
 ### Added

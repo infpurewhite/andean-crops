@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 119 curation records and one scope decision:
+This document records two audits, 120 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -124,8 +124,9 @@ This document records two audits, 119 curation records and one scope decision:
 120. [Potato, soursop, cherimoya, apple and prickly pear](#potato-soursop-cherimoya-apple-and-prickly-pear) (28 December 2026), added in version 0.115.0.
 121. [Check of article references, and five crops of Lomerío](#check-of-article-references-and-five-crops-of-lomerío) (29 December 2026), added in version 0.116.0.
 122. [Oca, ulluco, tarwi, chuño and plantain](#oca-ulluco-tarwi-chuño-and-plantain) (29 December 2026), added in version 0.117.0.
+123. [Caigua, spinach, parsley, broccoli and tomato](#caigua-spinach-parsley-broccoli-and-tomato) (29 December 2026), added in version 0.118.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 122.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 123.
 
 ## Audit of the version 0.1 dataset
 
@@ -2802,6 +2803,23 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 4. **Opened, not used.** Albrecht et al. (2012), *BMC Genetics* 13, 68, on *Capsicum baccatum*, supports the origin in Bolivia and Peru already covered by van Zonneveld et al. (2015). Romero (2017), *Revista Ciencia, Tecnología e Innovación* 14(15), 869–876, describes the care of a chilli collection at Yotala, Chuquisaca, and the passages read do not say which species it holds.
 5. **Not opened.** The search also gave *Garcinia madruno*, *Revista Boliviana de Química* (2012), a fruit that is not in this dataset.
 
+## Caigua, spinach, parsley, broccoli and tomato
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.118.0. No nutrient value changes. Both articles were opened in full text.
+
+| Source | Crops | What it shows |
+|---|---|---|
+| Omonte-Ferrufino et al. (2026), *Frontiers in Agronomy* 8, 1655378 | Caigua, spinach, parsley, broccoli | What farmers who sell at markets in Cochabamba grow for themselves and for sale |
+| Villanueva-Gutierrez et al. (2022), *Genes* 13(9), 1505 | Tomato | Low genetic diversity in 28 samples, 20 of them from the Bolivian seed bank; cultivated samples from five departments (Table 1) |
+
+### Decisions
+
+1. **Affiliation.** Two authors of the 2026 article work for Fundación AGRECOL Andes. The article is in a peer-reviewed journal; the rule against the foundation's news pages does not apply to it.
+2. **Names.** The article calls *Cyclanthera pedata* "slipper gourd". Lettuce, onion and celery are named in the same passage; they already have several articles and were left out. It gives mint only as *Mentha* sp., so it was not used for spearmint, and it mentions kale without a species, so it was not used for kale.
+3. **Broccoli.** The article reports one farmer, and the note says so.
+4. **Map.** The article does not place each farm, and one farmer comes from Saipina, Santa Cruz. The four crops are marked at the approximate point already used for communities around Cochabamba. Tomato gains Beni, where two of the cultivated samples come from.
+5. **Not used.** Enciso-Rodríguez et al. (2010), *Genetics and Molecular Biology* 33(2), on lulo and tree tomato, says of Bolivia only that it is part of the centre of diversity of tree tomato, citing other work. An article on farm diversity and child feeding in the Bolivian Andes (PMC10270967) could not be read: the open-access store does not hold it.
+
 ## Curation backlog
 
 In priority order:
@@ -2839,7 +2857,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.117.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.118.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.
