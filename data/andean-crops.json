@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.131.0",
+    "version": "0.132.0",
     "date": "2026-12-29",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -10676,6 +10676,14 @@
             "toledo-1996"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Made up 20% of the crops sown at Isquircani, Irupana, in the Yungas of La Paz, Bolivia (source, p. 162).",
+          "refs": [
+            "huaycho-2016"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -18902,6 +18910,14 @@
             "middelanis-2019"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Farmers in the north of Independencia, Cochabamba, Bolivia, plant it near their houses or in small orchards (source, p. 235).",
+          "refs": [
+            "ayma-2011"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -19185,6 +19201,14 @@
           "text": "Grown in Loma Larga and Masicurí, Vallegrande, Santa Cruz, Bolivia, for food at home and for local and provincial sale (source, p. 50).",
           "refs": [
             "hurtado-ulloa-2010"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Planted near houses or in small orchards in the north of Independencia, Cochabamba, Bolivia, by farmers who value the trees for more than their fruit (source, p. 235).",
+          "refs": [
+            "ayma-2011"
           ],
           "checked": true
         }
@@ -22679,6 +22703,14 @@
             "mercado-2009"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown with lettuce and onion by families in communities of Mocomoco, La Paz, Bolivia, for their food security (source, p. 158).",
+          "refs": [
+            "huaycho-2016"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -23122,6 +23154,14 @@
           "text": "The variety Señorita was grown in a greenhouse at the Kentupata university farm, in the Altiplano of La Paz, Bolivia, at 3,850 m (source, pp. 529–530).",
           "refs": [
             "serrano-coronel-2017"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "One of the vegetables that families in communities of Mocomoco, La Paz, Bolivia, grow for their food security (source, p. 158).",
+          "refs": [
+            "huaycho-2016"
           ],
           "checked": true
         }

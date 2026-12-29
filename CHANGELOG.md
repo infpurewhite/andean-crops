@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.132.0] – 2026-12-29
+
+### Added
+
+- Peach and apple in Independencia, peanut in Irupana, and lettuce and carrot in Mocomoco, from two articles already cited.
+
+See the [curation record](docs/data-audit.md#orchards-and-vegetable-plots).
+
 ## [0.131.0] – 2026-12-29
 
 ### Added
