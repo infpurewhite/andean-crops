@@ -2,6 +2,136 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.118.0] – 2026-12-29
+
+### Added
+
+- Caigua, spinach, parsley, broccoli and tomato: evidence from two peer-reviewed articles, on farmers who sell at markets in Cochabamba and on the genetic diversity of Bolivian tomatoes.
+
+See the [curation record](docs/data-audit.md#caigua-spinach-parsley-broccoli-and-tomato).
+
+## [0.117.0] – 2026-12-29
+
+### Added
+
+- Oca, ulluco, tarwi, chuño and plantain: evidence from two peer-reviewed articles, on native crops in Colomi, Cochabamba, and on plantain in Pando.
+
+### Fixed
+
+- Version 0.116.0 was dated 28 December 2026; it was made on 29 December. See the [curation record](docs/data-audit.md#oca-ulluco-tarwi-chuño-and-plantain).
+
+## [0.116.0] – 2026-12-29
+
+### Added
+
+- Pigeon pea, mandarin, papaya, mango and common bean: new statements from a peer-reviewed article already cited, on Lomerío, Santa Cruz.
+
+### Fixed
+
+- The journal *T'inkazos* was spelt in two ways in the references. See the [curation record](docs/data-audit.md#check-of-article-references-and-five-crops-of-lomerío).
+
+## [0.115.0] – 2026-12-28
+
+### Added
+
+- Potato, soursop, cherimoya, apple and prickly pear: evidence from three peer-reviewed articles on Bolivia.
+
+### Fixed
+
+- The map had two places for the municipality of Tiahuanacu, one of them added in 0.112.0. They are now one.
+- Three articles already cited (Conde-Blanco et al. 2018, Maiza et al. 2015 and Gonzáles et al. 2011) are now cited by their registered DOI instead of a web address. See the [curation record](docs/data-audit.md#potato-soursop-cherimoya-apple-and-prickly-pear).
+
+## [0.114.0] – 2026-12-28
+
+### Added
+
+- Guava, orange, prickly pear, sweet potato and bell pepper: new statements from two peer-reviewed articles already cited, on Vallegrande and Lomerío, Santa Cruz. See the [curation record](docs/data-audit.md#guava-orange-prickly-pear-sweet-potato-and-bell-pepper).
+
+## [0.113.0] – 2026-12-28
+
+### Added
+
+- Carrot, onion, broad bean, fig and peach: evidence from two peer-reviewed articles, on vegetable growers in Oruro and on an agroforestry plot in Cochabamba. See the [curation record](docs/data-audit.md#carrot-onion-broad-bean-fig-and-peach).
+
+## [0.112.0] – 2026-12-28
+
+### Added
+
+- Kiwicha, quinoa, cañahua, tarwi and chuño: evidence from two peer-reviewed articles on Bolivia, and five new places on the map. See the [curation record](docs/data-audit.md#kiwicha-quinoa-cañahua-tarwi-and-chuño).
+
+## [0.111.0] – 2026-12-28
+
+### Added
+
+- Pineapple, apple, celery, lemon and soursop: new statements from two peer-reviewed articles already cited, on Vallegrande and Lomerío, Santa Cruz. See the [curation record](docs/data-audit.md#pineapple-apple-celery-lemon-and-soursop).
+
+## [0.110.0] – 2026-12-28
+
+### Added
+
+- Huacatay, cherimoya, zapallo, arracacha and peanut: evidence from one peer-reviewed article new to the dataset, on huacatay in Bolivia, and from an article on the Yungas of La Paz that was already cited for pigeon pea. See the [curation record](docs/data-audit.md#huacatay-cherimoya-zapallo-arracacha-and-peanut).
+
+## [0.109.0] – 2026-12-28
+
+### Added
+
+- Asaí, majo, coffee, rice and avocado: evidence from four peer-reviewed articles new to the dataset, on the Yungas, the Alto Beni and the Amazonian north of La Paz. See the [curation record](docs/data-audit.md#asaí-majo-coffee-rice-and-avocado).
+
+## [0.108.0] – 2026-12-28
+
+### Added
+
+- Potato, cañahua, cacao, mandarin and lettuce: evidence from five peer-reviewed articles new to the dataset, on the Altiplano, the Yungas and the Amazonian north of La Paz. See the [curation record](docs/data-audit.md#potato-cañahua-cacao-mandarin-and-lettuce).
+
+## [0.107.0] – 2026-12-28
+
+### Added
+
+- Quinoa, tarwi, banana, beetroot and oats: evidence from five peer-reviewed articles new to the dataset, on the Altiplano and the Alto Beni of Bolivia. See the [curation record](docs/data-audit.md#quinoa-tarwi-banana-beetroot-and-oats).
+
+## [0.106.0] – 2026-12-28
+
+### Added
+
+- Carrot, broad bean, wheat, onion and tomato: evidence from five peer-reviewed articles new to the dataset, on the highlands of La Paz and the valleys of Santa Cruz. See the [curation record](docs/data-audit.md#carrot-broad-bean-wheat-onion-and-tomato).
+
+## [0.105.0] – 2026-12-28
+
+### Added
+
+- Isaño, oca, purple corn and grape: evidence from four peer-reviewed articles new to the dataset, on communities of La Paz, the valleys of Santa Cruz and the Central Valley of Tarija. See the [curation record](docs/data-audit.md#isaño-oca-purple-corn-and-grape).
+
+## [0.104.0] – 2026-12-28
+
+### Added
+
+- Lettuce, coffee and orange: evidence from three peer-reviewed articles new to the dataset, on El Alto, the province of Ichilo (Santa Cruz) and Alto Beni. See the [curation record](docs/data-audit.md#lettuce-coffee-and-orange).
+
+## [0.103.0] – 2026-12-28
+
+### Added
+
+- Broccoli, chard, soybean and common bean: evidence from four peer-reviewed articles new to the dataset, on El Alto, the city of La Paz, Pailón (Santa Cruz) and Alto Beni. See the [curation record](docs/data-audit.md#broccoli-chard-soybean-and-common-bean).
+
+## [0.102.0] – 2026-12-28
+
+### Added
+
+- Spinach and Brazil nut: evidence from three peer-reviewed articles new to the dataset, on Chicani, La Paz, and the Bolivian Amazon.
+- Lettuce, carrot and onion: further evidence from an article on a field trial in the Altiplano, already cited for other vegetables. See the [curation record](docs/data-audit.md#spinach-brazil-nut-lettuce-carrot-and-onion).
+
+## [0.101.0] – 2026-12-28
+
+### Added
+
+- Locoto, avocado, papaya, paico and chia: further evidence from the same article on the Apa-Apa mountains of Sud Yungas, La Paz. See the [curation record](docs/data-audit.md#locoto-avocado-papaya-paico-and-chia).
+
+## [0.100.0] – 2026-12-28
+
+### Added
+
+- Walusa, arracacha, yacón, lúcuma and mango: further evidence from a peer-reviewed article already cited for other crops, on the Apa-Apa mountains of Sud Yungas, La Paz. See the [curation record](docs/data-audit.md#walusa-arracacha-yacón-lúcuma-and-mango).
+
 ## [0.99.0] – 2026-12-28
 
 ### Added

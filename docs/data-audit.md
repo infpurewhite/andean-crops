@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 101 curation records and one scope decision:
+This document records two audits, 120 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -106,8 +106,27 @@ This document records two audits, 101 curation records and one scope decision:
 102. [Pigeon pea, rice and tree tomato](#pigeon-pea-rice-and-tree-tomato) (28 December 2026), added in version 0.97.0.
 103. [Onion, peach, broad bean, mango and grapefruit](#onion-peach-broad-bean-mango-and-grapefruit) (28 December 2026), added in version 0.98.0.
 104. [Paico, peppermint, spearmint, fig and basil](#paico-peppermint-spearmint-fig-and-basil) (28 December 2026), added in version 0.99.0.
+105. [Walusa, arracacha, yacón, lúcuma and mango](#walusa-arracacha-yacón-lúcuma-and-mango) (28 December 2026), added in version 0.100.0.
+106. [Locoto, avocado, papaya, paico and chia](#locoto-avocado-papaya-paico-and-chia) (28 December 2026), added in version 0.101.0.
+107. [Spinach, Brazil nut, lettuce, carrot and onion](#spinach-brazil-nut-lettuce-carrot-and-onion) (28 December 2026), added in version 0.102.0.
+108. [Broccoli, chard, soybean and common bean](#broccoli-chard-soybean-and-common-bean) (28 December 2026), added in version 0.103.0.
+109. [Lettuce, coffee and orange](#lettuce-coffee-and-orange) (28 December 2026), added in version 0.104.0.
+110. [Isaño, oca, purple corn and grape](#isaño-oca-purple-corn-and-grape) (28 December 2026), added in version 0.105.0.
+111. [Carrot, broad bean, wheat, onion and tomato](#carrot-broad-bean-wheat-onion-and-tomato) (28 December 2026), added in version 0.106.0.
+112. [Quinoa, tarwi, banana, beetroot and oats](#quinoa-tarwi-banana-beetroot-and-oats) (28 December 2026), added in version 0.107.0.
+113. [Potato, cañahua, cacao, mandarin and lettuce](#potato-cañahua-cacao-mandarin-and-lettuce) (28 December 2026), added in version 0.108.0.
+114. [Asaí, majo, coffee, rice and avocado](#asaí-majo-coffee-rice-and-avocado) (28 December 2026), added in version 0.109.0.
+115. [Huacatay, cherimoya, zapallo, arracacha and peanut](#huacatay-cherimoya-zapallo-arracacha-and-peanut) (28 December 2026), added in version 0.110.0.
+116. [Pineapple, apple, celery, lemon and soursop](#pineapple-apple-celery-lemon-and-soursop) (28 December 2026), added in version 0.111.0.
+117. [Kiwicha, quinoa, cañahua, tarwi and chuño](#kiwicha-quinoa-cañahua-tarwi-and-chuño) (28 December 2026), added in version 0.112.0.
+118. [Carrot, onion, broad bean, fig and peach](#carrot-onion-broad-bean-fig-and-peach) (28 December 2026), added in version 0.113.0.
+119. [Guava, orange, prickly pear, sweet potato and bell pepper](#guava-orange-prickly-pear-sweet-potato-and-bell-pepper) (28 December 2026), added in version 0.114.0.
+120. [Potato, soursop, cherimoya, apple and prickly pear](#potato-soursop-cherimoya-apple-and-prickly-pear) (28 December 2026), added in version 0.115.0.
+121. [Check of article references, and five crops of Lomerío](#check-of-article-references-and-five-crops-of-lomerío) (29 December 2026), added in version 0.116.0.
+122. [Oca, ulluco, tarwi, chuño and plantain](#oca-ulluco-tarwi-chuño-and-plantain) (29 December 2026), added in version 0.117.0.
+123. [Caigua, spinach, parsley, broccoli and tomato](#caigua-spinach-parsley-broccoli-and-tomato) (29 December 2026), added in version 0.118.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 104.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 123.
 
 ## Audit of the version 0.1 dataset
 
@@ -2450,6 +2469,357 @@ No new document was opened for the crops.
 2. **City.** Paico is listed for La Paz and El Alto, the other three for El Alto only. Paico is mapped at El Alto.
 3. **Turnip not used.** The study on traders lists *Brassica rapa* under the name *mostaza*, with leaf, stem, flower and root as a remedy. It is not shown to be the turnip.
 
+## Walusa, arracacha, yacón, lúcuma and mango
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.100.0. No nutrient value changes.
+
+| Source | Read | Used for | What it shows |
+|---|---|---|---|
+| Beck et al. (2024), *Ecología en Bolivia* 59(2), 85–151, already cited | Full text and species list | Walusa, arracacha, mango | *Xanthosoma sagittifolium* (pp. 101, 104, 120), *Arracacia xanthorrhiza* and mangoes (p. 101) are grown at Apa-Apa; specimens of cultivated *A. xanthorrhiza* and *Mangifera indica* (p. 119) |
+| The same | The same | Yacón, lúcuma | Listed as cultivated (*Smallanthus sonchifolius*, p. 124; *Pouteria lucuma*, p. 145) and among the food plants (p. 151) |
+
+### Decisions
+
+1. **Opened without use.** Roldán and Larrea (2003), *Ecología en Bolivia* 38(2), 125–140, title page and abstract: forest trees whose fruits are eaten by wild animals. *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales* 6(2), whole issue, searched by name: rocket only, already cited. An article in *Frontiers in Food Science and Technology* (2026, doi 10.3389/frfst.2026.1756456): its page does not mention Bolivia.
+2. **Searches without result.** Web searches limited to SciELO Bolivia, the journals of UMSA, PubMed Central and Frontiers found no new article for chickpea, sesame, cauliflower, kale, leek, naranjilla or cape gooseberry in Bolivia.
+
+## Locoto, avocado, papaya, paico and chia
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.101.0. No nutrient value changes. No new document was opened: the source is Beck et al. (2024), *Ecología en Bolivia* 59(2), 85–151, read in full for the record above.
+
+| Crop | What the source shows |
+|---|---|
+| Locoto | Grown at Apa-Apa (p. 101); ancestral populations grown in Nor and Sud Yungas (p. 104); specimen of *Capsicum pubescens* from an altered area (p. 146) |
+| Avocado | *Persea americana*, cultivated (p. 133); remnant or naturalised in secondary forest (p. 98) |
+| Papaya | *Carica papaya* among the food plants with edible fruit (Annex 4, p. 151) |
+| Paico | *Dysphania ambrosioides*, altered areas (p. 119); medicinal and ritual (p. 151) |
+| Chia | *Salvia hispanica*, altered areas (p. 132) |
+
+### Decisions
+
+1. **Wild or cultivated.** Paico and chia carry the code for areas altered by people, not the one for cultivated plants. The map marks them as wild. The code does not say how chia arrived there, and the note says that cultivation is not stated.
+2. **Papaya.** It is in the list of useful plants but not in the species list with specimens, so the note does not say that it is grown. Papaya was already on the map in the Yungas, from another source.
+3. **Finished source.** Every crop of the dataset that this article names by species has now been taken from it, matched on the species name used in the dataset, except cassava (p. 130), which already cites five articles. Its *mora*, *frutilla*, *níspero* and *pacay* are not identified to species and are not used.
+
+## Spinach, Brazil nut, lettuce, carrot and onion
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.102.0. No nutrient value changes.
+
+| Source | Read | Used for | What it shows |
+|---|---|---|---|
+| Rocha Orellana and Fernández Chávez (2016), *Apthapi* 2(2), 47–61 | Full text | Spinach | Greenhouse trial of two varieties at Chicani; altitude and coordinates (p. 50) |
+| Knox et al. (2019), *Frontiers in Ecology and Evolution* 7, 494 | Study-area section of the full text | Brazil nut | The economy of the north-western Bolivian Amazon centres on the nut; about 7,000 local workers, migrants not counted. The article gives this as background, with a footnote |
+| Callisaya A. and Alvarado K. (2016), *Revista Boliviana de Química* 33(1), 34–42 | Full text, searched for origin | Brazil nut | Sample from a processing company in Pando |
+| Gonzales-Torrico et al. (2022), *Journal of the Selva Andina Biosphere* 10(1), 57–65, already cited | Full text | Lettuce, carrot, onion | Three of the six vegetables of the trial at Condoriri (p. 58) |
+
+### Decisions
+
+1. **DOI.** The spinach article prints 10.53287/uspt9425mw40b, which Crossref does not hold, so the reference links to the journal page.
+2. **No values taken.** The phenol results for the Brazil nut are not used: the dataset takes values only from the Peruvian tables and USDA.
+3. **Not used.** Gabriel-Ortega et al. (2022), *Journal of the Selva Andina Research Society* 13(2), on cucumber and tomato: the trial was in Manabí, Ecuador.
+
+## Broccoli, chard, soybean and common bean
+
+**Scope:** peer-reviewed evidence for four crops, added in version 0.103.0. No nutrient value changes. The articles, all in *Apthapi*, were opened in full text and searched for place, varieties and results; the cited passages were read.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Huanca Ojeda and Fernández Chávez (2019), 5(3), 1652–1658 | Broccoli | Greenhouse trial with three doses of compost in El Alto (p. 1653) |
+| Bolivar et al. (2017), 3(3), 702–712 | Chard | Three varieties in a greenhouse at Cota Cota (p. 702) |
+| Canaza Bravo and Fernández Chávez (2016), 2(1), 37–57 | Soybean | Trial on a farm in Pailón, summer 2014–2015 (p. 37); soybean and maize are the main summer crops of the farm, which has 2,521 ha to crop and gives its coordinates (p. 40) |
+| Arismendi Sirpa (2018), 4(1), 978–992 | Common bean | Four varieties at Sapecho; best yield 816.24 kg/ha, Negro Sen at 40 × 30 cm (p. 978) |
+
+### Decisions
+
+1. **DOIs.** The articles print DOIs that Crossref does not hold (checked for all four), so the references link to the journal pages.
+2. **Common bean.** The trial grew the species for dry seed, the part in this dataset. It is not evidence for green beans.
+3. **Not used.** Gil Marín et al. (2020), *Apthapi* 6(3), 2013–2026, on aubergine: the trial was in Monagas, Venezuela.
+4. **Searches without result.** The search page of *Apthapi* found no article on leek, cowpea, sesame or passion fruit.
+
+## Lettuce, coffee and orange
+
+**Scope:** peer-reviewed evidence for three crops, added in version 0.104.0. No nutrient value changes. The articles, all in *Apthapi*, were opened in full text and searched for place, varieties and results; the cited passages were read.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Carita Tarqui et al. (2019), 5(3), 1694–1703 | Lettuce | Two varieties in a hydroponic trial at a vegetable business in El Alto (p. 1694) |
+| Flores Mancilla (2016), 2(1), 58–77 | Coffee | 174 families with 175 ha in three municipalities of Ichilo (p. 58); most widespread in Buena Vista (p. 61), where the map places it |
+| Ticona Quispe and Mamani (2023), 9(3), 2565–2571 | Orange | Trial in Popoy, with coordinates (p. 2567) |
+
+### Decisions
+
+1. **Orange.** The article names *Citrus sinensis* and calls the trees *lima naranja*. The note repeats the local name, and the reference is not used for lime.
+2. **DOIs.** The DOI of the orange article is registered with Crossref and its data match. Those printed in the other two are not, so they link to the journal pages.
+3. **Opened without use.** Tumiri Tumiri (2019), *Apthapi* 5(1), 1475–1495, on barley fodder at Choquenaira: the dataset already cites a trial of the same variety at that station. Rodríguez Soto et al. (2023), *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales* 10(1), on sweet potato: the trial was in Cañete, Peru.
+4. **Searches without result.** The search pages of the two UMSA journals found nothing on coriander, oregano, rye, sesame, chickpea, cauliflower or leek.
+
+## Isaño, oca, purple corn and grape
+
+**Scope:** peer-reviewed evidence for four crops, added in version 0.105.0. No nutrient value changes. The articles were opened in full text and searched for place, varieties and uses; the cited passages were read. *RIIARn* is short for *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Apaza Otoya and Bonifacio Flores (2018), *Apthapi* 4(3), 1318–1323 | Isaño | Four local varieties at Ticamori, with coordinates and altitude (pp. 1318–1319) |
+| Nina Gutiérrez and Murillo García (2018), *Apthapi* 4(3), 1324–1333 | Oca | Ten families interviewed at Huatapampa; ways of eating and preserving (pp. 1324 and 1330) |
+| Choque Colque and Padilla Ayala (2026), *RIIARn* 13(2), 17–32 | Purple corn | Six *kculli* varieties, with the origin of the seed and the places (Table 1, p. 19) |
+| Oliva Oller (2020), *RIIARn* 7(2), 58–65 | Grape | Main variety, and the vineyards of Calamuchita (p. 59) |
+
+### Decisions
+
+1. **No values taken.** The anthocyanin results for purple corn are not used: the dataset takes values only from the Peruvian tables and USDA.
+2. **Grape.** The variety and the number of families are cited in the article from earlier reports (2007 and 2010).
+3. **DOIs.** Crossref does not hold the DOIs printed for the articles on isaño, oca and purple corn, and none was found for the one on grape, so all four link to the journal pages.
+4. **Opened without use.** Mamani-Vargas et al. (2026), *RIIARn* 13(1), on kiwicha at Alcalá, is already cited.
+
+## Carrot, broad bean, wheat, onion and tomato
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.106.0. No nutrient value changes. The articles were opened in full text and searched for place, varieties and dates; the cited passages were read. *RIIARn* is short for *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Sarzuri Mamani and Arragan Tancara (2021), *Apthapi* 7(1), 2174–2181 | Carrot | Fertiliser trial at Patacamaya, 2015–2016 (pp. 2174–2175) |
+| Cruz Tintaya (2017), *Apthapi* 3(2), 552–561 | Broad bean | A local type and Gigante de Copacabana at Achocalla (p. 553) |
+| Paucara Sánchez (2018), *Apthapi* 4(3), 1287–1294 | Wheat | Motacú and Urubó in three municipalities (pp. 1287–1292) |
+| Colque Tancara (2019), *RIIARn* 6(1), 70–78 | Onion | Survey of 17 and 14 growers in two communities; main variety (pp. 71–73) |
+| Blanco Callata (2019), *Apthapi* 5(1), 1390–1406 | Tomato | Cherry tomato in a greenhouse at El Alto, sown in August 2015 (pp. 1391–1392) |
+
+### Decisions
+
+1. **Dates.** The passages read in the articles on broad bean and wheat give no year for the trial, so the notes give none.
+2. **Map.** Wheat is placed at Vallegrande only: the gazetteer used has no entry for Trigal or Moro Moro. Onion is placed at the coordinates printed for Merke-Achacachi.
+3. **Trials.** The articles on carrot, broad bean, wheat and tomato report trials. They show that the crop was grown at the place, not how common it is there.
+4. **DOIs.** Crossref does not hold the DOIs printed for the articles on broad bean, wheat and tomato, and none was found for the other two, so all five link to the journal pages.
+
+## Quinoa, tarwi, banana, beetroot and oats
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.107.0. No nutrient value changes. The articles were opened in full text and searched for place, varieties and dates; the cited passages were read. *RIIARn* is short for *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Cárdenas et al. (2015), *Apthapi* 1(1), 58–68 | Quinoa | Survey of 63 growers and soil analyses in the Intersalar (pp. 58–59) |
+| Chipana Mendoza and Trigo Riveros (2016), *Apthapi* 2(1), 1–11 | Tarwi | Interviews at the fairs of Korahuasi and Escoma, 2010–2013 (pp. 1–2) |
+| Ticona Aliaga and Condori Chipana (2018), *Apthapi* 4(2), 1063–1072 | Banana | Six types with their genome groups (Table 1, p. 1064) |
+| Huanca Apaza and Blanco Villacorta (2019), *Apthapi* 5(3), 1704–1711 | Beetroot | Trial at Patacamaya (p. 1705) |
+| Gutiérrez Gonzales et al. (2021), *RIIARn* 8(1), 17–24 | Oats | Three fodder varieties at Kallutaca (p. 18) |
+
+**Opened again:** the articles already cited for strawberry (Sucojayo Choque et al., 2021), courgette (Mamani Álvarez and Bonifacio Flores, 2020), broccoli (Huanca Ojeda and Fernández Chávez, 2019), cassava (Mayta Riveros and Manzaneda Delgado, 2023), rice (Cordero Flores and Manzaneda Delgado, 2021) and the Tacana crops (Lino and Padilla, 2016). The first page of each was compared with the reference and the note. No correction was needed.
+
+### Decisions
+
+1. **Oats.** The varieties are grown for fodder, and the note says so. The article is not evidence of oats as food.
+2. **Map.** The position of the Intersalar is approximate: the article describes a region, not a point. Escoma is placed at the coordinates printed in the article.
+3. **Tarwi.** A second article by the same group as Chipana-Mendoza et al. (2014), on a neighbouring subject; the two are not independent.
+4. **DOIs.** Crossref holds the DOI of the article on oats. It does not hold those printed for the other four, which link to the journal pages.
+
+## Potato, cañahua, cacao, mandarin and lettuce
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.108.0. No nutrient value changes. The articles were opened in full text and searched for place, varieties and dates; the cited passages were read. *RIIARn* is short for *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Cari et al. (2023), *Apthapi* 9(3), 2618–2625 | Potato | Plants and animals that farmers read before sowing (pp. 2621–2624) |
+| Condori Choque et al. (2016), *Apthapi* 2(2), 1–13 | Cañahua | Community where it is still grown (p. 4) |
+| July Martínez (2016), *Apthapi* 2(1), 78–84 | Cacao | Genetic variability of 57 wild and 107 cultivated trees (pp. 78 and 80) |
+| Romero-Condori et al. (2020), *RIIARn* 7(1), 40–47 | Mandarin | Main variety, and a grafting trial (pp. 41–42) |
+| Serrano Coronel (2017), *Apthapi* 3(2), 529–537 | Lettuce | Greenhouse trial at Kentupata (pp. 529–530) |
+
+### Decisions
+
+1. **Turnip rejected.** The article on Kentupata also covers a *nabo* of the variety Corona Morada, which it names *Brassica naphus* (*B. napus*). The turnip in this dataset is *Brassica rapa*, so the article is not used for it.
+2. **Potato.** The article describes traditional knowledge and gives no sample of farmers, so the note reports the practice and no share of farmers.
+3. **Map.** The longitude printed for Coromata Media (68°32′87.3″) is not a valid number of seconds; the point is rounded to two decimals. Cacao is placed in the department of La Paz, because the article covers several sites.
+4. **DOIs.** Crossref does not hold the DOIs printed for the four *Apthapi* articles, and none was found for the one in *RIIARn*, so all five link to the journal pages.
+
+## Asaí, majo, coffee, rice and avocado
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.109.0. No nutrient value changes. The articles were opened in full text and searched for place, varieties and uses; the cited passages were read. *RIIARn* is short for *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales*.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Sandoval-Montes et al. (2024), *RIIARn* 11(3), 98–110 | Asaí, majo | Survey of 119 people in the north of La Paz (pp. 98 and 103–104) |
+| Quelali Mamani (2023), *Apthapi* 9(2), 2547–2556 | Coffee | Producers and area in Caranavi (p. 2547) |
+| Chipana Valero et al. (2022), *RIIARn* 9(1), 7–13 | Rice | Two varieties, with and without burning, at Sapecho (p. 7) |
+| Mollericona Alfaro and Calle Laime (2021), *Apthapi* 7(3), 2229–2235 | Avocado | Nursery at Sapecho; the crop is increasing in Palos Blancos (p. 2229) |
+
+**Opened again:** the articles already cited for broccoli (Blanco Chura and Arragan Tancara, 2020) and papalisa (Choque Choque and Arragan Tancara, 2022). The first page and the page on the study site of each were compared with the reference and the note. No correction was needed.
+
+### Decisions
+
+1. **Asaí and majo.** The people surveyed were chosen by convenience, so the notes give no shares. Two of the notes rest on the same article.
+2. **Page numbers.** The foot of each page in Sandoval-Montes et al. prints the range 80–87, but the pages themselves are numbered 98 to 110, as in the journal's record. The printed page numbers are cited.
+3. **Coffee.** The figures for Caranavi are stated in the article's abstract without a date or a source. The census area for the whole of Bolivia in 2012–2013 is kept next to them.
+4. **Not used.** The article on cassava by Gonzales Mamani et al. (2024) was rejected in an earlier run and was not reconsidered.
+5. **DOIs.** Crossref holds the DOIs of the articles on asaí and majo, coffee and rice. None was found for the one on avocado, which links to the journal page.
+
+## Huacatay, cherimoya, zapallo, arracacha and peanut
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.110.0. No nutrient value changes. Both articles were opened in full text; the cited passages were read in the PDF, for the page numbers.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Rocabado et al. (2011), *Revista Médica La Paz* 17(1), 22–25 | Huacatay | Traditional uses in Bolivia; leaves collected in Río Abajo, La Paz (p. 23) |
+| Jacobi, Lohse and Milz (2018), *Acta Nova* 8(4), 604–630 | Huacatay | One coca grower who planted it to repel insects (p. 613) |
+| Same article | Cherimoya, zapallo, arracacha | Traditional crops of the Yungas replaced by coca (p. 607) |
+| Same article | Peanut | Grown with coca by the former inhabitants of the Yungas (p. 621) |
+
+### Decisions
+
+1. **Huacatay.** Rocabado et al. tested an extract on animals. The dataset makes no health claims, so the note gives only the traditional use and says so.
+2. **Second-hand statements.** Jacobi et al. take the list of crops on p. 607 and the statement on p. 621 from earlier works. The notes on cherimoya, zapallo and arracacha do not say that the crops have disappeared.
+3. **Lime not added.** The same list names *lima* without a species. The lime in this dataset is *Citrus* × *latifolia*, so the article is not used for it.
+4. **Opened without use.** Tumiri Tumiri (2019), *Apthapi* 5(1), on barley at Choquenaira, had already been rejected: it covers the same station as the article cited.
+5. **Already cited.** Becerra Cardona (2021), Flores Quispe (2017) and Campos et al. (2016) came up again in the search. They were opened, and no new statement was taken from them.
+
+## Pineapple, apple, celery, lemon and soursop
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.111.0. No nutrient value changes and no new source. Two articles already cited were opened again in full text, and unused rows of their plant lists were read.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Hurtado Ulloa and Moraes R. (2010), *Ecología en Bolivia* 45(1), 20–54 | Pineapple | Cultivated and eaten in Masicurí; kept for the family (p. 39) |
+| Same article | Apple | Cultivated and eaten in Loma Larga; family use and local sale (p. 50) |
+| Same article | Celery | Cultivated in Masicurí; leaf used as food and medicine (p. 36) |
+| Same article | Lemon | Cultivated in both communities; food, medicine and materials (p. 50) |
+| Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, 31–42 | Soursop | *Annona muricata*, food (Table 1, p. 34) |
+
+### Decisions
+
+1. **Legend.** The codes of the Vallegrande list are explained on p. 35: "C" under use means edible, and "C" under habitat means cultivated.
+2. **Apple.** The article lists the cultivated apple as *Malus sylvestris* Miller, a name long used for it. The note gives the name.
+3. **Soursop.** The Lomerío list does not say whether the tree is planted or wild, so the map records a use, not a cultivated crop.
+4. **Not used.** The list also gives *Citrus limetta* and *Citrus aurantium*, which are not in the dataset.
+
+## Kiwicha, quinoa, cañahua, tarwi and chuño
+
+**Scope:** peer-reviewed evidence for five foods, added in version 0.112.0. No nutrient value changes. Both articles were opened in full text.
+
+| Source | Food | What it shows |
+|---|---|---|
+| Mamani Mayta et al. (2017), *Revista CON-CIENCIA* 5(1), 27–38 | Kiwicha, quinoa, cañahua, tarwi | Grain collected from local growers in Tomina, Huancané, Peñas and Ancoraimes; vouchers identified by the Herbario Nacional de Bolivia (p. 29) |
+| Bustillos Siñani et al. (2018), *RIIARn* 5(2), 117–124 | Chuño | Native potatoes eaten as chuño in three communities of Tiahuanaco (pp. 120–121) |
+
+### Decisions
+
+1. **No values taken.** Mamani Mayta et al. measure moisture and ash of flours, and Bustillos Siñani et al. repeat iron and zinc contents from another work. The dataset takes its values from the food tables only.
+2. **Map.** Huancané, Peñas and Ancoraimes are placed at the coordinates in the article. For Tomina the article gives a point about 40 km from the town, so the gazetteer position is used.
+3. **Opened, not used.** Pinto Porcel and Rojas (2016), *RIIARn* 3(2), 15–22, describe 744 cañahua accessions in a germplasm collection; the passages read do not show where farmers grow them. Chipana Mendoza et al. (2015), *RIIARn* 2(1), 105–118, study quinoa and tarwi growers in Patacamaya and Carabuco; tarwi in Carabuco is already covered.
+4. **Rejected.** Mendoza Macias et al. (2023), *RIIARn* 10(1), 61–65, on tomato hybrids: the trial was in Ecuador.
+
+## Carrot, onion, broad bean, fig and peach
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.113.0. No nutrient value changes. Both articles were opened in full text, and the cited pages were read.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Blanco-Capia (2021), *Journal of the Selva Andina Biosphere* 9(1), 41–52 | Carrot, onion, broad bean | Crops of vegetable growers in the Guardaña basin, Oruro; interviews and surveys in a sample of 160 (pp. 44–45) |
+| Stadler-Kaulich (2011), *Acta Nova* 5(2), 266–281 | Fig, peach | *Ficus carica* and *Prunus persica* planted in an agroforestry plot started in November 2008 (p. 276) |
+
+### Decisions
+
+1. **Common names.** Blanco-Capia names the vegetables in common names only. Carrot, onion and broad bean are not ambiguous in the Altiplano.
+2. **Same author as an article set aside.** Stadler-Kaulich (2008) is excluded because it is in the news section. The 2011 article is in the section for scientific articles, and it is used only to show that the trees were planted.
+3. **Lemon not added.** The 2011 article gives lemon only as *Citrus* ssp.
+4. **Rejected.** Núñez Ramos et al. (2023), *RIIARn* 10(1), on aubergine: the trial was in the Dominican Republic. Camus and Trujillo (2011), *Revista Boliviana de Química* 28(1), on oregano oil: it does not say where the plant was grown.
+5. **Opened, not used.** Stadler-Kaulich (2014), *Acta Nova* 6(3), 288–293, on prickly pear at Combuyo, is an essay, and a 2009 article already covers that place.
+6. **Searches without a new result.** SciELO Bolivia was searched for garlic, sesame, passion fruit, maca and rosemary.
+
+## Guava, orange, prickly pear, sweet potato and bell pepper
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.114.0. No nutrient value changes and no new source.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Hurtado Ulloa and Moraes R. (2010), *Ecología en Bolivia* 45(1), Annex 1 | Guava | *Psidium guajava*, cultivated and eaten in Masicurí (p. 47) |
+| Same article | Orange | *Citrus sinensis*, cultivated in Loma Larga and Masicurí (p. 51) |
+| Same article | Prickly pear | *Opuntia ficus-indica*, cultivated and eaten in Loma Larga (p. 39) |
+| Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, checked on the page image | Sweet potato, bell pepper | *Ipomoea batatas* (printed *batata*, p. 36) and *Capsicum annuum* (*pimentón*, p. 35), marked as food |
+
+### Decisions
+
+1. **Use, not cultivation.** The Lomerío list does not say which plants are cultivated, so the map records a use for sweet potato and bell pepper.
+2. **Not used.** The Vallegrande list names *Capsicum baccatum* as *aribibe* (p. 51), not as the *ají amarillo* of this dataset. It gives *Hordeum vulgare* the common name *arveja* (pea, p. 44), so that row is not used for barley or pea.
+3. **Cited articles opened again, no correction needed.** Pea at Challapata (2015, p. 12), pigeon pea in Tsimane' communities (2009, pp. 398–399), cassava at Sapecho (2023, p. 114) and chard in El Alto (2018, p. 102): title, volume, pages and place match the dataset.
+4. **Opened, not used.** Nina Luque and Fernández Chávez (2017), *RIIARn* 4(2), 48–55, grew barley shoots without soil at Cota Cota as green fodder, not as a grain.
+
+## Potato, soursop, cherimoya, apple and prickly pear
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.115.0. No nutrient value changes. All articles were opened in full text, and the cited pages were read.
+
+| Source | Crop | What it shows |
+|---|---|---|
+| Gabriel et al. (2014), *Journal of the Selva Andina Research Society* 5(1), 3–12 | Potato | 164 native cultivars from farmers' fields in 19 communities (p. 5) |
+| Echenique Quezada and Mollo Ayra (2020), *RIIARn* 7(1), 62–68 | Soursop | *Annona muricata* trees grown in the field at Sapecho (p. 63) |
+| Middelanis (2019), *Acta Nova* 9(3), 429–449 | Cherimoya, apple, prickly pear | Crops of growing importance for smallholders in the valleys of Cochabamba (p. 430) |
+
+### Decisions
+
+1. **No values taken.** Gabriel et al. report iron and zinc for each cultivar. The dataset takes its values from the food tables only.
+2. **Species of potato.** The 164 cultivars belong to several species, 88 of them to *Solanum andigena*, which many authors treat as a group of *S. tuberosum*. The note says that not all are *S. tuberosum*.
+3. **Second-hand statement.** Middelanis takes the statement on fruit crops partly from an earlier work by Stadler-Kaulich. The article gives scientific names for cherimoya and prickly pear, and a common name for apple.
+4. **Map corrected.** Version 0.112.0 added a place for Tiahuanaco, although the municipality was already on the map as Tiahuanacu. The duplicate is removed, and chuño now uses the first place.
+5. **Opened, not used.** Pillco-Tancara and Quezada-Portugal (2017), *Journal of the Selva Andina Research Society* 8(1), 69–82, multiplied strawberry plants from a university greenhouse in La Paz; the articles already cited show the same two varieties.
+6. **DOIs completed.** The articles from the *Journal of the Selva Andina Research Society* that were cited by web address were looked up in Crossref. Gabriel et al. (2014) and three articles already cited, Conde-Blanco et al. (2018), Maiza et al. (2015) and Gonzáles et al. (2011), have registered DOIs. The title, volume, issue, pages and authors match, so they are now cited by DOI.
+
+## Check of article references, and five crops of Lomerío
+
+**Scope:** a check of every journal article in the dataset against Crossref, and evidence for five crops, added in version 0.116.0. No nutrient value changes and no new source.
+
+### References
+
+| Articles | Check | Result |
+|---|---|---|
+| 92 without a DOI | Title and journal searched in Crossref | No registered DOI found; they stay cited by web address |
+| 105 with a DOI | Title, authors, year, volume, issue and first page compared with Crossref | No correction needed |
+
+The search was tested on nine articles with a known DOI, and it found all nine. This check covers the reference details only. It does not check the statements again.
+
+Differences that need no correction:
+
+- Crossref lists only some of the authors of Ticona Quispe and Zanga Pérez (2025), Ticona Quispe et al. (2023), Mayta Riveros and Manzaneda Delgado (2023), and Quelali Mamani and Morales Magne (2024, 2025). It repeats an author of Rojas et al. (2018), and counts institutions as authors of Castañeta et al. (2022).
+- Crossref gives different pages for Gonzales (2012), Vilar et al. (2014) and Cordero Flores and Manzaneda Delgado (2021). These cases were settled in an earlier record.
+- Crossref repeats the volume of Guzmán Delgado (2024) as its issue.
+
+### Crops
+
+Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the page images. It marks these plants as food: pigeon pea (*Cajanus cajan*), mandarin (*Citrus reticulata*) and papaya (*Carica papaya*), p. 35; mango (*Mangifera indica*), p. 37; common bean (*Phaseolus vulgaris*), p. 38. Mandarin and papaya are also marked as medicine.
+
+1. **Use, not cultivation.** The list does not say which plants are cultivated, so the map records a use.
+2. **Not used.** Prickly pear is marked as medicine only. The list has *Musa* sp. without separating banana from plantain, and its *achachairú* is *Rheedia brasiliensis*, not the species of this dataset.
+
+## Oca, ulluco, tarwi, chuño and plantain
+
+**Scope:** peer-reviewed evidence for five foods, added in version 0.117.0. No nutrient value changes. Both articles were opened in full text.
+
+| Source | Food | What it shows |
+|---|---|---|
+| Keleman Saxena et al. (2016), *Frontiers in Public Health* 4, 20 | Oca, ulluco, tarwi, chuño | How farmers in Colomi, Cochabamba, harvest, process and eat them; workshops in 2014 |
+| Ancasi-Espejo et al. (2016), *Journal of the Selva Andina Research Society* 7(2), 104–111 | Plantain | *Musa paradisiaca* plants from a research centre in Pando (p. 105) |
+
+### Decisions
+
+1. **No page numbers for Colomi.** The article was read as text from PubMed Central, which has no pages, so the notes give none.
+2. **Chuño.** The article says that chuño can be made from several potato species, and also from oca. The note does not name a species.
+3. **Plantain.** The article shows plants at a research centre, not a farm crop. The official statistics already in the dataset give the area grown in Pando.
+4. **Opened, not used.** Albrecht et al. (2012), *BMC Genetics* 13, 68, on *Capsicum baccatum*, supports the origin in Bolivia and Peru already covered by van Zonneveld et al. (2015). Romero (2017), *Revista Ciencia, Tecnología e Innovación* 14(15), 869–876, describes the care of a chilli collection at Yotala, Chuquisaca, and the passages read do not say which species it holds.
+5. **Not opened.** The search also gave *Garcinia madruno*, *Revista Boliviana de Química* (2012), a fruit that is not in this dataset.
+
+## Caigua, spinach, parsley, broccoli and tomato
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.118.0. No nutrient value changes. Both articles were opened in full text.
+
+| Source | Crops | What it shows |
+|---|---|---|
+| Omonte-Ferrufino et al. (2026), *Frontiers in Agronomy* 8, 1655378 | Caigua, spinach, parsley, broccoli | What farmers who sell at markets in Cochabamba grow for themselves and for sale |
+| Villanueva-Gutierrez et al. (2022), *Genes* 13(9), 1505 | Tomato | Low genetic diversity in 28 samples, 20 of them from the Bolivian seed bank; cultivated samples from five departments (Table 1) |
+
+### Decisions
+
+1. **Affiliation.** Two authors of the 2026 article work for Fundación AGRECOL Andes. The article is in a peer-reviewed journal; the rule against the foundation's news pages does not apply to it.
+2. **Names.** The article calls *Cyclanthera pedata* "slipper gourd". Lettuce, onion and celery are named in the same passage; they already have several articles and were left out. It gives mint only as *Mentha* sp., so it was not used for spearmint, and it mentions kale without a species, so it was not used for kale.
+3. **Broccoli.** The article reports one farmer, and the note says so.
+4. **Map.** The article does not place each farm, and one farmer comes from Saipina, Santa Cruz. The four crops are marked at the approximate point already used for communities around Cochabamba. Tomato gains Beni, where two of the cultivated samples come from.
+5. **Not used.** Enciso-Rodríguez et al. (2010), *Genetics and Molecular Biology* 33(2), on lulo and tree tomato, says of Bolivia only that it is part of the centre of diversity of tree tomato, citing other work. An article on farm diversity and child feeding in the Bolivian Andes (PMC10270967) could not be read: the open-access store does not hold it.
+
 ## Curation backlog
 
 In priority order:
@@ -2487,7 +2857,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.99.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.118.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.
