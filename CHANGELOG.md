@@ -2,6 +2,16 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.116.0] – 2026-12-28
+
+### Added
+
+- Pigeon pea, mandarin, papaya, mango and common bean: new statements from a peer-reviewed article already cited, on Lomerío, Santa Cruz.
+
+### Fixed
+
+- The journal *T'inkazos* was spelt in two ways in the references. See the [curation record](docs/data-audit.md#check-of-article-references-and-five-crops-of-lomerío).
+
 ## [0.115.0] – 2026-12-28
 
 ### Added

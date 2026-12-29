@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 117 curation records and one scope decision:
+This document records two audits, 118 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -122,8 +122,9 @@ This document records two audits, 117 curation records and one scope decision:
 118. [Carrot, onion, broad bean, fig and peach](#carrot-onion-broad-bean-fig-and-peach) (28 December 2026), added in version 0.113.0.
 119. [Guava, orange, prickly pear, sweet potato and bell pepper](#guava-orange-prickly-pear-sweet-potato-and-bell-pepper) (28 December 2026), added in version 0.114.0.
 120. [Potato, soursop, cherimoya, apple and prickly pear](#potato-soursop-cherimoya-apple-and-prickly-pear) (28 December 2026), added in version 0.115.0.
+121. [Check of article references, and five crops of Lomerío](#check-of-article-references-and-five-crops-of-lomerío) (28 December 2026), added in version 0.116.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 120.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 121.
 
 ## Audit of the version 0.1 dataset
 
@@ -2757,6 +2758,32 @@ No new document was opened for the crops.
 5. **Opened, not used.** Pillco-Tancara and Quezada-Portugal (2017), *Journal of the Selva Andina Research Society* 8(1), 69–82, multiplied strawberry plants from a university greenhouse in La Paz; the articles already cited show the same two varieties.
 6. **DOIs completed.** The articles from the *Journal of the Selva Andina Research Society* that were cited by web address were looked up in Crossref. Gabriel et al. (2014) and three articles already cited, Conde-Blanco et al. (2018), Maiza et al. (2015) and Gonzáles et al. (2011), have registered DOIs. The title, volume, issue, pages and authors match, so they are now cited by DOI.
 
+## Check of article references, and five crops of Lomerío
+
+**Scope:** a check of every journal article in the dataset against Crossref, and evidence for five crops, added in version 0.116.0. No nutrient value changes and no new source.
+
+### References
+
+| Articles | Check | Result |
+|---|---|---|
+| 92 without a DOI | Title and journal searched in Crossref | No registered DOI found; they stay cited by web address |
+| 105 with a DOI | Title, authors, year, volume, issue and first page compared with Crossref | No correction needed |
+
+The search was tested on nine articles with a known DOI, and it found all nine. This check covers the reference details only. It does not check the statements again.
+
+Differences that need no correction:
+
+- Crossref lists only some of the authors of Ticona Quispe and Zanga Pérez (2025), Ticona Quispe et al. (2023), Mayta Riveros and Manzaneda Delgado (2023), and Quelali Mamani and Morales Magne (2024, 2025). It repeats an author of Rojas et al. (2018), and counts institutions as authors of Castañeta et al. (2022).
+- Crossref gives different pages for Gonzales (2012), Vilar et al. (2014) and Cordero Flores and Manzaneda Delgado (2021). These cases were settled in an earlier record.
+- Crossref repeats the volume of Guzmán Delgado (2024) as its issue.
+
+### Crops
+
+Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the page images. It marks these plants as food: pigeon pea (*Cajanus cajan*), mandarin (*Citrus reticulata*) and papaya (*Carica papaya*), p. 35; mango (*Mangifera indica*), p. 37; common bean (*Phaseolus vulgaris*), p. 38. Mandarin and papaya are also marked as medicine.
+
+1. **Use, not cultivation.** The list does not say which plants are cultivated, so the map records a use.
+2. **Not used.** Prickly pear is marked as medicine only. The list has *Musa* sp. without separating banana from plantain, and its *achachairú* is *Rheedia brasiliensis*, not the species of this dataset.
+
 ## Curation backlog
 
 In priority order:
@@ -2794,7 +2821,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.115.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.116.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.
