@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 124 curation records and one scope decision:
+This document records two audits, 125 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -129,8 +129,9 @@ This document records two audits, 124 curation records and one scope decision:
 125. [Camu-camu, tumbo, papaya, cassava and rice](#camu-camu-tumbo-papaya-cassava-and-rice) (29 December 2026), added in version 0.120.0.
 126. [Huito, asaí, grapefruit, mango and oats](#huito-asaí-grapefruit-mango-and-oats) (29 December 2026), added in version 0.121.0.
 127. [Potato, peach, peanut, avocado and tomato](#potato-peach-peanut-avocado-and-tomato) (29 December 2026), added in version 0.122.0.
+128. [Lentil and four other foods of the Chapare](#lentil-and-four-other-foods-of-the-chapare) (29 December 2026), added in version 0.123.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 127.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 128.
 
 ## Audit of the version 0.1 dataset
 
@@ -2890,6 +2891,25 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 2. **Opened, not used.** Jiménez-Esparza et al. (2018), *Journal of the Selva Andina Biosphere*, on two amaranths, was done in Ecuador. Ruiz Díaz Lovera et al. (2024), *Alfa* 8(24), on sesame, was done in Paraguay and had been rejected before.
 3. **Lettuce, onion and broad bean left out.** They are in the Vallegrande list too, but already have seven or more statements each.
 
+## Lentil and four other foods of the Chapare
+
+**Scope:** peer-reviewed evidence for five crops, added in version 0.123.0. No nutrient value changes.
+
+| Source | Crops | What it shows |
+|---|---|---|
+| Castro-Alba et al. (2019), *Food Science & Nutrition* 7(9), 2854–2865, new, full text | Lentil, walusa, linseed, pea, sweet potato | Common foods of the Chapare, Cochabamba (Table 1, sections 2.1 and 4) |
+
+### Decisions
+
+1. **Lentil: food, not cultivation.** The article lists lentils among 33 common foods of the Chapare diet. It gives no scientific name for them and does not say where they are grown, so the map records use. The lentil samples were analysed in an earlier paper, Lazarte et al. (2015), *Journal of Food Composition and Analysis* 39, 111–119, which was not read.
+2. **Consumption figures.** The survey covered 65 people in Eterazama and Villa Tunari. The article reports its results from Lazarte et al. (2015).
+3. **Where the crops grow.** The article says that walusa is cultivated in the Chapare, that peas come mainly from the valleys and linseed from the lowlands. The linseed samples were bought in markets, so the map records use in the Chapare.
+4. **Composition data not used.** The iron, zinc, calcium and phytate values are for prepared foods in dry matter. Values in the dataset still come only from the two composition databases.
+5. **No page numbers.** The text was read in PubMed Central, without the page breaks of the journal.
+6. **Opened, not used.** Jones et al. (2012), *Social Science & Medicine*, on child feeding in northern Potosí, names few crops; Guzmán Rivero and Levy (2009), on cacao pruning in Alto Beni, was already cited; two articles in *Frontiers in Sustainable Food Systems* (10.3389/fsufs.2022.941743 and 10.3389/fsufs.2024.1370275) are on cacao in Honduras and in several countries.
+7. **Still without an article:** pepino dulce, giant granadilla, naranjilla and leek.
+8. **Two tests updated.** With a place for lentil, 131 crops are mapped instead of 130, and lentil is no longer among the crops recorded only nationally. Only the expected values changed.
+
 ## Curation backlog
 
 In priority order:
@@ -2927,7 +2947,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.122.0, 5 crops cite none among their notes: lentil, pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.123.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

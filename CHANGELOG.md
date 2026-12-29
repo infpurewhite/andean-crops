@@ -2,6 +2,15 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.123.0] – 2026-12-29
+
+### Added
+
+- Lentil: a peer-reviewed article that shows it in the diet of the Chapare, Cochabamba. It is the first article for this crop.
+- Walusa, linseed, pea and sweet potato: new statements and places from the same article.
+
+See the [curation record](docs/data-audit.md#lentil-and-four-other-foods-of-the-chapare).
+
 ## [0.122.0] – 2026-12-29
 
 ### Added

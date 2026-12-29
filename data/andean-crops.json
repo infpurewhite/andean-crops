@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.122.0",
+    "version": "0.123.0",
     "date": "2026-12-29",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -6276,6 +6276,36 @@
       "pages": "1–15",
       "doi": "10.1007/s12231-014-9257-8",
       "record_check": "crossref"
+    },
+    {
+      "id": "castro-alba-2019",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Castro-Alba",
+          "given": "V."
+        },
+        {
+          "family": "Lazarte",
+          "given": "C.E."
+        },
+        {
+          "family": "Bergenståhl",
+          "given": "B."
+        },
+        {
+          "family": "Granfeldt",
+          "given": "Y."
+        }
+      ],
+      "year": 2019,
+      "title": "Phytate, iron, zinc, and calcium content of common Bolivian foods and their estimated mineral bioavailability",
+      "container": "Food Science & Nutrition",
+      "volume": "7",
+      "issue": "9",
+      "pages": "2854–2865",
+      "doi": "10.1002/fsn3.1127",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -9439,6 +9469,14 @@
             "toledo-1996"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Eaten once or twice a month in the Chapare, Cochabamba, Bolivia, according to a study of common Bolivian foods.",
+          "refs": [
+            "castro-alba-2019"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -9712,6 +9750,14 @@
           "text": "Grown in the Apa-Apa mountains of Sud Yungas, La Paz, Bolivia, where it is common in gardens and local markets (source, pp. 101 and 104).",
           "refs": [
             "beck-2024"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Grown in the tropical Chapare, Cochabamba, Bolivia; a study of local foods analysed its leaves, picked in the fields of five villages and boiled.",
+          "refs": [
+            "castro-alba-2019"
           ],
           "checked": true
         }
@@ -10752,6 +10798,14 @@
             "cocarico-2026"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In a survey of 65 people in the Chapare, Cochabamba, Bolivia, 91% ate dry peas at least once or twice a month; the peas are mainly produced in the valleys.",
+          "refs": [
+            "castro-alba-2019"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -10994,6 +11048,14 @@
           "text": "Grown on 5.3 ha in Bolivia in 2012–2013, according to the agricultural census (p. 50).",
           "refs": [
             "ine-2015-censo"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Lentils are among the common foods of the diet in the Chapare, Cochabamba, Bolivia, according to a study of the minerals in local foods.",
+          "refs": [
+            "castro-alba-2019"
           ],
           "checked": true
         }
@@ -11925,6 +11987,14 @@
           "text": "Linseed is among the oilseeds produced in Bolivia; the seed studied came from an exporter in Warnes, Santa Cruz (source, pp. 134–135).",
           "refs": [
             "miranda-flores-2025"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Common in rural areas of Bolivia and sold in village markets in the Chapare, Cochabamba, in 2014; the study says that it is grown in the Bolivian lowlands.",
+          "refs": [
+            "castro-alba-2019"
           ],
           "checked": true
         }
