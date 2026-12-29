@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.135.0",
+    "version": "0.136.0",
     "date": "2026-12-29",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -6737,6 +6737,78 @@
       "pages": "87–92",
       "doi": "10.23986/afsci.72279",
       "record_check": "crossref"
+    },
+    {
+      "id": "merida-lopez-2023-canihua",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Mérida-López",
+          "given": "J."
+        },
+        {
+          "family": "Pérez",
+          "given": "S.J."
+        },
+        {
+          "family": "Morales",
+          "given": "R."
+        },
+        {
+          "family": "Purhagen",
+          "given": "J."
+        },
+        {
+          "family": "Bergenståhl",
+          "given": "B."
+        },
+        {
+          "family": "Rojas",
+          "given": "C.C."
+        }
+      ],
+      "year": 2023,
+      "title": "Comparison of the chemical composition of six canihua (Chenopodium pallidicaule) cultivars associated with growth habits and after dehulling",
+      "container": "Foods",
+      "volume": "12",
+      "issue": "8",
+      "pages": "1734",
+      "doi": "10.3390/foods12081734",
+      "record_check": "crossref"
+    },
+    {
+      "id": "merida-lopez-2023-amaranth",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Mérida-López",
+          "given": "J."
+        },
+        {
+          "family": "Pérez",
+          "given": "S.J."
+        },
+        {
+          "family": "Bergenståhl",
+          "given": "B."
+        },
+        {
+          "family": "Purhagen",
+          "given": "J."
+        },
+        {
+          "family": "Rojas",
+          "given": "C.C."
+        }
+      ],
+      "year": 2023,
+      "title": "Nutritional composition of six amaranth (Amaranthus caudatus) Andean varieties",
+      "container": "Crops",
+      "volume": "3",
+      "issue": "1",
+      "pages": "78–87",
+      "doi": "10.3390/crops3010008",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -7062,6 +7134,14 @@
             "merida-lopez-2024"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Among six Andean varieties compared, Barbechos and Guindo Criollo had the most fat, 9.5% and 9.0%; overall, the varieties differed little in composition (abstract).",
+          "refs": [
+            "merida-lopez-2023-amaranth"
+          ],
+          "checked": true
         }
       ],
       "flags": [
@@ -7237,6 +7317,14 @@
           "text": "Seeds from archaeological sites in the southern Lake Titicaca basin of Bolivia suggest that it was domesticated late, not before about AD 250 (abstract).",
           "refs": [
             "bruno-2023"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In whole grain of six cultivars harvested in 2019 at Viacha, Patacamaya and Caquiaviri, La Paz, Bolivia, protein ranged from 13.9 to 19.6 g per 100 g of dry grain (source, Tables 1–2).",
+          "refs": [
+            "merida-lopez-2023-canihua"
           ],
           "checked": true
         }
@@ -17314,6 +17402,14 @@
             "toledo-1996"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit and also use the bark, leaves and roots as medicine (source, list of useful plants).",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -17760,6 +17856,14 @@
             "toledo-1996"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit and also use the bark, leaves and roots of this tree, called toronja, as medicine (source, list of useful plants).",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -18047,6 +18151,14 @@
           "text": "Listed under the name palta among the food plants of the Chiquitano people of Lomerío, Santa Cruz, Bolivia (source, p. 37).",
           "refs": [
             "toledo-1996"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The Chácobo people of Beni, in the Bolivian Amazon, eat the fruit and also use the fruit, leaves, roots and seeds as medicine (source, list of useful plants).",
+          "refs": [
+            "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
         }

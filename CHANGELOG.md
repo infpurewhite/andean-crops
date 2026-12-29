@@ -2,6 +2,16 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.136.0] – 2026-12-29
+
+### Added
+
+- *Cañahua* and amaranth: one statement each on composition, from two peer-reviewed articles new to the dataset. The *cañahua* article was read in full text, the amaranth article in abstract only.
+- Avocado, orange and grapefruit: their use by the Chácobo people of Beni, from an article already cited.
+- Map: Viacha, La Paz.
+
+See the [curation record](docs/data-audit.md#two-andean-grains-and-three-chácobo-fruits).
+
 ## [0.135.0] – 2026-12-29
 
 ### Added
