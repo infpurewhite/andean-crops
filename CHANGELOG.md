@@ -2,6 +2,18 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.152.0] – 2026-12-30
+
+### Added
+
+- Broccoli, spinach, radish, cucumber and barley: one statement each on their place in the diet of households in Cochabamba, from an article already cited.
+
+### Checked
+
+- 36 statements that rest on five articles already cited were compared with the articles again. All match.
+
+See the [curation record](docs/data-audit.md#recheck-of-five-articles-on-crops-and-diets).
+
 ## [0.151.0] – 2026-12-30
 
 ### Added

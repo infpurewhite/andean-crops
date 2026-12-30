@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.151.0",
+    "version": "0.152.0",
     "date": "2026-12-30",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -8716,6 +8716,14 @@
           "text": "Seed bought at the Sunday market of Viacha, La Paz, Bolivia, was grown as winter fodder with irrigation at the Choquenaira experimental station, at 3,820 m, in 2015 (source, pp. 55–56).",
           "refs": [
             "tambo-laime-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Among the foods recalled by households surveyed in Cochabamba and Colomi, Bolivia, in 2013–2014, although it supplied very few of their calories (source, Table 8).",
+          "refs": [
+            "keleman-saxena-2023"
           ],
           "checked": true
         }
@@ -24516,6 +24524,14 @@
             "ticona-pari-2019"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Named among the introduced crops in a survey of the diets of households in Cochabamba and Colomi, Bolivia, in 2013–2014 (source, Table 2).",
+          "refs": [
+            "keleman-saxena-2023"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -25151,6 +25167,14 @@
             "churqui-2014"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Named among the introduced crops in a survey of the diets of households in Cochabamba and Colomi, Bolivia, in 2013–2014 (source, Table 2).",
+          "refs": [
+            "keleman-saxena-2023"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -25454,6 +25478,14 @@
           "text": "Grown with tomato as a main commercial crop by one of the farmers in a study of markets in Cochabamba, Bolivia.",
           "refs": [
             "omonte-ferrufino-2026"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Named among the introduced crops in a survey of the diets of households in Cochabamba and Colomi, Bolivia, in 2013–2014 (source, Table 2).",
+          "refs": [
+            "keleman-saxena-2023"
           ],
           "checked": true
         }
@@ -26280,6 +26312,14 @@
           "text": "The variety Pointset was grown in a greenhouse at Pampahasi, La Paz city, Bolivia, at 3,838 m, in 2014 (source, p. 77).",
           "refs": [
             "barrientos-llanos-2015"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Among the foods recalled by households surveyed in Cochabamba and Colomi, Bolivia, in 2013–2014; it supplied about 0.1% of their calories (source, Table 8).",
+          "refs": [
+            "keleman-saxena-2023"
           ],
           "checked": true
         }
