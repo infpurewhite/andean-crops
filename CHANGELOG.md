@@ -2,6 +2,18 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.144.0] – 2026-12-30
+
+### Added
+
+- Banana, cacao, *cañahua* and potato: one statement each on their growing in Bolivia, from four peer-reviewed articles new to the dataset.
+
+### Corrected
+
+- The Spanish coffee statement now writes thousands with a point, like the other Spanish statements.
+
+See the [curation record](docs/data-audit.md#banana-cacao-cañahua-and-potato).
+
 ## [0.143.0] – 2026-12-30
 
 ### Added

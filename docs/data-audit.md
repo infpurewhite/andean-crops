@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 145 curation records and one scope decision:
+This document records two audits, 146 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -150,8 +150,9 @@ This document records two audits, 145 curation records and one scope decision:
 146. [Basil, peach palm, linseed, garlic and oats](#basil-peach-palm-linseed-garlic-and-oats) (30 December 2026), added in version 0.141.0.
 147. [Four articles from La Paz journals](#four-articles-from-la-paz-journals) (30 December 2026), added in version 0.142.0.
 148. [Coffee, rice, lettuce, oats and tomato](#coffee-rice-lettuce-oats-and-tomato) (30 December 2026), added in version 0.143.0.
+149. [Banana, cacao, cañahua and potato](#banana-cacao-cañahua-and-potato) (30 December 2026), added in version 0.144.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 148.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 149.
 
 ## Audit of the version 0.1 dataset
 
@@ -3306,6 +3307,24 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 4. **Oats.** The composition given is that of silage for cattle. It is not a food value and was not copied.
 5. **References.** The DOIs printed for the lettuce and tomato articles are not registered with Crossref, so these references link to the journals' pages. The Crossref record of the rice article names one author; the article names two, and the reference follows the article.
 
+## Banana, cacao, cañahua and potato
+
+**Scope:** new evidence for four crops from four articles new to the dataset, in version 0.144.0. No nutrient value changes.
+
+| Source | What was read | Crop | What it shows |
+|---|---|---|---|
+| Echenique Quezada and Huanca Cardozo (2022), *Apthapi* 8(3), 2410–2417 | Abstract and the passage on Bolivia | Banana | National area and regions, p. 2411 |
+| Manzaneda Delgado and Cortez Torrez (2016), *Apthapi* 2(1), 12–30 | Abstract, conclusions and the groups of growers | Cacao | Growers of El Ceibo, pp. 12 and 23 |
+| Machaca Alejo et al. (2022), *Apthapi* 8(1), 2320–2334 | Abstract and part of the conclusions | *Cañahua* | Trial at Choquenaira, p. 2320 |
+| Ortega Yapura (2020), *Apthapi* 6(1), 1773–1783 | Abstract, site and part of the results | Potato | Trial at Choquenaira, pp. 1773–1774 and 1779 |
+
+### Decisions
+
+1. **Banana figures.** They come from the national statistics institute, cited by the article as preliminary, and were not opened.
+2. **Potato.** The article gives the species but does not name the variety, so the note names none.
+3. **References.** The DOIs printed for the cacao and potato articles are not registered with Crossref, and the journal's page gives none for the *cañahua* article. These three references link to the journal's pages.
+4. **Opened, not used.** Echenique Quezada and Mamani Quisbert (2021), *Apthapi* 7(3), 2247–2254, on banana in laboratory culture. It says nothing about growing bananas in Bolivia that the article of 2022 does not say better.
+
 ## Curation backlog
 
 In priority order:
@@ -3343,7 +3362,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.143.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.144.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

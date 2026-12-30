@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.143.0",
+    "version": "0.144.0",
     "date": "2026-12-30",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -7235,6 +7235,94 @@
       "pages": "50–59",
       "url": "https://riiarn.umsa.bo/index.php/RIIARn/article/view/457",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "echenique-quezada-2022",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Echenique Quezada",
+          "given": "M.A."
+        },
+        {
+          "family": "Huanca Cardozo",
+          "given": "W."
+        }
+      ],
+      "year": 2022,
+      "title": "Evaluación de antibióticos y fungicidas, en la introducción in vitro de banano (Musa acuminata) en la Estación Experimental Sapecho",
+      "container": "Apthapi",
+      "volume": "8",
+      "issue": "3",
+      "pages": "2410–2417",
+      "doi": "10.53287/pukn2928cx61e",
+      "record_check": "crossref"
+    },
+    {
+      "id": "manzaneda-delgado-2016",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Manzaneda Delgado",
+          "given": "F."
+        },
+        {
+          "family": "Cortez Torrez",
+          "given": "J.A."
+        }
+      ],
+      "year": 2016,
+      "title": "Efectos de los factores productivos sobre el cultivo de Cacao (Theobroma cacao) en Alto Beni del departamento de La Paz",
+      "container": "Apthapi",
+      "volume": "2",
+      "issue": "1",
+      "pages": "12–30",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/139",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "machaca-alejo-2022",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Machaca Alejo",
+          "given": "E.D."
+        },
+        {
+          "family": "Bosque Sánchez",
+          "given": "H.D."
+        },
+        {
+          "family": "Macías Villalobos",
+          "given": "M."
+        }
+      ],
+      "year": 2022,
+      "title": "Efecto del biol como fertilizante foliar sobre la productividad de 20 genotipos promisorios de cañahua (Chenopodium pallidicaule Aellen) en la Estación Experimental Choquenaira",
+      "container": "Apthapi",
+      "volume": "8",
+      "issue": "1",
+      "pages": "2320–2334",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/121",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "ortega-yapura-2020",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Ortega Yapura",
+          "given": "E."
+        }
+      ],
+      "year": 2020,
+      "title": "Evaluación de dos tipos de inducción a la madures en la producción de papa (Solanum tuberosum sp), bajo riego por superficie en la Estación Experimental de Choquenaira",
+      "container": "Apthapi",
+      "volume": "6",
+      "issue": "1",
+      "pages": "1773–1783",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/47",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -7759,6 +7847,14 @@
           "text": "The Andean grains programme of the Universidad Mayor de San Andrés, La Paz, Bolivia, kept 290 seed samples (accessions) of cañahua in its gene bank in 2017 (source, p. 615).",
           "refs": [
             "mamani-reynoso-2017"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Twenty promising types were grown at the Choquenaira experimental station, La Paz, Bolivia, in 2018–2019; a liquid manure fertiliser, biol, raised grain yields by 32.5% on average (source, p. 2320).",
+          "refs": [
+            "machaca-alejo-2022"
           ],
           "checked": true
         }
@@ -9582,6 +9678,14 @@
           "text": "In a trial of the cultivar Huaycha at Pocona, Cochabamba, Bolivia, a foliar biofertiliser raised the weight of tubers harvested by 45% (abstract).",
           "refs": [
             "mamani-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In an irrigated trial at Choquenaira, La Paz, Bolivia, at 3,870 m, in 2015–2016, plants left to ripen naturally gave 30.8 t/ha, twice as much as plants cut at flowering (source, pp. 1773–1774 and 1779).",
+          "refs": [
+            "ortega-yapura-2020"
           ],
           "checked": true
         }
@@ -13531,6 +13635,14 @@
             "condori-loreno-2024"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Of 1,179 families in the El Ceibo cooperatives, Alto Beni, La Paz, Bolivia, about half were medium-sized growers, with 4.16 ha of cacao on average and four family members at work (source, pp. 12 and 23).",
+          "refs": [
+            "manzaneda-delgado-2016"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -16549,6 +16661,14 @@
           "text": "Black Sigatoka, a leaf disease, lowers banana yields in Bolivia; every plant of a trial plot at the Sapecho station, Alto Beni, La Paz, had it (source, pp. 2242 and 2244).",
           "refs": [
             "cadena-2021"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Bananas covered about 20,010 ha in Bolivia, with 301,162 tonnes, in preliminary official figures for 2020 cited in the source; they grow in the east, the Chapare, Caranavi and Alto Beni (p. 2411).",
+          "refs": [
+            "echenique-quezada-2022"
           ],
           "checked": true
         }
