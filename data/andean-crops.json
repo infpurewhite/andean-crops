@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.141.0",
+    "version": "0.142.0",
     "date": "2026-12-30",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -7029,6 +7029,98 @@
       "pages": "2242–2246",
       "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/111",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "mamani-reynoso-2017",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Mamani Reynoso",
+          "given": "F."
+        }
+      ],
+      "year": 2017,
+      "title": "Germoplasma actual de granos andinos para la seguridad alimentaria",
+      "container": "Apthapi",
+      "volume": "3",
+      "issue": "3",
+      "pages": "614–619",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/178",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "oliver-cortez-2017",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Oliver Cortez",
+          "given": "J.C."
+        }
+      ],
+      "year": 2017,
+      "title": "Producción de biomasa de Haba (Vicia faba L.) para abono verde bajo tres densidades de plantación en el Centro Experimental Cota Cota",
+      "container": "Apthapi",
+      "volume": "3",
+      "issue": "1",
+      "pages": "39–49",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/158",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "mamani-flores-2023-citricos",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Mamani Flores",
+          "given": "O."
+        },
+        {
+          "family": "Mollericona Alfaro",
+          "given": "M.D."
+        },
+        {
+          "family": "Maldonado Fuentes",
+          "given": "C."
+        },
+        {
+          "family": "Choque Tarqui",
+          "given": "C.E."
+        }
+      ],
+      "year": 2023,
+      "title": "Bioestimulantes en portainjertos de cítricos en fase inicial de vivero, Estación Experimental Sapecho – La Paz",
+      "container": "Apthapi",
+      "volume": "9",
+      "issue": "1",
+      "pages": "2505–2517",
+      "doi": "10.53287/kfzw6985hx46r",
+      "record_check": "crossref"
+    },
+    {
+      "id": "ticona-pari-2019",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Ticona Pari",
+          "given": "J.A."
+        },
+        {
+          "family": "García Cárdenas",
+          "given": "M."
+        },
+        {
+          "family": "Miranda Casas",
+          "given": "R."
+        }
+      ],
+      "year": 2019,
+      "title": "Evaluación de un sistema de control automatizado de manejo climático en relación al manejo tradicional de invernadero en el Centro Experimental Cota Cota",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "6",
+      "issue": "2",
+      "pages": "46–59",
+      "url": "https://riiarn.umsa.bo/index.php/RIIARn/article/view/127",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -7547,6 +7639,14 @@
             "merida-lopez-2023-canihua"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The Andean grains programme of the Universidad Mayor de San Andrés, La Paz, Bolivia, kept 290 seed samples (accessions) of cañahua in its gene bank in 2017 (source, p. 615).",
+          "refs": [
+            "mamani-reynoso-2017"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -7737,6 +7837,14 @@
           "text": "Families in the community of Markahilata, Puerto Mayor Carabuco, La Paz, Bolivia, grow it; 31 of the 60 families were interviewed in January 2013 (source, pp. 43–44).",
           "refs": [
             "chipana-mendoza-2014-factores"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Farmers use the water in which tarwi has been cooked against crop pests, according to a study from La Paz, Bolivia; the university gene bank kept 346 seed samples (accessions) in 2017 (source, pp. 615 and 618).",
+          "refs": [
+            "mamani-reynoso-2017"
           ],
           "checked": true
         }
@@ -11624,6 +11732,14 @@
           "text": "One of the main crops of the community of Huatacana, Mocomoco, La Paz, Bolivia, at about 3,470 m (source, p. 147).",
           "refs": [
             "aruquipa-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The variety Gigante Copacabana I was grown as green manure, to be dug into the soil, at Cota Cota, La Paz, Bolivia, from April to September 2015 (source, p. 39).",
+          "refs": [
+            "oliver-cortez-2017"
           ],
           "checked": true
         }
@@ -17518,6 +17634,14 @@
           "text": "Listed as food and medicine among the plants used by the Chiquitano people of Lomerío, Santa Cruz, Bolivia (source, p. 35).",
           "refs": [
             "toledo-1996"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Mandarin and orange are the main citrus fruits of Bolivia, and the Yungas and Chapare grow about two thirds of the country’s citrus, according to official figures cited in the source (p. 2506).",
+          "refs": [
+            "mamani-flores-2023-citricos"
           ],
           "checked": true
         }
@@ -23744,6 +23868,14 @@
           "text": "Grown in a greenhouse trial of liquid organic fertilisers in Tiraque, Cochabamba, Bolivia, in 2022 (source, p. 177).",
           "refs": [
             "ledezma-zurita-2025"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The variety Crimson Giant was grown in two greenhouses at Cota Cota, La Paz, Bolivia, in 2017, and was ready after 33 to 35 days (source, pp. 47 and 58).",
+          "refs": [
+            "ticona-pari-2019"
           ],
           "checked": true
         }
