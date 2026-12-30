@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 142 curation records and one scope decision:
+This document records two audits, 143 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -147,8 +147,9 @@ This document records two audits, 142 curation records and one scope decision:
 143. [Four trials in La Paz](#four-trials-in-la-paz) (29 December 2026), added in version 0.138.0.
 144. [Four more crops of La Paz](#four-more-crops-of-la-paz) (29 December 2026), added in version 0.139.0.
 145. [Five crops with few articles](#five-crops-with-few-articles) (30 December 2026), added in version 0.140.0.
+146. [Basil, peach palm, linseed, garlic and oats](#basil-peach-palm-linseed-garlic-and-oats) (30 December 2026), added in version 0.141.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 145.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 146.
 
 ## Audit of the version 0.1 dataset
 
@@ -3245,6 +3246,25 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 5. **Not used.** Lists that give only *Brassica oleracea* do not show kale. *Physalis peruviana* and *Citrus latifolia* appear in two of the articles only as citations of work done elsewhere.
 6. **Native blueberry not added.** The Peruvian tables have a row for blueberry (arándano, C 145), but it names no species, and USDA SR Legacy gives only *Vaccinium* spp. Neither can be tied to *Vaccinium floribundum*. A Crossref search found no article on its fruit in Bolivia.
 
+## Basil, peach palm, linseed, garlic and oats
+
+**Scope:** new evidence for five crops from five articles already cited, in version 0.141.0. No nutrient value changes.
+
+| Source, cited passages read in the full text | Crop | What it shows |
+|---|---|---|
+| Vargas R. (1997), *Ecología en Bolivia* 29, 19–44 | Basil, peach palm | Medicinal plants of Muchanes: basil in the list of the secondary forest, peach palm in Table 1 |
+| Sandoval-Montes et al. (2024), *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales* 11, 98–110 | Basil, peach palm | Survey in the north of La Paz, pp. 102 and 105 |
+| Salm et al. (2021), *iScience* 24, 102310 | Linseed | Remedy of Quechua informants, cultivated, Table 2; their area is in Table 1 |
+| Omonte-Ferrufino et al. (2026), *Frontiers in Agronomy* 8 | Garlic | Home-made crop treatments of farmers in Cochabamba |
+| Castro-Alba et al. (2019), *Food Science & Nutrition* 7 | Oats | Where the foods sold in the Chapare are produced |
+
+### Decisions
+
+1. **Remedies.** Basil, peach palm and linseed are recorded as traditional remedies in three of the articles. The notes report the use and make no claim that it works.
+2. **Basil at Muchanes.** The list gives the name albahaca to *Ocimum basilicum* and to *Ocimum gratissimum*. Only the first is this crop, and the note says so.
+3. **Oats and linseed in Castro-Alba et al. (2019).** The article sets oats in the valleys at 2,000–3,000 m. Other cited articles show oats at 3,800 m and above in the Altiplano, so the note gives the article as the source of the range. On the map the entry is the Chapare, where the oats were bought.
+4. **Not used.** *Oenocarpus bataua* appears in a forest inventory (Araujo-Murakami et al. 2021) without any food use, and *majo* already has better evidence.
+
 ## Curation backlog
 
 In priority order:
@@ -3282,7 +3302,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.140.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.141.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

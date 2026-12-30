@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.141.0] – 2026-12-30
+
+### Added
+
+- Basil, peach palm, linseed, garlic and oats: seven statements on their use or growing in Bolivia, from five peer-reviewed articles already cited.
+
+See the [curation record](docs/data-audit.md#basil-peach-palm-linseed-garlic-and-oats).
+
 ## [0.140.0] – 2026-12-30
 
 ### Added
