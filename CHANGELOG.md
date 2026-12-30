@@ -11,6 +11,7 @@ All notable changes are documented here. The format follows [Keep a Changelog](h
 
 ### Changed
 
+- Avocado: all values now come from USDA SR Legacy (FDC ID 171705) instead of the Peruvian tables, which report no fibre for it. Energy goes from 130 to 160 kcal, fat from 12.5 to 14.7 g and calcium from 30 to 12 mg per 100 g; fibre is 6.7 g.
 - A value from a second source is not converted to dry matter or to 100 kcal, and is not used to recalculate energy, because it describes other samples.
 - The data rule on combining sources now allows this one case (see [CONTRIBUTING](CONTRIBUTING.md)).
 

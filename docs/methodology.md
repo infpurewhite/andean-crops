@@ -4,7 +4,7 @@ This document specifies how the dataset is structured, how values are expressed 
 
 ## 1. Scope and unit of observation
 
-The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.157.0 covers 142 crops in eight crop groups and two natural regions. All have composition values, 83 from the Peruvian national food composition tables, 57 from USDA SR Legacy and two from published analyses (Section 6.1); none is pending (Section 6.4).
+The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.157.0 covers 142 crops in eight crop groups and two natural regions. All have composition values, 82 from the Peruvian national food composition tables, 58 from USDA SR Legacy and two from published analyses (Section 6.1); none is pending (Section 6.4).
 
 The scope is crops of the Andes and, since version 0.7.0, Amazonian foods eaten in Bolivia. Each record states its natural region (`andes` or `amazonia`). Camu-camu and sacha inchi, added in version 0.4.0, are Amazonian crops and are listed under `amazonia`; prickly pear was domesticated in Mexico, and cushuro is a cyanobacterium collected from the wild (see the [data audit](data-audit.md#audit-of-the-pull-request-2-dataset)). The eight Amazonian foods added in version 0.7.0 are described in the [data audit](data-audit.md#curation-of-amazonian-foods-eaten-in-bolivia). Passion fruit, added in version 0.8.0 at the maintainer's request, is listed under `amazonia` as a lowland fruit; no source on its use in Bolivia is cited yet (see the [data audit](data-audit.md#curation-of-passion-fruit)). Version 0.9.0 added sweet potato, listed under `andes`, and soursop, pineapple, caimito and huito, listed under `amazonia` as lowland fruits; no source on the use of these four in Bolivia is cited yet (see the [data audit](data-audit.md#curation-of-sweet-potato-soursop-pineapple-caimito-and-huito)). Version 0.10.0 added guava and cashew apple, listed under `amazonia` as lowland fruits, also without a cited source on their use in Bolivia (see the [data audit](data-audit.md#curation-of-guava-and-cashew-apple)).
 
@@ -228,6 +228,8 @@ In version 0.157.0, total dietary fibre was added to four foods from a second so
 5. the method captures the main fibre of the food, and the value does not exceed the total carbohydrate of the main record.
 
 The value keeps its own source, record and note, and the page marks it with †. It describes other samples, so it is not converted to dry matter or to 100 kcal (both would need the water or energy of those samples), and it is not used to recalculate energy. The [data audit](data-audit.md#fibre-from-a-second-source) lists the candidates that were rejected.
+
+In the same version, avocado moved from the Peruvian tables (C 55, 'Palta') to USDA SR Legacy (FDC ID 171705, SR Legacy NDB 09037), at the maintainer's decision, because the Peruvian row reports no fibre. All 15 values were read from the FoodData Central API on 30 December 2026; the proximate sum is 100.00 g.
 
 ### 6.2 Rules enforced by validation
 

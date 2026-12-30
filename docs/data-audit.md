@@ -3573,6 +3573,7 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 
 1. **Tree tomato, red fruit.** The Peruvian record does not state the colour. Another analysis (PMC5772812, Malaysia) prints 6.00 ± 2.50 g and names only "AOAC"; it was not used because the spread is wide and the method is not identified.
 2. **Rice, older method.** AOAC 991.43 is the method type of the other records; mixing it with AOAC 2011.25 would favour rice.
+3. **Avocado moved to USDA.** On 30 December 2026 the maintainer chose to replace the Peruvian row (C 55), which has no fibre, with the complete USDA record of all commercial varieties (FDC ID 171705), as was done for coconut. Per 100 g, Peruvian row to USDA: energy 130 to 160 kcal, water 79.2 to 73.23 g, fat 12.5 to 14.66 g, carbohydrate 5.6 to 8.53 g, calcium 30 to 12 mg, vitamin C 6.8 to 10 mg. The values now describe fruit sold in the United States.
 
 ### Read and rejected
 
@@ -3580,7 +3581,7 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 |---|---|---|
 | Yacón | Jiménez and Sammán (2014): 1.03 g | Total dietary fibre, but the authors state that the method misses fructooligosaccharides, of which they found 8.89 g/100 g. The value would understate fibre about tenfold |
 | Camu-camu | ICBF (2015), main table, food 775: 0.3 g | In the dietary fibre column, but not in the annex of measured dietary fibre; it rests on theses that were not read, so crude fibre cannot be excluded |
-| Avocado | USDA SR Legacy 171705–171707: 5.6–6.7 g | Equal to or above the total carbohydrate of the Peruvian record (5.6 g). Filling the gap would mean moving the whole record to USDA |
+| Avocado | USDA SR Legacy 171705–171707: 5.6–6.8 g, as a second source | Equal to or above the total carbohydrate of the Peruvian record (5.6 g). The whole record was moved instead (decision 3) |
 | Cañihua | doi:10.3390/foods12081734 | Crude fibre (AOAC 962.09) |
 | Pacay | doi:10.3390/foods15020278 | Crude fibre; dried pulp |
 | Majo | doi:10.3390/antiox11081598; doi:10.3390/foods15162819 | Crude fibre; pulp with peel and values that do not add up |
