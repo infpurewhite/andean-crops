@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.146.0",
+    "version": "0.147.0",
     "date": "2026-12-30",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -7467,6 +7467,66 @@
       "pages": "2779–2787",
       "doi": "10.53287/dity3044yb36y",
       "record_check": "crossref"
+    },
+    {
+      "id": "macuchapi-cordova-2018",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Macuchapi Cordova",
+          "given": "W.A."
+        },
+        {
+          "family": "Trigo Riveros",
+          "given": "R.J."
+        },
+        {
+          "family": "Chipana Mendoza",
+          "given": "G.J."
+        },
+        {
+          "family": "Rodríguez Calle",
+          "given": "J.P."
+        }
+      ],
+      "year": 2018,
+      "title": "Efecto de tres métodos de cosecha sobre el desgrane de seis cultivares de cañahua (Chenopodium pallidicaule) en el Altiplano Norte, Bolivia",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "5",
+      "issue": "2",
+      "pages": "90–100",
+      "url": "https://riiarn.umsa.bo/index.php/RIIARn/article/view/118",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "huanca-ticona-2018",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Huanca Ticona",
+          "given": "M.E."
+        },
+        {
+          "family": "Chipana Rivera",
+          "given": "R."
+        },
+        {
+          "family": "Figueredo Fernandez",
+          "given": "F."
+        },
+        {
+          "family": "Chipana Mendoza",
+          "given": "G.J."
+        }
+      ],
+      "year": 2018,
+      "title": "Comportamiento de dos ecotipos de tarwi (Lupinus mutabilis Sweet.) bajo riego deficitario controlado y temperaturas bajas extremas en la Estación Experimental Choquenaira",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "5",
+      "issue": "2",
+      "pages": "16–28",
+      "url": "https://riiarn.umsa.bo/index.php/RIIARn/article/view/111",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -8009,6 +8069,14 @@
             "machaca-alejo-2022"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Six varieties grown at Carabuco, La Paz, Bolivia, at 3,800 m gave 341 to 709 kg of grain per hectare; pulling the plants up by hand lost more grain than cutting them (source, pp. 90, 91 and 96).",
+          "refs": [
+            "macuchapi-cordova-2018"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -8215,6 +8283,14 @@
           "text": "In Puerto Mayor Carabuco, La Paz, Bolivia, farmers sow the variety Carabuco, mostly near Lake Titicaca; they reported an average yield of 705 kg/ha in 2012–2013 (source, pp. 81 and 83).",
           "refs": [
             "chipana-mendoza-2016-cadena"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Two types, from Copacabana and Carabuco, were grown at the Choquenaira experimental station, La Paz, Bolivia, at 3,870 m; a frost of −5.1 °C damaged most of their leaves (source, pp. 17 and 26).",
+          "refs": [
+            "huanca-ticona-2018"
           ],
           "checked": true
         }

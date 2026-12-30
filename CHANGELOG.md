@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.147.0] – 2026-12-30
+
+### Added
+
+- *Cañahua* and *tarwi*: one statement each on field trials in the Altiplano of La Paz, from two peer-reviewed articles new to the dataset.
+
+See the [curation record](docs/data-audit.md#cañahua-harvest-and-tarwi-frost).
+
 ## [0.146.0] – 2026-12-30
 
 ### Added

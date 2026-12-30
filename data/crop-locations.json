@@ -808,6 +808,8 @@
     { "crop": "cacao", "location": "san-buenaventura", "evidence": "grown", "source": "calle-2021", "page": 46 },
     { "crop": "tomato", "location": "cochabamba", "evidence": "grown", "source": "trigo-riveros-2024", "page": 2783 },
     { "crop": "tomato", "location": "la-paz", "evidence": "grown", "source": "trigo-riveros-2024", "page": 2783 },
+    { "crop": "canihua", "location": "carabuco", "evidence": "grown", "source": "macuchapi-cordova-2018", "page": 91 },
+    { "crop": "tarwi", "location": "choquenaira", "evidence": "grown", "source": "huanca-ticona-2018", "page": 17 },
     { "crop": "melon", "location": "bolivia", "evidence": "grown", "source": "ine-2015-censo", "page": 50 },
     { "crop": "cauliflower", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 187 },
     { "crop": "pea", "location": "inao", "evidence": "grown", "source": "churqui-2014", "page": 189 },
