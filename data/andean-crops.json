@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.142.0",
+    "version": "0.143.0",
     "date": "2026-12-30",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -7121,6 +7121,120 @@
       "pages": "46–59",
       "url": "https://riiarn.umsa.bo/index.php/RIIARn/article/view/127",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "cadena-miranda-2021-cafe",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Cadena Miranda",
+          "given": "F.A."
+        },
+        {
+          "family": "Quelali Mamani",
+          "given": "L."
+        },
+        {
+          "family": "Mamani Aruquipa",
+          "given": "A.M."
+        }
+      ],
+      "year": 2021,
+      "title": "Nematodos fitoparásitos asociados al cultivo del café (Coffea arabica) en la Estación Experimental de Sapecho",
+      "container": "Apthapi",
+      "volume": "7",
+      "issue": "2",
+      "pages": "2145–2151",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/98",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "cadena-miranda-2025-arroz",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Cadena Miranda",
+          "given": "F.A."
+        },
+        {
+          "family": "Quelali Mamani",
+          "given": "L."
+        }
+      ],
+      "year": 2025,
+      "title": "Análisis Manejo de la Quemazón del arroz (Pyricularia oryzae) con la aplicación de Trichoderma harziarum",
+      "container": "Apthapi",
+      "volume": "11",
+      "issue": "2",
+      "pages": "2839–2843",
+      "doi": "10.53287/ygxv9925ts36u",
+      "record_check": "crossref"
+    },
+    {
+      "id": "jaimes-terceros-2019",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Jaimes Terceros",
+          "given": "M."
+        },
+        {
+          "family": "Blanco Villacorta",
+          "given": "W."
+        }
+      ],
+      "year": 2019,
+      "title": "Establecimiento de un sistema hidropónico con la técnica de película nutritiva (NFT) en el cultivo de Lechuga (Lactuca sativa L.) en la Estación Experimental Patacamaya, La Paz",
+      "container": "Apthapi",
+      "volume": "5",
+      "issue": "2",
+      "pages": "1608–1615",
+      "url": "https://apthapi.umsa.bo/index.php/ATP/article/view/8",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "espinoza-almazan-2023",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Espinoza Almazán",
+          "given": "J.G."
+        },
+        {
+          "family": "López Blanco",
+          "given": "C."
+        }
+      ],
+      "year": 2023,
+      "title": "Análisis bromatológico (composición) del ensilado tipo torta asociación de vicia (Vicia sativa) y avena (Avena sativa)",
+      "container": "Apthapi",
+      "volume": "9",
+      "issue": "3",
+      "pages": "2583–2594",
+      "doi": "10.53287/mmgu3060xo26j",
+      "record_check": "crossref"
+    },
+    {
+      "id": "zurita-laura-2026",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Zurita Laura",
+          "given": "S.M."
+        },
+        {
+          "family": "Blanco Villacorta",
+          "given": "M.W."
+        }
+      ],
+      "year": 2026,
+      "title": "Efecto de bioinoculantes fúngicos en la producción de tomate cherry (Solanum lycopersicum var. cerasiforme) en la Estación Experimental Patacamaya – La Paz – Bolivia",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "13",
+      "issue": "2",
+      "pages": "50–59",
+      "url": "https://riiarn.umsa.bo/index.php/RIIARn/article/view/457",
+      "record_check": "indexed-record"
     }
   ],
   "crops": [
@@ -8736,6 +8850,14 @@
             "castro-alba-2019"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Made into silage with vetch to feed cattle in the dry season at the Choquenaira experimental station, Viacha, La Paz, Bolivia, in 2021 (source, pp. 2583–2584).",
+          "refs": [
+            "espinoza-almazan-2023"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -8894,6 +9016,14 @@
           "text": "Grown in Masicurí, Vallegrande, Santa Cruz, Bolivia, for food at home and for local and provincial sale (source, p. 49).",
           "refs": [
             "hurtado-ulloa-2010"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Rice blast, a fungal disease, is called the main threat to rice growing in Bolivia; it was confirmed in rice plots studied with technicians from Palos Blancos, La Paz (source, pp. 2839–2841).",
+          "refs": [
+            "cadena-miranda-2025-arroz"
           ],
           "checked": true
         }
@@ -22976,6 +23106,14 @@
             "blanco-villacorta-2024-tomate"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Red and pink cherry tomatoes were grown organically in a walipini, an underground greenhouse, at the Patacamaya experimental station, La Paz, Bolivia, in 2025 (source, pp. 51–52).",
+          "refs": [
+            "zurita-laura-2026"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -24199,6 +24337,14 @@
             "flores-maldonado-2023"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Three varieties were grown in winter in running water without soil at the Patacamaya experimental station, La Paz, Bolivia; White Boston gave the most, 1.97 kg per m² in 49 days (source, p. 1608).",
+          "refs": [
+            "jaimes-terceros-2019"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -25227,6 +25373,14 @@
           "text": "In Alto Lima, Caranavi, La Paz, Bolivia, families grow about 2 ha of coffee each, at 1,197 to 1,356 m, and many of the plantations are 30 to 40 years old (source, p. 54).",
           "refs": [
             "perez-quispe-2017"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In 2019 Bolivia harvested almost 25,000 tonnes of coffee from 25,500 ha, about 96% of it in La Paz, mainly in the Yungas, according to trade figures cited in the source (p. 2146).",
+          "refs": [
+            "cadena-miranda-2021-cafe"
           ],
           "checked": true
         }

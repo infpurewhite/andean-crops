@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.143.0] – 2026-12-30
+
+### Added
+
+- Coffee, rice, lettuce, oats and tomato: one statement each on their growing in Bolivia, from five peer-reviewed articles new to the dataset.
+
+See the [curation record](docs/data-audit.md#coffee-rice-lettuce-oats-and-tomato).
+
 ## [0.142.0] – 2026-12-30
 
 ### Added

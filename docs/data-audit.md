@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 144 curation records and one scope decision:
+This document records two audits, 145 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -149,8 +149,9 @@ This document records two audits, 144 curation records and one scope decision:
 145. [Five crops with few articles](#five-crops-with-few-articles) (30 December 2026), added in version 0.140.0.
 146. [Basil, peach palm, linseed, garlic and oats](#basil-peach-palm-linseed-garlic-and-oats) (30 December 2026), added in version 0.141.0.
 147. [Four articles from La Paz journals](#four-articles-from-la-paz-journals) (30 December 2026), added in version 0.142.0.
+148. [Coffee, rice, lettuce, oats and tomato](#coffee-rice-lettuce-oats-and-tomato) (30 December 2026), added in version 0.143.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 147.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 148.
 
 ## Audit of the version 0.1 dataset
 
@@ -3285,6 +3286,26 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 4. **Number of *cañahua* varieties not used.** Mamani Reynoso (2017) gives seven released varieties in the abstract and five in Table 2.
 5. **Opened, not used.** Echenique Quezada and Condori Almanza (2023), *Apthapi* 9(3), 2572–2582, on *asaí* in laboratory culture. The abstract and introduction repeat uses already recorded from better sources.
 
+## Coffee, rice, lettuce, oats and tomato
+
+**Scope:** new evidence for five crops from five articles new to the dataset, in version 0.143.0. No nutrient value changes.
+
+| Source | What was read | Crop | What it shows |
+|---|---|---|---|
+| Cadena Miranda et al. (2021), *Apthapi* 7(2), 2145–2151 | Abstract, introduction and part of the methods | Coffee | National harvest of 2019, p. 2146 |
+| Cadena Miranda and Quelali Mamani (2025), *Apthapi* 11(2), 2839–2843 | Abstract to most of the results | Rice | Rice blast, pp. 2839–2841 |
+| Jaimes Terceros and Blanco Villacorta (2019), *Apthapi* 5(2), 1608–1615 | Abstract, methods and part of the conclusions | Lettuce | Yields at Patacamaya, p. 1608 |
+| Espinoza Almazán and López Blanco (2023), *Apthapi* 9(3), 2583–2594 | Abstract and introduction | Oats | Silage at Choquenaira, pp. 2583–2584 |
+| Zurita Laura and Blanco Villacorta (2026), *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales* 13(2), 50–59 | Part of the introduction and of the methods | Tomato | Cherry tomatoes in a *walipini* at Patacamaya, planted in February 2025, pp. 51–52 |
+
+### Decisions
+
+1. **Coffee figures.** They come from the Bolivian Institute of Foreign Trade, cited by the article, and were not opened. They sit beside the census of 2012–2013 (22,685.9 ha), which stays.
+2. **Rice.** The article calls blast the main threat to rice in Bolivia but gives no survey, so the note says that it is called so. The article does not locate the plots, so no place is added to the map.
+3. **Lettuce.** The article prints the altitude of Patacamaya as 2,785 m, while the tomato article gives 3,799 m for the same station. The note leaves the altitude out.
+4. **Oats.** The composition given is that of silage for cattle. It is not a food value and was not copied.
+5. **References.** The DOIs printed for the lettuce and tomato articles are not registered with Crossref, so these references link to the journals' pages. The Crossref record of the rice article names one author; the article names two, and the reference follows the article.
+
 ## Curation backlog
 
 In priority order:
@@ -3322,7 +3343,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.142.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.143.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.
