@@ -77,6 +77,25 @@ describe("validator catches defects", () => {
     assert.ok(validateSchema(dataset, schema).some((error) => error.includes("/values/iron/value")));
   });
 
+  it("requires a record, a note and a check for a value from a second source", () => {
+    const dataset = loadDataset();
+    const { values } = crop(dataset, "oca").composition;
+    values.iron = { value: 1, verification: "verified", source: "usda-sr-legacy-2018" };
+    assert.ok(validateSchema(dataset, schema).some((error) => error.includes("source_record")));
+    Object.assign(values.iron, { source_record: "FDC ID 1", note: "Another sample.", verification: "corroborated" });
+    assert.deepEqual(validateSchema(dataset, schema), []);
+    assert.ok(errorsOf(dataset).some((error) => error.includes("second source must be verified")));
+    values.iron.source = crop(dataset, "oca").composition.source;
+    assert.ok(errorsOf(dataset).some((error) => error.includes("repeats the source of the record")));
+  });
+
+  it("exports the record of a second source with its value", () => {
+    const dataset = loadDataset();
+    Object.assign(crop(dataset, "oca").composition.values.iron, { source: "usda-sr-legacy-2018", source_record: "FDC ID 1", note: "Another sample." });
+    const row = tidyRows(dataset).find((r) => r.crop_id === "oca" && r.component_id === "iron");
+    assert.deepEqual([row.source_id, row.source_record], ["usda-sr-legacy-2018", "FDC ID 1"]);
+  });
+
   it("rejects unknown component identifiers and source references", () => {
     const dataset = loadDataset();
     crop(dataset, "oca").composition.values.not_a_component = { value: 1, verification: "unverified" };

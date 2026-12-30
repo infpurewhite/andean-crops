@@ -113,6 +113,23 @@ describe("calculateEnergyKcal", () => {
   });
 });
 
+describe("values from another source", () => {
+  const crop = makeCrop({ ...QUINOA });
+  crop.composition.values.fibre.source = "another-study";
+
+  it("shows them per 100 g only, because the other sample's water and energy are not known", () => {
+    assert.equal(expressValue(crop, "fibre", BASES.AS_DESCRIBED), 7);
+    assert.equal(expressValue(crop, "fibre", BASES.DRY_MATTER), null);
+    assert.equal(expressValue(crop, "fibre", BASES.PER_ENERGY), null);
+    assert.notEqual(expressValue(crop, "protein", BASES.DRY_MATTER), null);
+  });
+
+  it("leaves them out of the energy check", () => {
+    assert.equal(calculateEnergyKcal(crop), null);
+    assert.equal(qualityChecks(crop).find((check) => check.id === "energy").status, "not-applicable");
+  });
+});
+
 describe("proximateSum", () => {
   it("sums water, protein, fat, total carbohydrate and ash", () => {
     close(proximateSum(makeCrop(QUINOA)), 100.01, 1e-9);

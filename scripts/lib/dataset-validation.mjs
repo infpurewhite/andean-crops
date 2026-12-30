@@ -114,7 +114,11 @@ export function validateIntegrity(dataset) {
         continue;
       }
       const sourceId = entry.source ?? composition.source;
-      if (entry.source) cite(entry.source, label);
+      if (entry.source) {
+        cite(entry.source, label);
+        if (entry.source === composition.source) errors.push(`${label}: its own source repeats the source of the record`);
+        if (entry.verification !== "verified") errors.push(`${label}: a value from a second source must be verified`);
+      }
       const source = sources.get(sourceId);
       const identified = source !== undefined && source.type !== "internal";
       if (entry.verification !== "unverified" && !identified) {

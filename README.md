@@ -16,9 +16,9 @@ The project follows food-composition conventions (FAO/INFOODS component identifi
 - **Maps the evidence of occurrence in Bolivia** on a separate page (`map.html`): 131 crops at the places, regions or departments that a cited source names, with the cultivated area by department (Instituto Nacional de Estadística, 2024–2025) for 58 of them.
 - **Works in English and Spanish, one language at a time.** The EN/ES switch (or `?lang=es` in the URL) gives a complete Spanish version: interface, crop names, notes, methods, flags, food descriptions and photo descriptions. Each version shows only its own language, apart from names that are cited as published (titles of works, authors, file names) and local crop names, which are labelled as such. The choice is remembered.
 
-## Data status (version 0.156.0)
+## Data status (version 0.157.0)
 
-The dataset covers 142 crops: 123 listed under the Andes and 19 under Amazonia. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
+The dataset covers 142 crops: 123 listed under the Andes and 19 under Amazonia. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps. Four foods take their fibre from a second measured source, which the page names.
 
 | Status | Crops | Values |
 |---|---|---|
@@ -26,8 +26,9 @@ The dataset covers 142 crops: 123 listed under the Andes and 19 under Amazonia. 
 | **USDA SR Legacy** (checked against the primary FoodData Central records) | Quinoa, kiwicha (proxy), potato, lima bean, common bean, peanut, cape gooseberry (proxy), cherimoya, naranjilla, passion fruit, Andean elderberry (proxy), zapallo (hubbard squash), walusa, cumbaro chilli; introduced crops (scope decision of version 0.14.0): banana, plantain, lemon, peach, wheat, grapefruit, apple, pear, apricot, beetroot, chia, sesame, Swiss chard, spinach, bell pepper, leek, anise, lime, pomelo, peppermint, cabbage, broccoli, radish, coconut, cauliflower, pomegranate, linseed, kale, rocket, thyme, oregano, courgette, aubergine, lentil, turnip, spearmint, loquat, cumin, rosemary, artichoke, rye, pigeon pea, Java plum | 848 |
 | **Published analysis, quoted by a second article** (Pimentel, 2012, in Virgolin et al., 2017) | Achachairú | 7 |
 | **Published analysis, original article read** (Yuyama et al., 2011) | Asaí (juice) | 10 |
+| **Fibre from a second source**, because the main record gives none; marked † on the page | Cape gooseberry, tree tomato, cocona, rice | 4 |
 
-2012 of the 2019 values are `verified` against their primary source record; the seven for achachairú are `corroborated`.
+2016 of the 2023 values are `verified` against their primary source record; the seven for achachairú are `corroborated`.
 
 Since version 0.36.0 the site shows the names used in Bolivia for eight crops, such as *achojcha* for caigua and *locoto* for rocoto; this document keeps the names used when each crop was added.
 

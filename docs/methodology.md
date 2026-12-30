@@ -1,10 +1,10 @@
 # Methodology
 
-This document specifies how the dataset is structured, how values are expressed and checked, and what the verification levels mean. It applies to dataset version 0.156.0.
+This document specifies how the dataset is structured, how values are expressed and checked, and what the verification levels mean. It applies to dataset version 0.157.0.
 
 ## 1. Scope and unit of observation
 
-The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.156.0 covers 142 crops in eight crop groups and two natural regions. All have composition values, 83 from the Peruvian national food composition tables, 57 from USDA SR Legacy and two from published analyses (Section 6.1); none is pending (Section 6.4).
+The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.157.0 covers 142 crops in eight crop groups and two natural regions. All have composition values, 83 from the Peruvian national food composition tables, 57 from USDA SR Legacy and two from published analyses (Section 6.1); none is pending (Section 6.4).
 
 The scope is crops of the Andes and, since version 0.7.0, Amazonian foods eaten in Bolivia. Each record states its natural region (`andes` or `amazonia`). Camu-camu and sacha inchi, added in version 0.4.0, are Amazonian crops and are listed under `amazonia`; prickly pear was domesticated in Mexico, and cushuro is a cyanobacterium collected from the wild (see the [data audit](data-audit.md#audit-of-the-pull-request-2-dataset)). The eight Amazonian foods added in version 0.7.0 are described in the [data audit](data-audit.md#curation-of-amazonian-foods-eaten-in-bolivia). Passion fruit, added in version 0.8.0 at the maintainer's request, is listed under `amazonia` as a lowland fruit; no source on its use in Bolivia is cited yet (see the [data audit](data-audit.md#curation-of-passion-fruit)). Version 0.9.0 added sweet potato, listed under `andes`, and soursop, pineapple, caimito and huito, listed under `amazonia` as lowland fruits; no source on the use of these four in Bolivia is cited yet (see the [data audit](data-audit.md#curation-of-sweet-potato-soursop-pineapple-caimito-and-huito)). Version 0.10.0 added guava and cashew apple, listed under `amazonia` as lowland fruits, also without a cited source on their use in Bolivia (see the [data audit](data-audit.md#curation-of-guava-and-cashew-apple)).
 
@@ -76,7 +76,7 @@ Each crop record contains:
 - `origin`: `native` (domesticated or traditionally harvested in the Andes or the adjacent South American lowlands before 1492, the rule of version 0.12.0), `introduced` (brought in after 1492 or domesticated outside this area) or `unresolved` (place of domestication not established). It describes origin, not how common a crop is: pineapple and guava are native and also grown worldwide;
 - `edible_part`: `seed`, `kernel`, `hypocotyl`, `tuber`, `root`, `rhizome`, `bulb`, `fruit`, `leaf`, `flower` or `colony`;
 - `food`: the source's food description and its `condition`. `dry` is a naturally low-moisture seed or grain; `dried` is dehydrated from fresh tissue; `fresh` is as harvested; `cooked` is cooked as described by the source (tarwi, which is eaten only after debittering);
-- `composition`: either (a) the record-level `source`, the identifier of the source record (`source_record`), the food `match` (`direct`, `proxy` or `unknown`) and the `values`, where each value has a number, an optional per-value `source` that overrides the record-level source, a `verification` level and an optional note; or (b) `status: "pending"` with a `note` and no values;
+- `composition`: either (a) the record-level `source`, the identifier of the source record (`source_record`), the food `match` (`direct`, `proxy` or `unknown`) and the `values`, where each value has a number, an optional per-value `source` (with its own `source_record` and a `note`) for a component the main record does not report, a `verification` level and an optional note; or (b) `status: "pending"` with a `note` and no values;
 - `image` (optional): a local WebP photograph with alt text, dimensions and a `credit` (Commons file title, author, licence, licence URL and Commons page);
 - `notes`: typed statements (`bioactive`, `antinutrient`, `processing`, `context`), each with citation identifiers (`refs`) and a `checked` flag;
 - `flags`: record-level warnings (`proxy-match`, `composite-suspected`, `not-eaten-raw`).
@@ -218,6 +218,16 @@ In version 0.41.0, turnip (FDC ID 170465), spearmint (173475), loquat (169908), 
 In version 0.4.0 the nine USDA-derived records were compared value by value with the primary records retrieved from the FoodData Central API on 28 November 2026, and all their values are `verified`. All 66 values that version 0.3.0 had `corroborated` against secondary copies agreed with the primary records; five had been stored rounded (common-bean protein and fat; cherimoya water, protein and total carbohydrate) and are now given at source precision. The same records supplied 30 further values: zinc and vitamin C, and the water, ash, fat, fibre, calcium and iron values that version 0.3.0 had left out because secondary copies disagreed or did not report them. Components missing from a primary record (vitamin C for quinoa; fibre and zinc for groundcherries) are left empty. Where the source records zero vitamin C without analytical data, or assumes zero, the value carries a note saying so.
 
 In version 0.3.0, before the API could be used, values were `corroborated` against secondary copies of the records found by web search (13 November 2026).
+
+In version 0.157.0, total dietary fibre was added to four foods from a second source, because their main record gives none: cape gooseberry (Añibarro-Ortega et al., 2025), tree tomato (Lister et al., 2005), cocona (Instituto Colombiano de Bienestar Familiar and Universidad Nacional de Colombia, 2015) and rice (USDA Foundation Foods, FDC ID 2512381). A second source is accepted only if:
+
+1. the main record does not report the component;
+2. the value is total dietary fibre by an enzymatic-gravimetric method (for example AOAC 985.29 or 991.43), not crude fibre;
+3. the species, the edible part and the state (dry, dried or fresh) are the same;
+4. the original publication was read;
+5. the method captures the main fibre of the food, and the value does not exceed the total carbohydrate of the main record.
+
+The value keeps its own source, record and note, and the page marks it with †. It describes other samples, so it is not converted to dry matter or to 100 kcal (both would need the water or energy of those samples), and it is not used to recalculate energy. The [data audit](data-audit.md#fibre-from-a-second-source) lists the candidates that were rejected.
 
 ### 6.2 Rules enforced by validation
 
