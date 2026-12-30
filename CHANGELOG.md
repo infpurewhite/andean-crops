@@ -2,6 +2,18 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.155.0] – 2026-12-30
+
+### Added
+
+- Ginger, papaya, avocado, pineapple and mango: one statement each on their growing or use in the lowland north of La Paz, from three articles already cited.
+
+### Checked
+
+- 15 statements that rest on five articles already cited were compared with the articles again. All match.
+
+See the [curation record](docs/data-audit.md#recheck-of-five-articles-on-the-lowlands-and-on-oilseeds).
+
 ## [0.154.0] – 2026-12-30
 
 ### Added
