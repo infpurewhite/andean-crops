@@ -162,8 +162,9 @@ This document records two audits, 157 curation records and one scope decision:
 158. [Recheck of five articles, with a second source for kale and cashew apple](#recheck-of-five-articles-with-a-second-source-for-kale-and-cashew-apple) (30 December 2026), added in version 0.153.0.
 159. [Recheck of five articles on orchards in the Cochabamba valleys](#recheck-of-five-articles-on-orchards-in-the-cochabamba-valleys) (30 December 2026), added in version 0.154.0.
 160. [Recheck of five articles on the lowlands and on oilseeds](#recheck-of-five-articles-on-the-lowlands-and-on-oilseeds) (30 December 2026), added in version 0.155.0.
+161. [Origin of every crop](#origin-of-every-crop) (30 December 2026), added in version 0.156.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 160.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 161.
 
 ## Audit of the version 0.1 dataset
 
@@ -3537,6 +3538,22 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 1. **Added from Vargas R. (1997).** Ginger is in the plant list (p. 44) and papaya is grown in home gardens (p. 32), both as medicinal plants.
 2. **Not used.** The *cayú* of Lino-Villalba et al. (2022) is *Anacardium humile*, a wild relative and not the cashew in the dataset. The *achachairú* of Vargas R. (1997) is *Rheedia gardneriana*, also another species.
 3. **The name *cayú*.** Lino and Padilla (2016), used for cashew apple in version 0.153.0, give *cayú* without a species. Their English abstract says cashew and lists it with planted crops, so that statement stays.
+
+## Origin of every crop
+
+**Scope:** the field `origin`, in version 0.156.0. No new document was opened and no nutrient value changes.
+
+| Code | Crops | Of which fruits | Basis |
+|---|---|---|---|
+| `native` | 61 | 27 | Counted as native or traditionally harvested in the earlier records, by the rule of version 0.12.0 |
+| `introduced` | 80 | 27 | Taxonomy note under the scope decision of version 0.14.0, and prickly pear |
+| `unresolved` | 1 | 1 | Giant granadilla, whose note says that its place of domestication is not established |
+
+### Decisions
+
+1. **Prickly pear.** It predates the 0.14.0 rule and has no taxonomy note. The methodology (Section 1) says that it was domesticated in Mexico, so it is `introduced`.
+2. **Cherimoya.** It stays `native`, as counted in version 0.29.0, because it meets the rule by traditional use. Larranaga et al. (2017) suggest that it arose in Mesoamerica, so the maintainer may wish to reclassify it.
+3. **Origin, not popularity.** Pineapple, guava, passion fruit, soursop and cashew apple are native by the rule although they are grown worldwide.
 
 ## Curation backlog
 

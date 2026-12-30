@@ -48,6 +48,14 @@ describe("shipped dataset", () => {
     }
   });
 
+  it("does not call a crop native when its taxonomy note records it as outside the native rule", () => {
+    for (const record of loadDataset().crops) {
+      if (record.taxon.note?.includes("scope decision of version 0.14.0")) {
+        assert.notEqual(record.origin, "native", record.id);
+      }
+    }
+  });
+
   it("notes every reported zero", () => {
     for (const record of loadDataset().crops) {
       for (const [id, entry] of Object.entries(record.composition.values)) {
