@@ -2,6 +2,18 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.150.0] – 2026-12-30
+
+### Added
+
+- Guava, pineapple, *paico*, *walusa* and coffee: one statement each on their growing or use in Bolivia, from two articles already cited.
+
+### Checked
+
+- 44 statements that rest on four articles already cited were compared with the articles again. All match.
+
+See the [curation record](docs/data-audit.md#recheck-of-four-lists-of-useful-plants-and-crops).
+
 ## [0.149.0] – 2026-12-30
 
 ### Added
