@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 155 curation records and one scope decision:
+This document records two audits, 157 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -160,8 +160,10 @@ This document records two audits, 155 curation records and one scope decision:
 156. [Recheck of four articles on farming systems](#recheck-of-four-articles-on-farming-systems) (30 December 2026), added in version 0.151.0.
 157. [Recheck of five articles on crops and diets](#recheck-of-five-articles-on-crops-and-diets) (30 December 2026), added in version 0.152.0.
 158. [Recheck of five articles, with a second source for kale and cashew apple](#recheck-of-five-articles-with-a-second-source-for-kale-and-cashew-apple) (30 December 2026), added in version 0.153.0.
+159. [Recheck of five articles on orchards in the Cochabamba valleys](#recheck-of-five-articles-on-orchards-in-the-cochabamba-valleys) (30 December 2026), added in version 0.154.0.
+160. [Recheck of five articles on the lowlands and on oilseeds](#recheck-of-five-articles-on-the-lowlands-and-on-oilseeds) (30 December 2026), added in version 0.155.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 158.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 160.
 
 ## Audit of the version 0.1 dataset
 
@@ -3500,6 +3502,42 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 3. **Chard and *lacayote*.** Lino and Padilla (2016) say that these vegetables can be found in home gardens (p. 28), so the statement says *may grow*. Common names only.
 4. **Crossref.** The record of Keleman Saxena et al. (2016) could not be compared again because Crossref did not answer. The title, volume, year and authors were compared with the page of the journal.
 
+## Recheck of five articles on orchards in the Cochabamba valleys
+
+**Scope:** a recheck of five articles already cited, all in *Acta Nova*, in version 0.154.0. Five statements are added. No new document was opened and no nutrient value changes.
+
+| Article opened again | What was read | Statements compared | Result |
+|---|---|---|---|
+| Ayma Romay (2011), 5(2), 225–246 | The passages on pp. 232 and 235 | 4 | All match |
+| Agreda Vargas and Cuajera Nahui (2009), 4(2–3), 201–216 | Abstract and the passages on pp. 206–208 and 213 | 4 | All match |
+| Stadler-Kaulich and Mamani (2009), 4(2–3), 330–337 | The passages on pp. 333 and 335 | 3 | All match |
+| Middelanis (2019), 9(3), 429–449 | The passage on p. 430 | 3 | All match |
+| Coppens (2014), 6(3), 268–287 | Pages 271 and 272 | 3 | All match |
+
+### Decisions
+
+1. **Oats.** Agreda Vargas and Cuajera Nahui (2009) value the oats as fodder, not as grain, and the statement says so.
+2. **Trials and practice.** The plots of Coppens (2014) and Stadler-Kaulich and Mamani (2009) are trials with farmers. The statements say that the trees were planted, not that they gave fruit.
+3. **Olive not added.** Two of these articles name it. It is now in the list of candidates, with the reason.
+
+## Recheck of five articles on the lowlands and on oilseeds
+
+**Scope:** a recheck of five articles already cited, in version 0.155.0. Five statements are added. No new document was opened and no nutrient value changes.
+
+| Article opened again | What was read | Statements compared | Result |
+|---|---|---|---|
+| Vargas R. (1997), *Ecología en Bolivia* 29, 19–44 | Page 32 and the plant lists on pp. 41–44 | 3 | All match |
+| Miranda-Flores et al. (2025), *Revista Boliviana de Química* 42(2), 133–144 | Abstract, introduction and samples, pp. 133–135 | 3 | All match |
+| Lino-Villalba et al. (2022), *Ecología en Bolivia* 57(2), 57–82 | Page 62 and the species tables on pp. 76–82 | 3 | All match |
+| Jacobi et al. (2014), *Acta Nova* 6(4), 351–383 | The passages on pp. 354, 362 and 371 | 3 | All match |
+| Busch (2009), *Acta Nova* 4(2–3), 284–299 | The passages on the crops, p. 294 | 3 | All match |
+
+### Decisions
+
+1. **Added from Vargas R. (1997).** Ginger is in the plant list (p. 44) and papaya is grown in home gardens (p. 32), both as medicinal plants.
+2. **Not used.** The *cayú* of Lino-Villalba et al. (2022) is *Anacardium humile*, a wild relative and not the cashew in the dataset. The *achachairú* of Vargas R. (1997) is *Rheedia gardneriana*, also another species.
+3. **The name *cayú*.** Lino and Padilla (2016), used for cashew apple in version 0.153.0, give *cayú* without a species. Their English abstract says cashew and lists it with planted crops, so that statement stays.
+
 ## Curation backlog
 
 In priority order:
@@ -3537,7 +3575,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.153.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.155.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.
@@ -3654,6 +3692,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 | White mulberry (*Morus alba*); sorghum (*Sorghum bicolor*); lemongrass (*Cymbopogon citratus*) | USDA SR Legacy, NDB 09190, 20067 and 11972 | Grown in Bolivia (Hurtado Ulloa and Moraes R., 2010), but the USDA records name *Morus nigra*, 'Sorghum spp.' and *Collinsonia canadensis* (version 0.64.0). |
 | Rye (*Secale cereale*) | USDA SR Legacy, FDC ID 168884 | Rejected in 0.32.0 and 0.43.0; added in version 0.45.0 from official statistics. |
 | Sour cherry, guinda (*Prunus* sp.) | USDA SR Legacy, FDC ID 173954 (*Prunus cerasus*) | In the official statistics, but no source gives the species of the Bolivian *guinda* (version 0.45.0). |
+| Olive (*Olea europaea*) | Peruvian tables, C 2, C 3 and C 143; USDA SR Legacy, NDB 09193–09195 | Planted in agroforestry plots in Cochabamba (Stadler-Kaulich and Mamani, 2009; Coppens, 2014), but neither article shows a harvest, and the USDA records are for canned or pickled olives. The sodium in C 143 (1,901 mg) also points to cured fruit (version 0.154.0). |
 
 ## References
 
