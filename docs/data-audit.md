@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 147 curation records and one scope decision:
+This document records two audits, 148 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -152,8 +152,9 @@ This document records two audits, 147 curation records and one scope decision:
 148. [Coffee, rice, lettuce, oats and tomato](#coffee-rice-lettuce-oats-and-tomato) (30 December 2026), added in version 0.143.0.
 149. [Banana, cacao, cañahua and potato](#banana-cacao-cañahua-and-potato) (30 December 2026), added in version 0.144.0.
 150. [Quinoa, cassava, plantain, tarwi and tomato](#quinoa-cassava-plantain-tarwi-and-tomato) (30 December 2026), added in version 0.145.0.
+151. [Cacao collections and tomato markets](#cacao-collections-and-tomato-markets) (30 December 2026), added in version 0.146.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 150.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 151.
 
 ## Audit of the version 0.1 dataset
 
@@ -3344,6 +3345,26 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 4. **References.** The DOI printed for the quinoa article is not registered with Crossref, and the journal's page gives none for the other two. All three references link to the journal's pages.
 5. **Opened, not used.** Espejo Platero et al. (2025), *Apthapi* 11(2), 2844–2854, tests rootstocks of other citrus species and repeats the national citrus figure already cited. Julca Marcelo et al. (2025), 12(2), 7–23, on a snack of *maca* and *lúcuma*, is by a team in Peru and shows neither crop in Bolivia.
 
+## Cacao collections and tomato markets
+
+**Scope:** new evidence for two crops from three articles new to the dataset, in version 0.146.0. No nutrient value changes.
+
+| Source | What was read | Crop | What it shows |
+|---|---|---|---|
+| Estivarez Copa and Maldonado Fuentes (2019), *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales* 6(2), 29–36 | Abstract, introduction and part of the methods | Cacao | National collection at Sapecho, p. 30 |
+| Calle P. et al. (2021), same journal, 8(3), 45–58 | Abstract and introduction | Cacao | Area in San Buenaventura, p. 46 |
+| Trigo Riveros and Fernández Chávez (2024), *Apthapi* 10(3), 2779–2787 | Abstract and p. 2783 | Tomato | Origin of the tomatoes sold in La Paz, p. 2783 |
+
+### Decisions
+
+1. **Share of Alto Beni in national cacao.** Calle P. et al. (2021) give 85%, citing a work of 2015; the dataset already gives 97% from Condori Loreño et al. (2024). The newer figure stays, and the difference is recorded here.
+2. **Area in San Buenaventura.** The figure comes from a municipal plan of 2014, cited by the article and not opened.
+3. **Asaí not used.** Calle P. et al. (2021) name the *asaí* of northern La Paz as *Euterpe oleracea*. The species recorded there by other cited articles is *E. precatoria*, so the name is not relied on.
+4. **Tomatoes with or without skin not used.** The abstract says that 71% of buyers eat them with the skin; the text on p. 2782 says that 71% prefer them peeled.
+5. **Reference.** Crossref lists only the first author of the tomato article and no volume or pages; both authors and these details follow the journal's page.
+6. **Test.** The expected list of cacao places in `tests/locations.test.mjs` now includes San Buenaventura, because the data gained that place.
+7. **Opened, not used.** Ticona Quispe and Choque Tarqui (2025), *Apthapi* 11(3), 2907–2911, on black Sigatoka in banana at Sapecho, which an article already cited covers; and Echenique Quezada and Calle Alanoca (2020), *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales* 7(1), 48–54, on cacao in laboratory culture.
+
 ## Curation backlog
 
 In priority order:
@@ -3381,7 +3402,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.145.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.146.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

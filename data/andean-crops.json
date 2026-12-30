@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.145.0",
+    "version": "0.146.0",
     "date": "2026-12-30",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -7397,6 +7397,76 @@
       "pages": "79–86",
       "url": "https://riiarn.umsa.bo/index.php/RIIARn/article/view/26",
       "record_check": "indexed-record"
+    },
+    {
+      "id": "estivarez-copa-2019",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Estivarez Copa",
+          "given": "M.E."
+        },
+        {
+          "family": "Maldonado Fuentes",
+          "given": "C."
+        }
+      ],
+      "year": 2019,
+      "title": "Criterios de selección para cacao nacional boliviano (Theobroma cacao L.), en Alto Beni-Bolivia",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "6",
+      "issue": "2",
+      "pages": "29–36",
+      "url": "https://riiarn.umsa.bo/index.php/RIIARn/article/view/125",
+      "record_check": "indexed-record"
+    },
+    {
+      "id": "calle-2021",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Calle P.",
+          "given": "J.L."
+        },
+        {
+          "family": "Mendoza A.",
+          "given": "M."
+        },
+        {
+          "family": "Miranda C.",
+          "given": "R."
+        }
+      ],
+      "year": 2021,
+      "title": "Aptitud de uso de suelos para el cultivo de cacao (Theobroma cacao L.) en la localidad de Tumupasa, municipio de San Buenaventura - La Paz",
+      "container": "Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales",
+      "volume": "8",
+      "issue": "3",
+      "pages": "45–58",
+      "doi": "10.53287/burl9765fo12r",
+      "record_check": "crossref"
+    },
+    {
+      "id": "trigo-riveros-2024",
+      "type": "article",
+      "authors": [
+        {
+          "family": "Trigo Riveros",
+          "given": "R.J."
+        },
+        {
+          "family": "Fernández Chávez",
+          "given": "C.M."
+        }
+      ],
+      "year": 2024,
+      "title": "Percepción de compradores de tomates en mercados de La Paz respecto a contaminación por agroquímicos",
+      "container": "Apthapi",
+      "volume": "10",
+      "issue": "3",
+      "pages": "2779–2787",
+      "doi": "10.53287/dity3044yb36y",
+      "record_check": "crossref"
     }
   ],
   "crops": [
@@ -13739,6 +13809,22 @@
           "text": "Of 1,179 families in the El Ceibo cooperatives, Alto Beni, La Paz, Bolivia, about half were medium-sized growers, with 4.16 ha of cacao on average and four family members at work (source, pp. 12 and 23).",
           "refs": [
             "manzaneda-delgado-2016"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The only collection of Bolivia’s national cacao, grown there for more than 200 years, is kept at the Sapecho experimental station, Alto Beni, La Paz (source, p. 30).",
+          "refs": [
+            "estivarez-copa-2019"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "The municipality of San Buenaventura, in the Amazonian north of La Paz, Bolivia, had 194 ha of cacao, 104 of them around Tumupasa, and harvests both wild and cultivated cacao (source, p. 46).",
+          "refs": [
+            "calle-2021"
           ],
           "checked": true
         }
@@ -23346,6 +23432,14 @@
           "text": "In the official household basket used in a study of prices in La Paz, Bolivia, in 2008–2013, tomatoes took the largest share of spending among vegetables and pulses, 0.558% of the total (source, p. 81).",
           "refs": [
             "ochoa-torrez-2019"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "In a survey of four markets in La Paz, Bolivia, sellers’ tomatoes came mostly from Cochabamba (22%), the Yungas and Río Abajo (16% each); only 3% were imported from Peru (source, p. 2783).",
+          "refs": [
+            "trigo-riveros-2024"
           ],
           "checked": true
         }

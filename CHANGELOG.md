@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.146.0] – 2026-12-30
+
+### Added
+
+- Cacao (two statements) and tomato (one) on where they are grown in Bolivia, from three peer-reviewed articles new to the dataset.
+
+See the [curation record](docs/data-audit.md#cacao-collections-and-tomato-markets).
+
 ## [0.145.0] – 2026-12-30
 
 ### Added
