@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 152 curation records and one scope decision:
+This document records two audits, 153 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -157,8 +157,9 @@ This document records two audits, 152 curation records and one scope decision:
 153. [Recheck of four articles](#recheck-of-four-articles) (30 December 2026), added in version 0.148.0.
 154. [Recheck of five more articles](#recheck-of-five-more-articles) (30 December 2026), added in version 0.149.0.
 155. [Recheck of four lists of useful plants and crops](#recheck-of-four-lists-of-useful-plants-and-crops) (30 December 2026), added in version 0.150.0.
+156. [Recheck of four articles on farming systems](#recheck-of-four-articles-on-farming-systems) (30 December 2026), added in version 0.151.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 155.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 156.
 
 ## Audit of the version 0.1 dataset
 
@@ -3441,6 +3442,24 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 3. **Use the page images.** In the text layer of Toledo Gutiérrez (1996) the marks lose their columns, so food and medicine cannot be told apart. Only the images show them.
 4. **Not used.** *Lúcuma* in Lomerío is *Pouteria macrophylla*, not the species in the dataset, and *chirimoya* there is *Annona squamosa*.
 
+## Recheck of four articles on farming systems
+
+**Scope:** a recheck of four articles already cited, in version 0.151.0. Five statements are added. No new document was opened and no nutrient value changes.
+
+| Article opened again | What was read | Statements compared | Result |
+|---|---|---|---|
+| Ledezma A. et al. (2013), *T'inkazos* 16(34), 93–117 | Table 1 on the page image; the passages on fruit growing | 8 | All match: species and harvest months |
+| Flores Quispe (2016), *Temas Sociales* 38, 269–293 | Pages 272, 279 and 282 | 6 | All match |
+| Jacobi et al. (2018), *Acta Nova* 8(4), 604–630 | The passages on pp. 607, 613, 621 and 622 | 6 | All match |
+| Saravia Paton (2009), *Acta Nova* 4(2–3), 230–235 | The passages on the family orchards; p. 232 | 5 | All match |
+
+### Decisions
+
+1. **Added from Saravia Paton (2009).** Strawberry, cabbage and *tumbo* (p. 232). The article gives common names only; the *tumbo* statement says so.
+2. **Added from Jacobi et al. (2018).** *Yacón*, which the article names as *Smallanthus sonchifolius*, and *locoto* (p. 607).
+3. **Issue number.** The first page of Ledezma A. et al. (2013) prints number 33, while SciELO files the article under volume 16, number 34. The dataset keeps the number in SciELO, where the link leads.
+4. **Not used.** Ledezma A. et al. (2013) list lime as *Citrus limetta* and *Citrus aurantiifolia*, not the species in the dataset, and mention *pomelos* without a species.
+
 ## Curation backlog
 
 In priority order:
@@ -3478,7 +3497,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.150.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.151.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

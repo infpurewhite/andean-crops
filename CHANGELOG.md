@@ -2,6 +2,18 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.151.0] – 2026-12-30
+
+### Added
+
+- Strawberry, cabbage, *tumbo*, *yacón* and *locoto*: one statement each on where they are grown in Bolivia, from two articles already cited.
+
+### Checked
+
+- 25 statements that rest on four articles already cited were compared with the articles again. All match.
+
+See the [curation record](docs/data-audit.md#recheck-of-four-articles-on-farming-systems).
+
 ## [0.150.0] – 2026-12-30
 
 ### Added
