@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 141 curation records and one scope decision:
+This document records two audits, 142 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -146,8 +146,9 @@ This document records two audits, 141 curation records and one scope decision:
 142. [Five crops of Chuquisaca](#five-crops-of-chuquisaca) (29 December 2026), added in version 0.137.0.
 143. [Four trials in La Paz](#four-trials-in-la-paz) (29 December 2026), added in version 0.138.0.
 144. [Four more crops of La Paz](#four-more-crops-of-la-paz) (29 December 2026), added in version 0.139.0.
+145. [Five crops with few articles](#five-crops-with-few-articles) (30 December 2026), added in version 0.140.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 144.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 145.
 
 ## Audit of the version 0.1 dataset
 
@@ -3225,6 +3226,25 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 4. **Altitude.** The *tarwi* article gives a range for its study area but does not separate the community from the municipality, so none is stated.
 5. **Not added.** Native blueberry, *Vaccinium floribundum*: Villanueva-Tiburcio et al. (2023), doi:10.53287/jdqm6148yi17u, studied fruit from Huánuco, Peru. The abstract was read and the text searched for Bolivia: it says only that the plant grows wild from Venezuela to Bolivia. A study of the fruit in Bolivia and a nutrient record would be needed; neither has been looked for yet.
 
+## Five crops with few articles
+
+**Scope:** new evidence for five crops from three articles already cited, in version 0.140.0. No nutrient value changes.
+
+| Source, cited passages read in the full text | Crop | What it shows |
+|---|---|---|
+| Keleman Saxena et al. (2023), *Frontiers in Sustainable Food Systems* 7, 1000735 | Cauliflower, passion fruit | Foods named in household surveys, Tables 2 and 8 |
+| Becerra Cardona (2021), *Temas Sociales* 49, 194–215 | Turnip, courgette | Cultivated species of Retamani, Mecapaca, p. 209 |
+| Barrientos Llanos et al. (2015), *Revista de Investigación e Innovación Agropecuaria y de Recursos Naturales* 2(1), 76–86 | Cucumber | Greenhouse trial at Pampahasi, p. 77 |
+
+### Decisions
+
+1. **Correction on reading.** Records of versions 0.133.0 to 0.139.0 mark some articles as read in full text. Those full texts were opened, but only the abstract and the cited passages were read for the statements added then. 'Full text' in those records, and in their changelog entries, has that meaning. The statements rest on the cited passages and do not change.
+2. **How the passages were found.** The texts saved in earlier runs for articles cited in the dataset were searched for the species of every crop with four articles or fewer.
+3. **Passion fruit.** The table marks its share of calories as below 0.00% in every sample, so the statement says it supplied almost none.
+4. **Map.** Retamani has no position in the map data, so its crops are shown for the department of La Paz, as for *tumbo*.
+5. **Not used.** Lists that give only *Brassica oleracea* do not show kale. *Physalis peruviana* and *Citrus latifolia* appear in two of the articles only as citations of work done elsewhere.
+6. **Native blueberry not added.** The Peruvian tables have a row for blueberry (arándano, C 145), but it names no species, and USDA SR Legacy gives only *Vaccinium* spp. Neither can be tied to *Vaccinium floribundum*. A Crossref search found no article on its fruit in Bolivia.
+
 ## Curation backlog
 
 In priority order:
@@ -3262,7 +3282,7 @@ In priority order:
 
 28. ~~**Coffee by department.** Add coffee to the 2024–2025 area statistics.~~ Done in 0.45.0.
 29. **Beans in Bolivia.** Read Freyre et al. (1996, doi:10.1007/BF02861451) to place lima bean, and perhaps ñuña, on the map. The site link.springer.com was blocked in the curation environment.
-30. **Crops without a peer-reviewed article.** At version 0.139.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
+30. **Crops without a peer-reviewed article.** At version 0.140.0, 4 crops cite none among their notes: pepino dulce, giant granadilla, naranjilla and leek. Thyme cites one that names the genus only. Andean blackberry cites one, but it shows no occurrence in Bolivia.
 31. **Articles to reopen.** Read the six articles that the [0.50.0 recheck](#recheck-of-the-oldest-article-citations) could not open. Tejerina et al. (1997) was confirmed in the [second recheck](#second-recheck-of-article-citations).
 32. **Andean blackberry.** Decide whether *Rubus glaucus* stays in the dataset, now that no collection from Bolivia is known (see the [0.57.0 curation record](#andean-blackberry-and-nine-articles), decision 1).
 33. **Crops without a Bolivian article on the map.** Besides the crops of item 30, these have no peer-reviewed article behind a place on the map: lima bean, ñuña, linseed, camu-camu, cocona, sanky, mountain papaya and Andean blackberry. Wheat, tarwi, kiwicha, cherimoya and Brazil nut were settled in 0.60.0, maca and asaí in 0.61.0, and achachairú in 0.68.0. Some of the others cite a Bolivian article without a place.

@@ -2,6 +2,18 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.140.0] – 2026-12-30
+
+### Added
+
+- Cauliflower, passion fruit, turnip, courgette and cucumber: one statement each on their use or growing in Bolivia, from three peer-reviewed articles already cited.
+
+### Corrected
+
+- Versions 0.133.0 to 0.139.0 said that some articles were read in full text. Their full texts were opened, but only the abstract and the cited passages were read. The audit now says so; no statement changes.
+
+See the [curation record](docs/data-audit.md#five-crops-with-few-articles).
+
 ## [0.139.0] – 2026-12-29
 
 ### Added
