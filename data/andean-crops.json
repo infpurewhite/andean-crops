@@ -2,7 +2,7 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.152.0",
+    "version": "0.153.0",
     "date": "2026-12-30",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
@@ -17412,6 +17412,14 @@
             "paniagua-zambrana-2017-chacobo"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Named, under the name cayú, among the crops that complement rice, maize, plantain and cassava in Tacana communities in the north of La Paz, Bolivia (source, p. 26).",
+          "refs": [
+            "lino-2016"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -22983,6 +22991,14 @@
             "churqui-2014"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Among the vegetables that Tacana families in the north of La Paz, Bolivia, may grow in their home gardens (source, p. 28).",
+          "refs": [
+            "lino-2016"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -25012,6 +25028,14 @@
             "churqui-2014"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Among the vegetables that Tacana families in the north of La Paz, Bolivia, may grow in their home gardens (source, p. 28).",
+          "refs": [
+            "lino-2016"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -26056,6 +26080,14 @@
             "hilaquita-ticona-2017"
           ],
           "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Named, with tomato and lettuce, among the crops that several agroecological farmers who sell at markets in Cochabamba, Bolivia, grow in small plots of a single crop.",
+          "refs": [
+            "omonte-ferrufino-2026"
+          ],
+          "checked": true
         }
       ],
       "flags": [],
@@ -26458,6 +26490,14 @@
           "text": "Grown in Masicurí, Vallegrande, Santa Cruz, Bolivia, where families use the leaf as food and medicine (source, p. 36).",
           "refs": [
             "hurtado-ulloa-2010"
+          ],
+          "checked": true
+        },
+        {
+          "kind": "context",
+          "text": "Among the herbs that some farmers who sell at markets in Cochabamba, Bolivia, grow mainly to eat at home, and so do not treat with pesticides.",
+          "refs": [
+            "omonte-ferrufino-2026"
           ],
           "checked": true
         }
