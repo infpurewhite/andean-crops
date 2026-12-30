@@ -55,7 +55,7 @@ export function tidyRows(dataset) {
         unit: component.unit,
         basis: "per 100 g edible portion, food as described",
         source_id: entry.source ?? crop.composition.source,
-        source_record: crop.composition.source_record ?? "",
+        source_record: (entry.source ? entry.source_record : crop.composition.source_record) ?? "",
         food_match: crop.composition.match,
         verification: entry.verification,
       });

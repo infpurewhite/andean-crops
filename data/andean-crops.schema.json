@@ -358,8 +358,12 @@
           "minimum": 0
         },
         "source": {
-          "description": "Overrides composition.source for this value.",
+          "description": "Overrides composition.source for this value, because the main record does not report the component. The value describes another sample of the same food; note says how it was measured.",
           "$ref": "#/$defs/slug"
+        },
+        "source_record": {
+          "description": "Record, table or sample in the source that overrides composition.source.",
+          "$ref": "#/$defs/nonEmptyText"
         },
         "verification": {
           "enum": [
@@ -371,6 +375,10 @@
         "note": {
           "$ref": "#/$defs/nonEmptyText"
         }
+      },
+      "dependentRequired": {
+        "source": ["source_record", "note"],
+        "source_record": ["source"]
       }
     },
     "note": {

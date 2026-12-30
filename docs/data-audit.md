@@ -163,8 +163,9 @@ This document records two audits, 157 curation records and one scope decision:
 159. [Recheck of five articles on orchards in the Cochabamba valleys](#recheck-of-five-articles-on-orchards-in-the-cochabamba-valleys) (30 December 2026), added in version 0.154.0.
 160. [Recheck of five articles on the lowlands and on oilseeds](#recheck-of-five-articles-on-the-lowlands-and-on-oilseeds) (30 December 2026), added in version 0.155.0.
 161. [Origin of every crop](#origin-of-every-crop) (30 December 2026), added in version 0.156.0.
+162. [Fibre from a second source](#fibre-from-a-second-source) (30 December 2026), added in version 0.157.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 161.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 162.
 
 ## Audit of the version 0.1 dataset
 
@@ -3555,6 +3556,41 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 2. **Cherimoya.** It stays `native`, as counted in version 0.29.0, because it meets the rule by traditional use. Larranaga et al. (2017) suggest that it arose in Mesoamerica, so the maintainer may wish to reclassify it.
 3. **Origin, not popularity.** Pineapple, guava, passion fruit, soursop and cashew apple are native by the rule although they are grown worldwide.
 
+## Fibre from a second source
+
+**Scope:** `fibre` in the 28 records without it, in version 0.157.0. The rule is in the methodology ([Section 6.1](methodology.md#61-verification-levels-per-value)). Water and total carbohydrate of the main records were used only as plausibility checks.
+
+### Added
+
+| Crop | Fibre, g/100 g | Source and record | Method and sample |
+|---|---:|---|---|
+| Cape gooseberry | 5.2 | Añibarro-Ortega et al. (2025), fruit without calyx | AOAC 985.29; fresh weight; 79 % water (main record 85.4 %) |
+| Tree tomato | 3.6 | Lister et al. (2005), Table 2, red | AOAC Prosky method; pooled skinned fruit, 87.8 % water. Golden fruit 3.1 g; the New Zealand database, as printed in the report, 3.2–3.3 g |
+| Cocona | 1.5 | ICBF and Universidad Nacional de Colombia (2015), Table C6, food 789 | Listed as gravimetric or AOAC total dietary fibre; two samples. The main table gives 1.6 g |
+| Rice | 0.15 | USDA Foundation Foods, FDC ID 2512381 | AOAC 991.43; eight samples, 0–1.19 g. AOAC 2011.25 in the same record: 2.77 g |
+
+### Decisions
+
+1. **Tree tomato, red fruit.** The Peruvian record does not state the colour. Another analysis (PMC5772812, Malaysia) prints 6.00 ± 2.50 g and names only "AOAC"; it was not used because the spread is wide and the method is not identified.
+2. **Rice, older method.** AOAC 991.43 is the method type of the other records; mixing it with AOAC 2011.25 would favour rice.
+3. **Avocado moved to USDA.** On 30 December 2026 the maintainer chose to replace the Peruvian row (C 55), which has no fibre, with the complete USDA record of all commercial varieties (FDC ID 171705), as was done for coconut. Per 100 g, Peruvian row to USDA: energy 130 to 160 kcal, water 79.2 to 73.23 g, fat 12.5 to 14.66 g, carbohydrate 5.6 to 8.53 g, calcium 30 to 12 mg, vitamin C 6.8 to 10 mg. The values now describe fruit sold in the United States.
+
+### Read and rejected
+
+| Crop | Candidate | Reason |
+|---|---|---|
+| Yacón | Jiménez and Sammán (2014): 1.03 g | Total dietary fibre, but the authors state that the method misses fructooligosaccharides, of which they found 8.89 g/100 g. The value would understate fibre about tenfold |
+| Camu-camu | ICBF (2015), main table, food 775: 0.3 g | In the dietary fibre column, but not in the annex of measured dietary fibre; it rests on theses that were not read, so crude fibre cannot be excluded |
+| Avocado | USDA SR Legacy 171705–171707: 5.6–6.8 g, as a second source | Equal to or above the total carbohydrate of the Peruvian record (5.6 g). The whole record was moved instead (decision 3) |
+| Cañihua | doi:10.3390/foods12081734 | Crude fibre (AOAC 962.09) |
+| Pacay | doi:10.3390/foods15020278 | Crude fibre; dried pulp |
+| Majo | doi:10.3390/antiox11081598; doi:10.3390/foods15162819 | Crude fibre; pulp with peel and values that do not add up |
+| Cushuro | doi:10.3390/foods12244395; doi:10.3390/foods12101939 | Composition far from the record; method not established |
+| Turmeric | USDA, ground spice: 22.7 g | Dried, not the fresh rhizome |
+| Achira, ulluco, pepino dulce, caigua and others in ICBF (2015) | Table C8 | Crude fibre only |
+
+Maca, cañihua, huito and chuño have published values that could not be opened (the sites refuse automated access or did not answer). They stay empty until someone reads the originals. The other crops had no acceptable value in the searches made.
+
 ## Curation backlog
 
 In priority order:
@@ -3721,6 +3757,7 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Alem, M., Naranjo, H., Piepenstock, A., Castellón, R. and Cárdenas, A. (2018) *Productores y consumidores ecológicos: dos caminos por encontrarse*. Fundación AGRECOL Andes, reproduced from the magazine LEISA. Available at: <https://www.agrecolandes.org/productores-y-consumidores-ecologicos-dos-caminos-por-encontrarse/>
 - Amare, E., Grigoletto, L., Corich, V., Giacomini, A. and Lante, A. (2021) 'Fatty acid profile, lipid quality and squalene content of teff (Eragrostis teff (Zucc.) Trotter) and amaranth (Amaranthus caudatus L.) varieties from Ethiopia', *Applied Sciences*, 11(8), 3590. doi:10.3390/app11083590
 - Angles, R., Buchon, P., Valero, M.A., Bargues, M.D. and Mas-Coma, S. (2022) 'One Health Action against Human Fascioliasis in the Bolivian Altiplano: Food, Water, Housing, Behavioural Traditions, Social Aspects, and Livestock Management Linked to Disease Transmission and Infection Sources', *International Journal of Environmental Research and Public Health*, 19(3), article 1120. doi:10.3390/ijerph19031120.
+- Añibarro-Ortega, M. et al. (2025) 'Nutrients, phytochemicals, and in vitro biological activities of goldenberry (Physalis peruviana L.) fruit and calyx', *Plants*, 14(3), 327. doi:10.3390/plants14030327
 - Arellano-Acuña, E., Rojas-Zavaleta, I. and Paucar-Menacho, L.M. (2016) 'Camu-camu (Myrciaria dubia): fruta tropical de excelentes propiedades funcionales que ayudan a mejorar la calidad de vida', *Scientia Agropecuaria*, 7(4), pp. 433–443. doi:10.17268/sci.agropecu.2016.04.08
 - Avila, T., Blair, M.W., Reyes, X. and Bertin, P. (2012) 'Genetic diversity of bean (Phaseolus) landraces and wild relatives from the primary centre of origin of the Southern Andes', *Plant Genetic Resources*, 10(1), pp. 83–92. doi:10.1017/S1479262112000020
 - Becerra Cardona, C.A. (2021) 'Transformaciones urbano-rurales: Hampaturi y Retamani', *Temas Sociales*, 49, pp. 194–215. doi:10.53287/hepf3778en19j.
@@ -3773,6 +3810,9 @@ Foods checked during curation and not added, with the reason. Later curation run
 - Huaycho, H., Aruquipa, R., Mercado, G., Trigo, R., Bosque, H. and Condori, J. (2016) 'Conocimientos tradicionales en yacón o aricoma (Smallanthus sonchifolius) en comunidades de Mocomoco, Coroico e Irupana de La Paz', *RIIARn*, 3(2), pp. 152–165. Available at: https://www.scielo.org.bo/pdf/riiarn/v3n2/v3n2_a05.pdf (Accessed: 25 December 2026).
 - Hurtado Ulloa, R. and Moraes R., M. (2010) 'Comparación del uso de plantas por dos comunidades campesinas del bosque tucumano-boliviano de Vallegrande (Santa Cruz, Bolivia)', *Ecología en Bolivia*, 45(1), pp. 20–54. Available at: https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1605-25282010000100003 (Accessed: 26 December 2026).
 - Ikeda, M., Melo, A.M. de, Costa, B.P., Pazzini, I.A.E. and Ribani, R.H. (2022) 'Bibliometric review of achachairu (Garcinia humilis): a promising agent for health and future food applications', *Brazilian Journal of Food Technology*, 25, article e2022060. doi:10.1590/1981-6723.06022
+- Instituto Colombiano de Bienestar Familiar and Universidad Nacional de Colombia (2015) *Tabla de composición de alimentos colombianos (TCAC)*. 2nd edn. Bogotá: Instituto Colombiano de Bienestar Familiar. Available at: https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/INEC/IETS/tabla-de-composicion-alimentos-colombianos-2015.pdf (Accessed: 30 December 2026).
+- Jiménez, M.E. and Sammán, N. (2014) 'Caracterización química y cuantificación de fructooligosacáridos, compuestos fenólicos y actividad antirradical de tubérculos y raíces andinos cultivados en el noroeste de Argentina', *Archivos Latinoamericanos de Nutrición*, 64(2), pp. 131–138. Available at: https://biblat.unam.mx/hevila/Archivoslatinoamericanosdenutricion/2014/Vol64/no2/8.pdf (Accessed: 30 December 2026).
+- Lister, C.E., Morrison, S.C., Kerkhofs, N.S. and Wright, K.M. (2005) *The nutritional composition and health benefits of New Zealand tamarillos*. Crop & Food Research Confidential Report No. 1281. Christchurch: New Zealand Institute for Crop & Food Research. Available at: https://www.tamarillo.com/_files/ugd/9dd923_24bdb621cab74cd38ccdc086fa70fb5e.pdf (Accessed: 30 December 2026).
 - Instituto Nacional de Estadística (2015) *Censo Agropecuario 2013: Bolivia*. La Paz: Instituto Nacional de Estadística. Available at: <https://cedla.org/wp-content/uploads/2016/06/cna_BOLIVIA_final.pdf>
 - Instituto Nacional de Estadística (2025) *Bolivia: superficie cultivada, por año agrícola, según cultivo, 1984–2025*. La Paz: Instituto Nacional de Estadística. Available at: <https://www.ine.gob.bo/index.php/estadisticas-economicas/agropecuaria/agricultura-cuadros-estadisticos/>
 - Jacobi, J., Lohse, L. and Milz, J. (2018) 'El cultivo de la hoja de coca en sistemas agroforestales dinámicos en los Yungas de La Paz', *Acta Nova*, 8(4), pp. 604–630. Available at: https://www.scielo.org.bo/scielo.php?script=sci_arttext&pid=S1683-07892018000200008 (Accessed: 25 December 2026).

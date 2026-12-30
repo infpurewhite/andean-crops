@@ -2,6 +2,21 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.157.0] – 2026-12-30
+
+### Added
+
+- Total dietary fibre for cape gooseberry, tree tomato, cocona and rice, each from a second source because the main record gives none. The page marks these values with †, names the source and says how they were measured.
+- `source_record` for single values. A value with its own `source` must now have a `source_record` and a `note`, and must be `verified`; the schema and the validation check this.
+
+### Changed
+
+- Avocado: all values now come from USDA SR Legacy (FDC ID 171705) instead of the Peruvian tables, which report no fibre for it. Energy goes from 130 to 160 kcal, fat from 12.5 to 14.7 g and calcium from 30 to 12 mg per 100 g; fibre is 6.7 g.
+- A value from a second source is not converted to dry matter or to 100 kcal, and is not used to recalculate energy, because it describes other samples.
+- The data rule on combining sources now allows this one case (see [CONTRIBUTING](CONTRIBUTING.md)).
+
+See the [curation record](docs/data-audit.md#fibre-from-a-second-source).
+
 ## [0.156.0] – 2026-12-30
 
 ### Added
