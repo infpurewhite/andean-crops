@@ -2,6 +2,283 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.149.0] – 2026-12-30
+
+### Added
+
+- *Chirimoya*: one statement on where it is grown in Santa Cruz, from an article already cited.
+
+### Checked
+
+- 52 statements that rest on five articles already cited were compared with the articles again. All match.
+
+See the [curation record](docs/data-audit.md#recheck-of-five-more-articles).
+
+## [0.148.0] – 2026-12-30
+
+### Added
+
+- Loche squash, bell pepper and lemon: one statement each on where they are grown in Chuquisaca, from an article already cited.
+
+### Checked
+
+- 69 statements that rest on four articles already cited were compared with the articles again. All match.
+
+See the [curation record](docs/data-audit.md#recheck-of-four-articles).
+
+## [0.147.0] – 2026-12-30
+
+### Added
+
+- *Cañahua* and *tarwi*: one statement each on field trials in the Altiplano of La Paz, from two peer-reviewed articles new to the dataset.
+
+See the [curation record](docs/data-audit.md#cañahua-harvest-and-tarwi-frost).
+
+## [0.146.0] – 2026-12-30
+
+### Added
+
+- Cacao (two statements) and tomato (one) on where they are grown in Bolivia, from three peer-reviewed articles new to the dataset.
+
+See the [curation record](docs/data-audit.md#cacao-collections-and-tomato-markets).
+
+## [0.145.0] – 2026-12-30
+
+### Added
+
+- Quinoa, cassava, plantain, *tarwi* and tomato: one statement each on their growing or use in Bolivia, from three peer-reviewed articles new to the dataset.
+
+See the [curation record](docs/data-audit.md#quinoa-cassava-plantain-tarwi-and-tomato).
+
+## [0.144.0] – 2026-12-30
+
+### Added
+
+- Banana, cacao, *cañahua* and potato: one statement each on their growing in Bolivia, from four peer-reviewed articles new to the dataset.
+
+### Corrected
+
+- The Spanish coffee statement now writes thousands with a point, like the other Spanish statements.
+
+See the [curation record](docs/data-audit.md#banana-cacao-cañahua-and-potato).
+
+## [0.143.0] – 2026-12-30
+
+### Added
+
+- Coffee, rice, lettuce, oats and tomato: one statement each on their growing in Bolivia, from five peer-reviewed articles new to the dataset.
+
+See the [curation record](docs/data-audit.md#coffee-rice-lettuce-oats-and-tomato).
+
+## [0.142.0] – 2026-12-30
+
+### Added
+
+- Radish, mandarin, broad bean, *cañahua* and *tarwi*: one statement each on their growing or use in Bolivia, from four peer-reviewed articles new to the dataset.
+
+See the [curation record](docs/data-audit.md#four-articles-from-la-paz-journals).
+
+## [0.141.0] – 2026-12-30
+
+### Added
+
+- Basil, peach palm, linseed, garlic and oats: seven statements on their use or growing in Bolivia, from five peer-reviewed articles already cited.
+
+See the [curation record](docs/data-audit.md#basil-peach-palm-linseed-garlic-and-oats).
+
+## [0.140.0] – 2026-12-30
+
+### Added
+
+- Cauliflower, passion fruit, turnip, courgette and cucumber: one statement each on their use or growing in Bolivia, from three peer-reviewed articles already cited.
+
+### Corrected
+
+- Versions 0.133.0 to 0.139.0 said that some articles were read in full text. Their full texts were opened, but only the abstract and the cited passages were read. The audit now says so; no statement changes.
+
+See the [curation record](docs/data-audit.md#five-crops-with-few-articles).
+
+## [0.139.0] – 2026-12-29
+
+### Added
+
+- *Tarwi*, barley, lettuce and banana: where each is grown in La Paz, from four peer-reviewed articles new to the dataset, all read in full text.
+
+See the [curation record](docs/data-audit.md#four-more-crops-of-la-paz).
+
+## [0.138.0] – 2026-12-29
+
+### Added
+
+- Fig, coffee, common bean and tomato: where each was grown in La Paz, from four peer-reviewed articles new to the dataset, all read in full text.
+
+See the [curation record](docs/data-audit.md#four-trials-in-la-paz).
+
+## [0.137.0] – 2026-12-29
+
+### Added
+
+- *Ají amarillo*, chard, spinach and parsley: grown in the Serranía del Iñao, Chuquisaca.
+- *Paico*: a medicinal plant in Huacareta, Chuquisaca.
+- Both articles were already cited and were read in full text.
+
+See the [curation record](docs/data-audit.md#five-crops-of-chuquisaca).
+
+## [0.136.0] – 2026-12-29
+
+### Added
+
+- *Cañahua* and amaranth: one statement each on composition, from two peer-reviewed articles new to the dataset. The *cañahua* article was read in full text, the amaranth article in abstract only.
+- Avocado, orange and grapefruit: their use by the Chácobo people of Beni, from an article already cited.
+- Map: Viacha, La Paz.
+
+See the [curation record](docs/data-audit.md#two-andean-grains-and-three-chácobo-fruits).
+
+## [0.135.0] – 2026-12-29
+
+### Added
+
+- Cacao, *achojcha* (caigua), potato and *papalisa* (ulluco): one statement each, from four peer-reviewed articles new to the dataset. The cacao article was read in full text; the other three in abstract only, and the statements say so.
+
+See the [curation record](docs/data-audit.md#end-of-the-search-by-species).
+
+## [0.134.0] – 2026-12-29
+
+### Added
+
+- *Isaño*, peanut, chia, potato and quinoa: one Bolivian study each, from five peer-reviewed articles new to the dataset. All five were read in abstract only, and the statements say so.
+
+See the [curation record](docs/data-audit.md#five-abstracts-from-a-wider-search).
+
+## [0.133.0] – 2026-12-29
+
+### Added
+
+- Amaranth, *cañahua*, *tarwi*, potato and quinoa: Bolivian studies of starch, domestication and crop rotation, from three peer-reviewed articles new to the dataset. Two of them were read in abstract only, and their statements say so.
+
+See the [curation record](docs/data-audit.md#andean-grains-and-tarwi-residues).
+
+## [0.132.0] – 2026-12-29
+
+### Added
+
+- Peach and apple in Independencia, peanut in Irupana, and lettuce and carrot in Mocomoco, from two articles already cited.
+
+See the [curation record](docs/data-audit.md#orchards-and-vegetable-plots).
+
+## [0.131.0] – 2026-12-29
+
+### Added
+
+- Banana, plantain, *achiote*, papaya and mango: food crops that coca farmers of Muñecas, La Paz, grow for home use, from a peer-reviewed article new to the dataset.
+
+See the [curation record](docs/data-audit.md#food-crops-beside-coca-in-muñecas).
+
+## [0.130.0] – 2026-12-29
+
+### Added
+
+- *Zapallo*, *locoto*, *walusa*, wheat and prickly pear: their place in the farming of Coroico and Mocomoco, La Paz, from an article already cited.
+
+See the [curation record](docs/data-audit.md#crops-of-coroico-and-mocomoco).
+
+## [0.129.0] – 2026-12-29
+
+### Added
+
+- *Arracacha* and *yacón*: how farmers of Coroico and Mocomoco tried to sell them, from a peer-reviewed article new to the dataset.
+- Oca, pea and broad bean: where they are grown in La Paz, from two articles already cited.
+
+See the [curation record](docs/data-audit.md#native-roots-and-their-buyers).
+
+## [0.128.0] – 2026-12-29
+
+### Added
+
+- Potato, barley, broad bean, *isaño* and *papalisa*: how they are rotated at Araca, La Paz, from a peer-reviewed article new to the dataset.
+
+See the [curation record](docs/data-audit.md#crop-rotation-at-araca).
+
+## [0.127.0] – 2026-12-29
+
+### Added
+
+- Garlic, plantain, Brazil nut and pineapple: how the Chácobo people of Beni use them, from an article already cited.
+- *Cumbaro* chilli: its samples in a Bolivian national collection, from an article already cited.
+
+See the [curation record](docs/data-audit.md#four-plants-of-the-chácobo-and-the-cumbaro-chilli).
+
+## [0.126.0] – 2026-12-29
+
+### Added
+
+- Zapallo, grapefruit, cabbage and lemon: food plants of the Chiquitano people of Lomerío, Santa Cruz, from an article already cited.
+- Wheat: a traditional remedy in Huacareta, Chuquisaca, from an article already cited.
+
+See the [curation record](docs/data-audit.md#three-plant-lists-compared-again).
+
+## [0.125.0] – 2026-12-29
+
+### Added
+
+- Cucumber, watermelon, *lacayote*, *achojcha* and turmeric: new statements and places from a peer-reviewed survey of six farming communities in the Serranía del Iñao, Chuquisaca, already cited for other crops.
+
+See the [curation record](docs/data-audit.md#five-crops-of-the-serranía-del-iñao).
+
+## [0.124.0] – 2026-12-29
+
+### Added
+
+- Asaí: a peer-reviewed article on the fruit and palm heart from Ixiamas, La Paz, and its place on the map.
+- Carrot and onion: a peer-reviewed article on farm plots near the Vinto smelter, Oruro, that found lead and arsenic in the plants.
+- Achiote and orange: new statements and places from two articles already cited.
+
+See the [curation record](docs/data-audit.md#asaí-carrot-onion-achiote-and-orange).
+
+## [0.123.0] – 2026-12-29
+
+### Added
+
+- Lentil: a peer-reviewed article that shows it in the diet of the Chapare, Cochabamba. It is the first article for this crop.
+- Walusa, linseed, pea and sweet potato: new statements and places from the same article.
+
+See the [curation record](docs/data-audit.md#lentil-and-four-other-foods-of-the-chapare).
+
+## [0.122.0] – 2026-12-29
+
+### Added
+
+- Potato, peach, peanut, avocado and tomato: new statements and places from two peer-reviewed articles already cited, on Vallegrande and Lomerío, Santa Cruz.
+
+See the [curation record](docs/data-audit.md#potato-peach-peanut-avocado-and-tomato).
+
+## [0.121.0] – 2026-12-29
+
+### Added
+
+- Huito and asaí: food uses among the Tsimane’ people, from a peer-reviewed article new to the dataset.
+- Grapefruit, mango and oats: new statements from two peer-reviewed articles already cited, opened again.
+
+See the [curation record](docs/data-audit.md#huito-asaí-grapefruit-mango-and-oats).
+
+## [0.120.0] – 2026-12-29
+
+### Added
+
+- Camu-camu and tumbo: evidence from two peer-reviewed articles new to the dataset.
+- Papaya, cassava and rice: grown in Masicurí, Santa Cruz, from a peer-reviewed article already cited.
+
+See the [curation record](docs/data-audit.md#camu-camu-tumbo-papaya-cassava-and-rice).
+
+## [0.119.0] – 2026-12-29
+
+### Added
+
+- Lima bean: evidence from a peer-reviewed genetic study with a cultivated sample from Bolivia.
+- Avocado, guava and orange: harvest months in Porongo and La Guardia, Santa Cruz, from a peer-reviewed article already cited.
+
+See the [curation record](docs/data-audit.md#lima-bean-avocado-guava-and-orange).
+
 ## [0.118.0] – 2026-12-29
 
 ### Added
