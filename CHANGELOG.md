@@ -2,6 +2,43 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.153.0] – 2026-12-30
+
+### Added
+
+- Kale and cashew apple: a second article each, both already cited for other crops.
+- Celery, chard and *lacayote*: one statement each on where they are grown in Bolivia, from the same two articles.
+
+### Checked
+
+- 21 statements that rest on five articles already cited were compared with the articles again. All match.
+
+See the [curation record](docs/data-audit.md#recheck-of-five-articles-with-a-second-source-for-kale-and-cashew-apple).
+
+## [0.152.0] – 2026-12-30
+
+### Added
+
+- Broccoli, spinach, radish, cucumber and barley: one statement each on their place in the diet of households in Cochabamba, from an article already cited.
+
+### Checked
+
+- 36 statements that rest on five articles already cited were compared with the articles again. All match.
+
+See the [curation record](docs/data-audit.md#recheck-of-five-articles-on-crops-and-diets).
+
+## [0.151.0] – 2026-12-30
+
+### Added
+
+- Strawberry, cabbage, *tumbo*, *yacón* and *locoto*: one statement each on where they are grown in Bolivia, from two articles already cited.
+
+### Checked
+
+- 25 statements that rest on four articles already cited were compared with the articles again. All match.
+
+See the [curation record](docs/data-audit.md#recheck-of-four-articles-on-farming-systems).
+
 ## [0.150.0] – 2026-12-30
 
 ### Added
