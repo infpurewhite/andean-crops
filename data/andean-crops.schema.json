@@ -437,6 +437,7 @@
         "taxon",
         "crop_group",
         "region",
+        "origin",
         "edible_part",
         "food",
         "composition",
@@ -532,6 +533,14 @@
           "enum": [
             "andes",
             "amazonia"
+          ]
+        },
+        "origin": {
+          "description": "native: domesticated or traditionally harvested in the Andes or the adjacent South American lowlands before 1492. introduced: brought in after 1492 or domesticated outside this area. unresolved: place of domestication not established.",
+          "enum": [
+            "native",
+            "introduced",
+            "unresolved"
           ]
         },
         "edible_part": {

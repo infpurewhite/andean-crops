@@ -31,6 +31,7 @@ export function makeCrop(values, overrides = {}, verification = "corroborated") 
     taxon: { genus: "Testus", species: "cropus", authority: "L.", family: "Testaceae" },
     crop_group: "pseudocereal",
     region: "andes",
+    origin: "native",
     edible_part: "seed",
     food: { description: "Seed, dry", condition: "dry" },
     composition: {

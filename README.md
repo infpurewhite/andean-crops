@@ -12,11 +12,11 @@ The project follows food-composition conventions (FAO/INFOODS component identifi
 - **Shows provenance for every value**: the source record, whether the source food matches the crop directly or is a proxy, and the verification level.
 - **Runs quality checks per crop**: energy recalculated from macronutrients, the sum of proximates, and logical bounds.
 - **Cites its evidence.** Statements on bioactive compounds and antinutrients carry Harvard citations. Each crop card has an expandable list of its sources, with DOIs where they exist. Statements not yet checked against the source are marked.
-- **Supports search, filters (crop group, region and source status), sorting, card and table views, and shareable URLs.** The region filter separates Andean crops from Amazonian foods. Search ignores diacritics, so "canihua" finds Cañihua.
+- **Supports search, filters (crop group, region, origin and source status), sorting, card and table views, and shareable URLs.** The region filter separates Andean crops from Amazonian foods. The origin filter separates native crops from introduced ones; with the fruit group (`?group=fruit&origin=native`) it lists the native Andean and Amazonian fruits. Search ignores diacritics, so "canihua" finds Cañihua.
 - **Maps the evidence of occurrence in Bolivia** on a separate page (`map.html`): 131 crops at the places, regions or departments that a cited source names, with the cultivated area by department (Instituto Nacional de Estadística, 2024–2025) for 58 of them.
 - **Works in English and Spanish, one language at a time.** The EN/ES switch (or `?lang=es` in the URL) gives a complete Spanish version: interface, crop names, notes, methods, flags, food descriptions and photo descriptions. Each version shows only its own language, apart from names that are cited as published (titles of works, authors, file names) and local crop names, which are labelled as such. The choice is remembered.
 
-## Data status (version 0.155.0)
+## Data status (version 0.156.0)
 
 The dataset covers 142 crops: 123 listed under the Andes and 19 under Amazonia. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps.
 
@@ -226,7 +226,7 @@ tests/                         node:test suites
 
 ## Data model in brief
 
-Each crop record holds its English and Spanish common names, other English names and local names, the taxon (with authority and family), crop group, region (`andes` or `amazonia`), edible part, a food description and its condition (`dry`, `dried` or `fresh`), and the composition. Each composition value has a number, an optional per-value source and a verification level (`verified`, `corroborated` or `unverified`). Components use FAO/INFOODS tagnames (for example `CHOCDF` for total carbohydrate by difference). Notes are typed (`bioactive`, `antinutrient`, `processing` or `context`), cite sources by identifier and state whether they were checked against those sources. See [docs/methodology.md](docs/methodology.md) for the full specification, and [CONTRIBUTING.md](CONTRIBUTING.md) for how to add or correct data.
+Each crop record holds its English and Spanish common names, other English names and local names, the taxon (with authority and family), crop group, region (`andes` or `amazonia`), origin (`native`, `introduced` or `unresolved`), edible part, a food description and its condition (`dry`, `dried` or `fresh`), and the composition. Each composition value has a number, an optional per-value source and a verification level (`verified`, `corroborated` or `unverified`). Components use FAO/INFOODS tagnames (for example `CHOCDF` for total carbohydrate by difference). Notes are typed (`bioactive`, `antinutrient`, `processing` or `context`), cite sources by identifier and state whether they were checked against those sources. See [docs/methodology.md](docs/methodology.md) for the full specification, and [CONTRIBUTING.md](CONTRIBUTING.md) for how to add or correct data.
 
 ## Limitations
 

@@ -2,6 +2,14 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.156.0] – 2026-12-30
+
+### Added
+
+- An origin for every crop (`native`, `introduced` or `unresolved`) and an origin filter on the page, in English and Spanish. With the fruit group it lists the native Andean and Amazonian fruits. The codes follow the scope decisions already recorded; no nutrient value changes.
+
+See the [curation record](docs/data-audit.md#origin-of-every-crop).
+
 ## [0.155.0] – 2026-12-30
 
 ### Added

@@ -44,6 +44,12 @@ describe("filterCrops", () => {
     assert.deepEqual(filterCrops(crops, { query: "quinoa glucosinolate" }), []);
   });
 
+  it("lists the native fruits without the introduced ones", () => {
+    const fruits = ids(filterCrops(crops, { group: "fruit", origin: "native" }));
+    for (const id of ["camu-camu", "lucuma", "aguaje", "tumbo"]) assert.ok(fruits.includes(id), id);
+    for (const id of ["apple", "banana", "mango", "avocado", "tuna", "giant-granadilla"]) assert.ok(!fruits.includes(id), id);
+  });
+
   it("filters by crop group and by source status", () => {
     const vegetables = filterCrops(crops, { group: "vegetable" });
     assert.ok(vegetables.every((crop) => crop.crop_group === "vegetable"));
@@ -179,7 +185,7 @@ describe("distinctConditions", () => {
 
 describe("parseState and serialiseState", () => {
   it("falls back to defaults for invalid parameters", () => {
-    const state = parseState(new URLSearchParams("group=fruit&region=pampa&basis=per-cup&sort=x&view=grid"), GROUPS);
+    const state = parseState(new URLSearchParams("group=fruit&region=pampa&origin=moon&basis=per-cup&sort=x&view=grid"), GROUPS);
     assert.deepEqual(state, { ...DEFAULT_STATE });
   });
 
@@ -188,6 +194,7 @@ describe("parseState and serialiseState", () => {
       query: "oca",
       group: "root_tuber",
       region: "amazonia",
+      origin: "native",
       basis: BASES.PER_ENERGY,
       sort: "iron-desc",
       view: "table",
