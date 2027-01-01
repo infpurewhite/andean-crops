@@ -1,10 +1,10 @@
 # Methodology
 
-This document specifies how the dataset is structured, how values are expressed and checked, and what the verification levels mean. It applies to dataset version 0.157.0.
+This document specifies how the dataset is structured, how values are expressed and checked, and what the verification levels mean. It applies to dataset version 0.158.0.
 
 ## 1. Scope and unit of observation
 
-The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.157.0 covers 142 crops in eight crop groups and two natural regions. All have composition values, 82 from the Peruvian national food composition tables, 58 from USDA SR Legacy and two from published analyses (Section 6.1); none is pending (Section 6.4).
+The unit of observation is a **crop record**: one crop species, represented by one food (a defined edible part in a defined state) and one set of composition values per 100 g edible portion. Version 0.158.0 covers 142 crops in eight crop groups and two natural regions. All have composition values, 84 from the Peruvian national food composition tables, 56 from USDA SR Legacy and two from published analyses (Section 6.1); none is pending (Section 6.4).
 
 The scope is crops of the Andes and, since version 0.7.0, Amazonian foods eaten in Bolivia. Each record states its natural region (`andes` or `amazonia`). Camu-camu and sacha inchi, added in version 0.4.0, are Amazonian crops and are listed under `amazonia`; prickly pear was domesticated in Mexico, and cushuro is a cyanobacterium collected from the wild (see the [data audit](data-audit.md#audit-of-the-pull-request-2-dataset)). The eight Amazonian foods added in version 0.7.0 are described in the [data audit](data-audit.md#curation-of-amazonian-foods-eaten-in-bolivia). Passion fruit, added in version 0.8.0 at the maintainer's request, is listed under `amazonia` as a lowland fruit; no source on its use in Bolivia is cited yet (see the [data audit](data-audit.md#curation-of-passion-fruit)). Version 0.9.0 added sweet potato, listed under `andes`, and soursop, pineapple, caimito and huito, listed under `amazonia` as lowland fruits; no source on the use of these four in Bolivia is cited yet (see the [data audit](data-audit.md#curation-of-sweet-potato-soursop-pineapple-caimito-and-huito)). Version 0.10.0 added guava and cashew apple, listed under `amazonia` as lowland fruits, also without a cited source on their use in Bolivia (see the [data audit](data-audit.md#curation-of-guava-and-cashew-apple)).
 
@@ -110,11 +110,13 @@ EP: edible portion.
 
 ## 4. Expression bases
 
-Let *x* be a value per 100 g edible portion, *w* the water content (g/100 g) and *E* the reported energy (kcal/100 g).
+Let *x* be a value per 100 g edible portion, *w* the water content (g/100 g) and *E*<sub>calc</sub> the energy recalculated from the macronutrients (kcal/100 g; Section 5.1).
 
 - **As described**: *x*, the value for the food in the state described.
 - **Dry matter (DM)**: *x*<sub>DM</sub> = *x* × 100 / (100 − *w*), defined for 0 ≤ *w* < 100. It is computed only when water is reported **in the same record**, because combining a water value from another sample would give an invalid ratio. Water itself is not expressed on a DM basis.
-- **Per energy**: *x*<sub>E</sub> = *x* × 100 / *E* (per 100 kcal), defined for *E* > 0. This nutrient-density basis does not depend on water content, so dry and fresh foods can be compared directly. Energy itself cannot be expressed per 100 kcal, so it is displayed and sorted per 100 g as described.
+- **Per energy**: *x*<sub>E</sub> = *x* × 100 / *E*<sub>calc</sub> (per 100 kcal), defined for *E*<sub>calc</sub> > 0. This nutrient-density basis does not depend on water content, so dry and fresh foods can be compared directly. Energy itself cannot be expressed per 100 kcal, so it is displayed and sorted per 100 g, as reported by the source.
+
+  The recalculated energy is used, not the reported one, because the sources count energy differently. The Peruvian tables use food-specific factors and count none from dietary fibre; in the 60 Peruvian records with fibre, *E*<sub>calc</sub> is a median 24 % above the reported energy, against less than 1 % in the 55 USDA records. Dividing by the reported energy, as versions up to 0.157.0 did, therefore raised the nutrient density of Peruvian records: celery ranked 2nd for protein per 100 kcal and ranks 24th on a common convention. *E*<sub>calc</sub> needs protein, fat, total carbohydrate and fibre from one source. The 26 records without them have no value on this basis; fibre is not assumed to be zero.
 
 When values are shown per 100 g as described and the displayed records differ in condition, the explorer warns that the comparison is not like-for-like. Sorting places records without a value on the active basis last.
 
@@ -128,9 +130,11 @@ Energy is recalculated with general conversion factors (FAO, 2003):
 
 *E*<sub>calc</sub> = 4 *P* + 9 *F* + 4 (*C* − *DF*) + 2 *DF*
 
-where *P* is protein, *F* fat, *C* total carbohydrate by difference and *DF* dietary fibre (g/100 g). *C* − *DF* approximates available carbohydrate and is bounded below by zero. The relative difference δ = (*E*<sub>calc</sub> − *E*)/*E* is flagged for review (status `warn`) when |δ| > 0.10.
+where *P* is protein, *F* fat, *C* total carbohydrate by difference and *DF* dietary fibre (g/100 g). *C* − *DF* approximates available carbohydrate and is bounded below by zero. *E* is the energy reported by the source. The relative difference δ = (*E*<sub>calc</sub> − *E*)/*E* is flagged for review (status `warn`) when |δ| > 0.10.
 
-The 10 % tolerance is a screening heuristic chosen for this dataset, not a published limit. Moderate differences are expected because sources may use food-specific factors and because carbohydrate by difference also contains organic acids and other non-carbohydrate residues. The Peruvian tables calculate energy with food-specific Atwater factors and count no energy from dietary fibre (Reyes García, Gómez Sánchez Prieto and Espinoza Barrientos, 2023, Tables 3 and 4), so the check flags their high-fibre foods for review. With fibre counted at 0 kcal/g, their energies lie within 3–13 % of the general-factor recalculation; the flags reflect this difference in convention, not transcription errors. Vegetables can differ more, because the tables' factors for them are lower (2.44 kcal/g protein, 8.37 fat, 3.57 carbohydrate; Table 4): paico lies 20 %, garlic and onion 15 % and tomato 14 % below the general-factor recalculation, whereas the tables' own factors reproduce the printed values (40.7, 121.4, 40.4 and 14.7 kcal against 41, 121, 40 and 15).
+The recalculated energy is also the denominator of the per-energy basis (Section 4).
+
+The 10 % tolerance is a screening heuristic chosen for this dataset, not a published limit. Moderate differences are expected because sources may use food-specific factors and because carbohydrate by difference also contains organic acids and other non-carbohydrate residues. The Peruvian tables calculate energy with food-specific Atwater factors and count no energy from dietary fibre (Reyes García, Gómez Sánchez Prieto and Espinoza Barrientos, 2023, Tables 3 and 4), so the check flags their high-fibre foods for review. With fibre counted at 0 kcal/g, most of their energies lie within about 13 % of the general-factor recalculation; the flags reflect this difference in convention, not transcription errors. Vegetables can differ more, because the tables' factors for them are lower (2.44 kcal/g protein, 8.37 fat, 3.57 carbohydrate; Table 4): paico lies 20 %, garlic and onion 15 % and tomato 14 % below the general-factor recalculation, whereas the tables' own factors reproduce the printed values (40.7, 121.4, 40.4 and 14.7 kcal against 41, 121, 40 and 15).
 
 ### 5.2 Sum of proximates
 
@@ -231,6 +235,8 @@ The value keeps its own source, record and note, and the page marks it with †.
 
 In the same version, avocado moved from the Peruvian tables (C 55, 'Palta') to USDA SR Legacy (FDC ID 171705, SR Legacy NDB 09037), at the maintainer's decision, because the Peruvian row reports no fibre. All 15 values were read from the FoodData Central API on 30 December 2026; the proximate sum is 100.00 g.
 
+In version 0.158.0, two proxies were replaced by rows of the Peruvian tables that name the crop: kiwicha (A 1, 'Kiwicha, achita o achis o amaranto', previously USDA 'Amaranth grain, uncooked') and cape gooseberry (C 100, 'Aguaymanto', previously USDA 'Groundcherries'). Both were extracted from the same PDF (same SHA-256 as in version 0.15.0) by two methods: as a text line laid out by `pdftotext -layout` and as words placed by their position on the page. The two agree in all 22 columns for both rows and for the control row (soursop, C 22), which equals the existing record. Both proximate sums are 100.0 g, and available carbohydrate plus fibre equals total carbohydrate. Cape gooseberry now has fibre in its main record, so its second-source value of version 0.157.0 was removed. The [data audit](data-audit.md#kiwicha-and-cape-gooseberry-from-the-peruvian-tables) gives the values before and after.
+
 ### 6.2 Rules enforced by validation
 
 - `verified` or `corroborated` values must trace to an identified (non-internal) source.
@@ -273,10 +279,10 @@ Names are binomials with author abbreviations; plant families follow APG IV (for
 - **Variability.** Single values hide variation between genotypes, growing environments and seasons. No ranges, sample sizes or uncertainty estimates are available yet.
 - **Method heterogeneity.** Fibre (total dietary versus crude), fat-extraction methods and nitrogen-to-protein factors may differ between sources and are mostly undocumented.
 - **Geographic match.** The Amazonian foods eaten in Bolivia are described by Peruvian samples of the same species (Section 6.1). Composition can differ between populations and growing environments, so these records are direct matches by species and food, not by place. Passion fruit is described by a USDA SR Legacy record, not by Bolivian or Peruvian samples. Zapallo, walusa, banana, plantain, lemon, peach, wheat, grapefruit, apple, pear, apricot, beetroot, chia and sesame are also described by USDA records; the zapallo record is hubbard squash, a type sold in the United States.
-- **Food matching.** Five records are proxies: coffee (unroasted beans of a species the table does not name), kiwicha (amaranth grain of unspecified species), cape gooseberry (groundcherries), Andean blackberry (*mora o zarzamora*) and Andean elderberry (elderberries of an unnamed *Sambucus* species).
+- **Food matching.** The Peruvian tables give common names, not species; a name that refers to one crop in Peru is taken as a direct match. Three records are proxies: coffee (unroasted beans of a species the table does not name), Andean blackberry (*mora o zarzamora*) and Andean elderberry (elderberries of an unnamed *Sambucus* species).
 - **Verification depth.** USDA-derived values were checked against the primary database records, but the database gives one value per food, often from few samples, and some values are imputed rather than measured (for example, zero vitamin C in legumes).
 - **Check sensitivity.** The energy tolerance is heuristic. The proximate-sum check is weak for carbohydrate calculated by difference and cannot run without water and ash, which every record now reports.
-- **Comparisons.** The per-energy basis measures nutrient density. It is not a ranking of dietary quality, and energy-dense foods score low by construction.
+- **Comparisons.** The per-energy basis measures nutrient density. It is not a ranking of dietary quality, and energy-dense foods score low by construction. General energy factors are themselves an approximation, and carbohydrate by difference includes organic acids, which matters most for foods low in energy.
 
 ## References
 

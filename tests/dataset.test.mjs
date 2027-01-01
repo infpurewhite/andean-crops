@@ -1,6 +1,7 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { calculateEnergyKcal } from "../assets/js/nutrition.js";
 import { validateDataset, validateIntegrity, validateSchema } from "../scripts/lib/dataset-validation.mjs";
 import { tidyRows, toCsv } from "../scripts/lib/tidy-export.mjs";
 import { loadDataset, loadSchema } from "./helpers.mjs";
@@ -61,6 +62,23 @@ describe("shipped dataset", () => {
       for (const [id, entry] of Object.entries(record.composition.values)) {
         if (entry.value === 0) assert.ok(entry.note, `${record.id} ${id} is zero without a note`);
       }
+    }
+  });
+
+  it("lacks energy recalculation only where the main source gives no fibre, as the page says", () => {
+    for (const record of loadDataset().crops.filter((c) => c.composition.status !== "pending")) {
+      const { fibre } = record.composition.values;
+      assert.equal(calculateEnergyKcal(record) === null, !fibre || Boolean(fibre.source), record.id);
+    }
+  });
+
+  it("takes kiwicha and aguaymanto from the Peruvian rows that name them, not from a proxy", () => {
+    const dataset = loadDataset();
+    for (const [id, row] of [["kiwicha", "A 1, 'Kiwicha, achita o achis o amaranto'"], ["cape-gooseberry", "C 100, 'Aguaymanto'"]]) {
+      const { composition, flags } = crop(dataset, id);
+      assert.deepEqual([composition.source, composition.source_record, composition.match], ["ins-2023-tpca", row, "direct"]);
+      assert.deepEqual(flags, []);
+      assert.ok(Object.values(composition.values).every((entry) => !entry.source), `${id} mixes sources`);
     }
   });
 
@@ -128,7 +146,7 @@ describe("validator catches defects", () => {
 
   it("rejects proxy matches that are not flagged", () => {
     const dataset = loadDataset();
-    crop(dataset, "kiwicha").flags = [];
+    crop(dataset, "coffee").flags = [];
     assert.ok(errorsOf(dataset).some((error) => error.includes("proxy-match")));
   });
 

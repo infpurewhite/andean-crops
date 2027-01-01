@@ -1,6 +1,6 @@
 # Data audits
 
-This document records two audits, 157 curation records and one scope decision:
+This document records two audits, 158 curation records and one scope decision:
 
 1. [The version 0.1 dataset](#audit-of-the-version-01-dataset) (13 November 2026), which led to versions 0.2.0 and 0.3.0.
 2. [The dataset merged from pull request 2](#audit-of-the-pull-request-2-dataset) (28 November 2026), retired in version 0.4.0.
@@ -164,8 +164,9 @@ This document records two audits, 157 curation records and one scope decision:
 160. [Recheck of five articles on the lowlands and on oilseeds](#recheck-of-five-articles-on-the-lowlands-and-on-oilseeds) (30 December 2026), added in version 0.155.0.
 161. [Origin of every crop](#origin-of-every-crop) (30 December 2026), added in version 0.156.0.
 162. [Fibre from a second source](#fibre-from-a-second-source) (30 December 2026), added in version 0.157.0.
+163. [Kiwicha and cape gooseberry from the Peruvian tables](#kiwicha-and-cape-gooseberry-from-the-peruvian-tables) (1 January 2027), added in version 0.158.0.
 
-The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 162.
+The [curation backlog](#curation-backlog) and the [candidates not added](#candidates-not-added) at the end apply to all 163.
 
 ## Audit of the version 0.1 dataset
 
@@ -229,6 +230,8 @@ The energy (325 kcal), carbohydrate (71.4 g), calcium (250 mg) and iron (14.8 mg
 The USDA record describes "amaranth grain" without naming a species, whereas kiwicha is *Amaranthus caudatus*.
 
 **Resolution.** Recorded as a proxy match (FAO/INFOODS, 2012b) and flagged. Water and ash were not added because they could not be corroborated for this record, so dry-matter values are unavailable for kiwicha.
+
+**Update.** Replaced in version 0.158.0 by the Peruvian row for kiwicha (see [the curation record](#kiwicha-and-cape-gooseberry-from-the-peruvian-tables)).
 
 #### 6. Tarwi values describe a seed that is not eaten raw
 
@@ -3590,6 +3593,38 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 | Achira, ulluco, pepino dulce, caigua and others in ICBF (2015) | Table C8 | Crude fibre only |
 
 Maca, cañihua, huito and chuño have published values that could not be opened (the sites refuse automated access or did not answer). They stay empty until someone reads the originals. The other crops had no acceptable value in the searches made.
+
+## Kiwicha and cape gooseberry from the Peruvian tables
+
+**Scope:** the composition of `kiwicha` and `cape-gooseberry`, and the energy used for values per 100 kcal, in version 0.158.0.
+
+Both crops used a USDA record that names no species. The Peruvian tables, already the main source of the dataset, have a row for each. All values are per 100 g edible portion; – means not reported.
+
+| Component | Kiwicha: USDA 170682 | Kiwicha: Peru A 1 | Cape gooseberry: USDA 173043 | Cape gooseberry: Peru C 100 |
+|---|---:|---:|---:|---:|
+| Energy, kcal | 371 | 351 | 53 | 51 |
+| Water, g | 11.29 | 9.2 | 85.4 | 79.8 |
+| Protein, g | 13.56 | 12.8 | 1.9 | 1.9 |
+| Fat, g | 7.02 | 6.6 | 0.7 | 0.0 |
+| Total carbohydrate, g | 65.25 | 69.1 | 11.2 | 17.3 |
+| Dietary fibre, g | 6.7 | 9.3 | 5.2 (second source) | 4.9 |
+| Ash, g | 2.88 | 2.3 | 0.8 | 1.0 |
+| Calcium, mg | 159 | 236 | 9 | 11 |
+| Iron, mg | 7.61 | 7.32 | 1.0 | 1.24 |
+| Zinc, mg | 2.87 | 2.68 | – | 0.40 |
+| Vitamin A | 0 µg RAE | 10 µg RE | 36 µg RAE | 440 µg RE |
+| Thiamine, mg | 0.116 | 0.09 | 0.11 | – |
+| Riboflavin, mg | 0.2 | 0.18 | 0.04 | – |
+| Niacin, mg | 0.923 | 1.58 | 2.8 | – |
+| Vitamin C, mg | 4.2 | 1.30 | 11.0 | 43.30 |
+
+### Decisions
+
+1. **Direct matches.** The tables print common names, not species. Their introduction uses kiwicha as an example and gives *achita*, *achis* and *amaranto* as other names for the same food. *Aguaymanto* is the Peruvian name of *Physalis peruviana* *[curator knowledge]*. Other rows with a common name that refers to one crop are treated in the same way.
+2. **No mixed records.** Thiamine, riboflavin and niacin of cape gooseberry are not kept from the USDA record: a second source must describe the same species (rule 3 of [Section 6.1](methodology.md#61-verification-levels-per-value)), and that record names none.
+3. **Second-source fibre removed.** The 5.2 g of Añibarro-Ortega et al. (2025) filled a gap that the new record does not have. It is close to the 4.9 g of the tables.
+4. **Vitamin A.** RE is twice RAE for plant foods, so 440 µg RE corresponds to 220 µg RAE, about six times the USDA value.
+5. **Energy per 100 kcal.** Values per 100 kcal now use energy recalculated with the same factors for every record ([Section 4](methodology.md#4-expression-bases)). 116 of the 142 crops have the inputs; the other 26 have no fibre value from their main source and show no value on this basis. No stored value changes.
 
 ## Curation backlog
 
