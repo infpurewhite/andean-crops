@@ -9,6 +9,7 @@
 import { citationAnchor, h, referenceDetails } from "./dom.js";
 import {
   BASES,
+  calculateEnergyKcal,
   effectiveBasis,
   expressValue,
   formatNumber,
@@ -437,7 +438,8 @@ export class CropExplorer {
       const withWater = crops.filter((crop) => getValue(crop, "water") !== null).length;
       message = this.t("basisNote.dryMatter", { withWater, count: crops.length });
     } else if (this.state.basis === BASES.PER_ENERGY) {
-      message = this.t("basisNote.perEnergy");
+      const withEnergy = crops.filter((crop) => calculateEnergyKcal(crop) !== null).length;
+      message = this.t("basisNote.perEnergy", { withEnergy, count: crops.length });
     }
     note.hidden = message === null;
     note.textContent = message ?? "";
@@ -472,6 +474,7 @@ export class CropExplorer {
     if (isSupplementary(crop, componentId)) return this.t("missing.otherSource");
     if (basis === BASES.DRY_MATTER && componentId === "water") return this.t("missing.waterDryMatter");
     if (basis === BASES.DRY_MATTER) return this.t("missing.noWater");
+    if (basis === BASES.PER_ENERGY) return this.t("missing.noEnergy");
     return this.t("missing.notAvailable");
   }
 

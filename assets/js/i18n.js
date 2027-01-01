@@ -126,7 +126,7 @@ const EN = {
   "basisNote.dryMatter":
     "Dry-matter values need the water content, which is reported for {withWater} of the {count} crops shown. Other values are shown as “–”.",
   "basisNote.perEnergy":
-    "Values per 100 kcal express nutrient density and do not depend on water content. Energy is shown per 100 g as described.",
+    "Values per 100 kcal express nutrient density and do not depend on water content. Sources count energy differently (the Peruvian tables count none from fibre), so energy is recalculated here in the same way for every crop. This needs protein, fat, carbohydrate and fibre from one source, which {withEnergy} of the {count} crops shown have. Other values are shown as “–”. The energy figure itself is the one the source reports, per 100 g.",
   "unit.dryMatter": "DM",
 
   "view.cards": "Cards",
@@ -208,6 +208,7 @@ const EN = {
   "missing.notReported": "Not reported",
   "missing.waterDryMatter": "Not applicable on a dry-matter basis",
   "missing.noWater": "Water content not reported, so no dry-matter value",
+  "missing.noEnergy": "Fibre not reported by the main source, so no value per 100 kcal",
   "missing.notAvailable": "Not available",
   "missing.otherSource": "Measured on another sample, so shown only per 100 g of food",
   "value.unverified": "Unverified value",
@@ -356,7 +357,7 @@ const ES = {
   "basisNote.dryMatter":
     "Los valores en materia seca requieren el contenido de agua, que se informa para {withWater} de los {count} cultivos mostrados. Los demás valores se muestran como «–».",
   "basisNote.perEnergy":
-    "Los valores por 100 kcal expresan densidad de nutrientes y no dependen del contenido de agua. La energía se muestra por 100 g tal como se describe.",
+    "Los valores por 100 kcal expresan densidad de nutrientes y no dependen del contenido de agua. Las fuentes calculan la energía de forma distinta (las tablas peruanas no cuentan la de la fibra), por lo que aquí se recalcula de la misma manera para todos los cultivos. Para ello se necesitan proteínas, grasa, carbohidratos y fibra de una misma fuente, disponibles para {withEnergy} de los {count} cultivos mostrados. Los demás valores se muestran como «–». La cifra de energía es la que informa la fuente, por 100 g.",
   "unit.dryMatter": "MS",
 
   "view.cards": "Fichas",
@@ -438,6 +439,7 @@ const ES = {
   "missing.notReported": "No informado",
   "missing.waterDryMatter": "No aplicable en base de materia seca",
   "missing.noWater": "No se informa el contenido de agua, por lo que no hay valor en materia seca",
+  "missing.noEnergy": "La fuente principal no informa la fibra, por lo que no hay valor por 100 kcal",
   "missing.notAvailable": "No disponible",
   "missing.otherSource": "Medido en otra muestra; solo se muestra por 100 g de alimento",
   "value.unverified": "Valor no verificado",
