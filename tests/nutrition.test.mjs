@@ -68,13 +68,27 @@ describe("expressValue and effectiveBasis", () => {
   it("supports the three bases", () => {
     assert.equal(expressValue(quinoa, "iron", BASES.AS_DESCRIBED), 4.57);
     close(expressValue(quinoa, "iron", BASES.DRY_MATTER), (4.57 * 100) / 86.72);
-    close(expressValue(quinoa, "iron", BASES.PER_ENERGY), (4.57 * 100) / 368);
+    close(expressValue(quinoa, "iron", BASES.PER_ENERGY), (4.57 * 100) / 353.75);
   });
 
   it("returns null where a conversion is undefined", () => {
     assert.equal(expressValue(quinoa, "water", BASES.DRY_MATTER), null);
     assert.equal(expressValue(quinoa, "energy", BASES.PER_ENERGY), null);
     assert.equal(expressValue(makeCrop({ iron: 2 }), "iron", BASES.DRY_MATTER), null);
+  });
+
+  it("gives the same value per 100 kcal whichever way the source counts energy", () => {
+    // The same food, with energy as a table that counts nothing from fibre would print it.
+    const withoutFibreEnergy = makeCrop({ ...QUINOA, energy: 353.75 - 2 * QUINOA.fibre });
+    for (const id of ["protein", "fibre", "iron"]) {
+      assert.equal(expressValue(withoutFibreEnergy, id, BASES.PER_ENERGY), expressValue(quinoa, id, BASES.PER_ENERGY));
+    }
+  });
+
+  it("gives no value per 100 kcal when energy cannot be recalculated", () => {
+    const { fibre: _fibre, ...withoutFibre } = QUINOA;
+    assert.equal(expressValue(makeCrop(withoutFibre), "iron", BASES.PER_ENERGY), null);
+    assert.notEqual(expressValue(makeCrop(withoutFibre), "iron", BASES.DRY_MATTER), null);
   });
 
   it("rejects unknown bases", () => {

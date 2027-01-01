@@ -8,7 +8,7 @@ The project follows food-composition conventions (FAO/INFOODS component identifi
 
 ## What the explorer does
 
-- **Compares on a valid basis.** Values can be shown per 100 g of the food as described, per 100 g dry matter (where water is reported) or per 100 kcal (nutrient density). The page warns when per-100 g comparisons mix dry seeds, a dried hypocotyl and fresh tubers.
+- **Compares on a valid basis.** Values can be shown per 100 g of the food as described, per 100 g dry matter (where water is reported) or per 100 kcal (nutrient density, where fibre is reported). Energy is recalculated in the same way for every crop for the per-100 kcal view, because sources count it differently. The page warns when per-100 g comparisons mix dry seeds, a dried hypocotyl and fresh tubers.
 - **Shows provenance for every value**: the source record, whether the source food matches the crop directly or is a proxy, and the verification level.
 - **Runs quality checks per crop**: energy recalculated from macronutrients, the sum of proximates, and logical bounds.
 - **Cites its evidence.** Statements on bioactive compounds and antinutrients carry Harvard citations. Each crop card has an expandable list of its sources, with DOIs where they exist. Statements not yet checked against the source are marked.
@@ -16,19 +16,19 @@ The project follows food-composition conventions (FAO/INFOODS component identifi
 - **Maps the evidence of occurrence in Bolivia** on a separate page (`map.html`): 131 crops at the places, regions or departments that a cited source names, with the cultivated area by department (Instituto Nacional de Estadística, 2024–2025) for 58 of them.
 - **Works in English and Spanish, one language at a time.** The EN/ES switch (or `?lang=es` in the URL) gives a complete Spanish version: interface, crop names, notes, methods, flags, food descriptions and photo descriptions. Each version shows only its own language, apart from names that are cited as published (titles of works, authors, file names) and local crop names, which are labelled as such. The choice is remembered.
 
-## Data status (version 0.157.0)
+## Data status (version 0.158.0)
 
-The dataset covers 142 crops: 123 listed under the Andes and 19 under Amazonia. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps. Four foods take their fibre from a second measured source, which the page names.
+The dataset covers 142 crops: 123 listed under the Andes and 19 under Amazonia. Composition data are entered only where a named source record could be traced; nothing is estimated to fill gaps. Three foods take their fibre from a second measured source, which the page names.
 
 | Status | Crops | Values |
 |---|---|---|
-| **Peruvian national food composition tables** (Instituto Nacional de Salud, 11th edn, 2023; each record cites its table code) | Cañihua, tarwi, maca, purple corn, mashua, oca, ulluco, yacón, arracacha, achira, chuño, sweet potato, ñuña, sacha inchi, lúcuma, tree tomato, pepino dulce, sweet granadilla, banana passionfruit, camu-camu, prickly pear, pacay, Andean blackberry (proxy), ají amarillo, rocoto, caigua, huacatay, paico, mountain papaya, loche squash, sanky, cushuro; crops of the Yungas and valleys introduced after 1492, domesticated outside the Andes or of unknown origin: broad bean, mandarin, sweet orange, papaya, pea, grape, tomato, onion, garlic, carrot, mango, barley, taro, fig, quince, strawberry, chickpea, fig-leaf gourd, giant granadilla, lettuce, watermelon, oats, cowpea, cucumber, carambola, tamarind, celery, parsley, basil, rice, ginger, turmeric, melon, soybean, coriander, coffee (proxy); Amazonian foods eaten in Bolivia: Brazil nut, cacao, cassava, aguaje, majo, peach palm, soursop, pineapple, caimito, huito, guava, cashew apple, cocona, annatto | 1140 |
-| **USDA SR Legacy** (checked against the primary FoodData Central records) | Quinoa, kiwicha (proxy), potato, lima bean, common bean, peanut, cape gooseberry (proxy), cherimoya, naranjilla, passion fruit, Andean elderberry (proxy), zapallo (hubbard squash), walusa, cumbaro chilli; introduced crops (scope decision of version 0.14.0): banana, plantain, lemon, peach, wheat, grapefruit, apple, pear, apricot, beetroot, chia, sesame, Swiss chard, spinach, bell pepper, leek, anise, lime, pomelo, peppermint, cabbage, broccoli, radish, coconut, cauliflower, pomegranate, linseed, kale, rocket, thyme, oregano, courgette, aubergine, lentil, turnip, spearmint, loquat, cumin, rosemary, artichoke, rye, pigeon pea, Java plum, avocado | 863 |
+| **Peruvian national food composition tables** (Instituto Nacional de Salud, 11th edn, 2023; each record cites its table code) | Cañihua, kiwicha, tarwi, maca, purple corn, mashua, oca, ulluco, yacón, arracacha, achira, chuño, sweet potato, ñuña, sacha inchi, lúcuma, cape gooseberry, tree tomato, pepino dulce, sweet granadilla, banana passionfruit, camu-camu, prickly pear, pacay, Andean blackberry (proxy), ají amarillo, rocoto, caigua, huacatay, paico, mountain papaya, loche squash, sanky, cushuro; crops of the Yungas and valleys introduced after 1492, domesticated outside the Andes or of unknown origin: broad bean, mandarin, sweet orange, papaya, pea, grape, tomato, onion, garlic, carrot, mango, barley, taro, fig, quince, strawberry, chickpea, fig-leaf gourd, giant granadilla, lettuce, watermelon, oats, cowpea, cucumber, carambola, tamarind, celery, parsley, basil, rice, ginger, turmeric, melon, soybean, coriander, coffee (proxy); Amazonian foods eaten in Bolivia: Brazil nut, cacao, cassava, aguaje, majo, peach palm, soursop, pineapple, caimito, huito, guava, cashew apple, cocona, annatto | 1167 |
+| **USDA SR Legacy** (checked against the primary FoodData Central records) | Quinoa, potato, lima bean, common bean, peanut, cherimoya, naranjilla, passion fruit, Andean elderberry (proxy), zapallo (hubbard squash), walusa, cumbaro chilli; introduced crops (scope decision of version 0.14.0): banana, plantain, lemon, peach, wheat, grapefruit, apple, pear, apricot, beetroot, chia, sesame, Swiss chard, spinach, bell pepper, leek, anise, lime, pomelo, peppermint, cabbage, broccoli, radish, coconut, cauliflower, pomegranate, linseed, kale, rocket, thyme, oregano, courgette, aubergine, lentil, turnip, spearmint, loquat, cumin, rosemary, artichoke, rye, pigeon pea, Java plum, avocado | 835 |
 | **Published analysis, quoted by a second article** (Pimentel, 2012, in Virgolin et al., 2017) | Achachairú | 7 |
 | **Published analysis, original article read** (Yuyama et al., 2011) | Asaí (juice) | 10 |
-| **Fibre from a second source**, because the main record gives none; marked † on the page | Cape gooseberry, tree tomato, cocona, rice | 4 |
+| **Fibre from a second source**, because the main record gives none; marked † on the page | Tree tomato, cocona, rice | 3 |
 
-2017 of the 2024 values are `verified` against their primary source record; the seven for achachairú are `corroborated`.
+2015 of the 2022 values are `verified` against their primary source record; the seven for achachairú are `corroborated`.
 
 Since version 0.36.0 the site shows the names used in Bolivia for eight crops, such as *achojcha* for caigua and *locoto* for rocoto; this document keeps the names used when each crop was added.
 
@@ -231,7 +231,7 @@ Each crop record holds its English and Spanish common names, other English names
 
 ## Limitations
 
-- Five records are proxies (kiwicha, cape gooseberry, Andean blackberry, Andean elderberry and coffee), tarwi and peach palm are given cooked and purple corn as flour, as their sources describe them.
+- Three records are proxies (Andean blackberry, Andean elderberry and coffee), tarwi and peach palm are given cooked and purple corn as flour, as their sources describe them.
 - The Amazonian foods eaten in Bolivia are described by Peruvian samples; Bolivian samples may differ.
 - Values are single figures per 100 g edible portion. They do not show variation between genotypes, growing environments or analytical methods, or changes from processing and cooking.
 - Iron, calcium and zinc are totals; bioavailability (affected by phytate, oxalate and other factors) is not represented. Vitamin losses in storage, processing and cooking are not represented. Vitamin A is given as retinol equivalents (RE) for records from the Peruvian tables and as retinol activity equivalents (RAE) for USDA records; for plant foods RE = 2 × RAE, so the two cannot be compared directly.

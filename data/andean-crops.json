@@ -2,8 +2,8 @@
   "$schema": "./andean-crops.schema.json",
   "metadata": {
     "title": "Andean crops nutrient composition dataset",
-    "version": "0.157.0",
-    "date": "2026-12-30",
+    "version": "0.158.0",
+    "date": "2027-01-01",
     "description": "Proximate composition, energy, selected minerals and vitamins (vitamin A, thiamine, riboflavin, niacin and vitamin C) of Andean crops and of Amazonian foods eaten in Bolivia, with per-value provenance and verification status.",
     "basis": "All values are per 100 g edible portion of the food in the state described for each crop (for example dry seed, dried hypocotyl, fresh tuber or fresh fruit). Values are not comparable across these states without conversion.",
     "verification_levels": {
@@ -14,8 +14,11 @@
     "methods": [
       {
         "id": "basis",
-        "text": "Values are expressed per 100 g edible portion of the food as described. Dry-matter values are calculated as value × 100 / (100 − water) and are shown only where water content is available. Per-energy values are calculated as value × 100 / energy and express nutrient density per 100 kcal.",
-        "refs": []
+        "text": "Values are expressed per 100 g edible portion of the food as described. Dry-matter values are calculated as value × 100 / (100 − water) and are shown only where water content is available. Per-energy values are calculated as value × 100 / energy and express nutrient density per 100 kcal. Sources count energy differently (the Peruvian tables count none from dietary fibre), so the energy used here is recalculated for every crop with the factors below, and a value is shown only where protein, fat, carbohydrate and fibre come from one source.",
+        "refs": [
+          "fao-2003-fnp77",
+          "ins-2023-tpca"
+        ]
       },
       {
         "id": "food-matching",
@@ -7529,56 +7532,6 @@
       "record_check": "indexed-record"
     },
     {
-      "id": "anibarro-ortega-2025",
-      "type": "article",
-      "authors": [
-        {
-          "family": "Añibarro-Ortega",
-          "given": "M."
-        },
-        {
-          "family": "Dias",
-          "given": "M.I."
-        },
-        {
-          "family": "Petrović",
-          "given": "J."
-        },
-        {
-          "family": "Mandim",
-          "given": "F."
-        },
-        {
-          "family": "Núñez",
-          "given": "S."
-        },
-        {
-          "family": "Soković",
-          "given": "M."
-        },
-        {
-          "family": "López",
-          "given": "V."
-        },
-        {
-          "family": "Barros",
-          "given": "L."
-        },
-        {
-          "family": "Pinela",
-          "given": "J."
-        }
-      ],
-      "year": 2025,
-      "title": "Nutrients, Phytochemicals, and In Vitro Biological Activities of Goldenberry (Physalis peruviana L.) Fruit and Calyx",
-      "container": "Plants",
-      "volume": "14",
-      "issue": "3",
-      "pages": "327",
-      "doi": "10.3390/plants14030327",
-      "record_check": "crossref"
-    },
-    {
       "id": "icbf-2015",
       "type": "book",
       "authors": [
@@ -7854,73 +7807,73 @@
       "origin": "native",
       "edible_part": "seed",
       "food": {
-        "description": "Amaranth grain, uncooked (species not specified by the source)",
-        "condition": "dry"
+        "description": "Seed, dry",
+        "condition": "dry",
+        "note": "The same tables also list kiwicha flour (A 97), popped kiwicha (A 98 and A 177), precooked flakes (A 99 and A 100) and toasted flour (A 178)."
       },
       "composition": {
-        "source": "usda-sr-legacy-2018",
-        "source_record": "FDC ID 170682 (SR Legacy NDB 20001), 'Amaranth grain, uncooked'",
-        "match": "proxy",
+        "source": "ins-2023-tpca",
+        "source_record": "A 1, 'Kiwicha, achita o achis o amaranto'",
+        "match": "direct",
         "values": {
           "energy": {
-            "value": 371,
+            "value": 351,
             "verification": "verified"
           },
           "water": {
-            "value": 11.29,
+            "value": 9.2,
             "verification": "verified"
           },
           "protein": {
-            "value": 13.56,
+            "value": 12.8,
             "verification": "verified"
           },
           "fat": {
-            "value": 7.02,
+            "value": 6.6,
             "verification": "verified"
           },
           "carbohydrate_total": {
-            "value": 65.25,
+            "value": 69.1,
             "verification": "verified"
           },
           "fibre": {
-            "value": 6.7,
+            "value": 9.3,
             "verification": "verified"
           },
           "ash": {
-            "value": 2.88,
+            "value": 2.3,
             "verification": "verified"
           },
           "calcium": {
-            "value": 159,
+            "value": 236,
             "verification": "verified"
           },
           "iron": {
-            "value": 7.61,
+            "value": 7.32,
             "verification": "verified"
           },
           "zinc": {
-            "value": 2.87,
+            "value": 2.68,
             "verification": "verified"
           },
-          "vitamin_a_rae": {
-            "value": 0,
-            "verification": "verified",
-            "note": "Reported as zero by the source: not present, or below the detection limit."
+          "vitamin_a_re": {
+            "value": 10,
+            "verification": "verified"
           },
           "thiamine": {
-            "value": 0.116,
+            "value": 0.09,
             "verification": "verified"
           },
           "riboflavin": {
-            "value": 0.2,
+            "value": 0.18,
             "verification": "verified"
           },
           "niacin": {
-            "value": 0.923,
+            "value": 1.58,
             "verification": "verified"
           },
           "vitamin_c": {
-            "value": 4.2,
+            "value": 1.3,
             "verification": "verified"
           }
         }
@@ -7983,12 +7936,7 @@
           "checked": true
         }
       ],
-      "flags": [
-        {
-          "code": "proxy-match",
-          "text": "Composition values describe amaranth grain of unspecified species and are used as a proxy for Amaranthus caudatus."
-        }
-      ],
+      "flags": [],
       "image": {
         "file": "assets/img/crops/kiwicha.webp",
         "alt": "Kiwicha grains held in the palm of a hand",
@@ -14277,20 +14225,20 @@
       "origin": "native",
       "edible_part": "fruit",
       "food": {
-        "description": "Groundcherries (cape-gooseberries or poha), raw",
+        "description": "Fruit, fresh",
         "condition": "fresh"
       },
       "composition": {
-        "source": "usda-sr-legacy-2018",
-        "source_record": "FDC ID 173043 (SR Legacy NDB 09138), 'Groundcherries, (cape-gooseberries or poha), raw'",
-        "match": "proxy",
+        "source": "ins-2023-tpca",
+        "source_record": "C 100, 'Aguaymanto'",
+        "match": "direct",
         "values": {
           "energy": {
-            "value": 53,
+            "value": 51,
             "verification": "verified"
           },
           "water": {
-            "value": 85.4,
+            "value": 79.8,
             "verification": "verified"
           },
           "protein": {
@@ -14298,50 +14246,40 @@
             "verification": "verified"
           },
           "fat": {
-            "value": 0.7,
-            "verification": "verified"
+            "value": 0,
+            "verification": "verified",
+            "note": "Reported as zero by the source: not present, or below the detection limit."
           },
           "carbohydrate_total": {
-            "value": 11.2,
+            "value": 17.3,
             "verification": "verified"
           },
           "fibre": {
-            "value": 5.2,
-            "verification": "verified",
-            "source": "anibarro-ortega-2025",
-            "source_record": "Fruit without calyx, fresh weight",
-            "note": "Total dietary fibre of other samples of the fruit, which held less water (79 %) than the main record (85.4 %)."
+            "value": 4.9,
+            "verification": "verified"
           },
           "ash": {
-            "value": 0.8,
-            "verification": "verified"
-          },
-          "calcium": {
-            "value": 9,
-            "verification": "verified"
-          },
-          "iron": {
             "value": 1.0,
             "verification": "verified"
           },
-          "vitamin_a_rae": {
-            "value": 36,
+          "calcium": {
+            "value": 11,
             "verification": "verified"
           },
-          "thiamine": {
-            "value": 0.11,
+          "iron": {
+            "value": 1.24,
             "verification": "verified"
           },
-          "riboflavin": {
-            "value": 0.04,
+          "zinc": {
+            "value": 0.4,
             "verification": "verified"
           },
-          "niacin": {
-            "value": 2.8,
+          "vitamin_a_re": {
+            "value": 440,
             "verification": "verified"
           },
           "vitamin_c": {
-            "value": 11.0,
+            "value": 43.3,
             "verification": "verified"
           }
         }
@@ -14364,12 +14302,7 @@
           "checked": true
         }
       ],
-      "flags": [
-        {
-          "code": "proxy-match",
-          "text": "The source record covers groundcherries, cape gooseberries and poha without naming a species; it is used as a proxy for Physalis peruviana."
-        }
-      ],
+      "flags": [],
       "image": {
         "file": "assets/img/crops/cape-gooseberry.webp",
         "alt": "Cape gooseberry fruit in its open papery husk",

@@ -138,7 +138,7 @@ describe("sortCrops", () => {
     const iron = crops.map((crop) => expressValue(crop, "iron", BASES.AS_DESCRIBED)).filter((value) => value !== null);
     assert.equal(expressValue(crops.find((crop) => crop.id === asDescribed[0]), "iron", BASES.AS_DESCRIBED), Math.max(...iron));
     assert.notDeepEqual(asDescribed, perEnergy);
-    assert.ok(perEnergy.indexOf("camu-camu") < asDescribed.indexOf("camu-camu"), "low-energy foods rise");
+    assert.ok(perEnergy.indexOf("spinach") < asDescribed.indexOf("spinach"), "low-energy foods rise");
   });
 
   it("places records without a value on the basis last, in name order", () => {

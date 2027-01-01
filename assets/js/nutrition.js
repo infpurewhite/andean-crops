@@ -104,9 +104,14 @@ export function perEnergy(value, energyKcal) {
 /**
  * Express a component of a crop record on the requested basis.
  *
+ * Values per 100 kcal use energy recalculated with {@link calculateEnergyKcal},
+ * not the reported energy: sources count energy differently (the Peruvian
+ * tables count none from fibre), which would favour some records over others.
+ *
  * Returns null where the conversion is undefined: water on a dry-matter
- * basis, energy on a per-energy basis, a missing input, or a value from
- * another sample, whose water and energy the record does not hold.
+ * basis, energy on a per-energy basis, a missing input (including one needed
+ * to recalculate energy), or a value from another sample, whose water and
+ * energy the record does not hold.
  *
  * @param {object} crop Crop record.
  * @param {string} componentId Component identifier.
@@ -123,7 +128,7 @@ export function expressValue(crop, componentId, basis) {
     case BASES.DRY_MATTER:
       return componentId === "water" ? null : toDryMatter(value, getValue(crop, "water"));
     case BASES.PER_ENERGY:
-      return componentId === "energy" ? null : perEnergy(value, getValue(crop, "energy"));
+      return componentId === "energy" ? null : perEnergy(value, calculateEnergyKcal(crop));
     default:
       throw new RangeError(`Unknown basis: ${basis}`);
   }

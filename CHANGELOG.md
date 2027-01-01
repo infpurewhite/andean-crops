@@ -2,6 +2,20 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [0.158.0] – 2027-01-01
+
+### Changed
+
+- Kiwicha and cape gooseberry (aguaymanto): all values now come from the rows of the Peruvian tables that name them (A 1 and C 100) instead of USDA records that name no species. Neither is a proxy any longer. For aguaymanto, vitamin C goes from 11 to 43.3 mg per 100 g; zinc is added, and thiamine, riboflavin and niacin are no longer given. For kiwicha, calcium goes from 159 to 236 mg and fibre from 6.7 to 9.3 g.
+- Values per 100 kcal now use energy recalculated in the same way for every crop. The Peruvian tables count no energy from fibre, so dividing by the reported energy made their foods look richer in nutrients than USDA ones. The page explains this.
+
+### Removed
+
+- Values per 100 kcal for the 26 crops whose main source gives no fibre, because their energy cannot be recalculated. The page shows “–” with the reason. Values per 100 g and per 100 g dry matter are unchanged.
+- The second-source fibre of cape gooseberry, which the new record makes unnecessary.
+
+See the [curation record](docs/data-audit.md#kiwicha-and-cape-gooseberry-from-the-peruvian-tables).
+
 ## [0.157.0] – 2026-12-30
 
 ### Added
