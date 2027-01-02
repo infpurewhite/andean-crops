@@ -1,0 +1,13 @@
+# Protected dataset schema, provenance data, translations, and CI/agent config
+/AGENTS.md @infpurewhite
+/CONTRIBUTING.md @infpurewhite
+/.github/ @infpurewhite
+/.devcontainer/ @infpurewhite
+/package.json @infpurewhite
+/package-lock.json @infpurewhite
+/data/andean-crops.schema.json @infpurewhite
+/data/andean-crops.json @infpurewhite
+/data/crop-locations.json @infpurewhite
+/data/translations/ @infpurewhite
+/data/derived/ @infpurewhite
+/docs/methodology.md @infpurewhite
