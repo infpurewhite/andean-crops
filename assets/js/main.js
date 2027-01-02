@@ -8,6 +8,7 @@ import { CropExplorer, LANGUAGE_STORAGE_KEY } from "./app.js";
 import { DATA_LANGUAGE, LANGUAGES, createTranslator, resolveLanguage } from "./i18n.js";
 
 const DATASET_URL = new URL("../../data/andean-crops.json", import.meta.url);
+const LOCATIONS_URL = new URL("../../data/crop-locations.json", import.meta.url);
 
 /** Location of the dataset-text catalogue for a language. */
 const translationUrl = (language) => new URL(`../../data/translations/${language}.json`, import.meta.url);
@@ -91,9 +92,22 @@ const language = resolveLanguage({
   preferred: navigator.languages ?? [navigator.language],
 });
 
+async function loadLocations() {
+  try {
+    return await loadDataset(LOCATIONS_URL);
+  } catch (error) {
+    console.warn("Bolivian location data is unavailable; hiding ecological-region filter.", error);
+    return null;
+  }
+}
+
 try {
-  const [dataset, translations] = await Promise.all([loadDataset(DATASET_URL), loadTranslations()]);
-  new CropExplorer(document, dataset, { storage, language, translations }).start();
+  const [dataset, translations, locations] = await Promise.all([
+    loadDataset(DATASET_URL),
+    loadTranslations(),
+    loadLocations(),
+  ]);
+  new CropExplorer(document, dataset, { storage, language, translations, locations }).start();
 } catch (error) {
   console.error("Failed to start the crop explorer:", error);
   showLoadError(error, createTranslator(language));

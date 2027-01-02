@@ -527,6 +527,53 @@ main {
 .tag--andes        { color: #5a4632; }
 .tag--amazonia     { color: #1d5a2c; }
 
+.crop-card__regions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.45rem;
+  font-size: 0.78rem;
+  color: var(--c-ink-muted);
+}
+
+.crop-card__regions-label {
+  font-weight: 600;
+}
+
+.eco-tag {
+  display: inline-block;
+  padding: 0.1rem 0.42rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--c-forest-900);
+  background-color: var(--c-surface-alt);
+  border: 1px solid var(--c-border-strong);
+  border-radius: var(--radius-sm);
+}
+
+.crop-card__map-link {
+  margin-left: auto;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--c-forest-700);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.crop-card__map-link:hover {
+  color: var(--c-forest-900);
+}
+
+.crop-card__quality-note {
+  padding: 0.45rem 0.7rem;
+  font-size: 0.79rem;
+  color: var(--c-ink-muted);
+  background-color: var(--c-surface-alt);
+  border-left: 3px solid var(--c-border-strong);
+  border-radius: var(--radius-sm);
+}
+
 .status--positive { background-color: var(--c-positive-bg); color: var(--c-positive-ink); }
 .status--caution  { background-color: var(--c-caution-bg); color: var(--c-caution-ink); }
 

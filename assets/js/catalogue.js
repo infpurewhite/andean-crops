@@ -5,8 +5,11 @@
  * @module catalogue
  */
 
-import { BASES, effectiveBasis, expressValue, verificationSummary } from "./nutrition.js";
+import { BASES, calculateEnergyKcal, effectiveBasis, expressValue, verificationSummary } from "./nutrition.js";
 import { MESSAGES } from "./i18n.js";
+import { ECOLOGICAL_REGIONS } from "./locations.js";
+
+export { ECOLOGICAL_REGIONS };
 
 /** Crop groups in display order. Labels are in the i18n catalogue ("group.<code>"). */
 export const CROP_GROUPS = Object.freeze([
@@ -51,11 +54,13 @@ export const DEFAULT_STATE = Object.freeze({
   query: "",
   group: "all",
   region: "all",
+  ecoRegion: "all",
   origin: "all",
   basis: BASES.AS_DESCRIBED,
   sort: "name",
   view: "cards",
   sourcedOnly: false,
+  comparableEnergy: false,
 });
 
 const VIEWS = new Set(["cards", "table"]);
@@ -89,14 +94,17 @@ export function scientificName(crop) {
 
 /**
  * Concatenate the searchable fields of a crop record: names in every
- * language, taxonomy, the crop-group and region labels in every interface
- * language, and the note text both as curated and as translated for the interface.
+ * language, taxonomy, the crop-group, natural-region and cited Bolivian
+ * ecological-region labels in every interface language, and the note text both
+ * as curated and as translated for the interface.
  *
  * @param {object} crop Crop record.
  * @param {(text: string) => string} [translate] Translator for dataset text.
+ * @param {Map<string, string[]>} [cropRegions] Cited Bolivian ecological regions per crop.
  * @returns {string} Normalised text.
  */
-export function searchableText(crop, translate = (text) => text) {
+export function searchableText(crop, translate = (text) => text, cropRegions = null) {
+  const ecoIds = cropRegions?.get(crop.id) ?? [];
   return normaliseText(
     [
       crop.names.common,
@@ -108,6 +116,7 @@ export function searchableText(crop, translate = (text) => text) {
       crop.crop_group,
       ...Object.values(MESSAGES).map((messages) => messages[`group.${crop.crop_group}`]),
       ...Object.values(MESSAGES).map((messages) => messages[`region.${crop.region}`]),
+      ...ecoIds.flatMap((id) => Object.values(MESSAGES).map((messages) => messages[`ecoRegion.${id}`])),
       crop.edible_part,
       ...crop.notes.flatMap((note) => [note.text, translate(note.text)]),
     ].join(" "),
@@ -126,28 +135,51 @@ export function hasIdentifiedSource(crop) {
 }
 
 /**
- * Filter crops by free-text query, crop group, region, origin and source status.
+ * Whether a crop has protein, fat, total carbohydrate and dietary fibre from
+ * its main source, enabling uniform per-100 kcal nutrient-density comparisons.
+ *
+ * @param {object} crop Crop record.
+ * @returns {boolean}
+ */
+export function hasComparableEnergy(crop) {
+  return calculateEnergyKcal(crop) !== null;
+}
+
+/**
+ * Filter crops by free-text query, crop group, natural region, cited Bolivian
+ * ecological region, origin, source status and per-100 kcal comparability.
  * All query terms must match (logical AND).
  *
  * @param {object[]} crops Crop records.
- * @param {{query?: string, group?: string, region?: string, origin?: string, sourcedOnly?: boolean}} criteria Filter criteria.
- * @param {{translate?: (text: string) => string}} [options] Translator for dataset text, so
- *   that searches in the interface language match translated notes.
+ * @param {{query?: string, group?: string, region?: string, ecoRegion?: string,
+ *   origin?: string, sourcedOnly?: boolean, comparableEnergy?: boolean}} criteria Filter criteria.
+ * @param {{translate?: (text: string) => string, cropRegions?: Map<string, string[]>}} [options]
+ *   Translator for dataset text and cited Bolivian ecological regions per crop.
  * @returns {object[]} New array.
  */
 export function filterCrops(
   crops,
-  { query = "", group = "all", region = "all", origin = "all", sourcedOnly = false } = {},
-  { translate } = {},
+  {
+    query = "",
+    group = "all",
+    region = "all",
+    ecoRegion = "all",
+    origin = "all",
+    sourcedOnly = false,
+    comparableEnergy = false,
+  } = {},
+  { translate, cropRegions } = {},
 ) {
   const terms = normaliseText(query).split(/\s+/).filter(Boolean);
   return crops.filter((crop) => {
     if (group !== "all" && crop.crop_group !== group) return false;
     if (region !== "all" && crop.region !== region) return false;
+    if (ecoRegion !== "all" && !(cropRegions?.get(crop.id)?.includes(ecoRegion) ?? false)) return false;
     if (origin !== "all" && crop.origin !== origin) return false;
     if (sourcedOnly && !hasIdentifiedSource(crop)) return false;
+    if (comparableEnergy && !hasComparableEnergy(crop)) return false;
     if (terms.length === 0) return true;
-    const haystack = searchableText(crop, translate);
+    const haystack = searchableText(crop, translate, cropRegions);
     return terms.every((term) => haystack.includes(term));
   });
 }
@@ -199,23 +231,26 @@ export function distinctConditions(crops) {
  *
  * @param {URLSearchParams} params URL search parameters.
  * @param {string[]} groups Valid crop-group codes.
- * @param {readonly string[]} [regions] Valid region codes.
+ * @param {readonly string[]} [regions] Valid natural region codes.
+ * @param {readonly string[]} [ecoRegions] Valid cited Bolivian ecological region codes.
  * @returns {typeof DEFAULT_STATE}
  */
-export function parseState(params, groups, regions = REGIONS) {
-  const pick = (key, valid) => {
-    const value = params.get(key);
+export function parseState(params, groups, regions = REGIONS, ecoRegions = ECOLOGICAL_REGIONS) {
+  const pick = (key, valid, paramName = key) => {
+    const value = params.get(paramName);
     return value !== null && valid(value) ? value : DEFAULT_STATE[key];
   };
   return {
     query: (params.get("q") ?? DEFAULT_STATE.query).slice(0, MAX_QUERY_LENGTH),
     group: pick("group", (v) => v === "all" || groups.includes(v)),
     region: pick("region", (v) => v === "all" || regions.includes(v)),
+    ecoRegion: pick("ecoRegion", (v) => v === "all" || ecoRegions.includes(v), "eco"),
     origin: pick("origin", (v) => v === "all" || ORIGINS.includes(v)),
     basis: pick("basis", (v) => Object.values(BASES).includes(v)),
     sort: pick("sort", (v) => Object.hasOwn(SORT_OPTIONS, v)),
     view: pick("view", (v) => VIEWS.has(v)),
     sourcedOnly: params.get("sourced") === "1",
+    comparableEnergy: params.get("energy") === "1",
   };
 }
 
@@ -231,6 +266,8 @@ export function serialiseState(state) {
   for (const key of ["group", "region", "origin", "basis", "sort", "view"]) {
     if (state[key] !== DEFAULT_STATE[key]) params.set(key, state[key]);
   }
+  if (state.ecoRegion && state.ecoRegion !== DEFAULT_STATE.ecoRegion) params.set("eco", state.ecoRegion);
   if (state.sourcedOnly) params.set("sourced", "1");
+  if (state.comparableEnergy) params.set("energy", "1");
   return params;
 }

@@ -11,6 +11,17 @@ export const EVIDENCE = Object.freeze(["grown", "wild", "use"]);
 /** Kinds of location, most precise first. */
 export const LOCATION_KINDS = Object.freeze(["place", "region", "department", "country"]);
 
+/** Cited Bolivian ecological regions in geographic display order (highlands to lowlands). */
+export const ECOLOGICAL_REGIONS = Object.freeze([
+  "altiplano",
+  "valleys",
+  "yungas",
+  "chapare",
+  "amazonia",
+  "chiquitania",
+  "chaco",
+]);
+
 /** Map window in degrees: [west, south, east, north]. */
 export const BOUNDS = Object.freeze([-69.9, -23.1, -57.2, -9.5]);
 
@@ -125,6 +136,33 @@ export function strongestEvidence(occurrences) {
 export function mappedCrops(data) {
   const countries = new Set(data.locations.filter((l) => l.kind === "country").map((l) => l.id));
   return new Set(data.occurrences.filter((o) => !countries.has(o.location)).map((o) => o.crop));
+}
+
+/**
+ * Cited Bolivian ecological regions (`kind === "region"`) per crop, ordered by
+ * {@link ECOLOGICAL_REGIONS}. Returns an empty map when no location data is given.
+ *
+ * @param {{locations?: object[], occurrences?: object[]}|null|undefined} data Location data.
+ * @returns {Map<string, string[]>}
+ */
+export function cropRegionsByCrop(data) {
+  const byCrop = new Map();
+  if (!data?.locations || !data?.occurrences) return byCrop;
+  const regionIds = new Set(data.locations.filter((l) => l.kind === "region").map((l) => l.id));
+  const sets = new Map();
+  for (const occurrence of data.occurrences) {
+    if (!regionIds.has(occurrence.location)) continue;
+    if (!sets.has(occurrence.crop)) sets.set(occurrence.crop, new Set());
+    sets.get(occurrence.crop).add(occurrence.location);
+  }
+  const order = (id) => {
+    const index = ECOLOGICAL_REGIONS.indexOf(id);
+    return index === -1 ? ECOLOGICAL_REGIONS.length : index;
+  };
+  for (const [cropId, regionSet] of sets) {
+    byCrop.set(cropId, [...regionSet].sort((a, b) => order(a) - order(b) || a.localeCompare(b)));
+  }
+  return byCrop;
 }
 
 /**

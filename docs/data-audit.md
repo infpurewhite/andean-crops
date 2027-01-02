@@ -3591,6 +3591,10 @@ Toledo Gutiérrez (1996), *Ecología en Bolivia* 27, Table 1, was read on the pa
 | Cushuro | doi:10.3390/foods12244395; doi:10.3390/foods12101939 | Composition far from the record; method not established |
 | Turmeric | USDA, ground spice: 22.7 g | Dried, not the fresh rhizome |
 | Achira, ulluco, pepino dulce, caigua and others in ICBF (2015) | Table C8 | Crude fibre only |
+| Maca | Meissner et al. (2016), PMC4841986 (`doi:10.59566/ijbs.2016.12009`), Table 3: 10.1–10.7 g (AOAC 991.43) | Table 3 proximates sum to 100.0 g excluding moisture (dry-matter basis), whereas the Peruvian main record is dried hypocotyl at 15.3 % water; per `CONTRIBUTING.md`, values are not pre-converted between bases |
+| Cañihua | PMC9858278 (`doi:10.3390/gels9010061`); PMC11606888 (`doi:10.1002/fsn3.4514`) | Reviewed full text via Europe PMC; neither reports a new AOAC 985.29/991.43 total dietary fibre measurement on dry seed |
+
+*(Note on unmapped crops, 2 January 2027: `PMC11484635`, Espinoza-Prieto et al., 2024, confirms that the sole historical Bolivian record of `Rubus glaucus`, Rusby 471, was re-identified as `R. ruizii` and that no Bolivian collections of `R. glaucus` are known. Automated fetches to `scielo.org.bo` timed out, so unverified search snippets were not added to `data/crop-locations.json`.)*
 
 Maca, cañihua, huito and chuño have published values that could not be opened (the sites refuse automated access or did not answer). They stay empty until someone reads the originals. The other crops had no acceptable value in the searches made.
 
