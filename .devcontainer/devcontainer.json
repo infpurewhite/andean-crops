@@ -1,0 +1,13 @@
+{
+  "name": "Andean Crops Explorer (Node 22)",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "remoteUser": "node",
+  "postCreateCommand": "npm ci",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": {
+      "label": "Andean Crops Static Server",
+      "onAutoForward": "notify"
+    }
+  }
+}
