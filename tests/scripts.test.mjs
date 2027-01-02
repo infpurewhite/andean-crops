@@ -44,8 +44,12 @@ describe("Crossref comparison", () => {
     issued: { "date-parts": [[2017, 1, 24]] },
   };
 
-  it("normalises markup, case and diacritics in titles", () => {
+  it("normalises markup, HTML-escaped tags, case and diacritics in titles", () => {
     assert.equal(normaliseTitle("Kañiwa <i>grain</i>: A Review"), "kaniwa grain a review");
+    assert.equal(
+      normaliseTitle("Cubio tuber (&lt;i&gt;Tropaeolum tuberosum&lt;/i&gt;, Tropaeolaceae)morphological diversity"),
+      "cubio tuber tropaeolum tuberosum tropaeolaceae morphological diversity",
+    );
     assert.equal(titleSimilarity("a b c", "a b c"), 1);
     assert.equal(titleSimilarity("a b", "c d"), 0);
   });
@@ -71,6 +75,17 @@ describe("Crossref comparison", () => {
     });
     assert.equal(result.ok, false);
     assert.equal(result.issues.length, 3);
+  });
+
+  it("accepts initials embedded in Crossref family names and notes single-co-author deposits", () => {
+    const initialsMsg = { ...message, author: [{ family: "F. Lao", given: "" }] };
+    assert.deepEqual(compareWithCrossref(source, initialsMsg), { ok: true, issues: [], notes: [] });
+
+    const twoAuthors = { ...source, authors: [{ family: "Mayta Riveros", given: "E." }, { family: "Manzaneda Delgado", given: "F." }] };
+    const singleCoAuthor = { ...message, author: [{ family: "Manzaneda Delgado", given: "Fernando" }] };
+    const res = compareWithCrossref(twoAuthors, singleCoAuthor);
+    assert.equal(res.ok, true);
+    assert.equal(res.notes.length, 1);
   });
 
   it("prefers the print year", () => {

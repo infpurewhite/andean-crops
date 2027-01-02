@@ -2,6 +2,18 @@
 
 All notable changes are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- Cited Bolivian ecological region filter (`?eco=altiplano|valleys|yungas|chapare|amazonia|chiquitania|chaco`) in the main explorer, backed by `data/crop-locations.json`, while keeping `crop.region` (`andes` / `amazonia`) unchanged for downstream compatibility.
+- Cited Bolivian ecological region tags and direct links to `map.html?crop=<id>` on crop cards, plus full EN/ES search and i18n coverage.
+- Data-quality visibility in the explorer: header counts for crops comparable per 100 kcal (`116/142`) and crops with Bolivian locations (`131/142`), a filter checkbox (`?energy=1`) for crops with main-source fibre, and per-card notes when per-100 kcal nutrient density is unavailable.
+
+### Fixed
+
+- Crossref DOI comparison (`scripts/lib/crossref.mjs`): decodes HTML-escaped markup (`&lt;i&gt;...&lt;/i&gt;`), strips leading initials embedded in Crossref family fields, and notes single-co-author publisher deposits (verified for UMSA journals) so all 139 cited DOIs pass `npm run check:references`.
+
 ## [0.158.0] – 2027-01-01
 
 ### Changed

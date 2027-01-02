@@ -13,6 +13,9 @@
  */
 export function normaliseTitle(title) {
   return String(title ?? "")
+    .replace(/&lt;/gi, "<")
+    .replace(/&gt;/gi, ">")
+    .replace(/&amp;/gi, "&")
     .replace(/<[^>]+>/g, " ")
     .normalize("NFD")
     .replace(/\p{Diacritic}/gu, "")
@@ -79,10 +82,23 @@ export function compareWithCrossref(source, message, { minTitleSimilarity = 0.8 
     else if (gap === 1) notes.push(`year ${source.year}; Crossref gives ${year}`);
   }
 
+  const stripInitials = (text) => normaliseTitle(text).replace(/^(?:[a-z]\s+)+/, "").trim();
   const firstAuthor = source.authors[0];
-  const crossrefFamily = message?.author?.[0]?.family;
-  if (firstAuthor?.family && crossrefFamily && normaliseTitle(firstAuthor.family) !== normaliseTitle(crossrefFamily)) {
-    issues.push(`first author "${firstAuthor.family}" differs from Crossref "${crossrefFamily}"`);
+  const crossrefAuthors = Array.isArray(message?.author) ? message.author : [];
+  const crossrefFamily = crossrefAuthors[0]?.family;
+  if (firstAuthor?.family && crossrefFamily) {
+    const expected = normaliseTitle(firstAuthor.family);
+    const actual = normaliseTitle(crossrefFamily);
+    if (expected !== actual && expected !== stripInitials(crossrefFamily)) {
+      const matchesCoAuthor =
+        crossrefAuthors.length === 1 &&
+        source.authors.slice(1).some((a) => a.family && normaliseTitle(a.family) === actual);
+      if (matchesCoAuthor) {
+        notes.push(`Crossref lists only co-author "${crossrefFamily}" (first author "${firstAuthor.family}")`);
+      } else {
+        issues.push(`first author "${firstAuthor.family}" differs from Crossref "${crossrefFamily}"`);
+      }
+    }
   }
 
   if (source.volume && message?.volume && String(message.volume) !== source.volume) {

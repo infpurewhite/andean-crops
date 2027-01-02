@@ -3,8 +3,10 @@ import assert from "node:assert/strict";
 import { BASES, expressValue } from "../assets/js/nutrition.js";
 import {
   DEFAULT_STATE,
+  ECOLOGICAL_REGIONS,
   distinctConditions,
   filterCrops,
+  hasComparableEnergy,
   hasIdentifiedSource,
   normaliseText,
   parseState,
@@ -106,6 +108,27 @@ describe("filterCrops", () => {
     assert.deepEqual(ids(filterCrops(crops, { query: "mollissima" })), ["tumbo"]);
     assert.deepEqual(ids(filterCrops(crops, { query: "aguaymanto" })), ["cape-gooseberry"]);
   });
+
+  it("filters and searches by cited Bolivian ecological regions", () => {
+    const cropRegions = new Map([
+      ["quinoa", ["altiplano"]],
+      ["cacao", ["yungas", "amazonia"]],
+      ["peanut", ["chaco", "chiquitania"]],
+    ]);
+    assert.deepEqual(ids(filterCrops(crops, { ecoRegion: "chaco" }, { cropRegions })), ["peanut"]);
+    assert.deepEqual(ids(filterCrops(crops, { ecoRegion: "yungas" }, { cropRegions })), ["cacao"]);
+    assert.ok(ids(filterCrops(crops, { query: "chiquitania" }, { cropRegions })).includes("peanut"));
+    assert.deepEqual(filterCrops(crops, { ecoRegion: "chaco" }), [], "without location data");
+  });
+
+  it("filters crops comparable per 100 kcal (main-source fibre)", () => {
+    const comparable = filterCrops(crops, { comparableEnergy: true });
+    assert.ok(comparable.length > 0 && comparable.length < crops.length);
+    assert.ok(comparable.every(hasComparableEnergy));
+    assert.ok(ids(comparable).includes("quinoa"));
+    assert.ok(!ids(comparable).includes("maca"), "maca omits fibre");
+    assert.ok(!ids(comparable).includes("tree-tomato"), "second-source fibre does not enable per-100 kcal");
+  });
 });
 
 describe("sortCrops", () => {
@@ -185,7 +208,7 @@ describe("distinctConditions", () => {
 
 describe("parseState and serialiseState", () => {
   it("falls back to defaults for invalid parameters", () => {
-    const state = parseState(new URLSearchParams("group=fruit&region=pampa&origin=moon&basis=per-cup&sort=x&view=grid"), GROUPS);
+    const state = parseState(new URLSearchParams("group=fruit&region=pampa&eco=patagonia&origin=moon&basis=per-cup&sort=x&view=grid"), GROUPS);
     assert.deepEqual(state, { ...DEFAULT_STATE });
   });
 
@@ -194,11 +217,13 @@ describe("parseState and serialiseState", () => {
       query: "oca",
       group: "root_tuber",
       region: "amazonia",
+      ecoRegion: "chaco",
       origin: "native",
       basis: BASES.PER_ENERGY,
       sort: "iron-desc",
       view: "table",
       sourcedOnly: true,
+      comparableEnergy: true,
     };
     const params = serialiseState(state);
     assert.deepEqual(parseState(params, GROUPS), state);
@@ -206,9 +231,11 @@ describe("parseState and serialiseState", () => {
   });
 
   it("accepts only the regions it is given", () => {
-    const params = new URLSearchParams("region=amazonia");
+    const params = new URLSearchParams("region=amazonia&eco=chaco");
     assert.equal(parseState(params, GROUPS).region, "amazonia");
-    assert.equal(parseState(params, GROUPS, ["andes"]).region, DEFAULT_STATE.region);
+    assert.equal(parseState(params, GROUPS).ecoRegion, "chaco");
+    assert.equal(parseState(params, GROUPS, ["andes"], ECOLOGICAL_REGIONS).region, DEFAULT_STATE.region);
+    assert.equal(parseState(params, GROUPS, undefined, ["altiplano"]).ecoRegion, DEFAULT_STATE.ecoRegion);
   });
 
   it("truncates overlong queries", () => {

@@ -2,8 +2,8 @@ import { describe, it } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
-  MAP_SIZE, groupByLocation, mappedCrops, nationalOnlyCrops, project, ringsToPath, shareClass, strongestEvidence,
-  validateLocations, withStatistics,
+  ECOLOGICAL_REGIONS, MAP_SIZE, cropRegionsByCrop, groupByLocation, mappedCrops, nationalOnlyCrops, project,
+  ringsToPath, shareClass, strongestEvidence, validateLocations, withStatistics,
 } from "../assets/js/locations.js";
 import { loadDataset } from "./helpers.mjs";
 
@@ -95,6 +95,17 @@ describe("crop locations logic", () => {
 
   it("prefers cultivation over use as the strongest evidence", () => {
     assert.equal(strongestEvidence([{ evidence: "use" }, { evidence: "grown" }]), "grown");
+  });
+
+  it("lists every cited Bolivian ecological region per crop in canonical order", () => {
+    const data = load();
+    const regionIds = data.locations.filter((l) => l.kind === "region").map((l) => l.id).sort();
+    assert.deepEqual([...ECOLOGICAL_REGIONS].sort(), regionIds);
+    const byCrop = cropRegionsByCrop(data);
+    assert.deepEqual(byCrop.get("cacao"), ["yungas", "amazonia"]);
+    assert.ok(byCrop.get("quinoa")?.includes("altiplano"));
+    assert.equal(byCrop.has("naranjilla"), false);
+    assert.equal(cropRegionsByCrop(null).size, 0);
   });
 
   it("projects north up and east right, inside the map", () => {

@@ -10,7 +10,7 @@ import {
   localeFor,
   resolveLanguage,
 } from "../assets/js/i18n.js";
-import { CROP_GROUPS, CONDITIONS, ORIGINS, REGIONS, SORT_OPTIONS } from "../assets/js/catalogue.js";
+import { CROP_GROUPS, CONDITIONS, ECOLOGICAL_REGIONS, ORIGINS, REGIONS, SORT_OPTIONS } from "../assets/js/catalogue.js";
 import { BASES } from "../assets/js/nutrition.js";
 import { loadDataset, loadSchema } from "./helpers.mjs";
 
@@ -44,6 +44,7 @@ describe("message catalogue", () => {
       ...CROP_GROUPS.map((code) => `group.${code}`),
       ...CONDITIONS.map((code) => `condition.${code}`),
       ...REGIONS.map((code) => `region.${code}`),
+      ...ECOLOGICAL_REGIONS.map((code) => `ecoRegion.${code}`),
       ...ORIGINS.map((code) => `origin.${code}`),
       ...Object.keys(SORT_OPTIONS).map((key) => `sort.${key}`),
       ...Object.values(BASES).map((basis) => `basis.${basis}`),

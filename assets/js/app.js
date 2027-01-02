@@ -23,17 +23,20 @@ import {
 import {
   CROP_GROUPS,
   DEFAULT_STATE,
+  ECOLOGICAL_REGIONS,
   ORIGINS,
   REGIONS,
   SORT_OPTIONS,
   distinctConditions,
   filterCrops,
+  hasComparableEnergy,
   normaliseText,
   parseState,
   scientificName,
   serialiseState,
   sortCrops,
 } from "./catalogue.js";
+import { cropRegionsByCrop, mappedCrops, withStatistics } from "./locations.js";
 import {
   cropSourceIds,
   inTextCitation,
@@ -134,11 +137,13 @@ const ELEMENT_IDS = Object.freeze({
   search: "search-input",
   group: "group-select",
   region: "region-select",
+  ecoRegion: "eco-region-select",
   origin: "origin-select",
   basis: "basis-options",
   sort: "sort-select",
   view: "view-options",
   sourcedOnly: "sourced-only",
+  comparableEnergy: "comparable-energy",
   reset: "reset-controls",
   basisNote: "basis-note",
   status: "results-status",
@@ -167,6 +172,7 @@ export class CropExplorer {
       storage = null,
       language = DEFAULT_LANGUAGE,
       translations = {},
+      locations = null,
     } = {},
   ) {
     this.doc = doc;
@@ -175,10 +181,16 @@ export class CropExplorer {
     this.history = history;
     this.storage = storage;
     this.translations = translations;
+    this.locations = locations;
+    this.cropRegions = cropRegionsByCrop(locations);
+    this.mappedCropIds = locations ? mappedCrops(withStatistics(locations)) : new Set();
     this.components = new Map(dataset.components.map((component) => [component.id, component]));
     this.sources = new Map(dataset.sources.map((source) => [source.id, source]));
     this.groups = CROP_GROUPS.filter((group) => dataset.crops.some((crop) => crop.crop_group === group));
     this.regions = REGIONS.filter((region) => dataset.crops.some((crop) => crop.region === region));
+    this.ecoRegions = ECOLOGICAL_REGIONS.filter((eco) =>
+      dataset.crops.some((crop) => this.cropRegions.get(crop.id)?.includes(eco)),
+    );
     this.state = { ...DEFAULT_STATE };
     this.el = this.queryElements();
     this.useLanguage(isLanguage(language) ? language : DEFAULT_LANGUAGE);
@@ -186,7 +198,7 @@ export class CropExplorer {
 
   /** Build controls and static sections, restore state from the URL and render. */
   start() {
-    this.state = parseState(new URLSearchParams(this.location.search), this.groups, this.regions);
+    this.state = parseState(new URLSearchParams(this.location.search), this.groups, this.regions, this.ecoRegions);
     this.bindEvents();
     this.renderAll();
   }
@@ -287,6 +299,11 @@ export class CropExplorer {
       h("option", { value: "all" }, this.t("region.all")),
       ...this.regions.map((region) => h("option", { value: region }, this.t(`region.${region}`))),
     );
+    this.el.ecoRegion.replaceChildren(
+      h("option", { value: "all" }, this.t("ecoRegion.all")),
+      ...this.ecoRegions.map((eco) => h("option", { value: eco }, this.t(`ecoRegion.${eco}`))),
+    );
+    this.el.ecoRegion.closest(".field").hidden = this.ecoRegions.length === 0;
     this.el.origin.replaceChildren(
       h("option", { value: "all" }, this.t("origin.all")),
       ...ORIGINS.map((origin) => h("option", { value: origin }, this.t(`origin.${origin}`))),
@@ -308,13 +325,15 @@ export class CropExplorer {
   }
 
   syncControls() {
-    const { search, group, region, origin, sort, form, sourcedOnly } = this.el;
+    const { search, group, region, ecoRegion, origin, sort, form, sourcedOnly, comparableEnergy } = this.el;
     search.value = this.state.query;
     group.value = this.state.group;
     region.value = this.state.region;
+    ecoRegion.value = this.state.ecoRegion;
     origin.value = this.state.origin;
     sort.value = this.state.sort;
     sourcedOnly.checked = this.state.sourcedOnly;
+    comparableEnergy.checked = this.state.comparableEnergy;
     for (const name of ["basis", "view"]) {
       for (const input of form.querySelectorAll(`input[name="${name}"]`)) {
         input.checked = input.value === this.state[name];
@@ -323,14 +342,16 @@ export class CropExplorer {
   }
 
   bindEvents() {
-    const { form, search, group, region, origin, sort, sourcedOnly, reset, languageSwitch } = this.el;
+    const { form, search, group, region, ecoRegion, origin, sort, sourcedOnly, comparableEnergy, reset, languageSwitch } = this.el;
     form.addEventListener("submit", (event) => event.preventDefault());
     search.addEventListener("input", () => this.setState({ query: search.value }));
     group.addEventListener("change", () => this.setState({ group: group.value }));
     region.addEventListener("change", () => this.setState({ region: region.value }));
+    ecoRegion.addEventListener("change", () => this.setState({ ecoRegion: ecoRegion.value }));
     origin.addEventListener("change", () => this.setState({ origin: origin.value }));
     sort.addEventListener("change", () => this.setState({ sort: sort.value }));
     sourcedOnly.addEventListener("change", () => this.setState({ sourcedOnly: sourcedOnly.checked }));
+    comparableEnergy.addEventListener("change", () => this.setState({ comparableEnergy: comparableEnergy.checked }));
     form.addEventListener("change", (event) => {
       const { name, value } = event.target;
       if (name === "basis" || name === "view") this.setState({ [name]: value });
@@ -364,7 +385,10 @@ export class CropExplorer {
   }
 
   render() {
-    const filtered = filterCrops(this.dataset.crops, this.state, { translate: (value) => this.text(value) });
+    const filtered = filterCrops(this.dataset.crops, this.state, {
+      translate: (value) => this.text(value),
+      cropRegions: this.cropRegions,
+    });
     const crops = sortCrops(filtered, this.state.sort, this.state.basis, {
       name: (crop) => this.cropName(crop),
       locale: this.locale,
@@ -542,6 +566,7 @@ export class CropExplorer {
           " ",
           this.text(crop.food.description),
         ),
+        this.ecoRegionsRow(crop),
       ),
       crop.flags.length > 0
         ? h(
@@ -550,6 +575,7 @@ export class CropExplorer {
             crop.flags.map((flag) => h("li", { class: "flag" }, this.text(flag.text))),
           )
         : null,
+      this.qualityNote(crop),
       isPending(crop) ? this.pendingPanel(crop) : this.valuesSection(crop),
       this.notesSection(crop),
       this.sourcesList(crop.id, "sources.title", cropSourceIds(crop)),
@@ -559,6 +585,35 @@ export class CropExplorer {
 
   statusBadge(level) {
     return h("span", { class: `status status--${STATUS_TONES[level]}` }, this.t(`badge.${level}`));
+  }
+
+  /** Cited Bolivian ecological regions and link to the Bolivia occurrence map. */
+  ecoRegionsRow(crop) {
+    const ecoIds = this.cropRegions.get(crop.id) ?? [];
+    const hasMapEntry = this.mappedCropIds.has(crop.id);
+    if (ecoIds.length === 0 && !hasMapEntry) return null;
+    const mapHref = `map.html?crop=${encodeURIComponent(crop.id)}&lang=${this.language}`;
+    return h(
+      "p",
+      { class: "crop-card__regions" },
+      ecoIds.length > 0
+        ? [
+            h("span", { class: "crop-card__regions-label" }, this.t("card.ecoRegions")),
+            " ",
+            ...ecoIds.map((id) => h("span", { class: `eco-tag eco-tag--${id}` }, this.t(`ecoRegion.${id}`))),
+          ]
+        : null,
+      hasMapEntry
+        ? h("a", { class: "crop-card__map-link", href: mapHref, target: "_blank", rel: "noopener" }, this.t("card.viewOnMap"))
+        : null,
+    );
+  }
+
+  /** Compact data-quality note when per-100 kcal nutrient density is unavailable. */
+  qualityNote(crop) {
+    if (isPending(crop) || hasComparableEnergy(crop)) return null;
+    const key = isSupplementary(crop, "fibre") ? "card.supplementaryFibre" : "card.noEnergyBasis";
+    return h("p", { class: "crop-card__quality-note" }, this.t(key));
   }
 
   pendingPanel(crop) {
@@ -848,10 +903,13 @@ export class CropExplorer {
     const values = crops.flatMap((crop) => Object.values(crop.composition.values));
     const identified = values.filter((entry) => entry.verification !== "unverified").length;
     const withData = crops.filter((crop) => !isPending(crop)).length;
+    const comparable = crops.filter(hasComparableEnergy).length;
     const items = [
       [String(crops.length), this.t("summary.crops")],
       [String(withData), this.t("summary.withData")],
       [`${identified}/${values.length}`, this.t("summary.values")],
+      [`${comparable}/${crops.length}`, this.t("summary.comparableEnergy")],
+      ...(this.locations ? [[`${this.mappedCropIds.size}/${crops.length}`, this.t("summary.mapped")]] : []),
       [String(this.citedSources().length), this.t("summary.references")],
     ];
     this.el.summary.replaceChildren(
